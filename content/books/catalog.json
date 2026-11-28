@@ -6147,199 +6147,265 @@
           "id": "capitolo-02",
           "title": "Parte prima · Capitolo II",
           "file": "capitolo-02.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-02.mp3"
         },
         {
           "id": "capitolo-03",
           "title": "Parte prima · Capitolo III",
           "file": "capitolo-03.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-03.mp3"
         },
         {
           "id": "capitolo-04",
           "title": "Parte prima · Capitolo IV",
           "file": "capitolo-04.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-04.mp3"
         },
         {
           "id": "capitolo-05",
           "title": "Parte prima · Capitolo V",
           "file": "capitolo-05.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-05.mp3"
         },
         {
           "id": "capitolo-06",
           "title": "Parte prima · Capitolo VI",
           "file": "capitolo-06.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-06.mp3"
         },
         {
           "id": "capitolo-07",
           "title": "Parte prima · Capitolo VII",
           "file": "capitolo-07.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-07.mp3"
         },
         {
           "id": "capitolo-08",
           "title": "Parte prima · Capitolo VIII",
           "file": "capitolo-08.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-08.mp3"
         },
         {
           "id": "capitolo-09",
           "title": "Parte prima · Capitolo IX",
           "file": "capitolo-09.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-09.mp3"
         },
         {
           "id": "capitolo-10",
           "title": "Parte prima · Capitolo X",
           "file": "capitolo-10.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-10.mp3"
         },
         {
           "id": "capitolo-11",
           "title": "Parte prima · Capitolo XI",
           "file": "capitolo-11.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-11.mp3"
         },
         {
           "id": "capitolo-12",
           "title": "Parte prima · Capitolo XII",
           "file": "capitolo-12.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-12.mp3"
         },
         {
           "id": "capitolo-13",
           "title": "Parte prima · Capitolo XIII",
           "file": "capitolo-13.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-13.mp3"
         },
         {
           "id": "capitolo-14",
           "title": "Parte prima · Capitolo XIV",
           "file": "capitolo-14.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-14.mp3"
         },
         {
           "id": "capitolo-15",
           "title": "Parte prima · Capitolo XV",
           "file": "capitolo-15.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-15.mp3"
         },
         {
           "id": "capitolo-16",
           "title": "Parte prima · Capitolo XVI",
           "file": "capitolo-16.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-16.mp3"
         },
         {
           "id": "capitolo-17",
           "title": "Parte prima · Capitolo XVII",
           "file": "capitolo-17.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-17.mp3"
         },
         {
           "id": "capitolo-18",
           "title": "Parte prima · Capitolo XVIII",
           "file": "capitolo-18.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-18.mp3"
         },
         {
           "id": "capitolo-19",
           "title": "Parte prima · Capitolo XIX",
           "file": "capitolo-19.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-19.mp3"
         },
         {
           "id": "capitolo-20",
           "title": "Parte prima · Capitolo XX",
           "file": "capitolo-20.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-20.mp3"
         },
         {
           "id": "capitolo-21",
           "title": "Parte prima · Capitolo XXI",
           "file": "capitolo-21.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-21.mp3"
         },
         {
           "id": "capitolo-22",
           "title": "Parte prima · Capitolo XXII",
           "file": "capitolo-22.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-22.mp3"
         },
         {
           "id": "capitolo-23",
           "title": "Parte prima · Capitolo XXIII",
           "file": "capitolo-23.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-23.mp3"
         },
         {
           "id": "capitolo-24",
           "title": "Parte prima · Capitolo XXIV",
           "file": "capitolo-24.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-24.mp3"
         },
         {
           "id": "capitolo-25",
           "title": "Parte prima · Capitolo XXV",
           "file": "capitolo-25.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-25.mp3"
         },
         {
           "id": "capitolo-26",
           "title": "Parte prima · Capitolo XXVI",
           "file": "capitolo-26.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-26.mp3"
         },
         {
           "id": "capitolo-27",
           "title": "Parte prima · Capitolo XXVII",
           "file": "capitolo-27.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-27.mp3"
         },
         {
           "id": "capitolo-28",
           "title": "Parte prima · Capitolo XXVIII",
           "file": "capitolo-28.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-28.mp3"
         },
         {
           "id": "capitolo-29",
           "title": "Parte prima · Capitolo XXIX",
           "file": "capitolo-29.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-29.mp3"
         },
         {
           "id": "capitolo-30",
           "title": "Parte prima · Capitolo XXX",
           "file": "capitolo-30.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-30.mp3"
         },
         {
           "id": "capitolo-31",
           "title": "Parte prima · Capitolo XXXI",
           "file": "capitolo-31.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-31.mp3"
         },
         {
           "id": "capitolo-32",
           "title": "Parte prima · Capitolo XXXII",
           "file": "capitolo-32.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-32.mp3"
         },
         {
           "id": "capitolo-33",
           "title": "Parte prima · Capitolo XXXIII",
           "file": "capitolo-33.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-33.mp3"
         },
         {
           "id": "capitolo-34",
           "title": "Parte prima · Capitolo XXXIV",
           "file": "capitolo-34.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-34.mp3"
         },
         {
           "id": "capitolo-35",
