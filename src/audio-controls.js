@@ -126,7 +126,7 @@ function transcriptView(content){
  }};
 }
 
-export function mountPodcastControls(player,content,focus,dock,credit){
+export function mountPodcastControls(player,content,focus,dock,showNote=true){
  const audio=player.querySelector('audio[controls]');
  focus.className='rem-podcast-focus';
  focus.replaceChildren(transportIcon('clock'));
@@ -253,7 +253,7 @@ export function mountPodcastControls(player,content,focus,dock,credit){
  audio.hidden=true;
  const previousNote=player.querySelector(':scope > .format-mode-note:last-child');
  if(previousNote?.textContent==='Narrazione audio generata con intelligenza artificiale.')previousNote.remove();
- player.append(credit??el('p',{className:'format-mode-note',text:'Audio sincronizzato e generato con AI.'}));
+ if(showNote)player.append(el('p',{className:'format-mode-note',text:'Audio sincronizzato e generato con AI.'}));
  update();
  requestAnimationFrame(()=>{if(player.isConnected){followText(true);if(!audio.paused)startFollowing()}});
 }

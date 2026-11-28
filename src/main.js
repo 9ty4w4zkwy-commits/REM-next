@@ -1,4 +1,4 @@
-import {mountPodcastControls} from './audio-controls.js?v=anna-credits-20261128';
+import {mountPodcastControls} from './audio-controls.js?v=anna-no-credits-20261128';
 import {mountImmersiveReader} from './immersive-reader.js?v=immersive-focus-mint-20261126';
 import {recordModeChoice,recordSwitch,startUsage,stopUsage,usageMetricsEnabled,setUsageMetricsConsent} from './usage-metrics.js?v=reporting-20261127';
 import {createJekyllAudio} from './jekyll-audio.js?v=micro-episodes-20261127-2';
@@ -576,13 +576,7 @@ if(mode==='audio'){
   previousAudio.setAttribute('aria-label',inEpisode?'Episodio precedente':'Capitolo precedente');
   nextAudio.setAttribute('aria-label',inEpisode?'Episodio successivo':'Capitolo successivo');
   const audioNavigation=el('nav',{className:'rem-audio-dock-navigation',attrs:{'aria-label':inEpisode?'Navigazione episodi':'Navigazione capitoli'}},[previousAudio,nextAudio]);
-  const credit=id==='anna-karenina'?el('p',{className:'format-mode-note'},[
-   'Traduzione di Maria Bianca Luporini · Voce di Silvia Cecchini · ',
-   el('a',{text:'Liber Liber',attrs:{href:'https://liberliber.it/autori/autori-t/lev-nikolaevic-tolstoj/anna-karenina-audiolibro/'}}),
-   ' · ',
-   el('a',{text:'Licenza originale dell’audio',attrs:{href:'https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it'}})
-  ]):undefined;
-  mountPodcastControls(player,content,audioTools.querySelector('.reader-focus-button'),audioDock,credit);
+  mountPodcastControls(player,content,audioTools.querySelector('.reader-focus-button'),audioDock,id!=='anna-karenina');
   audioDock.append(audioNavigation);
   audioDock.hidden=false;
   shell.append(player,el('div',{className:'audio-inline-switches'},[button('Passa a Ebook',()=>switchFormat('ebook')),button('Passa a Cartaceo',()=>switchFormat('paper'))]));activeAudioPlayer=player;startUsage(player,{book_id:id,chapter_id:chapter.id,format:'audio',reading_path:inEpisode?'episodes':'normal'});
