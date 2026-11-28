@@ -6339,7 +6339,9 @@
           "id": "capitolo-26",
           "title": "Parte prima · Capitolo XXVI",
           "file": "capitolo-26.txt",
-          "part": 1
+          "part": 1,
+          "audioSource": "r2",
+          "audioFile": "capitolo-26.mp3"
         },
         {
           "id": "capitolo-27",
