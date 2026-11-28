@@ -6477,55 +6477,73 @@
           "id": "capitolo-57",
           "title": "Parte seconda · Capitolo XXIII",
           "file": "capitolo-57.txt",
-          "part": 2
+          "part": 2,
+          "audioSource": "r2",
+          "audioFile": "capitolo-57.mp3"
         },
         {
           "id": "capitolo-58",
           "title": "Parte seconda · Capitolo XXIV",
           "file": "capitolo-58.txt",
-          "part": 2
+          "part": 2,
+          "audioSource": "r2",
+          "audioFile": "capitolo-58.mp3"
         },
         {
           "id": "capitolo-59",
           "title": "Parte seconda · Capitolo XXV",
           "file": "capitolo-59.txt",
-          "part": 2
+          "part": 2,
+          "audioSource": "r2",
+          "audioFile": "capitolo-59.mp3"
         },
         {
           "id": "capitolo-60",
           "title": "Parte seconda · Capitolo XXVI",
           "file": "capitolo-60.txt",
-          "part": 2
+          "part": 2,
+          "audioSource": "r2",
+          "audioFile": "capitolo-60.mp3"
         },
         {
           "id": "capitolo-61",
           "title": "Parte seconda · Capitolo XXVII",
           "file": "capitolo-61.txt",
-          "part": 2
+          "part": 2,
+          "audioSource": "r2",
+          "audioFile": "capitolo-61.mp3"
         },
         {
           "id": "capitolo-62",
           "title": "Parte seconda · Capitolo XXVIII",
           "file": "capitolo-62.txt",
-          "part": 2
+          "part": 2,
+          "audioSource": "r2",
+          "audioFile": "capitolo-62.mp3"
         },
         {
           "id": "capitolo-63",
           "title": "Parte seconda · Capitolo XXIX",
           "file": "capitolo-63.txt",
-          "part": 2
+          "part": 2,
+          "audioSource": "r2",
+          "audioFile": "capitolo-63.mp3"
         },
         {
           "id": "capitolo-64",
           "title": "Parte seconda · Capitolo XXX",
           "file": "capitolo-64.txt",
-          "part": 2
+          "part": 2,
+          "audioSource": "r2",
+          "audioFile": "capitolo-64.mp3"
         },
         {
           "id": "capitolo-65",
           "title": "Parte seconda · Capitolo XXXI",
           "file": "capitolo-65.txt",
-          "part": 2
+          "part": 2,
+          "audioSource": "r2",
+          "audioFile": "capitolo-65.mp3"
         },
         {
           "id": "capitolo-66",
@@ -6543,7 +6561,9 @@
           "id": "capitolo-68",
           "title": "Parte seconda · Capitolo XXXIV",
           "file": "capitolo-68.txt",
-          "part": 2
+          "part": 2,
+          "audioSource": "r2",
+          "audioFile": "capitolo-68.mp3"
         },
         {
           "id": "capitolo-69",
