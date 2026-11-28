@@ -6134,7 +6134,15 @@
       "homeSections": [
         "new"
       ],
-      "chapters": []
+      "chapters": [
+        {
+          "id": "capitolo-01",
+          "title": "Parte prima · Capitolo I",
+          "file": "capitolo-01.txt",
+          "audioSource": "r2",
+          "audioFile": "capitolo-01.mp3"
+        }
+      ]
     },
     {
       "id": "delitto-e-castigo",

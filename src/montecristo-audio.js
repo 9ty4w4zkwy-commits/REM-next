@@ -72,6 +72,7 @@ export async function createMontecristoAudio({bookId='montecristo',chapter,conte
  audio.addEventListener('ended',finish);
  audio.addEventListener('error',()=>{if(!disposed)status.textContent='Audio non disponibile: riprova tra poco.'});
  section.stopAudio=()=>{persist(true);disposed=true;audio.pause();audio.removeAttribute('src');audio.load()};
- audio.src=audioSourceUrl(chapter,ROOT+chapter.id+'.m4a',bookId+'/'+chapter.id+'.m4a');
+ const file=chapter.audioFile??chapter.id+'.m4a';
+ audio.src=audioSourceUrl(chapter,ROOT+file,bookId+'/'+file);
  return section;
 }
