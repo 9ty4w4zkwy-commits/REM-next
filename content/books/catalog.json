@@ -6130,7 +6130,7 @@
       "description": "Nella Russia dell’Ottocento, Anna Karenina si innamora del conte Vronskij. La loro relazione mette in crisi la sua famiglia e il suo posto nella società.",
       "coverImage": "./assets/covers/a_cinematic_detailed_book_cover_for_anna_karen.png",
       "status": "published",
-      "availability": "preview",
+      "availability": "full",
       "homeSections": [
         "new"
       ],
@@ -6139,10 +6139,1441 @@
           "id": "capitolo-01",
           "title": "Parte prima · Capitolo I",
           "file": "capitolo-01.txt",
+          "part": 1,
           "audioSource": "r2",
           "audioFile": "capitolo-01.mp3"
+        },
+        {
+          "id": "capitolo-02",
+          "title": "Parte prima · Capitolo II",
+          "file": "capitolo-02.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-03",
+          "title": "Parte prima · Capitolo III",
+          "file": "capitolo-03.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-04",
+          "title": "Parte prima · Capitolo IV",
+          "file": "capitolo-04.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-05",
+          "title": "Parte prima · Capitolo V",
+          "file": "capitolo-05.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-06",
+          "title": "Parte prima · Capitolo VI",
+          "file": "capitolo-06.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-07",
+          "title": "Parte prima · Capitolo VII",
+          "file": "capitolo-07.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-08",
+          "title": "Parte prima · Capitolo VIII",
+          "file": "capitolo-08.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-09",
+          "title": "Parte prima · Capitolo IX",
+          "file": "capitolo-09.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-10",
+          "title": "Parte prima · Capitolo X",
+          "file": "capitolo-10.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-11",
+          "title": "Parte prima · Capitolo XI",
+          "file": "capitolo-11.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-12",
+          "title": "Parte prima · Capitolo XII",
+          "file": "capitolo-12.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-13",
+          "title": "Parte prima · Capitolo XIII",
+          "file": "capitolo-13.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-14",
+          "title": "Parte prima · Capitolo XIV",
+          "file": "capitolo-14.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-15",
+          "title": "Parte prima · Capitolo XV",
+          "file": "capitolo-15.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-16",
+          "title": "Parte prima · Capitolo XVI",
+          "file": "capitolo-16.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-17",
+          "title": "Parte prima · Capitolo XVII",
+          "file": "capitolo-17.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-18",
+          "title": "Parte prima · Capitolo XVIII",
+          "file": "capitolo-18.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-19",
+          "title": "Parte prima · Capitolo XIX",
+          "file": "capitolo-19.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-20",
+          "title": "Parte prima · Capitolo XX",
+          "file": "capitolo-20.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-21",
+          "title": "Parte prima · Capitolo XXI",
+          "file": "capitolo-21.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-22",
+          "title": "Parte prima · Capitolo XXII",
+          "file": "capitolo-22.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-23",
+          "title": "Parte prima · Capitolo XXIII",
+          "file": "capitolo-23.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-24",
+          "title": "Parte prima · Capitolo XXIV",
+          "file": "capitolo-24.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-25",
+          "title": "Parte prima · Capitolo XXV",
+          "file": "capitolo-25.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-26",
+          "title": "Parte prima · Capitolo XXVI",
+          "file": "capitolo-26.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-27",
+          "title": "Parte prima · Capitolo XXVII",
+          "file": "capitolo-27.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-28",
+          "title": "Parte prima · Capitolo XXVIII",
+          "file": "capitolo-28.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-29",
+          "title": "Parte prima · Capitolo XXIX",
+          "file": "capitolo-29.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-30",
+          "title": "Parte prima · Capitolo XXX",
+          "file": "capitolo-30.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-31",
+          "title": "Parte prima · Capitolo XXXI",
+          "file": "capitolo-31.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-32",
+          "title": "Parte prima · Capitolo XXXII",
+          "file": "capitolo-32.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-33",
+          "title": "Parte prima · Capitolo XXXIII",
+          "file": "capitolo-33.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-34",
+          "title": "Parte prima · Capitolo XXXIV",
+          "file": "capitolo-34.txt",
+          "part": 1
+        },
+        {
+          "id": "capitolo-35",
+          "title": "Parte seconda · Capitolo I",
+          "file": "capitolo-35.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-36",
+          "title": "Parte seconda · Capitolo II",
+          "file": "capitolo-36.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-37",
+          "title": "Parte seconda · Capitolo III",
+          "file": "capitolo-37.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-38",
+          "title": "Parte seconda · Capitolo IV",
+          "file": "capitolo-38.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-39",
+          "title": "Parte seconda · Capitolo V",
+          "file": "capitolo-39.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-40",
+          "title": "Parte seconda · Capitolo VI",
+          "file": "capitolo-40.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-41",
+          "title": "Parte seconda · Capitolo VII",
+          "file": "capitolo-41.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-42",
+          "title": "Parte seconda · Capitolo VIII",
+          "file": "capitolo-42.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-43",
+          "title": "Parte seconda · Capitolo IX",
+          "file": "capitolo-43.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-44",
+          "title": "Parte seconda · Capitolo X",
+          "file": "capitolo-44.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-45",
+          "title": "Parte seconda · Capitolo XI",
+          "file": "capitolo-45.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-46",
+          "title": "Parte seconda · Capitolo XII",
+          "file": "capitolo-46.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-47",
+          "title": "Parte seconda · Capitolo XIII",
+          "file": "capitolo-47.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-48",
+          "title": "Parte seconda · Capitolo XIV",
+          "file": "capitolo-48.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-49",
+          "title": "Parte seconda · Capitolo XV",
+          "file": "capitolo-49.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-50",
+          "title": "Parte seconda · Capitolo XVI",
+          "file": "capitolo-50.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-51",
+          "title": "Parte seconda · Capitolo XVII",
+          "file": "capitolo-51.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-52",
+          "title": "Parte seconda · Capitolo XVIII",
+          "file": "capitolo-52.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-53",
+          "title": "Parte seconda · Capitolo XIX",
+          "file": "capitolo-53.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-54",
+          "title": "Parte seconda · Capitolo XX",
+          "file": "capitolo-54.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-55",
+          "title": "Parte seconda · Capitolo XXI",
+          "file": "capitolo-55.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-56",
+          "title": "Parte seconda · Capitolo XXII",
+          "file": "capitolo-56.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-57",
+          "title": "Parte seconda · Capitolo XXIII",
+          "file": "capitolo-57.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-58",
+          "title": "Parte seconda · Capitolo XXIV",
+          "file": "capitolo-58.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-59",
+          "title": "Parte seconda · Capitolo XXV",
+          "file": "capitolo-59.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-60",
+          "title": "Parte seconda · Capitolo XXVI",
+          "file": "capitolo-60.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-61",
+          "title": "Parte seconda · Capitolo XXVII",
+          "file": "capitolo-61.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-62",
+          "title": "Parte seconda · Capitolo XXVIII",
+          "file": "capitolo-62.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-63",
+          "title": "Parte seconda · Capitolo XXIX",
+          "file": "capitolo-63.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-64",
+          "title": "Parte seconda · Capitolo XXX",
+          "file": "capitolo-64.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-65",
+          "title": "Parte seconda · Capitolo XXXI",
+          "file": "capitolo-65.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-66",
+          "title": "Parte seconda · Capitolo XXXII",
+          "file": "capitolo-66.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-67",
+          "title": "Parte seconda · Capitolo XXXIII",
+          "file": "capitolo-67.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-68",
+          "title": "Parte seconda · Capitolo XXXIV",
+          "file": "capitolo-68.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-69",
+          "title": "Parte seconda · Capitolo XXXV",
+          "file": "capitolo-69.txt",
+          "part": 2
+        },
+        {
+          "id": "capitolo-70",
+          "title": "Parte terza · Capitolo I",
+          "file": "capitolo-70.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-71",
+          "title": "Parte terza · Capitolo II",
+          "file": "capitolo-71.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-72",
+          "title": "Parte terza · Capitolo III",
+          "file": "capitolo-72.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-73",
+          "title": "Parte terza · Capitolo IV",
+          "file": "capitolo-73.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-74",
+          "title": "Parte terza · Capitolo V",
+          "file": "capitolo-74.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-75",
+          "title": "Parte terza · Capitolo VI",
+          "file": "capitolo-75.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-76",
+          "title": "Parte terza · Capitolo VII",
+          "file": "capitolo-76.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-77",
+          "title": "Parte terza · Capitolo VIII",
+          "file": "capitolo-77.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-78",
+          "title": "Parte terza · Capitolo IX",
+          "file": "capitolo-78.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-79",
+          "title": "Parte terza · Capitolo X",
+          "file": "capitolo-79.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-80",
+          "title": "Parte terza · Capitolo XI",
+          "file": "capitolo-80.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-81",
+          "title": "Parte terza · Capitolo XII",
+          "file": "capitolo-81.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-82",
+          "title": "Parte terza · Capitolo XIII",
+          "file": "capitolo-82.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-83",
+          "title": "Parte terza · Capitolo XIV",
+          "file": "capitolo-83.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-84",
+          "title": "Parte terza · Capitolo XV",
+          "file": "capitolo-84.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-85",
+          "title": "Parte terza · Capitolo XVI",
+          "file": "capitolo-85.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-86",
+          "title": "Parte terza · Capitolo XVII",
+          "file": "capitolo-86.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-87",
+          "title": "Parte terza · Capitolo XVIII",
+          "file": "capitolo-87.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-88",
+          "title": "Parte terza · Capitolo XIX",
+          "file": "capitolo-88.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-89",
+          "title": "Parte terza · Capitolo XX",
+          "file": "capitolo-89.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-90",
+          "title": "Parte terza · Capitolo XXI",
+          "file": "capitolo-90.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-91",
+          "title": "Parte terza · Capitolo XXII",
+          "file": "capitolo-91.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-92",
+          "title": "Parte terza · Capitolo XXIII",
+          "file": "capitolo-92.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-93",
+          "title": "Parte terza · Capitolo XXIV",
+          "file": "capitolo-93.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-94",
+          "title": "Parte terza · Capitolo XXV",
+          "file": "capitolo-94.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-95",
+          "title": "Parte terza · Capitolo XXVI",
+          "file": "capitolo-95.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-96",
+          "title": "Parte terza · Capitolo XXVII",
+          "file": "capitolo-96.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-97",
+          "title": "Parte terza · Capitolo XXVIII",
+          "file": "capitolo-97.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-98",
+          "title": "Parte terza · Capitolo XXIX",
+          "file": "capitolo-98.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-99",
+          "title": "Parte terza · Capitolo XXX",
+          "file": "capitolo-99.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-100",
+          "title": "Parte terza · Capitolo XXXI",
+          "file": "capitolo-100.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-101",
+          "title": "Parte terza · Capitolo XXXII",
+          "file": "capitolo-101.txt",
+          "part": 3
+        },
+        {
+          "id": "capitolo-102",
+          "title": "Parte quarta · Capitolo I",
+          "file": "capitolo-102.txt",
+          "part": 4
+        },
+        {
+          "id": "capitolo-103",
+          "title": "Parte quarta · Capitolo II",
+          "file": "capitolo-103.txt",
+          "part": 4
+        },
+        {
+          "id": "capitolo-104",
+          "title": "Parte quarta · Capitolo III",
+          "file": "capitolo-104.txt",
+          "part": 4
+        },
+        {
+          "id": "capitolo-105",
+          "title": "Parte quarta · Capitolo IV",
+          "file": "capitolo-105.txt",
+          "part": 4
+        },
+        {
+          "id": "capitolo-106",
+          "title": "Parte quarta · Capitolo V",
+          "file": "capitolo-106.txt",
+          "part": 4
+        },
+        {
+          "id": "capitolo-107",
+          "title": "Parte quarta · Capitolo VI",
+          "file": "capitolo-107.txt",
+          "part": 4
+        },
+        {
+          "id": "capitolo-108",
+          "title": "Parte quarta · Capitolo VII",
+          "file": "capitolo-108.txt",
+          "part": 4
+        },
+        {
+          "id": "capitolo-109",
+          "title": "Parte quarta · Capitolo VIII",
+          "file": "capitolo-109.txt",
+          "part": 4
+        },
+        {
+          "id": "capitolo-110",
+          "title": "Parte quarta · Capitolo IX",
+          "file": "capitolo-110.txt",
+          "part": 4
+        },
+        {
+          "id": "capitolo-111",
+          "title": "Parte quarta · Capitolo X",
+          "file": "capitolo-111.txt",
+          "part": 4
+        },
+        {
+          "id": "capitolo-112",
+          "title": "Parte quarta · Capitolo XI",
+          "file": "capitolo-112.txt",
+          "part": 4
+        },
+        {
+          "id": "capitolo-113",
+          "title": "Parte quarta · Capitolo XII",
+          "file": "capitolo-113.txt",
+          "part": 4
+        },
+        {
+          "id": "capitolo-114",
+          "title": "Parte quarta · Capitolo XIII",
+          "file": "capitolo-114.txt",
+          "part": 4
+        },
+        {
+          "id": "capitolo-115",
+          "title": "Parte quarta · Capitolo XIV",
+          "file": "capitolo-115.txt",
+          "part": 4
+        },
+        {
+          "id": "capitolo-116",
+          "title": "Parte quarta · Capitolo XV",
+          "file": "capitolo-116.txt",
+          "part": 4
+        },
+        {
+          "id": "capitolo-117",
+          "title": "Parte quarta · Capitolo XVI",
+          "file": "capitolo-117.txt",
+          "part": 4
+        },
+        {
+          "id": "capitolo-118",
+          "title": "Parte quarta · Capitolo XVII",
+          "file": "capitolo-118.txt",
+          "part": 4
+        },
+        {
+          "id": "capitolo-119",
+          "title": "Parte quarta · Capitolo XVIII",
+          "file": "capitolo-119.txt",
+          "part": 4
+        },
+        {
+          "id": "capitolo-120",
+          "title": "Parte quarta · Capitolo XIX",
+          "file": "capitolo-120.txt",
+          "part": 4
+        },
+        {
+          "id": "capitolo-121",
+          "title": "Parte quarta · Capitolo XX",
+          "file": "capitolo-121.txt",
+          "part": 4
+        },
+        {
+          "id": "capitolo-122",
+          "title": "Parte quarta · Capitolo XXI",
+          "file": "capitolo-122.txt",
+          "part": 4
+        },
+        {
+          "id": "capitolo-123",
+          "title": "Parte quarta · Capitolo XXII",
+          "file": "capitolo-123.txt",
+          "part": 4
+        },
+        {
+          "id": "capitolo-124",
+          "title": "Parte quarta · Capitolo XXIII",
+          "file": "capitolo-124.txt",
+          "part": 4
+        },
+        {
+          "id": "capitolo-125",
+          "title": "Parte quinta · Capitolo I",
+          "file": "capitolo-125.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-126",
+          "title": "Parte quinta · Capitolo II",
+          "file": "capitolo-126.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-127",
+          "title": "Parte quinta · Capitolo III",
+          "file": "capitolo-127.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-128",
+          "title": "Parte quinta · Capitolo IV",
+          "file": "capitolo-128.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-129",
+          "title": "Parte quinta · Capitolo V",
+          "file": "capitolo-129.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-130",
+          "title": "Parte quinta · Capitolo VI",
+          "file": "capitolo-130.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-131",
+          "title": "Parte quinta · Capitolo VII",
+          "file": "capitolo-131.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-132",
+          "title": "Parte quinta · Capitolo VIII",
+          "file": "capitolo-132.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-133",
+          "title": "Parte quinta · Capitolo IX",
+          "file": "capitolo-133.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-134",
+          "title": "Parte quinta · Capitolo X",
+          "file": "capitolo-134.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-135",
+          "title": "Parte quinta · Capitolo XI",
+          "file": "capitolo-135.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-136",
+          "title": "Parte quinta · Capitolo XII",
+          "file": "capitolo-136.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-137",
+          "title": "Parte quinta · Capitolo XIII",
+          "file": "capitolo-137.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-138",
+          "title": "Parte quinta · Capitolo XIV",
+          "file": "capitolo-138.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-139",
+          "title": "Parte quinta · Capitolo XV",
+          "file": "capitolo-139.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-140",
+          "title": "Parte quinta · Capitolo XVI",
+          "file": "capitolo-140.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-141",
+          "title": "Parte quinta · Capitolo XVII",
+          "file": "capitolo-141.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-142",
+          "title": "Parte quinta · Capitolo XVIII",
+          "file": "capitolo-142.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-143",
+          "title": "Parte quinta · Capitolo XIX",
+          "file": "capitolo-143.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-144",
+          "title": "Parte quinta · Capitolo XX",
+          "file": "capitolo-144.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-145",
+          "title": "Parte quinta · Capitolo XXI",
+          "file": "capitolo-145.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-146",
+          "title": "Parte quinta · Capitolo XXII",
+          "file": "capitolo-146.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-147",
+          "title": "Parte quinta · Capitolo XXIII",
+          "file": "capitolo-147.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-148",
+          "title": "Parte quinta · Capitolo XXIV",
+          "file": "capitolo-148.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-149",
+          "title": "Parte quinta · Capitolo XXV",
+          "file": "capitolo-149.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-150",
+          "title": "Parte quinta · Capitolo XXVI",
+          "file": "capitolo-150.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-151",
+          "title": "Parte quinta · Capitolo XXVII",
+          "file": "capitolo-151.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-152",
+          "title": "Parte quinta · Capitolo XXVIII",
+          "file": "capitolo-152.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-153",
+          "title": "Parte quinta · Capitolo XXIX",
+          "file": "capitolo-153.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-154",
+          "title": "Parte quinta · Capitolo XXX",
+          "file": "capitolo-154.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-155",
+          "title": "Parte quinta · Capitolo XXXI",
+          "file": "capitolo-155.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-156",
+          "title": "Parte quinta · Capitolo XXXII",
+          "file": "capitolo-156.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-157",
+          "title": "Parte quinta · Capitolo XXXIII",
+          "file": "capitolo-157.txt",
+          "part": 5
+        },
+        {
+          "id": "capitolo-158",
+          "title": "Parte sesta · Capitolo I",
+          "file": "capitolo-158.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-159",
+          "title": "Parte sesta · Capitolo II",
+          "file": "capitolo-159.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-160",
+          "title": "Parte sesta · Capitolo III",
+          "file": "capitolo-160.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-161",
+          "title": "Parte sesta · Capitolo IV",
+          "file": "capitolo-161.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-162",
+          "title": "Parte sesta · Capitolo V",
+          "file": "capitolo-162.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-163",
+          "title": "Parte sesta · Capitolo VI",
+          "file": "capitolo-163.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-164",
+          "title": "Parte sesta · Capitolo VII",
+          "file": "capitolo-164.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-165",
+          "title": "Parte sesta · Capitolo VIII",
+          "file": "capitolo-165.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-166",
+          "title": "Parte sesta · Capitolo IX",
+          "file": "capitolo-166.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-167",
+          "title": "Parte sesta · Capitolo X",
+          "file": "capitolo-167.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-168",
+          "title": "Parte sesta · Capitolo XI",
+          "file": "capitolo-168.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-169",
+          "title": "Parte sesta · Capitolo XII",
+          "file": "capitolo-169.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-170",
+          "title": "Parte sesta · Capitolo XIII",
+          "file": "capitolo-170.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-171",
+          "title": "Parte sesta · Capitolo XIV",
+          "file": "capitolo-171.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-172",
+          "title": "Parte sesta · Capitolo XV",
+          "file": "capitolo-172.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-173",
+          "title": "Parte sesta · Capitolo XVI",
+          "file": "capitolo-173.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-174",
+          "title": "Parte sesta · Capitolo XVII",
+          "file": "capitolo-174.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-175",
+          "title": "Parte sesta · Capitolo XVIII",
+          "file": "capitolo-175.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-176",
+          "title": "Parte sesta · Capitolo XIX",
+          "file": "capitolo-176.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-177",
+          "title": "Parte sesta · Capitolo XX",
+          "file": "capitolo-177.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-178",
+          "title": "Parte sesta · Capitolo XXI",
+          "file": "capitolo-178.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-179",
+          "title": "Parte sesta · Capitolo XXII",
+          "file": "capitolo-179.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-180",
+          "title": "Parte sesta · Capitolo XXIII",
+          "file": "capitolo-180.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-181",
+          "title": "Parte sesta · Capitolo XXIV",
+          "file": "capitolo-181.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-182",
+          "title": "Parte sesta · Capitolo XXV",
+          "file": "capitolo-182.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-183",
+          "title": "Parte sesta · Capitolo XXVI",
+          "file": "capitolo-183.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-184",
+          "title": "Parte sesta · Capitolo XXVII",
+          "file": "capitolo-184.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-185",
+          "title": "Parte sesta · Capitolo XXVIII",
+          "file": "capitolo-185.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-186",
+          "title": "Parte sesta · Capitolo XXIX",
+          "file": "capitolo-186.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-187",
+          "title": "Parte sesta · Capitolo XXX",
+          "file": "capitolo-187.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-188",
+          "title": "Parte sesta · Capitolo XXXI",
+          "file": "capitolo-188.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-189",
+          "title": "Parte sesta · Capitolo XXXII",
+          "file": "capitolo-189.txt",
+          "part": 6
+        },
+        {
+          "id": "capitolo-190",
+          "title": "Parte settima · Capitolo I",
+          "file": "capitolo-190.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-191",
+          "title": "Parte settima · Capitolo II",
+          "file": "capitolo-191.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-192",
+          "title": "Parte settima · Capitolo III",
+          "file": "capitolo-192.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-193",
+          "title": "Parte settima · Capitolo IV",
+          "file": "capitolo-193.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-194",
+          "title": "Parte settima · Capitolo V",
+          "file": "capitolo-194.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-195",
+          "title": "Parte settima · Capitolo VI",
+          "file": "capitolo-195.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-196",
+          "title": "Parte settima · Capitolo VII",
+          "file": "capitolo-196.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-197",
+          "title": "Parte settima · Capitolo VIII",
+          "file": "capitolo-197.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-198",
+          "title": "Parte settima · Capitolo IX",
+          "file": "capitolo-198.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-199",
+          "title": "Parte settima · Capitolo X",
+          "file": "capitolo-199.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-200",
+          "title": "Parte settima · Capitolo XI",
+          "file": "capitolo-200.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-201",
+          "title": "Parte settima · Capitolo XII",
+          "file": "capitolo-201.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-202",
+          "title": "Parte settima · Capitolo XIII",
+          "file": "capitolo-202.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-203",
+          "title": "Parte settima · Capitolo XIV",
+          "file": "capitolo-203.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-204",
+          "title": "Parte settima · Capitolo XV",
+          "file": "capitolo-204.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-205",
+          "title": "Parte settima · Capitolo XVI",
+          "file": "capitolo-205.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-206",
+          "title": "Parte settima · Capitolo XVII",
+          "file": "capitolo-206.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-207",
+          "title": "Parte settima · Capitolo XVIII",
+          "file": "capitolo-207.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-208",
+          "title": "Parte settima · Capitolo XIX",
+          "file": "capitolo-208.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-209",
+          "title": "Parte settima · Capitolo XX",
+          "file": "capitolo-209.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-210",
+          "title": "Parte settima · Capitolo XXI",
+          "file": "capitolo-210.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-211",
+          "title": "Parte settima · Capitolo XXII",
+          "file": "capitolo-211.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-212",
+          "title": "Parte settima · Capitolo XXIII",
+          "file": "capitolo-212.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-213",
+          "title": "Parte settima · Capitolo XXIV",
+          "file": "capitolo-213.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-214",
+          "title": "Parte settima · Capitolo XXV",
+          "file": "capitolo-214.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-215",
+          "title": "Parte settima · Capitolo XXVI",
+          "file": "capitolo-215.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-216",
+          "title": "Parte settima · Capitolo XXVII",
+          "file": "capitolo-216.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-217",
+          "title": "Parte settima · Capitolo XXVIII",
+          "file": "capitolo-217.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-218",
+          "title": "Parte settima · Capitolo XXIX",
+          "file": "capitolo-218.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-219",
+          "title": "Parte settima · Capitolo XXX",
+          "file": "capitolo-219.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-220",
+          "title": "Parte settima · Capitolo XXXI",
+          "file": "capitolo-220.txt",
+          "part": 7
+        },
+        {
+          "id": "capitolo-221",
+          "title": "Parte ottava · Capitolo I",
+          "file": "capitolo-221.txt",
+          "part": 8
+        },
+        {
+          "id": "capitolo-222",
+          "title": "Parte ottava · Capitolo II",
+          "file": "capitolo-222.txt",
+          "part": 8
+        },
+        {
+          "id": "capitolo-223",
+          "title": "Parte ottava · Capitolo III",
+          "file": "capitolo-223.txt",
+          "part": 8
+        },
+        {
+          "id": "capitolo-224",
+          "title": "Parte ottava · Capitolo IV",
+          "file": "capitolo-224.txt",
+          "part": 8
+        },
+        {
+          "id": "capitolo-225",
+          "title": "Parte ottava · Capitolo V",
+          "file": "capitolo-225.txt",
+          "part": 8
+        },
+        {
+          "id": "capitolo-226",
+          "title": "Parte ottava · Capitolo VI",
+          "file": "capitolo-226.txt",
+          "part": 8
+        },
+        {
+          "id": "capitolo-227",
+          "title": "Parte ottava · Capitolo VII",
+          "file": "capitolo-227.txt",
+          "part": 8
+        },
+        {
+          "id": "capitolo-228",
+          "title": "Parte ottava · Capitolo VIII",
+          "file": "capitolo-228.txt",
+          "part": 8
+        },
+        {
+          "id": "capitolo-229",
+          "title": "Parte ottava · Capitolo IX",
+          "file": "capitolo-229.txt",
+          "part": 8
+        },
+        {
+          "id": "capitolo-230",
+          "title": "Parte ottava · Capitolo X",
+          "file": "capitolo-230.txt",
+          "part": 8
+        },
+        {
+          "id": "capitolo-231",
+          "title": "Parte ottava · Capitolo XI",
+          "file": "capitolo-231.txt",
+          "part": 8
+        },
+        {
+          "id": "capitolo-232",
+          "title": "Parte ottava · Capitolo XII",
+          "file": "capitolo-232.txt",
+          "part": 8
+        },
+        {
+          "id": "capitolo-233",
+          "title": "Parte ottava · Capitolo XIII",
+          "file": "capitolo-233.txt",
+          "part": 8
+        },
+        {
+          "id": "capitolo-234",
+          "title": "Parte ottava · Capitolo XIV",
+          "file": "capitolo-234.txt",
+          "part": 8
+        },
+        {
+          "id": "capitolo-235",
+          "title": "Parte ottava · Capitolo XV",
+          "file": "capitolo-235.txt",
+          "part": 8
+        },
+        {
+          "id": "capitolo-236",
+          "title": "Parte ottava · Capitolo XVI",
+          "file": "capitolo-236.txt",
+          "part": 8
+        },
+        {
+          "id": "capitolo-237",
+          "title": "Parte ottava · Capitolo XVII",
+          "file": "capitolo-237.txt",
+          "part": 8
+        },
+        {
+          "id": "capitolo-238",
+          "title": "Parte ottava · Capitolo XVIII",
+          "file": "capitolo-238.txt",
+          "part": 8
+        },
+        {
+          "id": "capitolo-239",
+          "title": "Parte ottava · Capitolo XIX",
+          "file": "capitolo-239.txt",
+          "part": 8
         }
-      ]
+      ],
+      "audioAvailable": false,
+      "epigraph": "A me la vendetta, io farò ragione"
     },
     {
       "id": "delitto-e-castigo",
