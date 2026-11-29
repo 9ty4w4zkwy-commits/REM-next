@@ -3800,81 +3800,90 @@
               "chapterId": "libro-01-capitolo-04",
               "part": 0,
               "parts": 3,
-              "title": "Licaone: l’empietà e l’ira di Giove · Prima della svolta",
-              "recap": "Inizia: licaone: l’empietà e l’ira di giove.",
-              "minutes": 3
+              "title": "Il consiglio degli dèi",
+              "recap": "Giove annuncia all’assemblea la decisione di distruggere l’umanità corrotta.",
+              "minutes": 3,
+              "preview": "Giove convoca le divinità per discutere la violenza degli uomini."
             },
             {
               "id": "ovidio-libro-01-capitolo-04-p2",
               "chapterId": "libro-01-capitolo-04",
               "part": 1,
               "parts": 3,
-              "title": "Licaone: l’empietà e l’ira di Giove · La tensione cresce",
-              "recap": "La vicenda di licaone: l’empietà e l’ira di giove prosegue e si complica.",
-              "minutes": 3
+              "title": "Un dio tra i mortali",
+              "recap": "Giove giunge alla dimora di Licaone, che decide di metterne alla prova la natura divina con un gesto atroce.",
+              "minutes": 3,
+              "preview": "Giove racconta il viaggio in cui ha assunto sembianze umane per conoscere la verità."
             },
             {
               "id": "ovidio-libro-01-capitolo-04-p3",
               "chapterId": "libro-01-capitolo-04",
               "part": 2,
               "parts": 3,
-              "title": "Licaone: l’empietà e l’ira di Giove · La svolta",
-              "recap": "Il momento decisivo di licaone: l’empietà e l’ira di giove.",
-              "minutes": 3
+              "title": "Il banchetto di Licaone",
+              "recap": "Giove punisce Licaone trasformandolo in lupo e promette agli dèi una nuova stirpe umana.",
+              "minutes": 3,
+              "preview": "Licaone sottopone il suo ospite a una prova terribile."
             },
             {
               "id": "ovidio-libro-01-capitolo-05-p1",
               "chapterId": "libro-01-capitolo-05",
               "part": 0,
               "parts": 3,
-              "title": "Il diluvio · Prima della svolta",
-              "recap": "Inizia: il diluvio.",
-              "minutes": 3
+              "title": "La sentenza del cielo",
+              "recap": "Giove rinuncia al fuoco e scatena piogge incessanti sulla terra.",
+              "minutes": 3,
+              "preview": "Giove deve scegliere come punire l’umanità senza distruggere il cielo."
             },
             {
               "id": "ovidio-libro-01-capitolo-05-p2",
               "chapterId": "libro-01-capitolo-05",
               "part": 1,
               "parts": 3,
-              "title": "Il diluvio · La tensione cresce",
-              "recap": "La vicenda di il diluvio prosegue e si complica.",
-              "minutes": 3
+              "title": "Quando il mare invade la terra",
+              "recap": "Le acque straripano e sommergono città, campi e foreste, cancellando i confini della terra.",
+              "minutes": 3,
+              "preview": "Nettuno chiama a raccolta i fiumi per assecondare la volontà di Giove."
             },
             {
               "id": "ovidio-libro-01-capitolo-05-p3",
               "chapterId": "libro-01-capitolo-05",
               "part": 2,
               "parts": 3,
-              "title": "Il diluvio · La svolta",
-              "recap": "Il momento decisivo di il diluvio.",
-              "minutes": 3
+              "title": "Una barca tra le onde",
+              "recap": "Deucalione e Pirra sopravvivono al diluvio, raggiungono il Parnaso e rendono omaggio alle divinità.",
+              "minutes": 3,
+              "preview": "In un mondo sommerso, ogni creatura lotta per sopravvivere."
             },
             {
               "id": "ovidio-libro-01-capitolo-06-p1",
               "chapterId": "libro-01-capitolo-06",
               "part": 0,
               "parts": 3,
-              "title": "Deucalione e Pirra: una nuova umanità · Prima della svolta",
-              "recap": "Inizia: deucalione e pirra: una nuova umanità.",
-              "minutes": 3
+              "title": "Gli ultimi due mortali",
+              "recap": "Le acque si ritirano e Deucalione contempla con Pirra la desolazione del mondo rimasto senza uomini.",
+              "minutes": 3,
+              "preview": "Giove osserva i sopravvissuti, mentre le acque cominciano a ritirarsi."
             },
             {
               "id": "ovidio-libro-01-capitolo-06-p2",
               "chapterId": "libro-01-capitolo-06",
               "part": 1,
               "parts": 3,
-              "title": "Deucalione e Pirra: una nuova umanità · La tensione cresce",
-              "recap": "La vicenda di deucalione e pirra: una nuova umanità prosegue e si complica.",
-              "minutes": 3
+              "title": "L’enigma della grande madre",
+              "recap": "Temi ordina di gettare dietro le spalle le ossa della grande madre; Deucalione interpreta l’enigma come un riferimento alle pietre.",
+              "minutes": 3,
+              "preview": "Deucalione e Pirra interrogano l’oracolo di Temi sul futuro dell’umanità."
             },
             {
               "id": "ovidio-libro-01-capitolo-06-p3",
               "chapterId": "libro-01-capitolo-06",
               "part": 2,
               "parts": 3,
-              "title": "Deucalione e Pirra: una nuova umanità · La svolta",
-              "recap": "Il momento decisivo di deucalione e pirra: una nuova umanità.",
-              "minutes": 3
+              "title": "La vita nelle pietre",
+              "recap": "Dalle pietre lanciate da Deucalione e Pirra nascono uomini e donne; la terra torna fertile e genera nuove creature.",
+              "minutes": 3,
+              "preview": "I due sopravvissuti tentano di obbedire alla misteriosa risposta divina."
             },
             {
               "id": "ovidio-libro-01-capitolo-07-p1",
@@ -3941,108 +3950,120 @@
               "chapterId": "libro-01-capitolo-09",
               "part": 0,
               "parts": 3,
-              "title": "Giove e Io · Prima della svolta",
-              "recap": "Inizia: giove e io.",
-              "minutes": 3
+              "title": "La nebbia di Giove",
+              "recap": "Giove si avvicina a Io e avvolge la terra nella nebbia; Giunone sospetta un nuovo inganno.",
+              "minutes": 3,
+              "preview": "Nella valle di Tempe, Giove scorge la giovane Io, figlia di Inaco."
             },
             {
               "id": "ovidio-libro-01-capitolo-09-p2",
               "chapterId": "libro-01-capitolo-09",
               "part": 1,
               "parts": 3,
-              "title": "Giove e Io · La tensione cresce",
-              "recap": "La vicenda di giove e io prosegue e si complica.",
-              "minutes": 3
+              "title": "La prigioniera dai cento occhi",
+              "recap": "Giove trasforma Io in giovenca; Giunone la ottiene in dono e la affida alla sorveglianza di Argo.",
+              "minutes": 3,
+              "preview": "Giunone scende sulla terra per scoprire che cosa le nasconde Giove."
             },
             {
               "id": "ovidio-libro-01-capitolo-09-p3",
               "chapterId": "libro-01-capitolo-09",
               "part": 2,
               "parts": 3,
-              "title": "Giove e Io · La svolta",
-              "recap": "Il momento decisivo di giove e io.",
-              "minutes": 3
+              "title": "Il ritorno al fiume paterno",
+              "recap": "Io riesce a farsi riconoscere dal padre Inaco, prima che Argo la allontani nuovamente.",
+              "minutes": 3,
+              "preview": "Io ritrova i luoghi della sua infanzia, ma non può parlare."
             },
             {
               "id": "ovidio-libro-01-capitolo-10-p1",
               "chapterId": "libro-01-capitolo-10",
               "part": 0,
               "parts": 3,
-              "title": "Argo, Mercurio e la storia di Siringa · Prima della svolta",
-              "recap": "Inizia: argo, mercurio e la storia di siringa.",
-              "minutes": 3
+              "title": "La melodia di Mercurio",
+              "recap": "Mercurio si presenta come pastore e suona una melodia che comincia ad assopire Argo.",
+              "minutes": 3,
+              "preview": "Giove incarica Mercurio di liberare Io dalla sorveglianza di Argo."
             },
             {
               "id": "ovidio-libro-01-capitolo-10-p2",
               "chapterId": "libro-01-capitolo-10",
               "part": 1,
               "parts": 3,
-              "title": "Argo, Mercurio e la storia di Siringa · La tensione cresce",
-              "recap": "La vicenda di argo, mercurio e la storia di siringa prosegue e si complica.",
-              "minutes": 3
+              "title": "La fuga di Siringa",
+              "recap": "Siringa rifiuta l’amore di Pan e fugge fino al fiume Ladone, dove non può proseguire.",
+              "minutes": 3,
+              "preview": "Per intrattenere Argo, Mercurio racconta la storia di una ninfa dell’Arcadia."
             },
             {
               "id": "ovidio-libro-01-capitolo-10-p3",
               "chapterId": "libro-01-capitolo-10",
               "part": 2,
               "parts": 3,
-              "title": "Argo, Mercurio e la storia di Siringa · La svolta",
-              "recap": "Il momento decisivo di argo, mercurio e la storia di siringa.",
-              "minutes": 3
+              "title": "Il canto delle canne",
+              "recap": "Siringa si trasforma in canne, da cui nasce il flauto di Pan; Mercurio addormenta Argo e lo uccide.",
+              "minutes": 3,
+              "preview": "Siringa invoca l’aiuto delle ninfe, mentre Argo ascolta il racconto."
             },
             {
               "id": "ovidio-libro-01-capitolo-11-p1",
               "chapterId": "libro-01-capitolo-11",
               "part": 0,
               "parts": 3,
-              "title": "La liberazione di Io · Prima della svolta",
-              "recap": "Inizia: la liberazione di io.",
-              "minutes": 3
+              "title": "La collera di Giunone",
+              "recap": "Giunone onora Argo e tormenta Io, costringendola a vagare lontano dalla sua terra.",
+              "minutes": 3,
+              "preview": "La morte di Argo non ha placato la gelosia della dea."
             },
             {
               "id": "ovidio-libro-01-capitolo-11-p2",
               "chapterId": "libro-01-capitolo-11",
               "part": 1,
               "parts": 3,
-              "title": "La liberazione di Io · La tensione cresce",
-              "recap": "La vicenda di la liberazione di io prosegue e si complica.",
-              "minutes": 3
+              "title": "La supplica sul Nilo",
+              "recap": "Giove ascolta la supplica di Io e ottiene da Giunone il permesso di restituirle la forma umana.",
+              "minutes": 3,
+              "preview": "Io raggiunge esausta le rive del grande fiume d’Egitto."
             },
             {
               "id": "ovidio-libro-01-capitolo-11-p3",
               "chapterId": "libro-01-capitolo-11",
               "part": 2,
               "parts": 3,
-              "title": "La liberazione di Io · La svolta",
-              "recap": "Il momento decisivo di la liberazione di io.",
-              "minutes": 3
+              "title": "Una voce ritrovata",
+              "recap": "Io riacquista aspetto e voce umani, viene venerata in Egitto e diventa madre di Epafo.",
+              "minutes": 3,
+              "preview": "Io assiste al lento mutamento del proprio corpo."
             },
             {
               "id": "ovidio-libro-01-capitolo-12-p1",
               "chapterId": "libro-01-capitolo-12",
               "part": 0,
               "parts": 3,
-              "title": "Epafo e Fetonte · Prima della svolta",
-              "recap": "Inizia: epafo e fetonte.",
-              "minutes": 3
+              "title": "L’orgoglio di Fetonte",
+              "recap": "Epafo mette in dubbio che Fetonte sia figlio del Sole, ferendone profondamente l’orgoglio.",
+              "minutes": 3,
+              "preview": "Due giovani di origine divina si confrontano sulla propria discendenza."
             },
             {
               "id": "ovidio-libro-01-capitolo-12-p2",
               "chapterId": "libro-01-capitolo-12",
               "part": 1,
               "parts": 3,
-              "title": "Epafo e Fetonte · La tensione cresce",
-              "recap": "La vicenda di epafo e fetonte prosegue e si complica.",
-              "minutes": 3
+              "title": "La domanda a Climene",
+              "recap": "Fetonte chiede a Climene una prova della propria origine; la madre si prepara a giurare sulla luce del Sole.",
+              "minutes": 3,
+              "preview": "Fetonte cerca nella madre una certezza che nessuno possa contestare."
             },
             {
               "id": "ovidio-libro-01-capitolo-12-p3",
               "chapterId": "libro-01-capitolo-12",
               "part": 2,
               "parts": 3,
-              "title": "Epafo e Fetonte · La svolta",
-              "recap": "Il momento decisivo di epafo e fetonte.",
-              "minutes": 3
+              "title": "Verso la dimora del Sole",
+              "recap": "Climene conferma la discendenza divina di Fetonte, che parte verso oriente per incontrare il Sole.",
+              "minutes": 3,
+              "preview": "Climene rivela al figlio come raggiungere il padre che desidera conoscere."
             }
           ]
         },
@@ -4055,135 +4076,150 @@
               "chapterId": "libro-02-capitolo-01",
               "part": 0,
               "parts": 3,
-              "title": "Il palazzo del Sole · Prima della svolta",
-              "recap": "Inizia: il palazzo del sole.",
-              "minutes": 3
+              "title": "Le porte d’argento",
+              "recap": "Fetonte entra nella magnifica dimora del Sole per ottenere una prova della propria nascita.",
+              "minutes": 3,
+              "preview": "Fetonte raggiunge un palazzo che risplende di luce e custodisce immagini dell’universo."
             },
             {
               "id": "ovidio-libro-02-capitolo-01-p2",
               "chapterId": "libro-02-capitolo-01",
               "part": 1,
               "parts": 3,
-              "title": "Il palazzo del Sole · La tensione cresce",
-              "recap": "La vicenda di il palazzo del sole prosegue e si complica.",
-              "minutes": 3
+              "title": "Davanti a Febo",
+              "recap": "Febo accoglie Fetonte, che gli chiede di dimostrare la propria paternità.",
+              "minutes": 3,
+              "preview": "Il giovane si trova al cospetto del dio che governa la luce e il tempo."
             },
             {
               "id": "ovidio-libro-02-capitolo-01-p3",
               "chapterId": "libro-02-capitolo-01",
               "part": 2,
               "parts": 3,
-              "title": "Il palazzo del Sole · La svolta",
-              "recap": "Il momento decisivo di il palazzo del sole.",
-              "minutes": 3
+              "title": "Una promessa irrevocabile",
+              "recap": "Febo riconosce Fetonte e giura di esaudire un suo desiderio; il giovane chiede di guidare il carro solare.",
+              "minutes": 3,
+              "preview": "Febo vuole dissipare ogni dubbio del figlio con un dono straordinario."
             },
             {
               "id": "ovidio-libro-02-capitolo-02-p1",
               "chapterId": "libro-02-capitolo-02",
               "part": 0,
               "parts": 3,
-              "title": "Il giuramento e l’avvertimento · Prima della svolta",
-              "recap": "Inizia: il giuramento e l’avvertimento.",
-              "minutes": 3
+              "title": "Un desiderio troppo grande",
+              "recap": "Febo avverte Fetonte che il viaggio celeste supera le forze di un mortale e descrive la salita vertiginosa.",
+              "minutes": 3,
+              "preview": "Febo cerca di far comprendere al figlio i pericoli della sua richiesta."
             },
             {
               "id": "ovidio-libro-02-capitolo-02-p2",
               "chapterId": "libro-02-capitolo-02",
               "part": 1,
               "parts": 3,
-              "title": "Il giuramento e l’avvertimento · La tensione cresce",
-              "recap": "La vicenda di il giuramento e l’avvertimento prosegue e si complica.",
-              "minutes": 3
+              "title": "I pericoli dello zodiaco",
+              "recap": "Febo descrive le costellazioni minacciose, la discesa del carro e la forza indomabile dei cavalli.",
+              "minutes": 3,
+              "preview": "La strada del Sole attraversa regioni celesti irte di minacce."
             },
             {
               "id": "ovidio-libro-02-capitolo-02-p3",
               "chapterId": "libro-02-capitolo-02",
               "part": 2,
               "parts": 3,
-              "title": "Il giuramento e l’avvertimento · La svolta",
-              "recap": "Il momento decisivo di il giuramento e l’avvertimento.",
-              "minutes": 3
+              "title": "L’ultima supplica del padre",
+              "recap": "Fetonte rimane irremovibile nonostante le suppliche del padre; il giuramento sullo Stige vincola Febo.",
+              "minutes": 3,
+              "preview": "Febo tenta ancora di convincere Fetonte a scegliere un altro dono."
             },
             {
               "id": "ovidio-libro-02-capitolo-03-p1",
               "chapterId": "libro-02-capitolo-03",
               "part": 0,
               "parts": 3,
-              "title": "Il carro del Sole · Prima della svolta",
-              "recap": "Inizia: il carro del sole.",
-              "minutes": 3
+              "title": "La corona di raggi",
+              "recap": "Febo prepara Fetonte al viaggio, proteggendolo dal calore divino e ponendogli sul capo la corona del Sole.",
+              "minutes": 3,
+              "preview": "All’alba, le Ore preparano il carro che Fetonte desidera guidare."
             },
             {
               "id": "ovidio-libro-02-capitolo-03-p2",
               "chapterId": "libro-02-capitolo-03",
               "part": 1,
               "parts": 3,
-              "title": "Il carro del Sole · La tensione cresce",
-              "recap": "La vicenda di il carro del sole prosegue e si complica.",
-              "minutes": 3
+              "title": "Le porte dell’oriente",
+              "recap": "Fetonte ascolta gli avvertimenti di Febo; Teti apre le porte celesti e il carro parte.",
+              "minutes": 3,
+              "preview": "Il padre impartisce gli ultimi consigli prima della partenza."
             },
             {
               "id": "ovidio-libro-02-capitolo-03-p3",
               "chapterId": "libro-02-capitolo-03",
               "part": 2,
               "parts": 3,
-              "title": "Il carro del Sole · La svolta",
-              "recap": "Il momento decisivo di il carro del sole.",
-              "minutes": 3
+              "title": "Una corsa fuori rotta",
+              "recap": "I cavalli avvertono la mano inesperta di Fetonte e abbandonano il percorso consueto; il giovane è sopraffatto dalla paura.",
+              "minutes": 3,
+              "preview": "Fetonte si trova per la prima volta sopra il mondo, alla guida dei cavalli del Sole."
             },
             {
               "id": "ovidio-libro-02-capitolo-04-p1",
               "chapterId": "libro-02-capitolo-04",
               "part": 0,
               "parts": 3,
-              "title": "La terra in fiamme · Prima della svolta",
-              "recap": "Inizia: la terra in fiamme.",
-              "minutes": 3
+              "title": "Lo Scorpione nel cielo",
+              "recap": "Atterrito dallo Scorpione, Fetonte perde il controllo del carro e le fiamme investono la terra.",
+              "minutes": 3,
+              "preview": "Fetonte perde l’orientamento tra le costellazioni minacciose."
             },
             {
               "id": "ovidio-libro-02-capitolo-04-p2",
               "chapterId": "libro-02-capitolo-04",
               "part": 1,
               "parts": 3,
-              "title": "La terra in fiamme · La tensione cresce",
-              "recap": "La vicenda di la terra in fiamme prosegue e si complica.",
-              "minutes": 3
+              "title": "Montagne e fiumi in fiamme",
+              "recap": "Montagne, foreste, fiumi e laghi sono devastati dall’incendio provocato dal carro solare.",
+              "minutes": 3,
+              "preview": "Il calore del Sole raggiunge luoghi che sembravano protetti per sempre."
             },
             {
               "id": "ovidio-libro-02-capitolo-04-p3",
               "chapterId": "libro-02-capitolo-04",
               "part": 2,
               "parts": 3,
-              "title": "La terra in fiamme · La svolta",
-              "recap": "Il momento decisivo di la terra in fiamme.",
-              "minutes": 3
+              "title": "Il grido della Terra",
+              "recap": "La Terra, minacciata dalle fiamme, invoca l’intervento di Giove per salvare il mondo.",
+              "minutes": 3,
+              "preview": "Anche il mare soffre per il calore, mentre Fetonte è impotente davanti alla rovina."
             },
             {
               "id": "ovidio-libro-02-capitolo-05-p1",
               "chapterId": "libro-02-capitolo-05",
               "part": 0,
               "parts": 3,
-              "title": "La caduta di Fetonte · Prima della svolta",
-              "recap": "Inizia: la caduta di fetonte.",
-              "minutes": 3
+              "title": "L’appello a Giove",
+              "recap": "La Terra supplica Giove di salvare il mare, il cielo e quanto resta degli esseri viventi.",
+              "minutes": 3,
+              "preview": "La Terra chiede al sovrano degli dèi di ascoltare la sua sofferenza."
             },
             {
               "id": "ovidio-libro-02-capitolo-05-p2",
               "chapterId": "libro-02-capitolo-05",
               "part": 1,
               "parts": 3,
-              "title": "La caduta di Fetonte · La tensione cresce",
-              "recap": "La vicenda di la caduta di fetonte prosegue e si complica.",
-              "minutes": 3
+              "title": "Il fulmine del Tonante",
+              "recap": "Giove interviene con il fulmine e Fetonte precipita dal carro del Sole.",
+              "minutes": 3,
+              "preview": "Giove deve trovare un modo per fermare l’incendio che minaccia l’universo."
             },
             {
               "id": "ovidio-libro-02-capitolo-05-p3",
               "chapterId": "libro-02-capitolo-05",
               "part": 2,
               "parts": 3,
-              "title": "La caduta di Fetonte · La svolta",
-              "recap": "Il momento decisivo di la caduta di fetonte.",
-              "minutes": 3
+              "title": "Sulle rive dell’Eridano",
+              "recap": "Il carro si spezza e Fetonte cade nell’Eridano, dove le ninfe gli danno sepoltura.",
+              "minutes": 3,
+              "preview": "Il viaggio del giovane figlio del Sole giunge al suo epilogo."
             },
             {
               "id": "ovidio-libro-02-capitolo-06-p1",
