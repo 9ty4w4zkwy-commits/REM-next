@@ -5,7 +5,7 @@ import {createJekyllAudio} from './jekyll-audio.js?v=micro-episodes-20261127-2';
 import {createBellaEstateAudio} from './bella-estate-audio.js?v=micro-episodes-20261127-2';
 import {createMontecristoAudio} from './montecristo-audio.js?v=anna-sample-20261128';
 import {createOvidioAudio} from './ovidio-audio.js?v=podcast-reader-20261126';
-import {loadCatalog,loadChapter,chapterHasAudio} from './catalog.js?v=anna-testo-20261128';
+import {loadCatalog,loadChapter,chapterHasAudio} from './catalog.js?v=delitto-testo-20261129';
 import {loadEpisodeSegment,migrateEpisodeProgress} from './episode-segments.js?v=micro-episodes-20261127';
 import {loadOvidioEpisode} from './ovidio-episodes.js?v=2';
 import {createCollectionsView} from './collections-view.js?v=rem-ui-209';
@@ -407,6 +407,7 @@ function profile(){
  render(el('div',{className:'rem-profile-page'},[backArrow(home,'Torna alla Home'),intro,interests,reading,...(testerSection?[testerSection]:[]),...(usageSection?[usageSection]:[]),privacy]));
 }
 function library(section='overview',bookId=null){currentView='library';render(createCollectionsView({books,openBook:detail,continueBook:readingEntry,isSavedBook:isBookSaved,coverBook:cover,back:home,initialSection:section,initialBookId:bookId}))}
+const usesChapterNavigation=book=>book.id==='anna-karenina'||book.id==='delitto-e-castigo';
 function detail(id){
  resumeFromHomeId=null;
  const book=findBook(id);if(!book)return library();
@@ -433,9 +434,9 @@ function detail(id){
  const originalModes=el('p',{className:'rem-cinema-modes-intro',text:'Un’unica storia, due modi di viverla: a episodi o a capitoli. '+(book.audioAvailable===false?('Puoi leggere in Ebook o ritrovare il punto sul Cartaceo.'+(book.chapters.some(chapter=>chapterHasAudio(book,chapter))?' L’audiolibro è disponibile per i capitoli che mostrano il comando Audio.':'')):'In entrambe le modalità puoi passare liberamente da ebook ad audio o cartaceo.')});
  const nodes=[backArrow(home,'Torna alla Home'),el('div',{className:'rem-cinema-detail'},[
   info,
-  ...(id==='anna-karenina'?[para('Romanzo completo in Ebook · 8 parti','rem-cinema-modes-intro')]:[originalModes])
+  ...(usesChapterNavigation(book)?[para(id==='anna-karenina'?'Romanzo completo in Ebook · 8 parti':'Romanzo completo in Ebook · 6 parti ed epilogo','rem-cinema-modes-intro')]:[originalModes])
  ])];
- if(id==='anna-karenina'&&book.chapters.length){
+ if(usesChapterNavigation(book)&&book.chapters.length){
   const first=book.chapters[0];
   const open=(chapter,mode)=>{
    saveSetting('reading-path:'+id,'normal');
@@ -477,7 +478,7 @@ function readingEntry(id,fromHome=false){
  resumeFromHomeId=fromHome?id:null;
  const book=findBook(id);if(!book)return library();
  if(book.availability==='preview')return detail(id);
- if(id==='anna-karenina')return reader(id);
+ if(usesChapterNavigation(book))return reader(id);
  const preference=getSetting('reading-path:'+id,'');
  if(!preference&&!getProgress(id))return chooseReadingPath(id);
  if(preference==='episodes'){const ep=getSetting('episode-current:'+id,'');const found=allEpisodes(book).find(e=>e.id===ep);return found?reader(id,found.chapterId,getMode(id),null,true,found.id):reader(id,getProgress(id)?.chapter,getMode(id),null,true)}
@@ -539,7 +540,7 @@ function openSummary(id,chapterId,mode,inEpisode,episodeId){
  const continueAt=nextId=>{saveProgress(id,nextId);reader(id,nextId,mode,null,inEpisode,episodeId)};
  render(button('← Torna alla storia',goBack),heading(book.title,'RIASSUNTI · LIBRO COMPLETO'),summaryView(book,goBack,continueAt,()=>completedUnits(id,false)));
 }
-async function reader(id,chapterId,modeOverride,seekOffset=null,episodic=false,episodeId=null){const book=findBook(id);if(!book)return library();if(id==='mattia-pascal')return detail(id);currentView='reader';const requestedMode=modeOverride||getMode(id);const saved=getProgress(id);const requestedEpisode=episodeId?allEpisodes(book).find(ep=>ep.id===episodeId):null;const chapter=book.chapters.find(c=>c.id===(requestedEpisode?.chapterId||chapterId))||book.chapters.find(c=>c.id===saved?.chapter)||book.chapters[0];const audioAvailable=chapterHasAudio(book,chapter);const mode=requestedMode==='audio'&&!audioAvailable?'ebook':requestedMode;if(chapter)trackEvent(mode==='audio'?'audio_open':mode==='paper'?'paper_open':'ebook_open',{book_id:id,chapter_id:chapter.id});const inEpisode=id!=='anna-karenina'&&mode!=='paper'&&(episodic||getSetting('reading-path:'+id,'normal')==='episodes');if(mode==='paper')saveSetting('reading-path:'+id,'normal');const returnHome=resumeFromHomeId===id&&!inEpisode;const nav=button('←',()=>mode==='audio'?detail(id):inEpisode?episodes(id):returnHome?home():detail(id));nav.classList.add('reader-back');nav.setAttribute('aria-label',mode==='audio'?'Torna alla scheda libro':inEpisode?'Torna agli episodi':returnHome?'Torna alla Home':'Torna alla scheda libro');const pathChange=(id==='anna-karenina'||book.availability==='preview')?document.createDocumentFragment():pathLink(inEpisode?'Passa a lettura continua':'Passa a episodi',()=>{saveSetting('reading-path:'+id,inEpisode?'normal':'episodes');inEpisode?reader(id,chapter?.id,mode):episodes(id)});const rememberedEpisode=inEpisode?currentEpisode(book):null;const episode=inEpisode?(requestedEpisode||(rememberedEpisode?.chapterId===chapter?.id?rememberedEpisode:episodeForChapter(book,chapter?.id))):null;if(episode)rememberEpisode(id,episode);const episodeHeading=episode?el('div',{className:'episode-reader-context'},[el('span',{text:episodeLabel(episode)}),el('strong',{text:episode.title||'Episodio'}),...(mode==='ebook'&&episodeRecap(book,episode)?[recapPrompt(book,episode)]:[])]):null;let prepareAudioSwitch=null;const switchFormat=next=>{recordSwitch(id,chapter?.id,mode,next,inEpisode?'episodes':'normal');if(next==='audio'&&mode==='ebook')prepareAudioSwitch?.();saveSetting('format:'+id,next);reader(id,chapter?.id,next,null,inEpisode,episode?.id)};const switcher=formatSwitch(id,mode,switchFormat,audioAvailable);const quickSwitch=formatSwitch(id,mode,switchFormat,audioAvailable);quickSwitch.classList.add('format-switch-bottom');if(!chapter)return render(nav,el('div',{className:'rem-reader-heading'},[heading(book.title,'UN LIBRO, TANTI MODI DI VIVERLO')]),switcher,para('Questo libro non contiene capitoli.'),pathChange);
+async function reader(id,chapterId,modeOverride,seekOffset=null,episodic=false,episodeId=null){const book=findBook(id);if(!book)return library();if(id==='mattia-pascal')return detail(id);currentView='reader';const requestedMode=modeOverride||getMode(id);const saved=getProgress(id);const requestedEpisode=episodeId?allEpisodes(book).find(ep=>ep.id===episodeId):null;const chapter=book.chapters.find(c=>c.id===(requestedEpisode?.chapterId||chapterId))||book.chapters.find(c=>c.id===saved?.chapter)||book.chapters[0];const audioAvailable=chapterHasAudio(book,chapter);const mode=requestedMode==='audio'&&!audioAvailable?'ebook':requestedMode;if(chapter)trackEvent(mode==='audio'?'audio_open':mode==='paper'?'paper_open':'ebook_open',{book_id:id,chapter_id:chapter.id});const inEpisode=!usesChapterNavigation(book)&&mode!=='paper'&&(episodic||getSetting('reading-path:'+id,'normal')==='episodes');if(mode==='paper')saveSetting('reading-path:'+id,'normal');const returnHome=resumeFromHomeId===id&&!inEpisode;const nav=button('←',()=>mode==='audio'?detail(id):inEpisode?episodes(id):returnHome?home():detail(id));nav.classList.add('reader-back');nav.setAttribute('aria-label',mode==='audio'?'Torna alla scheda libro':inEpisode?'Torna agli episodi':returnHome?'Torna alla Home':'Torna alla scheda libro');const pathChange=(usesChapterNavigation(book)||book.availability==='preview')?document.createDocumentFragment():pathLink(inEpisode?'Passa a lettura continua':'Passa a episodi',()=>{saveSetting('reading-path:'+id,inEpisode?'normal':'episodes');inEpisode?reader(id,chapter?.id,mode):episodes(id)});const rememberedEpisode=inEpisode?currentEpisode(book):null;const episode=inEpisode?(requestedEpisode||(rememberedEpisode?.chapterId===chapter?.id?rememberedEpisode:episodeForChapter(book,chapter?.id))):null;if(episode)rememberEpisode(id,episode);const episodeHeading=episode?el('div',{className:'episode-reader-context'},[el('span',{text:episodeLabel(episode)}),el('strong',{text:episode.title||'Episodio'}),...(mode==='ebook'&&episodeRecap(book,episode)?[recapPrompt(book,episode)]:[])]):null;let prepareAudioSwitch=null;const switchFormat=next=>{recordSwitch(id,chapter?.id,mode,next,inEpisode?'episodes':'normal');if(next==='audio'&&mode==='ebook')prepareAudioSwitch?.();saveSetting('format:'+id,next);reader(id,chapter?.id,next,null,inEpisode,episode?.id)};const switcher=formatSwitch(id,mode,switchFormat,audioAvailable);const quickSwitch=formatSwitch(id,mode,switchFormat,audioAvailable);quickSwitch.classList.add('format-switch-bottom');if(!chapter)return render(nav,el('div',{className:'rem-reader-heading'},[heading(book.title,'UN LIBRO, TANTI MODI DI VIVERLO')]),switcher,para('Questo libro non contiene capitoli.'),pathChange);
 if(mode==='audio'){
  const audioSelect=el('select',{attrs:{'aria-label':inEpisode?'Scegli episodio':'Scegli capitolo'}});
  const audioUnits=inEpisode?allEpisodes(book):book.chapters;
