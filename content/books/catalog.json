@@ -12,7 +12,7 @@
         "recommended",
         "new"
       ],
-      "availability": "partial",
+      "availability": "full",
       "coverImage": "./assets/covers/1D804752-9969-46DE-AFA2-3796C3282C19.png",
       "chapters": [
         {
@@ -307,6 +307,414 @@
           "id": "capitolo-49",
           "title": "Capitolo 49 · La famiglia Morrel",
           "file": "capitolo-49.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-50",
+          "title": "Capitolo 50 · Il signor de Villefort",
+          "file": "capitolo-50.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-51",
+          "title": "Capitolo 51 · Piramo e Tisbe",
+          "file": "capitolo-51.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-52",
+          "title": "Capitolo 52 · La tossicologia",
+          "file": "capitolo-52.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-53",
+          "title": "Capitolo 53 · Roberto il diavolo",
+          "file": "capitolo-53.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-54",
+          "title": "Capitolo 54 · Un rialzo e un ribasso",
+          "file": "capitolo-54.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-55",
+          "title": "Capitolo 55 · Il maggiore Cavalcanti",
+          "file": "capitolo-55.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-56",
+          "title": "Capitolo 56 · Andrea Cavalcanti",
+          "file": "capitolo-56.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-57",
+          "title": "Capitolo 57 · Nell'erba medica",
+          "file": "capitolo-57.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-58",
+          "title": "Capitolo 58 · Il signor Noirtier de Villefort",
+          "file": "capitolo-58.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-59",
+          "title": "Capitolo 59 · Il testamento",
+          "file": "capitolo-59.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-60",
+          "title": "Capitolo 60 · Il telegrafo",
+          "file": "capitolo-60.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-61",
+          "title": "Capitolo 61 · Come si libera un giardiniere dai ghiri che gli mangiano le pesche",
+          "file": "capitolo-61.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-62",
+          "title": "Capitolo 62 · I fantasmi",
+          "file": "capitolo-62.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-63",
+          "title": "Capitolo 63 · La cena",
+          "file": "capitolo-63.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-64",
+          "title": "Capitolo 64 · Il mendicante",
+          "file": "capitolo-64.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-65",
+          "title": "Capitolo 65 · Scena coniugale",
+          "file": "capitolo-65.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-66",
+          "title": "Capitolo 66 · Progetti di matrimonio",
+          "file": "capitolo-66.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-67",
+          "title": "Capitolo 67 · L'ufficio del procuratore del re",
+          "file": "capitolo-67.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-68",
+          "title": "Capitolo 68 · Un ballo estivo",
+          "file": "capitolo-68.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-69",
+          "title": "Capitolo 69 · L'inchiesta",
+          "file": "capitolo-69.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-70",
+          "title": "Capitolo 70 · Il ballo",
+          "file": "capitolo-70.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-71",
+          "title": "Capitolo 71 · Il pane e il sale",
+          "file": "capitolo-71.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-72",
+          "title": "Capitolo 72 · La signora de Saint-Méran",
+          "file": "capitolo-72.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-73",
+          "title": "Capitolo 73 · La promessa",
+          "file": "capitolo-73.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-74",
+          "title": "Capitolo 74 · Il cimitero di famiglia",
+          "file": "capitolo-74.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-75",
+          "title": "Capitolo 75 · Il verbale",
+          "file": "capitolo-75.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-76",
+          "title": "Capitolo 76 · Il progresso di Cavalcanti figlio",
+          "file": "capitolo-76.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-77",
+          "title": "Capitolo 77 · Haydée",
+          "file": "capitolo-77.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-78",
+          "title": "Capitolo 78 · Janina",
+          "file": "capitolo-78.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-79",
+          "title": "Capitolo 79 · La limonata",
+          "file": "capitolo-79.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-80",
+          "title": "Capitolo 80 · L'accusa",
+          "file": "capitolo-80.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-81",
+          "title": "Capitolo 81 · La camera del fornaio",
+          "file": "capitolo-81.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-82",
+          "title": "Capitolo 82 · Il furto",
+          "file": "capitolo-82.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-83",
+          "title": "Capitolo 83 · La mano di Dio",
+          "file": "capitolo-83.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-84",
+          "title": "Capitolo 84 · Beauchamp",
+          "file": "capitolo-84.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-85",
+          "title": "Capitolo 85 · Il viaggio",
+          "file": "capitolo-85.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-86",
+          "title": "Capitolo 86 · Il giudizio",
+          "file": "capitolo-86.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-87",
+          "title": "Capitolo 87 · La provocazione",
+          "file": "capitolo-87.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-88",
+          "title": "Capitolo 88 · La notte",
+          "file": "capitolo-88.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-89",
+          "title": "Capitolo 89 · L'incontro",
+          "file": "capitolo-89.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-90",
+          "title": "Capitolo 90 · La madre e il figlio",
+          "file": "capitolo-90.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-91",
+          "title": "Capitolo 91 · Il suicidio",
+          "file": "capitolo-91.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-92",
+          "title": "Capitolo 92 · Valentina",
+          "file": "capitolo-92.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-93",
+          "title": "Capitolo 93 · La confessione",
+          "file": "capitolo-93.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-94",
+          "title": "Capitolo 94 · Massimiliano",
+          "file": "capitolo-94.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-95",
+          "title": "Capitolo 95 · Il padre e la figlia",
+          "file": "capitolo-95.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-96",
+          "title": "Capitolo 96 · Il contratto",
+          "file": "capitolo-96.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-97",
+          "title": "Capitolo 97 · La partenza per il Belgio",
+          "file": "capitolo-97.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-98",
+          "title": "Capitolo 98 · L'albergo della Campana e della Bottiglia",
+          "file": "capitolo-98.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-99",
+          "title": "Capitolo 99 · La legge",
+          "file": "capitolo-99.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-100",
+          "title": "Capitolo 100 · L'apparizione",
+          "file": "capitolo-100.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-101",
+          "title": "Capitolo 101 · Locusta",
+          "file": "capitolo-101.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-102",
+          "title": "Capitolo 102 · Valentina",
+          "file": "capitolo-102.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-103",
+          "title": "Capitolo 103 · Massimiliano",
+          "file": "capitolo-103.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-104",
+          "title": "Capitolo 104 · Danglars",
+          "file": "capitolo-104.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-105",
+          "title": "Capitolo 105 · Il cimitero di Père-Lachaise",
+          "file": "capitolo-105.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-106",
+          "title": "Capitolo 106 · La divisione",
+          "file": "capitolo-106.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-107",
+          "title": "Capitolo 107 · La fossa dei leoni",
+          "file": "capitolo-107.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-108",
+          "title": "Capitolo 108 · Il giudice",
+          "file": "capitolo-108.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-109",
+          "title": "Capitolo 109 · Le assise",
+          "file": "capitolo-109.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-110",
+          "title": "Capitolo 110 · L'atto d'accusa",
+          "file": "capitolo-110.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-111",
+          "title": "Capitolo 111 · Espiazione",
+          "file": "capitolo-111.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-112",
+          "title": "Capitolo 112 · La partenza",
+          "file": "capitolo-112.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-113",
+          "title": "Capitolo 113 · Il passato",
+          "file": "capitolo-113.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-114",
+          "title": "Capitolo 114 · Peppino",
+          "file": "capitolo-114.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-115",
+          "title": "Capitolo 115 · Il menu di Luigi Vampa",
+          "file": "capitolo-115.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-116",
+          "title": "Capitolo 116 · Il perdono",
+          "file": "capitolo-116.txt",
+          "audioSource": "r2"
+        },
+        {
+          "id": "capitolo-117",
+          "title": "Capitolo 117 · Il 5 ottobre",
+          "file": "capitolo-117.txt",
           "audioSource": "r2"
         }
       ],
