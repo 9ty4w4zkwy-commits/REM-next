@@ -1,0 +1,57 @@
+name: Calculate Ovidio episode durations
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/ovidio-episode-durations.yml']
+permissions:
+  contents: write
+jobs:
+  calculate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Calculate and validate real playback windows
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          import {segmentRange} from './src/episode-segments.js';
+          const path='content/books/catalog.json';
+          const raw=fs.readFileSync(path,'utf8');
+          const data=JSON.parse(raw);
+          const book=data.books.find(b=>b.id==='metamorfosi-ovidio');
+          const episodes=book.seasons.flatMap(s=>s.episodes);
+          if(episodes.length!==134) throw Error('Unexpected episode count');
+          const root='content/books/metamorfosi-ovidio/';
+          const durations=[];
+          for(const e of episodes){
+            const c=book.chapters.find(c=>c.id===e.chapterId);
+            const content=fs.readFileSync(root+c.file,'utf8').replace(/^\uFEFF/,'');
+            const map=JSON.parse(fs.readFileSync(root+c.file.replace(/\.txt$/,'.words.json'),'utf8'));
+            const {start,end}=Number.isSafeInteger(e.start)&&Number.isSafeInteger(e.end)?e:segmentRange(content,e.part||0,e.parts||1);
+            if(start<0||end>content.length||end<=start) throw Error(e.id+' invalid segment');
+            const w=map.words.filter(w=>w.offset>=start&&w.offset<end);
+            const seconds=w.at(-1)?.end-w[0]?.start;
+            if(!Number.isFinite(seconds)||seconds<=0) throw Error(e.id+' invalid duration');
+            e.minutes=Math.max(1,Math.round(seconds/60));
+            e.durationSeconds=Math.round(seconds*100)/100;
+            durations.push(e.durationSeconds);
+            console.log(e.id,e.durationSeconds,e.minutes);
+          }
+          fs.writeFileSync(path,JSON.stringify(data,null,2)+'\n');
+          console.log('Validated',durations.length,'episodes; seconds range',Math.min(...durations),Math.max(...durations));
+          JS
+      - name: Commit only catalog duration changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/books/catalog.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Calculate 134 Ovidio episode durations from ReadFlow timestamps"
+          git push origin HEAD:main
