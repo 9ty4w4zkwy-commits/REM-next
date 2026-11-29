@@ -493,7 +493,7 @@ function episodes(id,selectedSeason){
     ]),
     el('h3',{},[el('button',{className:'episode-title-open',text:ep.title||('Episodio '+(i+1)),onClick:()=>open('ebook'),attrs:{type:'button','aria-label':'Leggi '+(ep.title||('episodio '+(i+1)))}})]),
     ...(ep.recap?[para(ep.recap,'episode-recap')]:book.previousEpisodes?[]:[para('Il recap di questo episodio sarà disponibile presto.','episode-recap')]),
-    el('div',{className:'episode-meta'},[el('span',{text:ep.minutes?'circa '+ep.minutes+' min':'Durata da definire'}),...(isCurrent?[el('span',{className:'episode-current',text:'Sei qui'})]:[])]),
+    el('div',{className:'episode-meta'},[el('span',{text:Number.isFinite(ep.seconds)?Math.floor(ep.seconds/60)+' min '+String(Math.round(ep.seconds)%60).padStart(2,'0')+' s':ep.minutes?'circa '+ep.minutes+' min':'Durata da definire'}),...(isCurrent?[el('span',{className:'episode-current',text:'Sei qui'})]:[])]),
     el('div',{className:'episode-actions'},[
      button('Ebook',()=>open('ebook')),
      ...(chapterHasAudio(book,chapter)?[button('Audio',()=>open('audio'))]:[]),
