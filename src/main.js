@@ -623,7 +623,8 @@ const sizeSelect=el('select',{attrs:{'aria-label':'Dimensione testo'}});for(cons
 const next=button('→',advance);next.setAttribute('aria-label','Capitolo successivo');prev.disabled=inEpisode?epIndex<=0:idx===0;next.disabled=inEpisode?epIndex>=episodeList.length-1:idx===book.chapters.length-1;const journey=createEbookJourney(id,target=>switchFormat(target));const readingShell=el('section',{className:'reading-shell ebook-reading-shell'},[journey.root,controls,el('h2',{className:'ebook-chapter-heading',text:readingUnitTitle}),el('div',{className:'ebook-page-frame'},[el('div',{className:'ebook-page-heading'},[el('strong',{text:readingUnitTitle})]),text]),el('div',{className:'chapter-actions ebook-chapter-nav'},[prev,next])]);journey.enableImmersive(readingShell);
  readingShell.querySelector('.ebook-chapter-nav').before(completionToggle(book,inEpisode&&episode?episode:chapter,Boolean(inEpisode&&episode)));
  const {immersiveToolbar,controlsHandle}=mountImmersiveReader({readingShell,text,readingUnitTitle,prev,next,switchFormat:audioAvailable?switchFormat:null,getReaderTools:()=>activeReaderTools});
- const endNext=button(inEpisode?'Episodio successivo →':'Capitolo successivo →',()=>{if(!next.disabled)next.click()});
+ const endNext=button('→',()=>{if(!next.disabled)next.click()});
+ endNext.setAttribute('aria-label',inEpisode?'Episodio successivo':'Capitolo successivo');
  endNext.className='rem-ebook-end-next';endNext.hidden=true;
  const frame=text.parentElement;
  if(!next.disabled){frame.classList.add('rem-has-end-next');frame.append(endNext);}
