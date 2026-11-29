@@ -750,7 +750,9 @@
               "part": 0,
               "parts": 3,
               "seconds": 366,
-              "minutes": 6
+              "minutes": 6,
+              "preview": "Un veliero rientra a Marsiglia e il suo giovane secondo deve riferire all’armatore quanto accaduto durante il viaggio.",
+              "recap": "Il Pharaon torna in porto. Edmond Dantès dirige le manovre e comunica a Morrel la morte del capitano Leclère."
             },
             {
               "id": "capitolo-01-parte-02",
@@ -761,7 +763,9 @@
               "part": 1,
               "parts": 3,
               "seconds": 364,
-              "minutes": 6
+              "minutes": 6,
+              "preview": "Danglars approfitta dell’incontro con Morrel per parlare del comportamento di Edmond.",
+              "recap": "Il contabile insinua dubbi sulla sosta all’isola d’Elba; Dantès spiega la missione ricevuta dal capitano."
             },
             {
               "id": "capitolo-01-parte-03",
@@ -772,7 +776,9 @@
               "part": 2,
               "parts": 3,
               "seconds": 368,
-              "minutes": 6
+              "minutes": 6,
+              "preview": "Terminati i propri doveri, Edmond pensa alle persone care che lo aspettano.",
+              "recap": "Morrel prospetta a Dantès il comando del Pharaon. Il giovane si prepara a raggiungere il padre e Mercedes, mentre Danglars lo osserva con invidia."
             },
             {
               "id": "capitolo-02-parte-01",
@@ -783,7 +789,9 @@
               "part": 0,
               "parts": 2,
               "seconds": 431,
-              "minutes": 7
+              "minutes": 7,
+              "preview": "Edmond corre a casa del padre dopo il lungo viaggio.",
+              "recap": "Dantès scopre che il padre ha vissuto in ristrettezze per saldare il debito con Caderousse; lo soccorre e riceve la visita del vicino."
             },
             {
               "id": "capitolo-02-parte-02",
@@ -794,7 +802,9 @@
               "part": 1,
               "parts": 2,
               "seconds": 402,
-              "minutes": 7
+              "minutes": 7,
+              "preview": "Il ritorno del marinaio suscita curiosità nel vicinato.",
+              "recap": "Caderousse interroga Edmond sulle sue prospettive e su Mercedes; dopo la partenza del giovane incontra Danglars e si dirige con lui verso i Catalani."
             },
             {
               "id": "capitolo-03-parte-01",
@@ -805,7 +815,9 @@
               "part": 0,
               "parts": 3,
               "seconds": 384,
-              "minutes": 6
+              "minutes": 6,
+              "preview": "Nel villaggio dei Catalani, Fernand cerca di convincere Mercedes ad accettare il suo amore.",
+              "recap": "Mercedes respinge Fernand, dichiarando la propria fedeltà a Edmond e la certezza del suo amore."
             },
             {
               "id": "capitolo-03-parte-02",
@@ -816,7 +828,9 @@
               "part": 1,
               "parts": 3,
               "seconds": 388,
-              "minutes": 6
+              "minutes": 6,
+              "preview": "Mercedes teme le conseguenze della gelosia del cugino.",
+              "recap": "Edmond arriva e ritrova Mercedes. Fernand, sconvolto, si allontana e incontra Danglars e Caderousse."
             },
             {
               "id": "capitolo-03-parte-03",
@@ -827,7 +841,9 @@
               "part": 2,
               "parts": 3,
               "seconds": 409,
-              "minutes": 7
+              "minutes": 7,
+              "preview": "Danglars osserva con interesse il dolore di Fernand.",
+              "recap": "Caderousse racconta la situazione sentimentale di Fernand; Danglars intuisce un possibile alleato mentre Edmond e Mercedes passano felici."
             },
             {
               "id": "capitolo-04-parte-01",
@@ -838,7 +854,9 @@
               "part": 0,
               "parts": 2,
               "seconds": 394,
-              "minutes": 7
+              "minutes": 7,
+              "preview": "Danglars cerca di capire fino a che punto Fernand sia disposto a spingersi.",
+              "recap": "Danglars sfrutta la gelosia di Fernand e suggerisce di separare Edmond da Mercedes senza ucciderlo."
             },
             {
               "id": "capitolo-04-parte-02",
@@ -849,7 +867,9 @@
               "part": 1,
               "parts": 2,
               "seconds": 380,
-              "minutes": 6
+              "minutes": 6,
+              "preview": "Danglars propone di mettere per iscritto la propria idea.",
+              "recap": "Il contabile scrive una denuncia anonima contro Dantès e finge di gettarla via; Fernand la recupera, mentre Caderousse viene allontanato."
             },
             {
               "id": "capitolo-05-parte-01",
@@ -860,7 +880,9 @@
               "part": 0,
               "parts": 3,
               "seconds": 529,
-              "minutes": 9
+              "minutes": 9,
+              "preview": "Amici e familiari si riuniscono alla Réserve per festeggiare Edmond e Mercedes.",
+              "recap": "Il pranzo di fidanzamento riunisce i due innamorati, il padre di Edmond e gli amici; Dantès annuncia che le nozze sono imminenti."
             },
             {
               "id": "capitolo-05-parte-02",
@@ -871,7 +893,9 @@
               "part": 1,
               "parts": 3,
               "seconds": 544,
-              "minutes": 9
+              "minutes": 9,
+              "preview": "La festa prosegue fra gioia e inquietudini nascoste.",
+              "recap": "L’arrivo delle autorità interrompe il banchetto. Edmond viene arrestato, lasciando Mercedes e il padre sconvolti."
             },
             {
               "id": "capitolo-05-parte-03",
@@ -882,7 +906,9 @@
               "part": 2,
               "parts": 3,
               "seconds": 531,
-              "minutes": 9
+              "minutes": 9,
+              "preview": "Gli invitati cercano di comprendere l’accaduto e di aiutare la famiglia.",
+              "recap": "Morrel si adopera per ottenere notizie da Villefort; Fernand resta vicino a Mercedes e Danglars ottiene temporaneamente la responsabilità del Pharaon."
             },
             {
               "id": "capitolo-06-parte-01",
@@ -893,7 +919,9 @@
               "part": 0,
               "parts": 3,
               "seconds": 467,
-              "minutes": 8
+              "minutes": 8,
+              "preview": "Nello stesso giorno si celebra un fidanzamento in una famiglia aristocratica.",
+              "recap": "Villefort festeggia le nozze imminenti con Renée de Saint-Méran; gli invitati discutono delle divisioni politiche della Francia."
             },
             {
               "id": "capitolo-06-parte-02",
@@ -904,7 +932,9 @@
               "part": 1,
               "parts": 3,
               "seconds": 471,
-              "minutes": 8
+              "minutes": 8,
+              "preview": "La conversazione si concentra sul ruolo del giovane magistrato.",
+              "recap": "Villefort difende la severità della propria professione e la fedeltà alla monarchia, mentre Renée manifesta disagio per la sua durezza."
             },
             {
               "id": "capitolo-06-parte-03",
@@ -915,7 +945,9 @@
               "part": 2,
               "parts": 3,
               "seconds": 465,
-              "minutes": 8
+              "minutes": 8,
+              "preview": "Un impegno professionale interrompe il pranzo di fidanzamento.",
+              "recap": "La denuncia contro Dantès viene sottoposta a Villefort, che lascia gli invitati promettendo a Renée di essere indulgente."
             },
             {
               "id": "capitolo-07-parte-01",
@@ -926,7 +958,9 @@
               "part": 0,
               "parts": 3,
               "seconds": 521,
-              "minutes": 9
+              "minutes": 9,
+              "preview": "Villefort si prepara a interrogare il giovane marinaio appena arrestato.",
+              "recap": "Morrel cerca di favorire Edmond; Villefort esamina la denuncia e incontra Dantès, colpito dalla coincidenza dei loro fidanzamenti."
             },
             {
               "id": "capitolo-07-parte-02",
@@ -937,7 +971,9 @@
               "part": 1,
               "parts": 3,
               "seconds": 479,
-              "minutes": 8
+              "minutes": 8,
+              "preview": "Edmond risponde alle domande del magistrato sul proprio viaggio.",
+              "recap": "Dantès racconta la sua vita, i rapporti con l’equipaggio e gli ultimi ordini ricevuti dal capitano Leclère."
             },
             {
               "id": "capitolo-07-parte-03",
@@ -948,7 +984,9 @@
               "part": 2,
               "parts": 3,
               "seconds": 571,
-              "minutes": 10
+              "minutes": 10,
+              "preview": "Il magistrato approfondisce le circostanze della missione all’isola d’Elba.",
+              "recap": "Villefort scopre che la lettera è indirizzata a suo padre Noirtier. La distrugge e decide di sacrificare la libertà di Edmond per proteggere la propria carriera."
             },
             {
               "id": "capitolo-08-parte-01",
@@ -959,7 +997,9 @@
               "part": 0,
               "parts": 3,
               "seconds": 528,
-              "minutes": 9
+              "minutes": 9,
+              "preview": "Edmond lascia il palazzo di giustizia accompagnato dai gendarmi.",
+              "recap": "Dantès viene condotto al porto e imbarcato sotto sorveglianza; durante il tragitto continua a pensare a Mercedes."
             },
             {
               "id": "capitolo-08-parte-02",
@@ -970,7 +1010,9 @@
               "part": 1,
               "parts": 3,
               "seconds": 514,
-              "minutes": 9
+              "minutes": 9,
+              "preview": "La barca prende il largo e il giovane cerca di capire la propria destinazione.",
+              "recap": "Edmond riconosce il castello d’If, tenta di opporsi al trasferimento e viene rinchiuso nella fortezza."
             },
             {
               "id": "capitolo-08-parte-03",
@@ -981,7 +1023,9 @@
               "part": 2,
               "parts": 3,
               "seconds": 508,
-              "minutes": 8
+              "minutes": 8,
+              "preview": "Dantès trascorre le prime ore della prigionia cercando una spiegazione.",
+              "recap": "Le richieste di Edmond restano inascoltate; il suo comportamento induce i carcerieri a trasferirlo in una cella sotterranea."
             },
             {
               "id": "capitolo-09-parte-01",
@@ -992,7 +1036,9 @@
               "part": 0,
               "parts": 2,
               "seconds": 444,
-              "minutes": 7
+              "minutes": 7,
+              "preview": "Villefort torna dalla famiglia della fidanzata con un progetto urgente.",
+              "recap": "Il magistrato organizza il viaggio a Parigi per informare il re e riflette sul peso morale della decisione presa contro Edmond."
             },
             {
               "id": "capitolo-09-parte-02",
@@ -1003,7 +1049,9 @@
               "part": 1,
               "parts": 2,
               "seconds": 398,
-              "minutes": 7
+              "minutes": 7,
+              "preview": "La partenza di Villefort si avvicina mentre a Marsiglia cresce l’angoscia.",
+              "recap": "Villefort supera le proprie esitazioni e parte per Parigi; Mercedes e il padre di Dantès restano nel dolore."
             },
             {
               "id": "capitolo-10-parte-01",
@@ -1014,7 +1062,9 @@
               "part": 0,
               "parts": 2,
               "seconds": 406,
-              "minutes": 7
+              "minutes": 7,
+              "preview": "Alle Tuileries, il sovrano discute con il conte de Blacas della situazione politica.",
+              "recap": "Luigi XVIII minimizza gli allarmi sulla minaccia bonapartista; Blacas gli annuncia l’arrivo di Villefort."
             },
             {
               "id": "capitolo-10-parte-02",
@@ -1025,7 +1075,9 @@
               "part": 1,
               "parts": 2,
               "seconds": 410,
-              "minutes": 7
+              "minutes": 7,
+              "preview": "Villefort viene ricevuto dal re e deve riferire le notizie raccolte a Marsiglia.",
+              "recap": "Il magistrato avverte Luigi XVIII dei progetti di Napoleone; il ministro della Polizia arriva visibilmente turbato."
             }
           ]
         },
@@ -1042,7 +1094,9 @@
               "part": 0,
               "parts": 2,
               "seconds": 508,
-              "minutes": 8
+              "minutes": 8,
+              "preview": "Il ministro della Polizia porta notizie urgenti al sovrano.",
+              "recap": "Luigi XVIII apprende che Napoleone ha lasciato l’Elba e rimprovera i responsabili della sicurezza; Villefort beneficia della conferma dei suoi avvertimenti."
             },
             {
               "id": "capitolo-11-parte-02",
@@ -1053,7 +1107,9 @@
               "part": 1,
               "parts": 2,
               "seconds": 507,
-              "minutes": 8
+              "minutes": 8,
+              "preview": "Il re valuta le conseguenze della crisi e le informazioni ricevute.",
+              "recap": "Villefort conclude l’udienza, ottenendo il favore del sovrano; tornato nei propri alloggi, riceve la visita inattesa di Noirtier."
             },
             {
               "id": "capitolo-12-parte-01",
@@ -1064,7 +1120,9 @@
               "part": 0,
               "parts": 2,
               "seconds": 463,
-              "minutes": 8
+              "minutes": 8,
+              "preview": "Noirtier vuole parlare al figlio senza testimoni.",
+              "recap": "Padre e figlio discutono delle rispettive posizioni politiche, della lettera distrutta e delle prospettive del ritorno di Napoleone."
             },
             {
               "id": "capitolo-12-parte-02",
@@ -1075,7 +1133,9 @@
               "part": 1,
               "parts": 2,
               "seconds": 473,
-              "minutes": 8
+              "minutes": 8,
+              "preview": "Noirtier conosce la situazione politica meglio di quanto Villefort immagini.",
+              "recap": "Noirtier modifica il proprio aspetto per sottrarsi alle ricerche; Villefort riparte e constata il rapido mutamento della situazione politica."
             },
             {
               "id": "capitolo-13-parte-01",
@@ -1086,7 +1146,9 @@
               "part": 0,
               "parts": 3,
               "seconds": 424,
-              "minutes": 7
+              "minutes": 7,
+              "preview": "Il ritorno di Napoleone cambia gli equilibri politici francesi.",
+              "recap": "Durante i Cento giorni Villefort mantiene la propria posizione; Morrel si presenta da lui per chiedere notizie di Edmond."
             },
             {
               "id": "capitolo-13-parte-02",
@@ -1097,7 +1159,9 @@
               "part": 1,
               "parts": 3,
               "seconds": 422,
-              "minutes": 7
+              "minutes": 7,
+              "preview": "Morrel spera che il nuovo governo permetta di riesaminare il caso di Dantès.",
+              "recap": "Villefort convince Morrel a presentare una petizione e gli lascia credere che farà quanto necessario per liberare Edmond."
             },
             {
               "id": "capitolo-13-parte-03",
@@ -1108,7 +1172,9 @@
               "part": 2,
               "parts": 3,
               "seconds": 428,
-              "minutes": 7
+              "minutes": 7,
+              "preview": "Il destino della petizione dipende dalle decisioni del magistrato.",
+              "recap": "Villefort trattiene la richiesta di Morrel; dopo la caduta di Napoleone le speranze di liberazione svaniscono, mentre il padre di Edmond muore assistito dall’armatore."
             },
             {
               "id": "capitolo-14-parte-01",
@@ -1119,7 +1185,9 @@
               "part": 0,
               "parts": 3,
               "seconds": 450,
-              "minutes": 8
+              "minutes": 8,
+              "preview": "Un ispettore generale visita le celle del castello d’If.",
+              "recap": "De Boville ascolta Dantès, che reclama la propria innocenza e scopre di essere detenuto da diciassette mesi."
             },
             {
               "id": "capitolo-14-parte-02",
@@ -1130,7 +1198,9 @@
               "part": 1,
               "parts": 3,
               "seconds": 486,
-              "minutes": 8
+              "minutes": 8,
+              "preview": "L’ispettore prosegue la visita fra i prigionieri della fortezza.",
+              "recap": "Dantès chiede un riesame del proprio caso; de Boville raggiunge poi Faria, che tenta di ottenere un colloquio riservato."
             },
             {
               "id": "capitolo-14-parte-03",
@@ -1141,7 +1211,9 @@
               "part": 2,
               "parts": 3,
               "seconds": 463,
-              "minutes": 8
+              "minutes": 8,
+              "preview": "Faria cerca di convincere l’ispettore del valore del proprio segreto.",
+              "recap": "L’abate offre una fortuna in cambio della libertà, ma non viene creduto. Dantès resta dimenticato nella fortezza e diventa il numero 34."
             },
             {
               "id": "capitolo-15-parte-01",
@@ -1152,7 +1224,9 @@
               "part": 0,
               "parts": 4,
               "seconds": 512,
-              "minutes": 9
+              "minutes": 9,
+              "preview": "La lunga solitudine mette a dura prova la volontà di Edmond.",
+              "recap": "Dantès attraversa rabbia, speranza e sconforto fino a perdere il desiderio di vivere."
             },
             {
               "id": "capitolo-15-parte-02",
@@ -1163,7 +1237,9 @@
               "part": 1,
               "parts": 4,
               "seconds": 492,
-              "minutes": 8
+              "minutes": 8,
+              "preview": "Un suono inatteso interrompe il silenzio della cella.",
+              "recap": "Edmond sente qualcuno lavorare oltre la parete e ritrova la speranza; tenta di capire l’origine del rumore e attende che riprenda."
             },
             {
               "id": "capitolo-15-parte-03",
@@ -1174,7 +1250,9 @@
               "part": 2,
               "parts": 4,
               "seconds": 517,
-              "minutes": 9
+              "minutes": 9,
+              "preview": "Dantès cerca di raggiungere chi si trova dall’altra parte della parete.",
+              "recap": "Il giovane scava con mezzi improvvisati, affrontando le difficoltà del passaggio fino a incontrare una trave che gli sbarra la strada."
             },
             {
               "id": "capitolo-15-parte-04",
@@ -1185,7 +1263,9 @@
               "part": 3,
               "parts": 4,
               "seconds": 494,
-              "minutes": 8
+              "minutes": 8,
+              "preview": "Un ostacolo minaccia di interrompere gli sforzi di Edmond.",
+              "recap": "Dantès riesce a parlare con lo sconosciuto, conquista la sua fiducia e finalmente lo vede emergere dal passaggio."
             },
             {
               "id": "capitolo-16-parte-01",
@@ -1196,7 +1276,9 @@
               "part": 0,
               "parts": 3,
               "seconds": 425,
-              "minutes": 7
+              "minutes": 7,
+              "preview": "Edmond può finalmente parlare con un altro prigioniero.",
+              "recap": "Dantès conosce l’abate Faria, apprende del suo tentativo di fuga e gli racconta i cambiamenti politici avvenuti in Francia."
             },
             {
               "id": "capitolo-16-parte-02",
@@ -1207,7 +1289,9 @@
               "part": 1,
               "parts": 3,
               "seconds": 400,
-              "minutes": 7
+              "minutes": 7,
+              "preview": "I due prigionieri valutano insieme nuove possibilità.",
+              "recap": "Faria riflette sulla situazione politica e sul fallimento del suo scavo; Edmond propone un nuovo piano per uscire dalla fortezza."
             },
             {
               "id": "capitolo-16-parte-03",
@@ -1218,7 +1302,9 @@
               "part": 2,
               "parts": 3,
               "seconds": 433,
-              "minutes": 7
+              "minutes": 7,
+              "preview": "Edmond scopre quali principi guidano il suo nuovo compagno.",
+              "recap": "Faria rifiuta di sacrificare una vita innocente per la fuga e racconta le opere realizzate durante la prigionia, invitando Edmond nella propria cella."
             },
             {
               "id": "capitolo-17-parte-01",
@@ -1229,7 +1315,9 @@
               "part": 0,
               "parts": 4,
               "seconds": 599,
-              "minutes": 10
+              "minutes": 10,
+              "preview": "Faria conduce Edmond nel piccolo mondo costruito durante gli anni di prigionia.",
+              "recap": "Dantès scopre gli strumenti e gli scritti dell’abate, poi gli racconta dettagliatamente la propria storia fino all’arresto."
             },
             {
               "id": "capitolo-17-parte-02",
@@ -1240,7 +1328,9 @@
               "part": 1,
               "parts": 4,
               "seconds": 625,
-              "minutes": 10
+              "minutes": 10,
+              "preview": "Faria esamina il racconto di Edmond alla ricerca di una spiegazione.",
+              "recap": "L’abate ricostruisce il movente di Danglars e Fernand, analizza la denuncia e individua il legame fra Noirtier e Villefort."
             },
             {
               "id": "capitolo-17-parte-03",
@@ -1251,7 +1341,9 @@
               "part": 2,
               "parts": 4,
               "seconds": 631,
-              "minutes": 11
+              "minutes": 11,
+              "preview": "Le deduzioni dell’abate cambiano il modo in cui Edmond vede il passato.",
+              "recap": "Faria chiarisce il ruolo di Villefort; Edmond comprende il tradimento, studia sotto la guida dell’abate e lavora con lui a un nuovo passaggio."
             },
             {
               "id": "capitolo-17-parte-04",
@@ -1262,7 +1354,9 @@
               "part": 3,
               "parts": 4,
               "seconds": 619,
-              "minutes": 10
+              "minutes": 10,
+              "preview": "Il lavoro e lo studio accompagnano il progetto di libertà dei due amici.",
+              "recap": "Faria continua a istruire Edmond, ma una grave crisi di salute lo colpisce; il giovane lo soccorre e riceve la promessa di una confidenza importante."
             },
             {
               "id": "capitolo-18-parte-01",
@@ -1273,7 +1367,9 @@
               "part": 0,
               "parts": 3,
               "seconds": 436,
-              "minutes": 7
+              "minutes": 7,
+              "preview": "Faria mostra a Edmond un documento insolito.",
+              "recap": "L’abate presenta il foglio parzialmente bruciato; Edmond dubita inizialmente del suo significato, ma accetta di ascoltare la spiegazione."
             },
             {
               "id": "capitolo-18-parte-02",
@@ -1284,7 +1380,9 @@
               "part": 1,
               "parts": 3,
               "seconds": 451,
-              "minutes": 8
+              "minutes": 8,
+              "preview": "Faria rievoca gli avvenimenti legati alla famiglia di cui fu segretario.",
+              "recap": "L’abate racconta la storia degli Spada, della fortuna scomparsa e degli obblighi ricevuti dall’ultimo discendente."
             },
             {
               "id": "capitolo-18-parte-03",
@@ -1295,7 +1393,9 @@
               "part": 2,
               "parts": 3,
               "seconds": 471,
-              "minutes": 8
+              "minutes": 8,
+              "preview": "Il racconto giunge alla scoperta decisiva fatta da Faria.",
+              "recap": "L’abate spiega come ha decifrato il documento che indica il tesoro sull’isola di Montecristo e vuole trasmettere quella ricchezza a Edmond."
             },
             {
               "id": "capitolo-19-parte-01",
@@ -1306,7 +1406,9 @@
               "part": 0,
               "parts": 3,
               "seconds": 462,
-              "minutes": 8
+              "minutes": 8,
+              "preview": "Faria ed Edmond discutono del futuro mentre la salute dell’abate rimane fragile.",
+              "recap": "Edmond preferisce restare accanto al maestro; una nuova crisi colpisce Faria e mette in pericolo la sua vita."
             },
             {
               "id": "capitolo-19-parte-02",
@@ -1317,7 +1419,9 @@
               "part": 1,
               "parts": 3,
               "seconds": 444,
-              "minutes": 7
+              "minutes": 7,
+              "preview": "Edmond cerca di soccorrere l’amico nel momento più difficile.",
+              "recap": "Faria affida al giovane le ultime raccomandazioni sul tesoro e muore nonostante le cure di Edmond."
             },
             {
               "id": "capitolo-19-parte-03",
@@ -1328,7 +1432,9 @@
               "part": 2,
               "parts": 3,
               "seconds": 478,
-              "minutes": 8
+              "minutes": 8,
+              "preview": "Edmond deve affrontare la solitudine e l’arrivo dei carcerieri.",
+              "recap": "Dantès ascolta nascosto il medico e gli uomini incaricati della sepoltura; rimasto solo, torna nella cella dell’amico."
             },
             {
               "id": "capitolo-20-parte-01",
@@ -1339,7 +1445,9 @@
               "part": 0,
               "parts": 2,
               "seconds": 360,
-              "minutes": 6
+              "minutes": 6,
+              "preview": "Edmond osserva il sacco funebre e intravede una possibilità inattesa.",
+              "recap": "Dantès sostituisce il corpo di Faria con il proprio e attende l’arrivo degli uomini incaricati di portarlo via."
             },
             {
               "id": "capitolo-20-parte-02",
@@ -1350,7 +1458,9 @@
               "part": 1,
               "parts": 2,
               "seconds": 329,
-              "minutes": 5
+              "minutes": 5,
+              "preview": "Il giovane aspetta che i carcerieri compiano il loro compito.",
+              "recap": "Edmond viene trasportato fuori dalla cella e scopre troppo tardi che i morti del castello d’If vengono gettati in mare."
             }
           ]
         },
