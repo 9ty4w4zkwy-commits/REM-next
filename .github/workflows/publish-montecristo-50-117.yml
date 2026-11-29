@@ -1,0 +1,72 @@
+name: Publish synchronized Montecristo 50-117
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-montecristo-50-117.yml']
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: publish-montecristo-50-117
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 46287640917
+          github-token: ${{ github.token }}
+          pattern: montecristo-maps-*
+          merge-multiple: true
+          path: collected-montecristo
+      - name: Validate maps and publish complete catalog
+        run: |
+          python - <<'PY'
+          import json, pathlib, math, shutil, re
+          root=pathlib.Path('content/books/montecristo')
+          audio=pathlib.Path('audio/montecristo')
+          catalog=pathlib.Path('content/books/catalog.json')
+          d=json.loads(catalog.read_text())
+          b=next(b for b in d['books'] if b['id']=='montecristo')
+          assert [c['id'] for c in b['chapters']]==[f'capitolo-{n:02}' for n in range(1,50)]
+          titles="""Il signor de Villefort|Piramo e Tisbe|La tossicologia|Roberto il diavolo|Un rialzo e un ribasso|Il maggiore Cavalcanti|Andrea Cavalcanti|Nell'erba medica|Il signor Noirtier de Villefort|Il testamento|Il telegrafo|Come si libera un giardiniere dai ghiri che gli mangiano le pesche|I fantasmi|La cena|Il mendicante|Scena coniugale|Progetti di matrimonio|L'ufficio del procuratore del re|Un ballo estivo|L'inchiesta|Il ballo|Il pane e il sale|La signora de Saint-Méran|La promessa|Il cimitero di famiglia|Il verbale|Il progresso di Cavalcanti figlio|Haydée|Janina|La limonata|L'accusa|La camera del fornaio|Il furto|La mano di Dio|Beauchamp|Il viaggio|Il giudizio|La provocazione|La notte|L'incontro|La madre e il figlio|Il suicidio|Valentina|La confessione|Massimiliano|Il padre e la figlia|Il contratto|La partenza per il Belgio|L'albergo della Campana e della Bottiglia|La legge|L'apparizione|Locusta|Valentina|Massimiliano|Danglars|Il cimitero di Père-Lachaise|La divisione|La fossa dei leoni|Il giudice|Le assise|L'atto d'accusa|Espiazione|La partenza|Il passato|Peppino|Il menu di Luigi Vampa|Il perdono|Il 5 ottobre""".split('|')
+          assert len(titles)==68
+          report=[]
+          for n,title in enumerate(titles,50):
+              stem=f'capitolo-{n:02}'
+              files=list(pathlib.Path('collected-montecristo').rglob(stem+'.words.json'))
+              assert len(files)==1,stem
+              t=json.loads(files[0].read_text())
+              raw=(root/(stem+'.txt')).read_bytes().decode('utf-8-sig')
+              assert raw.strip() and t['chapter']==stem and t['method']=='whisper-small-word-timestamps'
+              assert t['coverage']>=.55 and math.isfinite(t['duration']) and t['duration']>0
+              words=t['words']
+              assert len(words)==t['matched'] and words
+              assert abs(t['matched']/t['total']-t['coverage'])<=.00051
+              offset=-1; start=-1
+              for w in words:
+                  assert isinstance(w['offset'],int) and offset<w['offset']<len(raw.encode('utf-16-le'))//2
+                  assert math.isfinite(w['start']) and math.isfinite(w['end']) and 0<=w['start']<=w['end']<=t['duration']+.01 and w['start']>=start
+                  offset=w['offset'];start=w['start']
+              shutil.copyfile(files[0],audio/(stem+'.words.json'))
+              b['chapters'].append({'id':stem,'title':f'Capitolo {n} · {title}','file':stem+'.txt','audioSource':'r2'})
+              report.append({'chapter':stem,'coverage':t['coverage'],'matched':t['matched'],'total':t['total'],'duration':t['duration']})
+          assert len(b['chapters'])==117 and len(report)==68
+          b['availability']='full'
+          catalog.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+          pathlib.Path('docs/montecristo-50-117-alignment-report.json').write_text(json.dumps(report,indent=2)+'\n')
+          print('Validated',len(report),'maps; weighted coverage',sum(x['matched'] for x in report)/sum(x['total'] for x in report))
+          PY
+      - run: npm test
+      - name: Commit maps and catalog
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add audio/montecristo/*.words.json content/books/catalog.json docs/montecristo-50-117-alignment-report.json
+          git commit -m "Publish all 117 Montecristo chapters with validated ReadFlow maps"
+          git push origin HEAD:main
