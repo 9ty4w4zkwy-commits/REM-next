@@ -18,6 +18,28 @@ jobs:
       - run: pip install gdown
       - name: Download shared archive
         run: gdown '136Ano_zm-_f-2isiIA8so3vpmFWMQd0i' -O source.zip
+      - name: Diagnose downloaded file
+        run: |
+          ls -lh source.zip
+          file source.zip
+          python - <<'PY'
+          import pathlib, zipfile
+          p = pathlib.Path('source.zip')
+          with p.open('rb') as f:
+              head = f.read(512)
+          print('Downloaded bytes:', p.stat().st_size)
+          print('Signature:', head[:16].hex())
+          if not zipfile.is_zipfile(p):
+              if b'<html' in head.lower() or b'<!doctype' in head.lower():
+                  print('::error::Google Drive returned HTML instead of the archive')
+              elif head.startswith(b'Rar!'):
+                  print('::error::Source is a RAR archive, not ZIP')
+              elif head.startswith(bytes.fromhex('377abcaf271c')):
+                  print('::error::Source is a 7z archive, not ZIP')
+              else:
+                  print('::error::Unknown or incomplete archive')
+              raise SystemExit(1)
+          PY
       - name: Inspect archive and prepare batches
         run: |
           python - <<'PY'
