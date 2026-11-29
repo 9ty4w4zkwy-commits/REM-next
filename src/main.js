@@ -1,4 +1,4 @@
-import {mountPodcastControls} from './audio-controls.js?v=anna-no-credits-20261128';
+import {mountPodcastControls} from './audio-controls.js?v=audio-back-outside-20261129';
 import {mountImmersiveReader} from './immersive-reader.js?v=immersive-focus-mint-20261126';
 import {recordModeChoice,recordSwitch,startUsage,stopUsage,usageMetricsEnabled,setUsageMetricsConsent} from './usage-metrics.js?v=reporting-20261127';
 import {createJekyllAudio} from './jekyll-audio.js?v=micro-episodes-20261127-2';
