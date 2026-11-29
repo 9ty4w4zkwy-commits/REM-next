@@ -5244,7 +5244,9 @@
               "end": 4553,
               "seconds": 257,
               "minutes": 4,
-              "title": "Le sere erano sempre una festa"
+              "title": "Le sere erano sempre una festa",
+              "preview": "Ginia trascorre le sere d'estate tra passeggiate, balli e amicizie.",
+              "recap": "Ginia e Rosa condividono le uscite estive, ma Ginia osserva con disagio certi comportamenti dei ragazzi e delle amiche."
             },
             {
               "id": "capitolo-01-micro-02",
@@ -5254,7 +5256,8 @@
               "seconds": 253,
               "minutes": 4,
               "title": "Una domenica con Rosa e Pino",
-              "recap": "Le uscite in compagnia e il rapporto fra Rosa e Pino fanno emergere le inquietudini di Ginia."
+              "recap": "Ginia riflette sulla relazione di Rosa con Pino e sulle proprie inquietudini; durante una gita in barca si ritrova isolata dal gruppo.",
+              "preview": "Le uscite con Rosa e Pino suscitano in Ginia nuove domande sui rapporti fra ragazzi e ragazze."
             },
             {
               "id": "capitolo-02-micro-01",
@@ -5264,7 +5267,8 @@
               "seconds": 267,
               "minutes": 4,
               "title": "Amelia fa un’altra vita",
-              "recap": "Ginia scopre che Amelia conduce una vita diversa dalla sua e ha lavorato come modella."
+              "recap": "Amelia racconta a Ginia le esperienze come modella e la vita negli studi dei pittori.",
+              "preview": "Ginia è incuriosita dall'indipendenza di Amelia e dalle sue frequentazioni."
             },
             {
               "id": "capitolo-02-micro-02",
@@ -5273,7 +5277,9 @@
               "end": 9363,
               "seconds": 272,
               "minutes": 5,
-              "title": "Un invito in collina"
+              "title": "Un invito in collina",
+              "preview": "Amelia raggiunge Ginia a casa e le propone di trascorrere insieme la serata.",
+              "recap": "Le due ragazze escono insieme e trascorrono la serata in una sala da ballo in collina."
             },
             {
               "id": "capitolo-03-micro-01",
@@ -5282,7 +5288,9 @@
               "end": 3856,
               "seconds": 213,
               "minutes": 4,
-              "title": "Amelia all’atelier"
+              "title": "Amelia all’atelier",
+              "preview": "Amelia entra sempre più spesso nella quotidianità di Ginia, anche al lavoro.",
+              "recap": "Le visite di Amelia diventano frequenti; Ginia è affascinata dal mondo dei pittori e spera di conoscerlo."
             },
             {
               "id": "capitolo-03-micro-02",
@@ -5291,7 +5299,9 @@
               "end": 7569,
               "seconds": 214,
               "minutes": 4,
-              "title": "Dietro le tende dello studio"
+              "title": "Dietro le tende dello studio",
+              "preview": "Ginia accompagna Amelia in uno studio di pittura, curiosa di scoprire un ambiente nuovo.",
+              "recap": "Amelia conduce Ginia nello studio di Rodrigues, detto Barbetta, dove la ragazza entra con emozione."
             },
             {
               "id": "capitolo-03-micro-03",
@@ -5300,7 +5310,9 @@
               "end": 11263,
               "seconds": 215,
               "minutes": 4,
-              "title": "I disegni di Rodrigues"
+              "title": "I disegni di Rodrigues",
+              "preview": "Nello studio, Ginia sperimenta per la prima volta lo sguardo di un pittore.",
+              "recap": "Rodrigues disegna Ginia e commenta il suo aspetto, mentre Amelia la incoraggia a posare con naturalezza."
             },
             {
               "id": "capitolo-04-micro-01",
@@ -5309,7 +5321,9 @@
               "end": 5240,
               "seconds": 300,
               "minutes": 5,
-              "title": "Amelia davanti al cavalletto"
+              "title": "Amelia davanti al cavalletto",
+              "preview": "Ginia torna nello studio per osservare Amelia al lavoro come modella.",
+              "recap": "Ginia vede Amelia posare nuda e si interroga con disagio sulle intenzioni dei pittori e sul significato del loro lavoro."
             },
             {
               "id": "capitolo-04-micro-02",
@@ -5319,7 +5333,8 @@
               "seconds": 300,
               "minutes": 5,
               "title": "Le clienti dell’atelier",
-              "recap": "Finita l’estate, le parole di Massimo fanno nascere in Ginia nuovi sospetti."
+              "recap": "Ginia confronta il lavoro di Amelia con la propria quotidianità all'atelier; il ricordo delle sere estive riaffiora quando Amelia torna a cercarla.",
+              "preview": "Tornata alla vita dell'atelier, Ginia osserva le clienti e ripensa alle proprie amicizie."
             },
             {
               "id": "capitolo-05-micro-01",
@@ -5328,7 +5343,9 @@
               "end": 3463,
               "seconds": 201,
               "minutes": 3,
-              "title": "Un cappello per Amelia"
+              "title": "Un cappello per Amelia",
+              "preview": "Amelia torna da Ginia dopo un periodo di tensione fra loro.",
+              "recap": "Le ragazze riprendono a parlare; Ginia osserva il nuovo cappello di Amelia e le chiede come trovi lavoro presso i pittori."
             },
             {
               "id": "capitolo-05-micro-02",
@@ -5337,7 +5354,9 @@
               "end": 7048,
               "seconds": 206,
               "minutes": 3,
-              "title": "I discorsi delle modelle"
+              "title": "I discorsi delle modelle",
+              "preview": "Amelia racconta le abitudini degli artisti e delle modelle.",
+              "recap": "Ginia ascolta le confidenze di Amelia, frequenta con lei il caffè e la accompagna nuovamente verso lo studio."
             },
             {
               "id": "capitolo-05-micro-03",
@@ -5346,7 +5365,9 @@
               "end": 10699,
               "seconds": 210,
               "minutes": 4,
-              "title": "La luce spenta nello studio"
+              "title": "La luce spenta nello studio",
+              "preview": "Nello studio di Rodrigues, Ginia conosce un giovane soldato.",
+              "recap": "Ginia incontra Guido e trascorre con lui, Amelia e Rodrigues una serata nello studio buio, mentre fuori piove."
             }
           ]
         },
@@ -5362,7 +5383,8 @@
               "seconds": 235,
               "minutes": 4,
               "title": "Dopo la pioggia",
-              "recap": "Ginia parla con Amelia dei pittori e desidera rivedere i quadri di Guido."
+              "recap": "Ginia parla con Amelia dei pittori, desidera rivedere Guido e osserva uno dei disegni di Rodrigues.",
+              "preview": "Dopo la serata nello studio, Ginia ripensa ai pittori appena conosciuti."
             },
             {
               "id": "capitolo-06-micro-02",
@@ -5371,7 +5393,9 @@
               "end": 8292,
               "seconds": 237,
               "minutes": 4,
-              "title": "Il taccuino di Rodrigues"
+              "title": "Il taccuino di Rodrigues",
+              "preview": "I disegni di Rodrigues offrono a Ginia un'altra occasione per avvicinarsi al suo mondo.",
+              "recap": "Ginia sfoglia il taccuino di Rodrigues e, invitata a salire, osserva gli spazi privati dello studio e le tracce della presenza di Amelia."
             },
             {
               "id": "capitolo-07-micro-01",
@@ -5380,7 +5404,9 @@
               "end": 3510,
               "seconds": 206,
               "minutes": 3,
-              "title": "Un pomeriggio con Guido"
+              "title": "Un pomeriggio con Guido",
+              "preview": "Ginia torna nello studio e trova Guido intento a lavorare.",
+              "recap": "Ginia trascorre del tempo da sola con Guido e parla con lui di Amelia, delle modelle e del proprio lavoro."
             },
             {
               "id": "capitolo-07-micro-02",
@@ -5390,7 +5416,8 @@
               "seconds": 214,
               "minutes": 4,
               "title": "Il ritratto che Ginia aspetta",
-              "recap": "Le parole di Guido incoraggiano Ginia a tornare nello studio."
+              "recap": "Ginia desidera un ritratto di Guido, ripensa al loro incontro e decide di tornare a cercarlo.",
+              "preview": "Ginia vorrebbe che Guido la guardasse con gli stessi occhi di un pittore."
             },
             {
               "id": "capitolo-08-micro-01",
@@ -5399,7 +5426,9 @@
               "end": 4180,
               "seconds": 243,
               "minutes": 4,
-              "title": "Una voce dietro la porta"
+              "title": "Una voce dietro la porta",
+              "preview": "Ginia raggiunge lo studio e sente Guido discutere con Rodrigues.",
+              "recap": "Ginia trova i pittori insieme, partecipa alla vita dello studio e in seguito manifesta ad Amelia la propria insofferenza."
             },
             {
               "id": "capitolo-08-micro-02",
@@ -5409,7 +5438,8 @@
               "seconds": 240,
               "minutes": 4,
               "title": "Due ragazze sul ponte",
-              "recap": "Ginia interroga Amelia sul passato di Guido e immagina una vita insieme a lui."
+              "recap": "Ginia interroga Amelia sul passato di Guido e fantastica sulla possibilità di una vita insieme a lui.",
+              "preview": "Sul ponte, Ginia e Amelia parlano di Guido e delle loro conoscenze."
             },
             {
               "id": "capitolo-09-micro-01",
@@ -5418,7 +5448,9 @@
               "end": 3366,
               "seconds": 199,
               "minutes": 3,
-              "title": "Arrivare prima di Amelia"
+              "title": "Arrivare prima di Amelia",
+              "preview": "Ginia cerca un'occasione per incontrare Guido senza Amelia.",
+              "recap": "Ginia raggiunge lo studio prima dell'amica, ma trova Rodrigues, che la provoca con insinuazioni sul loro rapporto."
             },
             {
               "id": "capitolo-09-micro-02",
@@ -5427,7 +5459,9 @@
               "end": 6839,
               "seconds": 200,
               "minutes": 3,
-              "title": "Le serate senza Rosa"
+              "title": "Le serate senza Rosa",
+              "preview": "Una situazione imbarazzante mette a dura prova l'amicizia fra le due ragazze.",
+              "recap": "Ginia trova Amelia nello studio e, turbata dall'incontro, si allontana anche dalle altre amicizie, trascorrendo le serate da sola."
             },
             {
               "id": "capitolo-09-micro-03",
@@ -5436,7 +5470,9 @@
               "end": 10474,
               "seconds": 210,
               "minutes": 3,
-              "title": "Una telefonata all’atelier"
+              "title": "Una telefonata all’atelier",
+              "preview": "Una telefonata di Amelia interrompe la solitudine di Ginia.",
+              "recap": "Amelia invita Ginia a raggiungere nuovamente la compagnia; nello studio Ginia, sopraffatta dalle emozioni, cerca Guido."
             },
             {
               "id": "capitolo-10-micro-01",
@@ -5445,7 +5481,9 @@
               "end": 4214,
               "seconds": 247,
               "minutes": 4,
-              "title": "Quattro amici fino al tram"
+              "title": "Quattro amici fino al tram",
+              "preview": "Dopo una serata insieme, Ginia ripensa al proprio legame con Guido.",
+              "recap": "Ginia si sente sempre più vicina a Guido e attende con impazienza le visite allo studio, ma la sua emotività la rende vulnerabile."
             },
             {
               "id": "capitolo-10-micro-02",
@@ -5455,7 +5493,8 @@
               "seconds": 247,
               "minutes": 4,
               "title": "Le tele nello studio",
-              "recap": "Ginia cerca certezze nel rapporto con Guido; Amelia la sorprende durante una passeggiata."
+              "recap": "Ginia aiuta Guido a sistemare lo studio e cerca certezze nel loro rapporto; Amelia la sorprende con un bacio durante una passeggiata.",
+              "preview": "Ginia cerca un posto nella quotidianità di Guido e nel suo lavoro."
             },
             {
               "id": "capitolo-11-micro-01",
@@ -5464,7 +5503,9 @@
               "end": 4381,
               "seconds": 258,
               "minutes": 4,
-              "title": "Una cravatta per Guido"
+              "title": "Una cravatta per Guido",
+              "preview": "Ginia vuole fare un regalo a Guido e conoscere meglio il suo passato.",
+              "recap": "Ginia regala una cravatta a Guido e ascolta i suoi ricordi della compagnia di amici che frequentava un tempo."
             }
           ]
         },
@@ -5480,7 +5521,8 @@
               "seconds": 252,
               "minutes": 4,
               "title": "I ricordi di Guido",
-              "recap": "Ginia riflette sul rapporto con Guido e sul desiderio di diventare la sua modella."
+              "recap": "Guido racconta le proprie origini e Ginia, affascinata da lui, immagina di posare come Amelia, ma prova ancora vergogna.",
+              "preview": "I racconti di Guido alimentano il desiderio di Ginia di essere ritratta."
             },
             {
               "id": "capitolo-12-micro-01",
@@ -5490,7 +5532,8 @@
               "seconds": 263,
               "minutes": 4,
               "title": "L’ultima sera prima della partenza",
-              "recap": "La partenza di Guido lascia Ginia inquieta; Amelia la coinvolge in una gita."
+              "recap": "Ginia vive con inquietudine l'ultima sera con Guido e partecipa poi a una gita con Amelia, dalla quale decide di allontanarsi.",
+              "preview": "Guido sta per partire e Ginia deve affrontare la prospettiva di restare senza di lui."
             },
             {
               "id": "capitolo-12-micro-02",
@@ -5500,7 +5543,8 @@
               "seconds": 261,
               "minutes": 4,
               "title": "Di nuovo all’atelier",
-              "recap": "Ginia torna da sola e, qualche giorno dopo, Amelia le confida i propri sentimenti e la malattia."
+              "recap": "Ginia torna all'atelier e si dedica alla vita domestica; Amelia le confessa di essere innamorata di lei e di avere la sifilide.",
+              "preview": "Ginia cerca conforto nel lavoro, mentre Amelia desidera parlarle in privato."
             },
             {
               "id": "capitolo-13-micro-01",
@@ -5510,7 +5554,8 @@
               "seconds": 213,
               "minutes": 4,
               "title": "La confidenza di Amelia",
-              "recap": "Ginia ascolta Amelia e teme le conseguenze della sua confessione."
+              "recap": "Amelia racconta a Ginia della malattia; Ginia cerca di capire come l'abbia contratta e spera che la diagnosi sia sbagliata.",
+              "preview": "La confidenza di Amelia suscita in Ginia preoccupazioni e domande."
             },
             {
               "id": "capitolo-13-micro-02",
@@ -5520,7 +5565,8 @@
               "seconds": 214,
               "minutes": 4,
               "title": "I sospetti di Ginia",
-              "recap": "Ginia cerca conforto e informazioni da Rodrigues, ma il suo comportamento la turba."
+              "recap": "Ginia parla con Rodrigues di Amelia e della malattia; turbata dalle sue attenzioni, lascia lo studio.",
+              "preview": "Ginia cerca risposte da Rodrigues, ma la conversazione prende una piega inattesa."
             },
             {
               "id": "capitolo-14-micro-01",
@@ -5529,7 +5575,9 @@
               "end": 3245,
               "seconds": 191,
               "minutes": 3,
-              "title": "Rodrigues al caffè"
+              "title": "Rodrigues al caffè",
+              "preview": "Ginia ritrova Rodrigues al caffè e cerca di capire che cosa accada nello studio.",
+              "recap": "Ginia incontra Rodrigues, parla con Amelia e osserva nello studio il ritratto di una ragazza che potrebbe essere la sorella di Guido."
             },
             {
               "id": "capitolo-14-micro-02",
@@ -5539,7 +5587,8 @@
               "seconds": 194,
               "minutes": 3,
               "title": "Un incontro sotto l’impermeabile",
-              "recap": "Ginia ritrova Guido e, dopo un incontro incerto, riceve il suo invito a tornare."
+              "recap": "Ginia ritrova Guido in abiti civili e riceve l'invito a tornare nello studio.",
+              "preview": "Un incontro per strada offre a Ginia l'occasione di rivedere Guido."
             },
             {
               "id": "capitolo-15-micro-01",
@@ -5549,7 +5598,8 @@
               "seconds": 228,
               "minutes": 4,
               "title": "Chi c’è nello studio?",
-              "recap": "Ginia incontra una ragazza nello studio e cerca di ritrovare la vicinanza di Guido."
+              "recap": "Ginia incontra una ragazza nello studio, cerca l'intimità con Guido e torna a casa profondamente turbata.",
+              "preview": "Ginia torna da Guido e scopre di non essere la sola persona nello studio."
             },
             {
               "id": "capitolo-15-micro-02",
@@ -5559,7 +5609,8 @@
               "seconds": 241,
               "minutes": 4,
               "title": "La vita da innamorata",
-              "recap": "Ginia si sente legata a Guido e Amelia la convince a tornare nello studio."
+              "recap": "Ginia vive il legame con Guido come una relazione esclusiva, ma teme di diventare invadente; Amelia la convince a tornare nello studio.",
+              "preview": "Ginia immagina che il rapporto con Guido possa diventare qualcosa di più stabile."
             },
             {
               "id": "capitolo-16-micro-01",
@@ -5569,7 +5620,8 @@
               "seconds": 262,
               "minutes": 4,
               "title": "Una visita fuori programma",
-              "recap": "Ginia cerca di ritrovare l’allegria della compagnia dei pittori."
+              "recap": "Amelia si offre di posare per Guido e Ginia si sente esclusa dalla conversazione e trattata come una bambina.",
+              "preview": "Ginia e Amelia raggiungono insieme i pittori, sperando di ritrovare la vecchia complicità."
             },
             {
               "id": "capitolo-16-micro-02",
@@ -5579,7 +5631,8 @@
               "seconds": 267,
               "minutes": 4,
               "title": "Ginia aspetta una risposta",
-              "recap": "Ginia osserva Amelia e decide di farsi ritrarre da Guido."
+              "recap": "Ginia decide di posare nuda per Guido, superando con fatica il proprio imbarazzo.",
+              "preview": "Ginia osserva Amelia posare e si confronta con il proprio desiderio di essere ritratta."
             },
             {
               "id": "capitolo-17-micro-01",
@@ -5589,7 +5642,8 @@
               "seconds": 245,
               "minutes": 4,
               "title": "La fiamma e i passi",
-              "recap": "Ginia scopre la presenza di Rodrigues e lascia lo studio sconvolta."
+              "recap": "Ginia scopre Rodrigues presente durante la posa, si sente umiliata e fugge dallo studio sconvolta.",
+              "preview": "Mentre posa per Guido, Ginia avverte movimenti inattesi nello studio."
             },
             {
               "id": "capitolo-17-micro-02",
@@ -5598,7 +5652,9 @@
               "end": 8380,
               "seconds": 247,
               "minutes": 4,
-              "title": "Le stagioni di Ginia"
+              "title": "Le stagioni di Ginia",
+              "preview": "Ginia cerca di ritrovare un equilibrio dopo l'esperienza nello studio.",
+              "recap": "Ginia affronta la solitudine e il rimpianto dell'estate; ritrova Amelia e accetta di uscire nuovamente con lei."
             }
           ]
         }
