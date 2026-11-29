@@ -66,8 +66,8 @@ jobs:
           out=pathlib.Path('batches');out.mkdir()
           tmp=pathlib.Path('tracks');tmp.mkdir()
           manifest=[]
-          for first in range(50,118,4):
-              last=min(first+3,117)
+          for first in range(50,118,17):
+              last=min(first+16,117)
               zp=out/f'Montecristo_{first:03d}-{last:03d}.zip'
               with zipfile.ZipFile(zp,'w',compression=zipfile.ZIP_STORED) as z:
                   for n in range(first,last+1):
@@ -82,133 +82,104 @@ jobs:
                       assert any(s['codec_type']=='audio' for s in info['streams'])
                       manifest.append({'chapter':n,'identity_verified':nums[i]==n,'marker_title':chapters[i].get('tags',{}).get('title',''),'file':name,'start':start,'end':end,'duration':actual,'bytes':dest.stat().st_size,'sha256':hashlib.file_digest(dest.open('rb'),'sha256').hexdigest()})
                       z.write(dest,name)
-                      dest.unlink()
+                      # Keep validated tracks for direct artifact packaging.
               with zipfile.ZipFile(zp) as z:
                   assert z.testzip() is None
           (out/'manifest.json').write_text(json.dumps(manifest,indent=2))
           PY
       - uses: actions/upload-artifact@v4
         with:
-          name: Montecristo_050-053
-          path: batches/Montecristo_050-053.zip
+          name: Montecristo_50-66_M4A
+          path: |
+            tracks/capitolo-50.m4a
+            tracks/capitolo-51.m4a
+            tracks/capitolo-52.m4a
+            tracks/capitolo-53.m4a
+            tracks/capitolo-54.m4a
+            tracks/capitolo-55.m4a
+            tracks/capitolo-56.m4a
+            tracks/capitolo-57.m4a
+            tracks/capitolo-58.m4a
+            tracks/capitolo-59.m4a
+            tracks/capitolo-60.m4a
+            tracks/capitolo-61.m4a
+            tracks/capitolo-62.m4a
+            tracks/capitolo-63.m4a
+            tracks/capitolo-64.m4a
+            tracks/capitolo-65.m4a
+            tracks/capitolo-66.m4a
           compression-level: 0
           retention-days: 3
           if-no-files-found: error
       - uses: actions/upload-artifact@v4
         with:
-          name: Montecristo_054-057
-          path: batches/Montecristo_054-057.zip
+          name: Montecristo_67-83_M4A
+          path: |
+            tracks/capitolo-67.m4a
+            tracks/capitolo-68.m4a
+            tracks/capitolo-69.m4a
+            tracks/capitolo-70.m4a
+            tracks/capitolo-71.m4a
+            tracks/capitolo-72.m4a
+            tracks/capitolo-73.m4a
+            tracks/capitolo-74.m4a
+            tracks/capitolo-75.m4a
+            tracks/capitolo-76.m4a
+            tracks/capitolo-77.m4a
+            tracks/capitolo-78.m4a
+            tracks/capitolo-79.m4a
+            tracks/capitolo-80.m4a
+            tracks/capitolo-81.m4a
+            tracks/capitolo-82.m4a
+            tracks/capitolo-83.m4a
           compression-level: 0
           retention-days: 3
           if-no-files-found: error
       - uses: actions/upload-artifact@v4
         with:
-          name: Montecristo_058-061
-          path: batches/Montecristo_058-061.zip
+          name: Montecristo_84-100_M4A
+          path: |
+            tracks/capitolo-84.m4a
+            tracks/capitolo-85.m4a
+            tracks/capitolo-86.m4a
+            tracks/capitolo-87.m4a
+            tracks/capitolo-88.m4a
+            tracks/capitolo-89.m4a
+            tracks/capitolo-90.m4a
+            tracks/capitolo-91.m4a
+            tracks/capitolo-92.m4a
+            tracks/capitolo-93.m4a
+            tracks/capitolo-94.m4a
+            tracks/capitolo-95.m4a
+            tracks/capitolo-96.m4a
+            tracks/capitolo-97.m4a
+            tracks/capitolo-98.m4a
+            tracks/capitolo-99.m4a
+            tracks/capitolo-100.m4a
           compression-level: 0
           retention-days: 3
           if-no-files-found: error
       - uses: actions/upload-artifact@v4
         with:
-          name: Montecristo_062-065
-          path: batches/Montecristo_062-065.zip
+          name: Montecristo_101-117_M4A
+          path: |
+            tracks/capitolo-101.m4a
+            tracks/capitolo-102.m4a
+            tracks/capitolo-103.m4a
+            tracks/capitolo-104.m4a
+            tracks/capitolo-105.m4a
+            tracks/capitolo-106.m4a
+            tracks/capitolo-107.m4a
+            tracks/capitolo-108.m4a
+            tracks/capitolo-109.m4a
+            tracks/capitolo-110.m4a
+            tracks/capitolo-111.m4a
+            tracks/capitolo-112.m4a
+            tracks/capitolo-113.m4a
+            tracks/capitolo-114.m4a
+            tracks/capitolo-115.m4a
+            tracks/capitolo-116.m4a
+            tracks/capitolo-117.m4a
           compression-level: 0
-          retention-days: 3
-          if-no-files-found: error
-      - uses: actions/upload-artifact@v4
-        with:
-          name: Montecristo_066-069
-          path: batches/Montecristo_066-069.zip
-          compression-level: 0
-          retention-days: 3
-          if-no-files-found: error
-      - uses: actions/upload-artifact@v4
-        with:
-          name: Montecristo_070-073
-          path: batches/Montecristo_070-073.zip
-          compression-level: 0
-          retention-days: 3
-          if-no-files-found: error
-      - uses: actions/upload-artifact@v4
-        with:
-          name: Montecristo_074-077
-          path: batches/Montecristo_074-077.zip
-          compression-level: 0
-          retention-days: 3
-          if-no-files-found: error
-      - uses: actions/upload-artifact@v4
-        with:
-          name: Montecristo_078-081
-          path: batches/Montecristo_078-081.zip
-          compression-level: 0
-          retention-days: 3
-          if-no-files-found: error
-      - uses: actions/upload-artifact@v4
-        with:
-          name: Montecristo_082-085
-          path: batches/Montecristo_082-085.zip
-          compression-level: 0
-          retention-days: 3
-          if-no-files-found: error
-      - uses: actions/upload-artifact@v4
-        with:
-          name: Montecristo_086-089
-          path: batches/Montecristo_086-089.zip
-          compression-level: 0
-          retention-days: 3
-          if-no-files-found: error
-      - uses: actions/upload-artifact@v4
-        with:
-          name: Montecristo_090-093
-          path: batches/Montecristo_090-093.zip
-          compression-level: 0
-          retention-days: 3
-          if-no-files-found: error
-      - uses: actions/upload-artifact@v4
-        with:
-          name: Montecristo_094-097
-          path: batches/Montecristo_094-097.zip
-          compression-level: 0
-          retention-days: 3
-          if-no-files-found: error
-      - uses: actions/upload-artifact@v4
-        with:
-          name: Montecristo_098-101
-          path: batches/Montecristo_098-101.zip
-          compression-level: 0
-          retention-days: 3
-          if-no-files-found: error
-      - uses: actions/upload-artifact@v4
-        with:
-          name: Montecristo_102-105
-          path: batches/Montecristo_102-105.zip
-          compression-level: 0
-          retention-days: 3
-          if-no-files-found: error
-      - uses: actions/upload-artifact@v4
-        with:
-          name: Montecristo_106-109
-          path: batches/Montecristo_106-109.zip
-          compression-level: 0
-          retention-days: 3
-          if-no-files-found: error
-      - uses: actions/upload-artifact@v4
-        with:
-          name: Montecristo_110-113
-          path: batches/Montecristo_110-113.zip
-          compression-level: 0
-          retention-days: 3
-          if-no-files-found: error
-      - uses: actions/upload-artifact@v4
-        with:
-          name: Montecristo_114-117
-          path: batches/Montecristo_114-117.zip
-          compression-level: 0
-          retention-days: 3
-          if-no-files-found: error
-      - uses: actions/upload-artifact@v4
-        with:
-          name: montecristo-manifest
-          path: batches/manifest.json
           retention-days: 3
           if-no-files-found: error
