@@ -3720,72 +3720,80 @@
               "chapterId": "libro-01-capitolo-01",
               "part": 0,
               "parts": 3,
-              "title": "Prima che esistesse il mondo · Prima della svolta",
-              "recap": "Inizia: prima che esistesse il mondo.",
-              "minutes": 3
+              "title": "Il caos primordiale",
+              "recap": "Una forza divina separa gli elementi, ponendo fine al caos originario.",
+              "minutes": 3,
+              "preview": "Prima del mare e del cielo, ogni elemento è prigioniero di una massa senza ordine."
             },
             {
               "id": "ovidio-libro-01-capitolo-01-p2",
               "chapterId": "libro-01-capitolo-01",
               "part": 1,
               "parts": 3,
-              "title": "Prima che esistesse il mondo · La tensione cresce",
-              "recap": "La vicenda di prima che esistesse il mondo prosegue e si complica.",
-              "minutes": 3
+              "title": "Un mondo prende forma",
+              "recap": "La terra assume forma sferica; nascono mari, fiumi, montagne e regioni climatiche.",
+              "minutes": 3,
+              "preview": "Una forza misteriosa comincia a modellare la terra e a dare ordine agli elementi."
             },
             {
               "id": "ovidio-libro-01-capitolo-01-p3",
               "chapterId": "libro-01-capitolo-01",
               "part": 2,
               "parts": 3,
-              "title": "Prima che esistesse il mondo · La svolta",
-              "recap": "Il momento decisivo di prima che esistesse il mondo.",
-              "minutes": 3
+              "title": "Lo sguardo verso le stelle",
+              "recap": "I venti ricevono le proprie regioni, il mondo si popola e nasce l’uomo, capace di guardare il cielo.",
+              "minutes": 3,
+              "preview": "Il mondo è pronto ad accogliere le creature che lo abiteranno."
             },
             {
               "id": "ovidio-libro-01-capitolo-02-p1",
               "chapterId": "libro-01-capitolo-02",
               "part": 0,
               "parts": 3,
-              "title": "Le quattro età dell’umanità · Prima della svolta",
-              "recap": "Inizia: le quattro età dell’umanità.",
-              "minutes": 3
+              "title": "L’eterna primavera",
+              "recap": "Nell’età dell’oro la giustizia è spontanea e la natura offre tutto il necessario.",
+              "minutes": 3,
+              "preview": "Un tempo lontano, gli uomini vivono senza guerre, leggi imposte o fatica."
             },
             {
               "id": "ovidio-libro-01-capitolo-02-p2",
               "chapterId": "libro-01-capitolo-02",
               "part": 1,
               "parts": 3,
-              "title": "Le quattro età dell’umanità · La tensione cresce",
-              "recap": "La vicenda di le quattro età dell’umanità prosegue e si complica.",
-              "minutes": 3
+              "title": "Il tempo delle stagioni",
+              "recap": "Nell’età dell’argento nascono le stagioni e il lavoro; il bronzo e il ferro introducono violenza e avidità.",
+              "minutes": 3,
+              "preview": "Con il dominio di Giove, l’esistenza degli uomini comincia a cambiare."
             },
             {
               "id": "ovidio-libro-01-capitolo-02-p3",
               "chapterId": "libro-01-capitolo-02",
               "part": 2,
               "parts": 3,
-              "title": "Le quattro età dell’umanità · La svolta",
-              "recap": "Il momento decisivo di le quattro età dell’umanità.",
-              "minutes": 3
+              "title": "Il prezzo dell’oro",
+              "recap": "La proprietà, la ricerca dei metalli e la guerra corrompono l’umanità; Astrea abbandona la terra.",
+              "minutes": 3,
+              "preview": "Il desiderio di possedere minaccia i legami che uniscono gli uomini."
             },
             {
               "id": "ovidio-libro-01-capitolo-03-p1",
               "chapterId": "libro-01-capitolo-03",
               "part": 0,
               "parts": 2,
-              "title": "I giganti e la violenza degli uomini · La sfida",
-              "recap": "Inizia: i giganti e la violenza degli uomini.",
-              "minutes": 3
+              "title": "La sfida dei Giganti",
+              "recap": "I Giganti accumulano montagne per raggiungere il cielo, ma Giove li travolge con il fulmine.",
+              "minutes": 3,
+              "preview": "I Giganti osano rivolgere le proprie ambizioni contro il regno degli dèi."
             },
             {
               "id": "ovidio-libro-01-capitolo-03-p2",
               "chapterId": "libro-01-capitolo-03",
               "part": 1,
               "parts": 2,
-              "title": "I giganti e la violenza degli uomini · Le conseguenze",
-              "recap": "La vicenda di i giganti e la violenza degli uomini prosegue e si complica.",
-              "minutes": 3
+              "title": "Una stirpe nata dal sangue",
+              "recap": "Dal sangue dei Giganti la Terra genera una stirpe umana incline alla violenza.",
+              "minutes": 3,
+              "preview": "La Terra cerca di conservare una traccia dei propri figli sconfitti."
             },
             {
               "id": "ovidio-libro-01-capitolo-04-p1",
@@ -3873,54 +3881,60 @@
               "chapterId": "libro-01-capitolo-07",
               "part": 0,
               "parts": 3,
-              "title": "Pitone e la vittoria di Apollo · Prima della svolta",
-              "recap": "Inizia: pitone e la vittoria di apollo.",
-              "minutes": 3
+              "title": "Il serpente del diluvio",
+              "recap": "Dal fango del diluvio emerge Pitone, un serpente gigantesco che terrorizza gli esseri viventi.",
+              "minutes": 3,
+              "preview": "La terra tornata fertile genera una creatura mai vista prima."
             },
             {
               "id": "ovidio-libro-01-capitolo-07-p2",
               "chapterId": "libro-01-capitolo-07",
               "part": 1,
               "parts": 3,
-              "title": "Pitone e la vittoria di Apollo · La tensione cresce",
-              "recap": "La vicenda di pitone e la vittoria di apollo prosegue e si complica.",
-              "minutes": 3
+              "title": "L’arco di Apollo",
+              "recap": "Apollo sconfigge Pitone e istituisce giochi solenni in ricordo della vittoria.",
+              "minutes": 3,
+              "preview": "Apollo affronta un avversario diverso da tutte le creature che ha incontrato."
             },
             {
               "id": "ovidio-libro-01-capitolo-07-p3",
               "chapterId": "libro-01-capitolo-07",
               "part": 2,
               "parts": 3,
-              "title": "Pitone e la vittoria di Apollo · La svolta",
-              "recap": "Il momento decisivo di pitone e la vittoria di apollo.",
-              "minutes": 3
+              "title": "La corona di quercia",
+              "recap": "Nascono i giochi Pizi: i vincitori ricevono foglie di quercia, poiché l’alloro non è ancora sacro ad Apollo.",
+              "minutes": 3,
+              "preview": "Il trionfo di Apollo viene celebrato con gare e onori."
             },
             {
               "id": "ovidio-libro-01-capitolo-08-p1",
               "chapterId": "libro-01-capitolo-08",
               "part": 0,
               "parts": 3,
-              "title": "Apollo e Dafne · Prima della svolta",
-              "recap": "Inizia: apollo e dafne.",
-              "minutes": 3
+              "title": "Le due frecce di Cupido",
+              "recap": "Cupido suscita l’amore in Apollo e il rifiuto in Dafne, che desidera vivere libera come Diana.",
+              "minutes": 3,
+              "preview": "Apollo deride il giovane dio dell’amore, ignaro del potere delle sue armi."
             },
             {
               "id": "ovidio-libro-01-capitolo-08-p2",
               "chapterId": "libro-01-capitolo-08",
               "part": 1,
               "parts": 3,
-              "title": "Apollo e Dafne · La tensione cresce",
-              "recap": "La vicenda di apollo e dafne prosegue e si complica.",
-              "minutes": 3
+              "title": "La corsa di Dafne",
+              "recap": "Dafne fugge nei boschi mentre Apollo la insegue, tentando invano di persuaderla.",
+              "minutes": 3,
+              "preview": "Apollo cerca di conquistare una ninfa che non desidera il suo amore."
             },
             {
               "id": "ovidio-libro-01-capitolo-08-p3",
               "chapterId": "libro-01-capitolo-08",
               "part": 2,
               "parts": 3,
-              "title": "Apollo e Dafne · La svolta",
-              "recap": "Il momento decisivo di apollo e dafne.",
-              "minutes": 3
+              "title": "La preghiera al fiume",
+              "recap": "Dafne invoca Peneo e diventa un alloro; Apollo consacra l’albero al proprio culto.",
+              "minutes": 3,
+              "preview": "Stremata dalla fuga, Dafne cerca una via per sottrarsi al dio."
             },
             {
               "id": "ovidio-libro-01-capitolo-09-p1",
