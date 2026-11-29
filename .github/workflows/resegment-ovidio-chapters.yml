@@ -1,0 +1,34 @@
+name: Resegment Ovidio within original chapters
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/resegment-ovidio-chapters.yml']
+permissions:
+  contents: write
+concurrency:
+  group: resegment-ovidio-chapters
+  cancel-in-progress: false
+jobs:
+  validate-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/resegment_ovidio_chapters.mjs
+      - run: |
+          node --check src/main.js
+          node --check src/ovidio-audio.js
+          npm test
+      - name: Publish only validated chapter-local episodes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/books/catalog.json src/main.js src/ovidio-audio.js index.html
+          git commit -m "Publish Ovidio chapter-local narrative episodes with real durations"
+          git push origin HEAD:main
