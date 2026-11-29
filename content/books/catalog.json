@@ -2697,7 +2697,9 @@
               "end": 3976,
               "seconds": 247,
               "minutes": 4,
-              "title": "Un piano rischioso"
+              "title": "Un piano rischioso",
+              "preview": "Fogg e i compagni studiano un modo per sottrarre Auda al suo destino.",
+              "recap": "Fogg, Cromarty, Gambalesta e la guida si avvicinano alla pagoda per tentare di liberare Auda."
             },
             {
               "id": "capitolo-13-micro-02",
@@ -2706,7 +2708,9 @@
               "end": 8357,
               "seconds": 253,
               "minutes": 4,
-              "title": "In attesa nell’oscurità"
+              "title": "In attesa nell’oscurità",
+              "preview": "Il gruppo attende il momento favorevole per intervenire.",
+              "recap": "Le precauzioni dei custodi impediscono ai viaggiatori di raggiungere Auda durante la notte; Fogg decide di attendere ancora."
             },
             {
               "id": "capitolo-13-micro-03",
@@ -2715,7 +2719,9 @@
               "end": 12765,
               "seconds": 260,
               "minutes": 4,
-              "title": "Gambalesta si avvicina al rogo"
+              "title": "Gambalesta si avvicina al rogo",
+              "preview": "Gambalesta escogita una soluzione audace mentre si avvicina il momento del sacrificio.",
+              "recap": "Gambalesta riesce a sottrarre Auda al rogo e il gruppo fugge nella foresta."
             },
             {
               "id": "capitolo-14-micro-01",
@@ -2724,7 +2730,9 @@
               "end": 4182,
               "seconds": 248,
               "minutes": 4,
-              "title": "La corsa verso Allahabad"
+              "title": "La corsa verso Allahabad",
+              "preview": "Dopo il salvataggio, i viaggiatori cercano di raggiungere la ferrovia.",
+              "recap": "Il gruppo raggiunge Allahabad con Auda, ancora sotto l'effetto delle sostanze che le erano state somministrate."
             },
             {
               "id": "capitolo-14-micro-02",
@@ -2733,7 +2741,9 @@
               "end": 8529,
               "seconds": 253,
               "minutes": 4,
-              "title": "Un dono per la guida"
+              "title": "Un dono per la guida",
+              "preview": "Il viaggio con Kiuni volge al termine e Fogg deve decidere come aiutare Auda.",
+              "recap": "Fogg regala Kiuni alla guida parsi e offre ad Auda di accompagnarla a Hong Kong."
             }
           ]
         },
@@ -2748,7 +2758,9 @@
               "end": 13002,
               "seconds": 255,
               "minutes": 4,
-              "title": "La proposta per Auda"
+              "title": "La proposta per Auda",
+              "preview": "Auda valuta la proposta di Fogg, mentre il treno attraversa l'India.",
+              "recap": "Auda accetta di raggiungere un parente a Hong Kong; i viaggiatori proseguono verso Calcutta, avendo consumato i due giorni di vantaggio."
             },
             {
               "id": "capitolo-15-micro-01",
@@ -2757,7 +2769,9 @@
               "end": 3840,
               "seconds": 235,
               "minutes": 4,
-              "title": "Una sorpresa alla stazione"
+              "title": "Una sorpresa alla stazione",
+              "preview": "All'arrivo a Calcutta, un imprevisto interrompe i programmi dei viaggiatori.",
+              "recap": "Fogg e Gambalesta vengono condotti davanti al giudice Obadiah, senza conoscere subito il motivo dell'arresto."
             },
             {
               "id": "capitolo-15-micro-02",
@@ -2766,7 +2780,9 @@
               "end": 7906,
               "seconds": 239,
               "minutes": 4,
-              "title": "Le scarpe come prova"
+              "title": "Le scarpe come prova",
+              "preview": "In tribunale viene presentato un oggetto che Gambalesta riconosce.",
+              "recap": "Le scarpe di Gambalesta provano il suo ingresso nella pagoda di Bombay; Fix segue il processo sperando di trattenere Fogg."
             },
             {
               "id": "capitolo-15-micro-03",
@@ -2775,7 +2791,9 @@
               "end": 12075,
               "seconds": 240,
               "minutes": 4,
-              "title": "La cauzione di Fogg"
+              "title": "La cauzione di Fogg",
+              "preview": "Fogg cerca di evitare che la sentenza comprometta il viaggio.",
+              "recap": "Fogg versa la cauzione per sé e Gambalesta e riesce a proseguire il viaggio con Auda, deludendo Fix."
             },
             {
               "id": "capitolo-16-micro-01",
@@ -2784,7 +2802,9 @@
               "end": 3486,
               "seconds": 202,
               "minutes": 3,
-              "title": "A bordo del Rangoon"
+              "title": "A bordo del Rangoon",
+              "preview": "Fogg, Auda e Gambalesta si imbarcano sul piroscafo diretto a Hong Kong.",
+              "recap": "Sul Rangoon il viaggio riprende attraverso il golfo del Bengala; si approfondiscono le origini di Auda e la sua storia."
             },
             {
               "id": "capitolo-16-micro-02",
@@ -2793,7 +2813,9 @@
               "end": 6986,
               "seconds": 198,
               "minutes": 3,
-              "title": "Le inquietudini di Fix"
+              "title": "Le inquietudini di Fix",
+              "preview": "Fix riflette sulle difficoltà della propria missione e sulla presenza di Auda.",
+              "recap": "Fix teme di non ricevere il mandato prima che Fogg lasci i territori britannici e si interroga sulla giovane compagna di viaggio."
             },
             {
               "id": "capitolo-16-micro-03",
@@ -2802,7 +2824,9 @@
               "end": 10351,
               "seconds": 200,
               "minutes": 3,
-              "title": "Una conversazione in mare"
+              "title": "Una conversazione in mare",
+              "preview": "Il detective cerca di riprendere i contatti con Gambalesta.",
+              "recap": "Fix incontra Gambalesta a bordo del Rangoon e nasconde le proprie intenzioni durante una conversazione apparentemente amichevole."
             },
             {
               "id": "capitolo-17-micro-01",
@@ -2811,7 +2835,9 @@
               "end": 4135,
               "seconds": 243,
               "minutes": 4,
-              "title": "Una chiacchierata sul ponte"
+              "title": "Una chiacchierata sul ponte",
+              "preview": "Gambalesta cerca di spiegarsi la presenza ricorrente di Fix durante il viaggio.",
+              "recap": "Gambalesta si convince che Fix sia un emissario dei soci del Reform Club e decide di non parlarne a Fogg."
             },
             {
               "id": "capitolo-17-micro-02",
@@ -2820,7 +2846,9 @@
               "end": 8336,
               "seconds": 244,
               "minutes": 4,
-              "title": "Una sosta a Singapore"
+              "title": "Una sosta a Singapore",
+              "preview": "Il Rangoon fa scalo a Singapore prima di dirigersi verso Hong Kong.",
+              "recap": "Dopo la sosta a Singapore, il piroscafo riprende la navigazione; Fix si informa sulla fretta di Fogg di raggiungere il Giappone."
             },
             {
               "id": "capitolo-17-micro-03",
@@ -2829,7 +2857,9 @@
               "end": 12583,
               "seconds": 244,
               "minutes": 4,
-              "title": "Fix cambia strategia"
+              "title": "Fix cambia strategia",
+              "preview": "Fix valuta come comportarsi se il mandato non arriverà in tempo.",
+              "recap": "Fix decide di rivelare le proprie intenzioni a Gambalesta qualora non riesca ad arrestare Fogg a Hong Kong."
             },
             {
               "id": "capitolo-18-micro-01",
@@ -2838,7 +2868,9 @@
               "end": 4405,
               "seconds": 261,
               "minutes": 4,
-              "title": "Vento contrario verso Hong Kong"
+              "title": "Vento contrario verso Hong Kong",
+              "preview": "Il maltempo minaccia la coincidenza con il piroscafo per il Giappone.",
+              "recap": "Il vento contrario rallenta il Rangoon e Gambalesta teme che la nave per Yokohama sia già partita."
             }
           ]
         },
@@ -2853,7 +2885,9 @@
               "end": 9085,
               "seconds": 265,
               "minutes": 4,
-              "title": "L’approdo a Hong Kong"
+              "title": "L’approdo a Hong Kong",
+              "preview": "Il Rangoon raggiunge finalmente Hong Kong e Fogg verifica le possibilità di proseguire.",
+              "recap": "Fogg scopre che il Carnatic è ancora disponibile e, non trovando il parente di Auda, decide di condurla con sé; Gambalesta va a prenotare tre cabine."
             },
             {
               "id": "capitolo-19-micro-01",
@@ -2862,7 +2896,9 @@
               "end": 4653,
               "seconds": 275,
               "minutes": 5,
-              "title": "Un parente da cercare"
+              "title": "Un parente da cercare",
+              "preview": "Gambalesta si occupa della prossima partenza e incontra nuovamente Fix.",
+              "recap": "Fix, ancora senza mandato, incontra Gambalesta e lo conduce in un locale dove si fuma oppio."
             },
             {
               "id": "capitolo-19-micro-02",
@@ -2871,7 +2907,9 @@
               "end": 9110,
               "seconds": 270,
               "minutes": 4,
-              "title": "Nella fumeria d’oppio"
+              "title": "Nella fumeria d’oppio",
+              "preview": "Fix cerca di ottenere la collaborazione del domestico con una rivelazione.",
+              "recap": "Gambalesta confessa di credere che Fix sia un agente del Reform Club, senza averne parlato al padrone."
             },
             {
               "id": "capitolo-19-micro-03",
@@ -2880,7 +2918,9 @@
               "end": 13295,
               "seconds": 260,
               "minutes": 4,
-              "title": "Fix scopre le sue carte"
+              "title": "Fix scopre le sue carte",
+              "preview": "Il detective decide di spiegare a Gambalesta il vero scopo del suo viaggio.",
+              "recap": "Fix rivela di sospettare Fogg del furto; Gambalesta rifiuta di tradire il padrone e Fix lo lascia privo di sensi nella fumeria."
             },
             {
               "id": "capitolo-20-micro-01",
@@ -2889,7 +2929,9 @@
               "end": 3709,
               "seconds": 222,
               "minutes": 4,
-              "title": "Una partenza mancata"
+              "title": "Una partenza mancata",
+              "preview": "Fogg e Auda si preparano a raggiungere il Carnatic, ma Gambalesta non si trova.",
+              "recap": "Fogg scopre che il Carnatic è partito in anticipo e che Gambalesta è scomparso; Fix spera che debba attendere otto giorni."
             },
             {
               "id": "capitolo-20-micro-02",
@@ -2898,7 +2940,9 @@
               "end": 7233,
               "seconds": 215,
               "minutes": 4,
-              "title": "Il prezzo di una traversata"
+              "title": "Il prezzo di una traversata",
+              "preview": "Fogg cerca un'altra imbarcazione che gli permetta di recuperare la coincidenza.",
+              "recap": "Fogg tratta con il pilota John Bunsby, che gli propone di raggiungere Shanghai per intercettare il piroscafo americano."
             },
             {
               "id": "capitolo-20-micro-03",
@@ -2907,7 +2951,9 @@
               "end": 11010,
               "seconds": 223,
               "minutes": 4,
-              "title": "Il pilota della Tankadera"
+              "title": "Il pilota della Tankadera",
+              "preview": "La piccola Tankadera si prepara a una traversata impegnativa.",
+              "recap": "Fogg noleggia la Tankadera e parte verso Shanghai insieme ad Auda e Fix, senza aver ritrovato Gambalesta."
             },
             {
               "id": "capitolo-21-micro-01",
@@ -2916,7 +2962,9 @@
               "end": 3960,
               "seconds": 233,
               "minutes": 4,
-              "title": "Ottocento miglia in mare"
+              "title": "Ottocento miglia in mare",
+              "preview": "La Tankadera affronta una lunga navigazione nei mari della Cina.",
+              "recap": "Bunsby conduce la goletta verso Shanghai, mentre Auda e Fogg sperano di ritrovare Gambalesta in Giappone."
             },
             {
               "id": "capitolo-21-micro-02",
@@ -2925,7 +2973,9 @@
               "end": 7930,
               "seconds": 234,
               "minutes": 4,
-              "title": "La prima notte a bordo"
+              "title": "La prima notte a bordo",
+              "preview": "Il vento si rafforza durante la prima parte della traversata.",
+              "recap": "La Tankadera avanza fra venti e correnti difficili; Fix cerca di mantenere le apparenze nei rapporti con Fogg."
             },
             {
               "id": "capitolo-21-micro-03",
@@ -2934,7 +2984,9 @@
               "end": 12117,
               "seconds": 246,
               "minutes": 4,
-              "title": "La burrasca"
+              "title": "La burrasca",
+              "preview": "Il peggioramento del tempo mette alla prova il coraggio dell'equipaggio.",
+              "recap": "La Tankadera affronta una violenta burrasca, ma Fogg insiste affinché Bunsby mantenga la rotta verso Shanghai."
             },
             {
               "id": "capitolo-21-micro-04",
@@ -2943,7 +2995,9 @@
               "end": 16705,
               "seconds": 242,
               "minutes": 4,
-              "title": "Un segnale al largo"
+              "title": "Un segnale al largo",
+              "preview": "La coincidenza con il piroscafo americano sembra sempre più difficile da raggiungere.",
+              "recap": "La goletta si avvicina a Shanghai dopo la tempesta e segnala la propria presenza al piroscafo in partenza."
             }
           ]
         },
@@ -2958,7 +3012,9 @@
               "end": 4072,
               "seconds": 253,
               "minutes": 4,
-              "title": "Il risveglio sul Carnatic"
+              "title": "Il risveglio sul Carnatic",
+              "preview": "Gambalesta riprende conoscenza in un luogo inatteso.",
+              "recap": "Gambalesta si risveglia sul Carnatic e scopre con sgomento che Fogg non figura fra i passeggeri."
             },
             {
               "id": "capitolo-22-micro-02",
@@ -2967,7 +3023,9 @@
               "end": 8329,
               "seconds": 251,
               "minutes": 4,
-              "title": "Una traversata senza il padrone"
+              "title": "Una traversata senza il padrone",
+              "preview": "Separato dal padrone, Gambalesta deve affrontare da solo il viaggio verso il Giappone.",
+              "recap": "Gambalesta giunge a Yokohama senza denaro e senza sapere dove si trovi Fogg."
             },
             {
               "id": "capitolo-22-micro-03",
@@ -2976,7 +3034,9 @@
               "end": 12986,
               "seconds": 266,
               "minutes": 4,
-              "title": "Solo per le strade di Yokohama"
+              "title": "Solo per le strade di Yokohama",
+              "preview": "Il domestico esplora Yokohama alla ricerca di una soluzione.",
+              "recap": "Gambalesta percorre la città giapponese, osservandone gli abitanti e le usanze mentre si trova in difficoltà."
             },
             {
               "id": "capitolo-23-micro-01",
@@ -2985,7 +3045,9 @@
               "end": 3830,
               "seconds": 222,
               "minutes": 4,
-              "title": "In cerca di un pasto"
+              "title": "In cerca di un pasto",
+              "preview": "Affamato e senza risorse, Gambalesta cerca un modo per guadagnarsi da vivere.",
+              "recap": "Gambalesta cerca denaro e cibo e si imbatte nel teatro di una compagnia di saltimbanchi."
             },
             {
               "id": "capitolo-23-micro-02",
@@ -2994,7 +3056,9 @@
               "end": 7688,
               "seconds": 224,
               "minutes": 4,
-              "title": "L’offerta dell’onorevole Batulcar"
+              "title": "L’offerta dell’onorevole Batulcar",
+              "preview": "Il direttore di una compagnia acrobatica propone a Gambalesta un lavoro insolito.",
+              "recap": "Batulcar ingaggia Gambalesta come acrobata, consentendogli di partecipare allo spettacolo."
             },
             {
               "id": "capitolo-23-micro-03",
@@ -3003,7 +3067,9 @@
               "end": 11908,
               "seconds": 241,
               "minutes": 4,
-              "title": "La piramide dei nasi"
+              "title": "La piramide dei nasi",
+              "preview": "Gambalesta partecipa a un numero di equilibrio davvero singolare.",
+              "recap": "Durante il numero acrobatico Gambalesta ritrova Fogg e Auda e riesce a imbarcarsi con loro sul piroscafo americano."
             },
             {
               "id": "capitolo-24-micro-01",
@@ -3012,7 +3078,9 @@
               "end": 3900,
               "seconds": 230,
               "minutes": 4,
-              "title": "Come Fogg raggiunse il Giappone"
+              "title": "Come Fogg raggiunse il Giappone",
+              "preview": "Il racconto torna alla traversata della Tankadera e all'arrivo in Giappone.",
+              "recap": "Il piroscafo raccoglie i passeggeri della Tankadera; Fogg raggiunge Yokohama, ritrova Gambalesta e riprende il viaggio con lui."
             },
             {
               "id": "capitolo-24-micro-02",
@@ -3021,7 +3089,9 @@
               "end": 7842,
               "seconds": 229,
               "minutes": 4,
-              "title": "Sulla rotta del Pacifico"
+              "title": "Sulla rotta del Pacifico",
+              "preview": "Il General Grant attraversa il Pacifico, mentre Auda riflette sul suo legame con Fogg.",
+              "recap": "Auda si sente sempre più legata a Fogg; Gambalesta ignora che anche Fix si trova sul General Grant."
             },
             {
               "id": "capitolo-24-micro-03",
@@ -3030,7 +3100,9 @@
               "end": 11685,
               "seconds": 227,
               "minutes": 4,
-              "title": "Un patto con Fix"
+              "title": "Un patto con Fix",
+              "preview": "Fix deve riconsiderare la propria strategia ora che Fogg ha lasciato i territori britannici.",
+              "recap": "Fix, ottenuto il mandato troppo tardi, propone a Gambalesta di favorire il ritorno di Fogg in Inghilterra; il gruppo giunge a San Francisco in orario."
             },
             {
               "id": "capitolo-25-micro-01",
@@ -3039,7 +3111,9 @@
               "end": 4292,
               "seconds": 251,
               "minutes": 4,
-              "title": "L’arrivo a San Francisco"
+              "title": "L’arrivo a San Francisco",
+              "preview": "I viaggiatori mettono piede sul continente americano e preparano la prossima tappa.",
+              "recap": "Fogg, Auda e Gambalesta arrivano a San Francisco e si organizzano per il viaggio in ferrovia."
             },
             {
               "id": "capitolo-25-micro-02",
@@ -3048,7 +3122,9 @@
               "end": 8459,
               "seconds": 250,
               "minutes": 4,
-              "title": "La folla si raduna"
+              "title": "La folla si raduna",
+              "preview": "Una manifestazione affollata ostacola il cammino di Fogg per le strade della città.",
+              "recap": "Fogg e i compagni si ritrovano coinvolti in un comizio che degenera in uno scontro fra fazioni."
             }
           ]
         },
@@ -3063,7 +3139,9 @@
               "end": 12778,
               "seconds": 256,
               "minutes": 4,
-              "title": "La rissa in città"
+              "title": "La rissa in città",
+              "preview": "La confusione della manifestazione mette in difficoltà i viaggiatori.",
+              "recap": "Fix protegge Fogg durante la rissa; il gruppo riesce a raggiungere il treno e scopre che il comizio riguardava l'elezione di un giudice di pace."
             },
             {
               "id": "capitolo-26-micro-01",
