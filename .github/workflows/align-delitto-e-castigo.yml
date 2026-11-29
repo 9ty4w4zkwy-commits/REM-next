@@ -1,0 +1,134 @@
+name: Align Delitto e castigo chapters
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/align-delitto-e-castigo.yml'
+      - 'scripts/align_delitto_e_castigo.py'
+      - 'content/books/la-delitto-e-castigo/**'
+permissions:
+  contents: read
+concurrency:
+  group: delitto-e-castigo-alignment
+  cancel-in-progress: false
+jobs:
+  check-inputs:
+    runs-on: ubuntu-latest
+    outputs:
+      ready: ${{ steps.check.outputs.ready }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: check
+        run: |
+          ready=true
+          for n in $(seq -w 0 41); do
+            stem="capitolo-$n"
+            if [ "$n" = "00" ]; then stem=introduzione; fi
+            test -s "content/books/delitto-e-castigo/$stem.txt" || ready=false
+            curl --fail --silent --show-error --retry 3 --range 0-1 --max-time 60 -o /dev/null "https://rem-audio.9ty4w4zkwy.workers.dev/delitto-e-castigo/$stem.m4a" || ready=false
+          done
+          if [ "$ready" != true ]; then echo "::error::Missing ebook or R2 audio"; exit 1; fi
+          echo "ready=$ready" >> "$GITHUB_OUTPUT"
+  align:
+    needs: check-inputs
+    if: needs.check-inputs.outputs.ready == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - first: 0
+            last: 3
+          - first: 4
+            last: 7
+          - first: 8
+            last: 11
+          - first: 12
+            last: 15
+          - first: 16
+            last: 19
+          - first: 20
+            last: 23
+          - first: 24
+            last: 27
+          - first: 28
+            last: 31
+          - first: 32
+            last: 35
+          - first: 36
+            last: 39
+          - first: 40
+            last: 41
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install openai-whisper
+      - name: Download original R2 tracks
+        run: |
+          mkdir -p alignment-input
+          for n in $(seq ${{ matrix.first }} ${{ matrix.last }}); do
+            stem=$(printf 'capitolo-%02d' "$n")
+            if [ "$n" = "0" ]; then stem=introduzione; fi
+            curl --fail --silent --show-error --retry 3 --max-time 600 -o "alignment-input/$stem.m4a" "https://rem-audio.9ty4w4zkwy.workers.dev/delitto-e-castigo/$stem.m4a"
+            test -s "alignment-input/$stem.m4a"
+          done
+      - run: python scripts/align_delitto_e_castigo.py --first ${{ matrix.first }} --last ${{ matrix.last }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: delitto-e-castigo-${{ matrix.first }}-${{ matrix.last }}
+          path: |
+            audio/la-delitto-e-castigo/*.words.json
+          if-no-files-found: error
+  collect:
+    needs: align
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Check original inputs have not changed
+        run: |
+          git diff --quiet "${{ github.sha }}" HEAD -- content/books/la-delitto-e-castigo/ audio/la-delitto-e-castigo/ scripts/align_delitto_e_castigo.py
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: delitto-e-castigo-*
+          merge-multiple: true
+          path: alignment-output
+      - name: Validate maps and build coverage report
+        run: |
+          python - <<'PY'
+          import json, pathlib, shutil
+          root = pathlib.Path('audio/la-delitto-e-castigo')
+          out = pathlib.Path('alignment-output')
+          report = []
+          root.mkdir(parents=True, exist_ok=True)
+          for n in range(42):
+              stem = 'introduzione' if n == 0 else f'capitolo-{n:02d}'
+              source = out / (stem + '.words.json')
+              data = json.loads(source.read_text())
+              assert data['chapter'] == stem
+              words = data['words']
+              assert all(w['offset'] >= 0 and 0 <= w['start'] <= w['end'] <= data['duration'] + .001 for w in words)
+              assert all(a['offset'] < b['offset'] and a['start'] <= b['start'] for a,b in zip(words,words[1:]))
+              report.append({k:data[k] for k in ('chapter','coverage','duration','matched','total')})
+              if data['coverage'] >= .55 and words:
+                  shutil.copyfile(source, root / source.name)
+              else:
+                  print(f"::warning::{stem}: low coverage {data['coverage']:.1%}; map not activated")
+          (root/'alignment-report.json').write_text(json.dumps(report, indent=2) + '\n')
+          print(json.dumps(report, indent=2))
+          PY
+      - name: Save verified maps
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add audio/la-delitto-e-castigo/
+          git diff --cached --quiet || (git commit -m "Add Delitto e castigo word timelines and coverage report" && git push origin main)
