@@ -236,7 +236,7 @@ export function mountPodcastControls(player,content,focus,dock,showNote=true){
  const positionDock=()=>{
   const headerStyle=header?getComputedStyle(header):null;
   const headerHeight=header?.getBoundingClientRect().height||0;
-  dock.style.setProperty('--rem-audio-dock-top',headerStyle?.position==='sticky'||headerStyle?.position==='fixed'?headerHeight+'px':'0px');
+  (dock.closest('.rem-audio-sticky')||dock).style.setProperty('--rem-audio-dock-top',headerStyle?.position==='sticky'||headerStyle?.position==='fixed'?headerHeight+'px':'0px');
  };
  positionDock();
  const headerObserver=header&&typeof ResizeObserver==='function'?new ResizeObserver(positionDock):null;
