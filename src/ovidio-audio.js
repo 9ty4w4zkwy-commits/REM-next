@@ -18,7 +18,7 @@ export async function loadOvidioTimeline(chapter){
   return cache.get(chapter.file);
 }
 function clock(t){const n=Math.max(0,Math.floor(t||0));return String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0')}
-export async function createOvidioAudio({chapter,content,segmentStart=0,segmentEnd=null,onPosition,onNext}){
+export async function createOvidioAudio({chapter,content,segmentStart=0,segmentEnd=null,seekOffset=null,onPosition,onNext}){
   const book=Number(chapter.id.match(/^libro-(\d+)/)?.[1]);
   if(!Number.isInteger(book)||book<1||book>15)throw Error('Libro audio non riconosciuto');
   const timeline=await loadOvidioTimeline(chapter);
@@ -41,7 +41,9 @@ export async function createOvidioAudio({chapter,content,segmentStart=0,segmentE
   const saved=(()=>{try{return JSON.parse(getSetting(key,'null'))}catch{return null}})();
   const sync=(()=>{try{return JSON.parse(getSetting('audio-text-sync:metamorfosi-ovidio','null'))}catch{return null}})();
   const fromEbook=sync?.chapter===chapter.id&&sync.source==='ebook'&&Number.isFinite(sync.offset);
-  const selectedWord=fromEbook?words.find(w=>w.offset>=sync.offset)||words[words.length-1]:null;
+  const inside=offset=>Number.isSafeInteger(offset)&&offset>=segmentStart&&(!isSegment||offset<segmentEnd);
+  const targetOffset=inside(seekOffset)?seekOffset:fromEbook&&inside(sync.offset)?sync.offset:isSegment&&sync?.source==='audio'&&sync.chapter===chapter.id&&inside(sync.offset)?sync.offset:null;
+  const selectedWord=targetOffset!==null?words.find(w=>w.offset>=targetOffset)||words[words.length-1]:null;
   const initial=selectedWord?selectedWord.start:!isSegment&&saved?.chapter===chapter.id&&Number.isFinite(saved.seconds)?saved.seconds:start;
   if(fromEbook)saveSetting('audio-text-sync:metamorfosi-ovidio','null');
   const continuePlaying=getSetting('ovidio-auto-continue','false')==='true';

@@ -4,7 +4,7 @@ import {recordModeChoice,recordSwitch,startUsage,stopUsage,usageMetricsEnabled,s
 import {createJekyllAudio} from './jekyll-audio.js?v=micro-episodes-20261127-2';
 import {createBellaEstateAudio} from './bella-estate-audio.js?v=micro-episodes-20261127-2';
 import {createMontecristoAudio} from './montecristo-audio.js?v=anna-full-range-20261129';
-import {createOvidioAudio} from './ovidio-audio.js?v=podcast-reader-20261126';
+import {createOvidioAudio} from './ovidio-audio.js?v=chapter-episodes-v3';
 import {loadCatalog,loadChapter,chapterHasAudio} from './catalog.js?v=delitto-testo-20261129';
 import {loadEpisodeSegment,migrateEpisodeProgress} from './episode-segments.js?v=micro-episodes-20261127';
 import {loadOvidioEpisode} from './ovidio-episodes.js?v=2';
@@ -107,7 +107,7 @@ const rememberEpisode=(id,ep)=>{
 };
 function restoreEpisodeProgress(book){
  const id=book.id;
- const versionKey='micro-episodes-migrated:'+id;
+ const versionKey=(id==='metamorfosi-ovidio'?'ovidio-chapter-episodes-v3:':'micro-episodes-migrated:')+id;
  if(!book.previousEpisodes||getSetting(versionKey,'')==='1')return;
  const result=migrateEpisodeProgress(book,completedUnits(id,true),getSetting('episode-current:'+id,''),getPhrase(id));
  saveSetting(completionKey(id,true),JSON.stringify(result.completed));
@@ -116,9 +116,9 @@ function restoreEpisodeProgress(book){
 }
 
 /* Recap always uses completed story material before the selected episode; never the next episode's preview. */
-function episodeDurationRange(ep){const duration=Number.isFinite(ep.durationSeconds)&&ep.durationSeconds>0?ep.durationSeconds/60:Number.isFinite(ep.seconds)&&ep.seconds>0?ep.seconds/60:Number.isFinite(ep.minutes)&&ep.minutes>0?ep.minutes:null;if(duration===null)return 'Durata da definire';const low=Math.max(0,Math.round(duration)-1);return low+'–'+(low+2)+' min';}
+function episodeDurationRange(ep){const duration=Number.isFinite(ep.durationSeconds)&&ep.durationSeconds>0?ep.durationSeconds/60:Number.isFinite(ep.seconds)&&ep.seconds>0?ep.seconds/60:Number.isFinite(ep.minutes)&&ep.minutes>0?ep.minutes:null;if(duration===null)return 'Durata da definire';if(duration<3&&ep.id?.startsWith('ovidio-v3-'))return duration<2?'1–3 min':'2–4 min';const low=Math.max(ep.id?.startsWith('ovidio-v3-')?3:0,Math.round(duration)-1);return low+'–'+(low+2)+' min';}
 function episodeRecap(book,episode){
- if(book.id==='metamorfosi-ovidio'){const units=allEpisodes(book);const index=units.findIndex(ep=>ep.id===episode.id);if(index<=0)return null;const parts=units.slice(Math.max(0,index-2),index).filter(ep=>ep.preview&&ep.recap).map(ep=>({title:ep.title,text:ep.recap}));if(parts.length)return parts;}
+ if(book.id==='metamorfosi-ovidio'){const units=allEpisodes(book);const index=units.findIndex(ep=>ep.id===episode.id);if(index<=0)return null;const parts=units.slice(index-1,index).filter(ep=>ep.preview&&ep.recap).map(ep=>({title:ep.title,text:ep.recap}));if(parts.length)return parts;}
  if(book.id==='la-bella-estate'||book.id==='jekyll-hyde'||book.id==='delitto-e-castigo'||book.id==='giro-del-mondo'){const units=allEpisodes(book);const index=units.findIndex(ep=>ep.id===episode.id);if(index<=0)return null;return units.slice(Math.max(0,index-2),index).filter(ep=>ep.recap).map(ep=>({title:ep.title,text:ep.recap}));}
  const currentChapterId=episode.chapterId||episode.id;
  const prior=allEpisodes(book).slice(0,allEpisodes(book).findIndex(ep=>ep.id===episode.id)).filter(ep=>(ep.chapterId||ep.id)!==currentChapterId);
@@ -556,7 +556,7 @@ if(mode==='audio'){
    saveSetting(autoContinueKey,String(continuePlaying&&targetMode==='audio'));
    saveSetting('audio-position:'+id,JSON.stringify({chapter:nextChapter,offset:0}));
    saveSetting('audio-text-sync:'+id,JSON.stringify({chapter:nextChapter,source:'audio',offset,selected:false}));
-   reader(id,nextChapter,targetMode,id==='metamorfosi-ovidio'?0:offset,inEpisode,inEpisode?target.id:null);
+   reader(id,nextChapter,targetMode,offset,inEpisode,inEpisode?target.id:null);
   };
   const finishAudio=()=>{
    if(!shell.isConnected)return;
@@ -565,7 +565,7 @@ if(mode==='audio'){
    if(units[unitIndex+1]&&unit)moveAudio(1,true);
    else{saveSetting(autoContinueKey,'false');detail(id)}
   };
- const point=getPhrase(id);if(id!=='pinocchio'&&point?.chapter===chapter.id&&Number.isFinite(Number(point.offset)))saveSetting('audio-position:'+id,JSON.stringify({chapter:chapter.id,offset:Math.max(0,(Number(point.offset)||0)-(segment?.start||0))}));const player=((id==='giro-del-mondo'||id==='anna-karenina'||id==='delitto-e-castigo')||id==='montecristo'||id==='la-bella-estate'||id==='jekyll-hyde')?await (id==='jekyll-hyde'?createJekyllAudio:id==='la-bella-estate'?createBellaEstateAudio:createMontecristoAudio)({bookId:id,chapter,content,segmentStart:segment?.start||0,segmentEnd:segment?.end??null,seekOffset,onPosition:offset=>{saveProgress(id,chapter.id);const local=offset-(segment?.start||0);if(local>=0&&local<content.length)savePhrase(id,chapter.id,content.slice(local,local+90).trim(),offset)},onNext:finishAudio}):id==='metamorfosi-ovidio'?await createOvidioAudio({chapter,content,segmentStart:segment?.start||0,segmentEnd:segment?.end||null,onPosition:offset=>{saveProgress(id,chapter.id);if(offset>=0&&offset<content.length)savePhrase(id,chapter.id,content.slice(Math.max(0,offset-(segment?.start||0)),Math.max(0,offset-(segment?.start||0))+90).trim(),offset)},onNext:finishAudio}):audioView({bookId:id,chapter,content,segmentStart:segment?.start||0,segmentEnd:segment?.end??null,onNext:finishAudio,onPosition:offset=>{if(offset>=0&&offset<content.length){const excerpt=content.slice(offset,Math.min(content.length,offset+90)).trim();savePhrase(id,chapter.id,excerpt,offset+(segment?.start||0))}saveProgress(id,chapter.id)}});
+ const point=getPhrase(id);if(id!=='pinocchio'&&point?.chapter===chapter.id&&Number.isFinite(Number(point.offset)))saveSetting('audio-position:'+id,JSON.stringify({chapter:chapter.id,offset:Math.max(0,(Number(point.offset)||0)-(segment?.start||0))}));const player=((id==='giro-del-mondo'||id==='anna-karenina'||id==='delitto-e-castigo')||id==='montecristo'||id==='la-bella-estate'||id==='jekyll-hyde')?await (id==='jekyll-hyde'?createJekyllAudio:id==='la-bella-estate'?createBellaEstateAudio:createMontecristoAudio)({bookId:id,chapter,content,segmentStart:segment?.start||0,segmentEnd:segment?.end??null,seekOffset,onPosition:offset=>{saveProgress(id,chapter.id);const local=offset-(segment?.start||0);if(local>=0&&local<content.length)savePhrase(id,chapter.id,content.slice(local,local+90).trim(),offset)},onNext:finishAudio}):id==='metamorfosi-ovidio'?await createOvidioAudio({chapter,content,segmentStart:segment?.start||0,segmentEnd:segment?.end||null,seekOffset,onPosition:offset=>{saveProgress(id,chapter.id);const local=offset-(segment?.start||0);if(local>=0&&local<content.length)savePhrase(id,chapter.id,content.slice(local,local+90).trim(),offset)},onNext:finishAudio}):audioView({bookId:id,chapter,content,segmentStart:segment?.start||0,segmentEnd:segment?.end??null,onNext:finishAudio,onPosition:offset=>{if(offset>=0&&offset<content.length){const excerpt=content.slice(offset,Math.min(content.length,offset+90)).trim();savePhrase(id,chapter.id,excerpt,offset+(segment?.start||0))}saveProgress(id,chapter.id)}});
   if(!shell.isConnected){player.stopAudio?.();return}
   const audio=player.querySelector('audio');
   const previous=unitIndex>0?()=>moveAudio(-1,Boolean(audio&&!audio.paused)):null;
