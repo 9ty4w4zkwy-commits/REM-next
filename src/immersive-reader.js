@@ -1,7 +1,7 @@
 import {el,button} from './ui.js';
 import {getSetting,saveSetting} from './progress.js';
 
-export function mountImmersiveReader({readingShell,text,readingUnitTitle,prev,next,switchFormat,getReaderTools,onFullscreen}){
+export function mountImmersiveReader({readingShell,text,readingUnitTitle,prev,next,switchFormat,getReaderTools,onFullscreen,startFullscreen=false}){
  const title=el('span',{className:'rem-immersive-chapter',text:readingUnitTitle});
  const immersiveHeader=el('div',{className:'rem-immersive-header'},[title]);
  const fullscreenGlyph=(close=false)=>{const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('width','22');svg.setAttribute('height','22');svg.setAttribute('fill','none');svg.setAttribute('stroke','currentColor');svg.setAttribute('stroke-width','1.9');svg.setAttribute('stroke-linecap','round');svg.setAttribute('stroke-linejoin','round');svg.setAttribute('aria-hidden','true');const path=document.createElementNS('http://www.w3.org/2000/svg','path');path.setAttribute('d',close?'M3 3l7 7 M10 5v5H5 M21 21l-7-7 M14 19v-5h5':'M10 10L3 3 M3 9V3h6 M14 14l7 7 M21 15v6h-6');svg.append(path);return svg};
@@ -43,5 +43,6 @@ export function mountImmersiveReader({readingShell,text,readingUnitTitle,prev,ne
  text.addEventListener('scroll',()=>{if(isFullscreen()&&performance.now()>=entryControlsUntil&&readingShell.classList.contains('rem-immersive-controls-open'))setImmersiveControls(false)},{passive:true});
  for(const bar of [immersiveHeader,immersiveToolbar]){bar.addEventListener('click',()=>{if(isFullscreen()&&readingShell.classList.contains('rem-immersive-controls-open'))scheduleControlsHide()});bar.addEventListener('focusout',()=>{if(isFullscreen()&&readingShell.classList.contains('rem-immersive-controls-open'))scheduleControlsHide()})}
  readingShell.addEventListener('keydown',e=>{if(e.key==='Escape'&&isFullscreen()){if(readingShell.classList.contains('rem-immersive-controls-open')){setImmersiveControls(false);controlsHandle.focus({preventScroll:true})}else fullscreenClose.click();e.preventDefault()}});
+ if(startFullscreen){setImmersiveTheme(readingShell.dataset.theme==='sun'?'light':'dark');document.body.classList.add('ebook-fullscreen-active');fullscreenButton.setAttribute('aria-pressed','true');setImmersiveControls(false);}
  return {immersiveToolbar,controlsHandle,updateNavigation:()=>{immersivePrev.disabled=prev.disabled;immersiveNext.disabled=next.disabled}};
 }
