@@ -8847,7 +8847,8 @@
               "seconds": 204,
               "minutes": 3,
               "title": "La forza dell’opera di Dostoevskij",
-              "recap": "L’introduzione mette a confronto i limiti formali dello scrittore con la profondità dei suoi temi psicologici, morali e sociali."
+              "recap": "L’introduzione mette a confronto i limiti formali dello scrittore con la profondità dei suoi temi psicologici, morali e sociali.",
+              "preview": "Un’introduzione alla forza letteraria e alla complessità morale del romanziere russo."
             },
             {
               "id": "introduzione-micro-02",
@@ -8857,7 +8858,8 @@
               "seconds": 213,
               "minutes": 4,
               "title": "Due visioni della salvezza",
-              "recap": "Il confronto con Tolstoj chiarisce le diverse concezioni della fede, della sofferenza e della missione del popolo russo."
+              "recap": "Il confronto con Tolstoj chiarisce le diverse concezioni della fede, della sofferenza e della missione del popolo russo.",
+              "preview": "Dostoevskij e Tolstoj offrono due prospettive sulla fede e sul destino umano."
             },
             {
               "id": "introduzione-micro-03",
@@ -8867,7 +8869,8 @@
               "seconds": 189,
               "minutes": 3,
               "title": "La sofferenza e l’indagine psicologica",
-              "recap": "L’esperienza della condanna e dei lavori forzati viene collegata alla particolare profondità dell’analisi psicologica dello scrittore."
+              "recap": "L’esperienza della condanna e dei lavori forzati viene collegata alla particolare profondità dell’analisi psicologica dello scrittore.",
+              "preview": "Le esperienze personali dello scrittore illuminano il suo interesse per la coscienza umana."
             },
             {
               "id": "introduzione-micro-04",
@@ -8877,7 +8880,8 @@
               "seconds": 223,
               "minutes": 4,
               "title": "Un romanzo e il suo tempo",
-              "recap": "L’autore dell’introduzione esamina l’originalità del protagonista e colloca Dostoevskij nel dibattito sociale e letterario russo."
+              "recap": "L’autore dell’introduzione esamina l’originalità del protagonista e colloca Dostoevskij nel dibattito sociale e letterario russo.",
+              "preview": "La vicenda di Rascolnicov viene collocata nel panorama culturale della Russia ottocentesca."
             },
             {
               "id": "introduzione-micro-05",
@@ -8887,7 +8891,8 @@
               "seconds": 197,
               "minutes": 3,
               "title": "Le idee e i personaggi del romanzo",
-              "recap": "L’introduzione presenta la teoria morale di Rascolnicov e delinea le figure principali del romanzo."
+              "recap": "L’introduzione presenta la teoria morale di Rascolnicov e delinea le figure principali del romanzo.",
+              "preview": "Una guida ai temi morali e alle figure che animano il romanzo."
             }
           ]
         },
@@ -8903,7 +8908,8 @@
               "seconds": 191,
               "minutes": 3,
               "title": "Un giovane in fuga dalla quotidianità",
-              "recap": "Rascolnicov vive isolato, oppresso dai debiti e da un pensiero inquietante. Esce dalla sua stanza nella calura di Pietroburgo."
+              "recap": "Rascolnicov vive isolato, oppresso dai debiti e da un pensiero inquietante. Esce dalla sua stanza nella calura di Pietroburgo.",
+              "preview": "Nella calura di Pietroburgo, un giovane lascia la sua soffitta portando con sé un pensiero inquietante."
             },
             {
               "id": "capitolo-01-micro-02",
@@ -8913,7 +8919,8 @@
               "seconds": 193,
               "minutes": 3,
               "title": "Un progetto inquietante",
-              "recap": "Affamato e nervoso, il giovane teme di attirare l’attenzione e si dirige verso il luogo di una prova che lo turba."
+              "recap": "Affamato e nervoso, il giovane teme di attirare l’attenzione e si dirige verso il luogo di una prova che lo turba.",
+              "preview": "Rascolnicov attraversa la città cercando di non attirare l’attenzione."
             },
             {
               "id": "capitolo-01-micro-03",
@@ -8923,7 +8930,8 @@
               "seconds": 196,
               "minutes": 3,
               "title": "La visita a Elena Ivanovna",
-              "recap": "Rascolnicov incontra la vecchia prestatrice di denaro, che lo accoglie con sospetto. La visita accresce la sua inquietudine."
+              "recap": "Rascolnicov incontra la vecchia prestatrice di denaro, che lo accoglie con sospetto. La visita accresce la sua inquietudine.",
+              "preview": "Una visita alla prestatrice di denaro mette il giovane a confronto con la propria inquietudine."
             },
             {
               "id": "capitolo-01-micro-04",
@@ -8933,7 +8941,8 @@
               "seconds": 185,
               "minutes": 3,
               "title": "L’orologio del padre",
-              "recap": "La vecchia offre una somma irrisoria per l’orologio di Rascolnicov. Il giovane accetta, pur provando rabbia e disgusto."
+              "recap": "La vecchia offre una somma irrisoria per l’orologio di Rascolnicov. Il giovane accetta, pur provando rabbia e disgusto.",
+              "preview": "Un oggetto caro a Rascolnicov diventa il centro di una difficile trattativa."
             },
             {
               "id": "capitolo-01-micro-05",
@@ -8943,7 +8952,8 @@
               "seconds": 188,
               "minutes": 3,
               "title": "Il peso del disgusto",
-              "recap": "Sconvolto dai propri pensieri, Rascolnicov si rifugia in una bettola. Un breve sollievo interrompe il suo tormento."
+              "recap": "Sconvolto dai propri pensieri, Rascolnicov si rifugia in una bettola. Un breve sollievo interrompe il suo tormento.",
+              "preview": "Il giovane cerca un momento di tregua dai pensieri che lo tormentano."
             },
             {
               "id": "capitolo-02-micro-01",
@@ -8953,7 +8963,8 @@
               "seconds": 212,
               "minutes": 4,
               "title": "L’incontro con Marmelàdov",
-              "recap": "Nella bettola Rascolnicov incontra un ex impiegato che cerca un interlocutore disposto ad ascoltarlo."
+              "recap": "Nella bettola Rascolnicov incontra un ex impiegato che cerca un interlocutore disposto ad ascoltarlo.",
+              "preview": "In una bettola, uno sconosciuto cerca qualcuno disposto ad ascoltare la sua storia."
             },
             {
               "id": "capitolo-02-micro-02",
@@ -8963,7 +8974,8 @@
               "seconds": 220,
               "minutes": 4,
               "title": "La dignità perduta",
-              "recap": "Marmelàdov distingue la povertà dall’indigenza e racconta la disperazione di chi non trova più aiuto."
+              "recap": "Marmelàdov distingue la povertà dall’indigenza e racconta la disperazione di chi non trova più aiuto.",
+              "preview": "Marmelàdov riflette sulla differenza tra la povertà e la perdita di ogni speranza."
             },
             {
               "id": "capitolo-02-micro-03",
@@ -8973,7 +8985,8 @@
               "seconds": 215,
               "minutes": 4,
               "title": "Bere per soffrire",
-              "recap": "L’uomo confessa la propria dipendenza e descrive la miseria e la malattia della moglie."
+              "recap": "L’uomo confessa la propria dipendenza e descrive la miseria e la malattia della moglie.",
+              "preview": "Il racconto di Marmelàdov si fa sempre più intimo e doloroso."
             },
             {
               "id": "capitolo-02-micro-04",
@@ -8983,7 +8996,8 @@
               "seconds": 217,
               "minutes": 4,
               "title": "L’orgoglio di Caterina",
-              "recap": "Marmelàdov ripercorre il matrimonio con Caterina Ivànovna, la perdita del lavoro e le difficoltà della famiglia."
+              "recap": "Marmelàdov ripercorre il matrimonio con Caterina Ivànovna, la perdita del lavoro e le difficoltà della famiglia.",
+              "preview": "L’uomo ripercorre le circostanze del suo matrimonio e le difficoltà domestiche."
             },
             {
               "id": "capitolo-02-micro-05",
@@ -8993,7 +9007,8 @@
               "seconds": 218,
               "minutes": 4,
               "title": "Il sacrificio di Sònia",
-              "recap": "Spinta dalla fame dei bambini, Sònia porta a casa del denaro e viene poi costretta a lasciare la famiglia."
+              "recap": "Spinta dalla fame dei bambini, Sònia porta a casa del denaro e viene poi costretta a lasciare la famiglia.",
+              "preview": "La fame mette Sònia e la sua famiglia davanti a scelte difficili."
             },
             {
               "id": "capitolo-02-micro-06",
@@ -9003,7 +9018,8 @@
               "seconds": 214,
               "minutes": 4,
               "title": "Una speranza ritrovata",
-              "recap": "La riassunzione di Marmelàdov restituisce temporaneamente serenità e fiducia alla famiglia."
+              "recap": "La riassunzione di Marmelàdov restituisce temporaneamente serenità e fiducia alla famiglia.",
+              "preview": "Marmelàdov rievoca un periodo in cui sembrava possibile cambiare vita."
             },
             {
               "id": "capitolo-02-micro-07",
@@ -9013,7 +9029,8 @@
               "seconds": 218,
               "minutes": 4,
               "title": "La promessa infranta",
-              "recap": "Marmelàdov ricade nel bere, sottrae il denaro di casa e accetta perfino gli ultimi spiccioli della figlia."
+              "recap": "Marmelàdov ricade nel bere, sottrae il denaro di casa e accetta perfino gli ultimi spiccioli della figlia.",
+              "preview": "I ricordi dell’uomo rivelano la fragilità delle sue promesse."
             },
             {
               "id": "capitolo-02-micro-08",
@@ -9023,7 +9040,8 @@
               "seconds": 215,
               "minutes": 4,
               "title": "Una supplica di misericordia",
-              "recap": "Deriso dagli avventori, Marmelàdov invoca il perdono e chiede a Rascolnicov di accompagnarlo a casa."
+              "recap": "Deriso dagli avventori, Marmelàdov invoca il perdono e chiede a Rascolnicov di accompagnarlo a casa.",
+              "preview": "Tra gli avventori della bettola, Marmelàdov cerca comprensione."
             },
             {
               "id": "capitolo-02-micro-09",
@@ -9033,7 +9051,8 @@
               "seconds": 218,
               "minutes": 4,
               "title": "La casa della miseria",
-              "recap": "Rascolnicov vede da vicino la malattia di Caterina e la sofferenza dei suoi bambini."
+              "recap": "Rascolnicov vede da vicino la malattia di Caterina e la sofferenza dei suoi bambini.",
+              "preview": "Rascolnicov entra nella casa dell’uomo e scopre un ambiente segnato dalla miseria."
             },
             {
               "id": "capitolo-02-micro-10",
@@ -9043,7 +9062,8 @@
               "seconds": 216,
               "minutes": 4,
               "title": "Un gesto di compassione",
-              "recap": "Dopo la lite familiare, Rascolnicov lascia di nascosto il proprio denaro e riflette sulla natura umana."
+              "recap": "Dopo la lite familiare, Rascolnicov lascia di nascosto il proprio denaro e riflette sulla natura umana.",
+              "preview": "La sofferenza della famiglia Marmelàdov mette alla prova la sensibilità del giovane."
             },
             {
               "id": "capitolo-03-micro-01",
@@ -9053,7 +9073,8 @@
               "seconds": 209,
               "minutes": 3,
               "title": "Il risveglio nella soffitta",
-              "recap": "Nastasia trova Rascolnicov stanco e irritabile; lui ammette di aver abbandonato le lezioni per dedicarsi ai suoi pensieri."
+              "recap": "Nastasia trova Rascolnicov stanco e irritabile; lui ammette di aver abbandonato le lezioni per dedicarsi ai suoi pensieri.",
+              "preview": "Nastasia trova Rascolnicov nella sua stanza e cerca di capire come trascorra le giornate."
             },
             {
               "id": "capitolo-03-micro-02",
@@ -9063,7 +9084,8 @@
               "seconds": 207,
               "minutes": 3,
               "title": "Una lettera dalla madre",
-              "recap": "La madre gli scrive dopo un lungo silenzio e comincia a raccontargli le difficoltà affrontate da Dunia."
+              "recap": "La madre gli scrive dopo un lungo silenzio e comincia a raccontargli le difficoltà affrontate da Dunia.",
+              "preview": "Una lunga lettera riporta nella vita del giovane le vicende della sua famiglia."
             },
             {
               "id": "capitolo-03-micro-03",
@@ -9073,7 +9095,8 @@
               "seconds": 206,
               "minutes": 3,
               "title": "Il debito di Dunia",
-              "recap": "Dunia ha sacrificato parte del proprio stipendio per aiutare il fratello e ha subito una campagna di maldicenze."
+              "recap": "Dunia ha sacrificato parte del proprio stipendio per aiutare il fratello e ha subito una campagna di maldicenze.",
+              "preview": "La madre racconta a Rascolnicov le difficoltà incontrate da Dunia."
             },
             {
               "id": "capitolo-03-micro-04",
@@ -9083,7 +9106,8 @@
               "seconds": 208,
               "minutes": 3,
               "title": "L’onore restituito",
-              "recap": "Marta Petrovna riconosce l’innocenza di Dunia e si adopera per riabilitarla agli occhi della città."
+              "recap": "Marta Petrovna riconosce l’innocenza di Dunia e si adopera per riabilitarla agli occhi della città.",
+              "preview": "La sorte di Dunia dipende anche dal giudizio di chi la circonda."
             },
             {
               "id": "capitolo-03-micro-05",
@@ -9093,7 +9117,8 @@
               "seconds": 210,
               "minutes": 3,
               "title": "Una proposta di matrimonio",
-              "recap": "La madre annuncia il fidanzamento di Dunia con Lugin, un uomo che desidera una moglie economicamente dipendente."
+              "recap": "La madre annuncia il fidanzamento di Dunia con Lugin, un uomo che desidera una moglie economicamente dipendente.",
+              "preview": "Una notizia sul futuro di Dunia attira tutta l’attenzione del fratello."
             },
             {
               "id": "capitolo-03-micro-06",
@@ -9103,7 +9128,8 @@
               "seconds": 210,
               "minutes": 4,
               "title": "Le speranze della famiglia",
-              "recap": "La madre e Dunia sperano che il matrimonio possa offrire a Rascolnicov nuove possibilità professionali."
+              "recap": "La madre e Dunia sperano che il matrimonio possa offrire a Rascolnicov nuove possibilità professionali.",
+              "preview": "La famiglia guarda al futuro cercando nuove possibilità per Rascolnicov."
             },
             {
               "id": "capitolo-03-micro-07",
@@ -9113,7 +9139,8 @@
               "seconds": 204,
               "minutes": 3,
               "title": "Il ritorno a Pietroburgo",
-              "recap": "La madre annuncia l’imminente viaggio con Dunia. Rascolnicov esce turbato dalla lettura della lettera."
+              "recap": "La madre annuncia l’imminente viaggio con Dunia. Rascolnicov esce turbato dalla lettura della lettera.",
+              "preview": "Le ultime righe della lettera annunciano un cambiamento nelle abitudini familiari."
             },
             {
               "id": "capitolo-04-micro-01",
@@ -9123,7 +9150,8 @@
               "seconds": 210,
               "minutes": 3,
               "title": "Un matrimonio da impedire",
-              "recap": "Rascolnicov rifiuta l’idea delle nozze di Dunia e critica il comportamento di Lugin."
+              "recap": "Rascolnicov rifiuta l’idea delle nozze di Dunia e critica il comportamento di Lugin.",
+              "preview": "Il giovane si interroga sulle intenzioni dell’uomo che vuole sposare Dunia."
             },
             {
               "id": "capitolo-04-micro-02",
@@ -9133,7 +9161,8 @@
               "seconds": 218,
               "minutes": 4,
               "title": "Il prezzo della dignità",
-              "recap": "Il giovane riflette sul carattere della sorella e sulla distanza che la separa dal futuro marito."
+              "recap": "Il giovane riflette sul carattere della sorella e sulla distanza che la separa dal futuro marito.",
+              "preview": "L’idea delle nozze costringe Rascolnicov a riflettere sulla dignità della sorella."
             },
             {
               "id": "capitolo-04-micro-03",
@@ -9143,7 +9172,8 @@
               "seconds": 198,
               "minutes": 3,
               "title": "Il sacrificio per un fratello",
-              "recap": "Rascolnicov interpreta la scelta di Dunia come un sacrificio per la famiglia e si interroga sulle proprie responsabilità."
+              "recap": "Rascolnicov interpreta la scelta di Dunia come un sacrificio per la famiglia e si interroga sulle proprie responsabilità.",
+              "preview": "Il giovane cerca di comprendere le ragioni della scelta di Dunia."
             },
             {
               "id": "capitolo-04-micro-04",
@@ -9153,7 +9183,8 @@
               "seconds": 220,
               "minutes": 4,
               "title": "Un pensiero minaccioso",
-              "recap": "L’impotenza di fronte alla situazione familiare lo sconvolge; per strada nota una ragazza in evidente difficoltà."
+              "recap": "L’impotenza di fronte alla situazione familiare lo sconvolge; per strada nota una ragazza in evidente difficoltà.",
+              "preview": "Le preoccupazioni familiari accompagnano Rascolnicov mentre cammina per la città."
             },
             {
               "id": "capitolo-04-micro-05",
@@ -9163,7 +9194,8 @@
               "seconds": 195,
               "minutes": 3,
               "title": "Una ragazza da proteggere",
-              "recap": "Preoccupato per la giovane, Rascolnicov chiede l’intervento di un agente."
+              "recap": "Preoccupato per la giovane, Rascolnicov chiede l’intervento di un agente.",
+              "preview": "Una giovane sconosciuta richiama la sua attenzione lungo la strada."
             },
             {
               "id": "capitolo-04-micro-06",
@@ -9173,7 +9205,8 @@
               "seconds": 211,
               "minutes": 4,
               "title": "La compassione e il dubbio",
-              "recap": "Il giovane offre denaro per aiutare la ragazza, ma subito dopo è assalito da sentimenti contraddittori."
+              "recap": "Il giovane offre denaro per aiutare la ragazza, ma subito dopo è assalito da sentimenti contraddittori.",
+              "preview": "L’incontro con la ragazza suscita nel giovane sentimenti contrastanti."
             },
             {
               "id": "capitolo-04-micro-07",
@@ -9183,7 +9216,8 @@
               "seconds": 210,
               "minutes": 4,
               "title": "Il ricordo di Rasumihin",
-              "recap": "Rascolnicov riflette sulla sorte della ragazza e ripensa al carattere generoso del vecchio amico universitario."
+              "recap": "Rascolnicov riflette sulla sorte della ragazza e ripensa al carattere generoso del vecchio amico universitario.",
+              "preview": "Fra le sue inquietudini riaffiora il ricordo di un amico dell’università."
             },
             {
               "id": "capitolo-05-micro-01",
@@ -9193,7 +9227,8 @@
               "seconds": 205,
               "minutes": 3,
               "title": "Una passeggiata senza meta",
-              "recap": "Rascolnicov rinuncia per il momento a cercare lavoro e vaga per la città, sempre più stanco e affamato."
+              "recap": "Rascolnicov rinuncia per il momento a cercare lavoro e vaga per la città, sempre più stanco e affamato.",
+              "preview": "Stanco e affamato, Rascolnicov vaga per le strade senza una direzione precisa."
             },
             {
               "id": "capitolo-05-micro-02",
@@ -9203,7 +9238,8 @@
               "seconds": 203,
               "minutes": 3,
               "title": "Il sogno dell’infanzia",
-              "recap": "Addormentatosi sull’erba, il giovane sogna il paese natale e ricorda la pietà che provava per gli animali maltrattati."
+              "recap": "Addormentatosi sull’erba, il giovane sogna il paese natale e ricorda la pietà che provava per gli animali maltrattati.",
+              "preview": "Nel sonno ritornano i luoghi e le impressioni della sua infanzia."
             },
             {
               "id": "capitolo-05-micro-03",
@@ -9213,7 +9249,8 @@
               "seconds": 200,
               "minutes": 3,
               "title": "La cavallina di Micolca",
-              "recap": "Nel sogno una folla di ubriachi assiste alla crudeltà di Micolca contro una cavalla incapace di trascinare il carico."
+              "recap": "Nel sogno una folla di ubriachi assiste alla crudeltà di Micolca contro una cavalla incapace di trascinare il carico.",
+              "preview": "Un ricordo angosciante prende forma attorno a una cavalla e al suo padrone."
             },
             {
               "id": "capitolo-05-micro-04",
@@ -9223,7 +9260,8 @@
               "seconds": 207,
               "minutes": 3,
               "title": "La crudeltà della folla",
-              "recap": "La violenza contro l’animale culmina nella sua morte, sotto gli occhi della folla."
+              "recap": "La violenza contro l’animale culmina nella sua morte, sotto gli occhi della folla.",
+              "preview": "La scena del sogno si fa sempre più insopportabile."
             },
             {
               "id": "capitolo-05-micro-05",
@@ -9233,7 +9271,8 @@
               "seconds": 215,
               "minutes": 4,
               "title": "Un risveglio liberatorio",
-              "recap": "Rascolnicov rivive l’orrore del bambino davanti alla cavalla e, svegliandosi, sente di poter rinunciare al suo progetto."
+              "recap": "Rascolnicov rivive l’orrore del bambino davanti alla cavalla e, svegliandosi, sente di poter rinunciare al suo progetto.",
+              "preview": "Al risveglio, il giovane deve misurarsi con il significato di ciò che ha sognato."
             },
             {
               "id": "capitolo-05-micro-06",
@@ -9243,7 +9282,8 @@
               "seconds": 197,
               "minutes": 3,
               "title": "L’incontro al mercato",
-              "recap": "Una conversazione udita casualmente al mercato del fieno torna a sconvolgere le intenzioni di Rascolnicov."
+              "recap": "Una conversazione udita casualmente al mercato del fieno torna a sconvolgere le intenzioni di Rascolnicov.",
+              "preview": "Una conversazione casuale attira la sua attenzione al mercato del fieno."
             },
             {
               "id": "capitolo-06-micro-01",
@@ -9253,7 +9293,8 @@
               "seconds": 203,
               "minutes": 3,
               "title": "Una coincidenza inquietante",
-              "recap": "Rascolnicov ricorda una conversazione casuale sull’usuraia e sulla vita di Lisabetta."
+              "recap": "Rascolnicov ricorda una conversazione casuale sull’usuraia e sulla vita di Lisabetta.",
+              "preview": "Rascolnicov ripensa a parole ascoltate in un incontro precedente."
             },
             {
               "id": "capitolo-06-micro-02",
@@ -9263,7 +9304,8 @@
               "seconds": 207,
               "minutes": 3,
               "title": "Una teoria messa alla prova",
-              "recap": "Uno studente sostiene una teoria morale estrema, che il suo interlocutore mette in discussione."
+              "recap": "Uno studente sostiene una teoria morale estrema, che il suo interlocutore mette in discussione.",
+              "preview": "Due interlocutori discutono i limiti di una controversa teoria morale."
             },
             {
               "id": "capitolo-06-micro-03",
@@ -9273,7 +9315,8 @@
               "seconds": 206,
               "minutes": 3,
               "title": "Il peso delle coincidenze",
-              "recap": "La conversazione turba Rascolnicov, che trascorre ore in uno stato di torpore e agitazione."
+              "recap": "La conversazione turba Rascolnicov, che trascorre ore in uno stato di torpore e agitazione.",
+              "preview": "Il giovane cerca di comprendere il significato delle coincidenze che lo turbano."
             },
             {
               "id": "capitolo-06-micro-04",
@@ -9283,7 +9326,8 @@
               "seconds": 210,
               "minutes": 3,
               "title": "Una decisione insopportabile",
-              "recap": "Il giovane si risveglia e affronta il contrasto fra la propria decisione e il disgusto che essa gli suscita."
+              "recap": "Il giovane si risveglia e affronta il contrasto fra la propria decisione e il disgusto che essa gli suscita.",
+              "preview": "Rascolnicov si confronta con una decisione che gli provoca repulsione."
             },
             {
               "id": "capitolo-06-micro-05",
@@ -9293,7 +9337,8 @@
               "seconds": 205,
               "minutes": 3,
               "title": "Delitto e malattia",
-              "recap": "Rascolnicov riflette sul rapporto fra volontà, malattia e responsabilità morale."
+              "recap": "Rascolnicov riflette sul rapporto fra volontà, malattia e responsabilità morale.",
+              "preview": "Il rapporto fra volontà e malattia occupa i pensieri del giovane."
             },
             {
               "id": "capitolo-06-micro-06",
@@ -9303,7 +9348,8 @@
               "seconds": 207,
               "minutes": 3,
               "title": "La mente altrove",
-              "recap": "Mentre si avvicina al momento decisivo, il giovane si perde in pensieri apparentemente estranei alla sua situazione."
+              "recap": "Mentre si avvicina al momento decisivo, il giovane si perde in pensieri apparentemente estranei alla sua situazione.",
+              "preview": "Mentre si avvicina al momento decisivo, la mente di Rascolnicov vaga altrove."
             },
             {
               "id": "capitolo-06-micro-07",
@@ -9313,7 +9359,8 @@
               "seconds": 207,
               "minutes": 3,
               "title": "Sulla soglia",
-              "recap": "Rascolnicov è sopraffatto dall’angoscia e dall’incertezza mentre affronta la vecchia usuraia."
+              "recap": "Rascolnicov è sopraffatto dall’angoscia e dall’incertezza mentre affronta la vecchia usuraia.",
+              "preview": "Davanti alla porta dell’usuraia, ogni esitazione diventa più pesante."
             },
             {
               "id": "capitolo-07-micro-01",
@@ -9323,7 +9370,8 @@
               "seconds": 224,
               "minutes": 4,
               "title": "Il delitto",
-              "recap": "Rascolnicov affronta Elena Ivanovna e la uccide."
+              "recap": "Rascolnicov affronta Elena Ivanovna e la uccide.",
+              "preview": "Rascolnicov si trova faccia a faccia con Elena Ivanovna."
             },
             {
               "id": "capitolo-07-micro-02",
@@ -9333,7 +9381,8 @@
               "seconds": 226,
               "minutes": 4,
               "title": "Il terrore dopo il delitto",
-              "recap": "Dopo la morte della vecchia, Rascolnicov cerca i suoi beni, mentre cresce il turbamento."
+              "recap": "Dopo la morte della vecchia, Rascolnicov cerca i suoi beni, mentre cresce il turbamento.",
+              "preview": "Nell’appartamento della vecchia, l’angoscia cresce di momento in momento."
             },
             {
               "id": "capitolo-07-micro-03",
@@ -9343,7 +9392,8 @@
               "seconds": 227,
               "minutes": 4,
               "title": "Una tragedia inattesa",
-              "recap": "L’arrivo di Lisabetta precipita la situazione e il giovane è sopraffatto dall’orrore delle proprie azioni."
+              "recap": "L’arrivo di Lisabetta precipita la situazione e il giovane è sopraffatto dall’orrore delle proprie azioni.",
+              "preview": "Una presenza inattesa sconvolge la situazione."
             },
             {
               "id": "capitolo-07-micro-04",
@@ -9353,7 +9403,8 @@
               "seconds": 219,
               "minutes": 4,
               "title": "Il terrore di essere scoperto",
-              "recap": "Rascolnicov è paralizzato dalla paura quando sente arrivare qualcuno."
+              "recap": "Rascolnicov è paralizzato dalla paura quando sente arrivare qualcuno.",
+              "preview": "Ogni rumore proveniente dall’esterno alimenta la paura del giovane."
             },
             {
               "id": "capitolo-07-micro-05",
@@ -9363,7 +9414,8 @@
               "seconds": 227,
               "minutes": 4,
               "title": "Il sospetto dei visitatori",
-              "recap": "I visitatori si inquietano per il silenzio dell’appartamento e decidono di chiedere aiuto."
+              "recap": "I visitatori si inquietano per il silenzio dell’appartamento e decidono di chiedere aiuto.",
+              "preview": "Alcuni visitatori si interrogano sul silenzio dietro una porta chiusa."
             },
             {
               "id": "capitolo-07-micro-06",
@@ -9373,7 +9425,8 @@
               "seconds": 224,
               "minutes": 4,
               "title": "Il ritorno nella soffitta",
-              "recap": "Rascolnicov torna a casa sfinito e cade in uno stato di torpore e confusione."
+              "recap": "Rascolnicov torna a casa sfinito e cade in uno stato di torpore e confusione.",
+              "preview": "Rascolnicov cerca di raggiungere la propria stanza, sfinito dalla tensione."
             }
           ]
         },
@@ -9389,7 +9442,8 @@
               "seconds": 196,
               "minutes": 3,
               "title": "L’alba del terrore",
-              "recap": "Dopo una notte di torpore, Rascolnicov si risveglia in preda alla paura e alla febbre."
+              "recap": "Dopo una notte di torpore, Rascolnicov si risveglia in preda alla paura e alla febbre.",
+              "preview": "Il nuovo giorno trova Rascolnicov in uno stato di profonda inquietudine."
             },
             {
               "id": "capitolo-08-micro-02",
@@ -9399,7 +9453,8 @@
               "seconds": 206,
               "minutes": 3,
               "title": "Una notte senza pace",
-              "recap": "Il giovane alterna sonnolenza e angoscia, finché qualcuno bussa alla sua porta."
+              "recap": "Il giovane alterna sonnolenza e angoscia, finché qualcuno bussa alla sua porta.",
+              "preview": "Tra sonno e veglia, il giovane fatica a distinguere la realtà dai propri timori."
             },
             {
               "id": "capitolo-08-micro-03",
@@ -9409,7 +9464,8 @@
               "seconds": 200,
               "minutes": 3,
               "title": "La convocazione",
-              "recap": "Il portinaio consegna a Rascolnicov una convocazione della polizia, che il giovane interpreta con terrore."
+              "recap": "Il portinaio consegna a Rascolnicov una convocazione della polizia, che il giovane interpreta con terrore.",
+              "preview": "Una comunicazione ufficiale interrompe il suo tormento."
             },
             {
               "id": "capitolo-08-micro-04",
@@ -9419,7 +9475,8 @@
               "seconds": 196,
               "minutes": 3,
               "title": "L’attesa al commissariato",
-              "recap": "Temendo di essere stato scoperto, Rascolnicov arriva al commissariato e cerca di mantenere la calma."
+              "recap": "Temendo di essere stato scoperto, Rascolnicov arriva al commissariato e cerca di mantenere la calma.",
+              "preview": "Il giovane si dirige al commissariato cercando di dominare la propria agitazione."
             },
             {
               "id": "capitolo-08-micro-05",
@@ -9429,7 +9486,8 @@
               "seconds": 203,
               "minutes": 3,
               "title": "Lo scontro con l’ufficiale",
-              "recap": "Il giovane, febbricitante e irritabile, risponde con insolenza a un funzionario della polizia."
+              "recap": "Il giovane, febbricitante e irritabile, risponde con insolenza a un funzionario della polizia.",
+              "preview": "Un colloquio con un funzionario mette a dura prova i nervi di Rascolnicov."
             },
             {
               "id": "capitolo-08-micro-06",
@@ -9439,7 +9497,8 @@
               "seconds": 201,
               "minutes": 3,
               "title": "Un inatteso sollievo",
-              "recap": "Rascolnicov scopre che la convocazione riguarda un debito e non il delitto."
+              "recap": "Rascolnicov scopre che la convocazione riguarda un debito e non il delitto.",
+              "preview": "Il motivo della convocazione è al centro delle preoccupazioni del giovane."
             },
             {
               "id": "capitolo-08-micro-07",
@@ -9449,7 +9508,8 @@
               "seconds": 207,
               "minutes": 3,
               "title": "Una disputa in commissariato",
-              "recap": "Una donna cerca di giustificarsi davanti all’ufficiale, mentre Rascolnicov osserva la scena."
+              "recap": "Una donna cerca di giustificarsi davanti all’ufficiale, mentre Rascolnicov osserva la scena.",
+              "preview": "Nel commissariato, una donna cerca di spiegare la propria situazione."
             },
             {
               "id": "capitolo-08-micro-08",
@@ -9459,7 +9519,8 @@
               "seconds": 189,
               "minutes": 3,
               "title": "La storia del debito",
-              "recap": "Rascolnicov spiega al funzionario la propria situazione economica e i rapporti con la padrona di casa."
+              "recap": "Rascolnicov spiega al funzionario la propria situazione economica e i rapporti con la padrona di casa.",
+              "preview": "Le difficoltà economiche di Rascolnicov diventano oggetto di un colloquio ufficiale."
             },
             {
               "id": "capitolo-08-micro-09",
@@ -9469,7 +9530,8 @@
               "seconds": 205,
               "minutes": 3,
               "title": "Un abisso di solitudine",
-              "recap": "Mentre firma la dichiarazione, il giovane avverte una distanza profonda dagli altri e sente parlare dell’indagine."
+              "recap": "Mentre firma la dichiarazione, il giovane avverte una distanza profonda dagli altri e sente parlare dell’indagine.",
+              "preview": "Tra le voci degli agenti, il giovane avverte una crescente distanza dagli altri."
             },
             {
               "id": "capitolo-08-micro-10",
@@ -9479,7 +9541,8 @@
               "seconds": 200,
               "minutes": 3,
               "title": "Il malore",
-              "recap": "La conversazione degli agenti sul delitto sconvolge Rascolnicov, che perde i sensi."
+              "recap": "La conversazione degli agenti sul delitto sconvolge Rascolnicov, che perde i sensi.",
+              "preview": "La conversazione in commissariato mette a dura prova le sue condizioni."
             },
             {
               "id": "capitolo-09-micro-01",
@@ -9489,7 +9552,8 @@
               "seconds": 202,
               "minutes": 3,
               "title": "Il ritorno affannoso",
-              "recap": "Rascolnicov torna nella soffitta e, ancora terrorizzato, esce con gli oggetti sottratti."
+              "recap": "Rascolnicov torna nella soffitta e, ancora terrorizzato, esce con gli oggetti sottratti.",
+              "preview": "Rascolnicov torna precipitosamente alla soffitta, incapace di trovare pace."
             },
             {
               "id": "capitolo-09-micro-02",
@@ -9499,7 +9563,8 @@
               "seconds": 213,
               "minutes": 4,
               "title": "Un gesto senza spiegazione",
-              "recap": "Dopo essersi liberato degli oggetti, il giovane si domanda perché abbia commesso il delitto senza neppure interessarsi al bottino."
+              "recap": "Dopo essersi liberato degli oggetti, il giovane si domanda perché abbia commesso il delitto senza neppure interessarsi al bottino.",
+              "preview": "Il giovane si interroga sul significato delle proprie azioni."
             },
             {
               "id": "capitolo-09-micro-03",
@@ -9509,7 +9574,8 @@
               "seconds": 196,
               "minutes": 3,
               "title": "La visita all’amico",
-              "recap": "Rascolnicov si presenta da Rasumihin, ma respinge la sua disponibilità ad aiutarlo."
+              "recap": "Rascolnicov si presenta da Rasumihin, ma respinge la sua disponibilità ad aiutarlo.",
+              "preview": "Una visita a Rasumihin offre l’occasione di un confronto con il passato."
             },
             {
               "id": "capitolo-09-micro-04",
@@ -9519,7 +9585,8 @@
               "seconds": 215,
               "minutes": 4,
               "title": "Un aiuto rifiutato",
-              "recap": "Rasumihin propone un lavoro di traduzione, ma il giovane si allontana e attraversa la città in uno stato di agitazione."
+              "recap": "Rasumihin propone un lavoro di traduzione, ma il giovane si allontana e attraversa la città in uno stato di agitazione.",
+              "preview": "Rasumihin cerca un modo concreto per aiutare il vecchio amico."
             },
             {
               "id": "capitolo-09-micro-05",
@@ -9529,7 +9596,8 @@
               "seconds": 209,
               "minutes": 3,
               "title": "Una città divenuta estranea",
-              "recap": "Un gesto di carità e la vista di Pietroburgo accentuano il senso di estraneità di Rascolnicov, che torna a casa sconvolto."
+              "recap": "Un gesto di carità e la vista di Pietroburgo accentuano il senso di estraneità di Rascolnicov, che torna a casa sconvolto.",
+              "preview": "La città familiare assume agli occhi di Rascolnicov un aspetto estraneo."
             },
             {
               "id": "capitolo-09-micro-06",
@@ -9539,7 +9607,8 @@
               "seconds": 205,
               "minutes": 3,
               "title": "Le voci del delirio",
-              "recap": "Il giovane crede di udire una scena violenta sulle scale; Nastasia lo trova febbricitante e cerca di nutrirlo."
+              "recap": "Il giovane crede di udire una scena violenta sulle scale; Nastasia lo trova febbricitante e cerca di nutrirlo.",
+              "preview": "Rumori e impressioni confuse turbano il giovane nella sua stanza."
             },
             {
               "id": "capitolo-10-micro-01",
@@ -9549,7 +9618,8 @@
               "seconds": 215,
               "minutes": 4,
               "title": "Il ritorno alla coscienza",
-              "recap": "Dopo giorni di febbre e delirio, Rascolnicov si risveglia e ritrova Rasumihin al proprio capezzale."
+              "recap": "Dopo giorni di febbre e delirio, Rascolnicov si risveglia e ritrova Rasumihin al proprio capezzale.",
+              "preview": "Dopo giorni di malattia, Rascolnicov cerca di orientarsi fra le persone che lo circondano."
             },
             {
               "id": "capitolo-10-micro-02",
@@ -9559,7 +9629,8 @@
               "seconds": 214,
               "minutes": 4,
               "title": "Il denaro della madre",
-              "recap": "Un incaricato consegna il denaro inviato dalla madre, mentre Rasumihin organizza il pranzo e le cure dell’amico."
+              "recap": "Un incaricato consegna il denaro inviato dalla madre, mentre Rasumihin organizza il pranzo e le cure dell’amico.",
+              "preview": "Una somma inviata dalla madre arriva durante la convalescenza."
             },
             {
               "id": "capitolo-10-micro-03",
@@ -9569,7 +9640,8 @@
               "seconds": 214,
               "minutes": 4,
               "title": "Le premure di Rasumihin",
-              "recap": "Rasumihin assiste il convalescente e racconta come sia riuscito a rintracciarlo."
+              "recap": "Rasumihin assiste il convalescente e racconta come sia riuscito a rintracciarlo.",
+              "preview": "Rasumihin si occupa delle necessità quotidiane dell’amico."
             },
             {
               "id": "capitolo-10-micro-04",
@@ -9579,7 +9651,8 @@
               "seconds": 217,
               "minutes": 4,
               "title": "La questione della padrona",
-              "recap": "Rasumihin racconta i propri tentativi di risolvere la situazione con la padrona di casa; Rascolnicov ammette le difficoltà della madre."
+              "recap": "Rasumihin racconta i propri tentativi di risolvere la situazione con la padrona di casa; Rascolnicov ammette le difficoltà della madre.",
+              "preview": "La situazione con la padrona di casa torna al centro della conversazione."
             },
             {
               "id": "capitolo-10-micro-05",
@@ -9589,7 +9662,8 @@
               "seconds": 210,
               "minutes": 3,
               "title": "Le parole della febbre",
-              "recap": "Rasumihin spiega come ha sistemato il debito e ricorda alcune strane richieste dell’amico durante il delirio."
+              "recap": "Rasumihin spiega come ha sistemato il debito e ricorda alcune strane richieste dell’amico durante il delirio.",
+              "preview": "Le parole pronunciate durante la febbre preoccupano Rascolnicov."
             },
             {
               "id": "capitolo-10-micro-06",
@@ -9599,7 +9673,8 @@
               "seconds": 204,
               "minutes": 3,
               "title": "Il sospetto si risveglia",
-              "recap": "Rimasto solo, Rascolnicov si agita e teme che gli altri abbiano scoperto il suo segreto."
+              "recap": "Rimasto solo, Rascolnicov si agita e teme che gli altri abbiano scoperto il suo segreto.",
+              "preview": "Rimasto solo, il giovane cerca di ricostruire quanto accaduto durante la malattia."
             },
             {
               "id": "capitolo-10-micro-07",
@@ -9609,7 +9684,8 @@
               "seconds": 216,
               "minutes": 4,
               "title": "Il guardaroba del convalescente",
-              "recap": "Rasumihin torna con nuovi indumenti e cerca di coinvolgere l’amico nella scelta degli acquisti."
+              "recap": "Rasumihin torna con nuovi indumenti e cerca di coinvolgere l’amico nella scelta degli acquisti.",
+              "preview": "Rasumihin arriva con alcuni acquisti destinati al convalescente."
             },
             {
               "id": "capitolo-10-micro-08",
@@ -9619,7 +9695,8 @@
               "seconds": 222,
               "minutes": 4,
               "title": "L’arrivo del medico",
-              "recap": "Dopo aver presentato gli acquisti, Rasumihin accoglie con sollievo il medico Zosimov."
+              "recap": "Dopo aver presentato gli acquisti, Rasumihin accoglie con sollievo il medico Zosimov.",
+              "preview": "La visita di Zosimov introduce un nuovo interlocutore nella stanza."
             },
             {
               "id": "capitolo-11-micro-01",
@@ -9629,7 +9706,8 @@
               "seconds": 213,
               "minutes": 4,
               "title": "Il medico e gli amici",
-              "recap": "Zosimov visita Rascolnicov e discute con Rasumihin delle condizioni del malato e delle loro conoscenze."
+              "recap": "Zosimov visita Rascolnicov e discute con Rasumihin delle condizioni del malato e delle loro conoscenze.",
+              "preview": "Il medico e Rasumihin discutono delle condizioni del loro amico."
             },
             {
               "id": "capitolo-11-micro-02",
@@ -9639,7 +9717,8 @@
               "seconds": 211,
               "minutes": 4,
               "title": "Un’indagine discussa",
-              "recap": "La conversazione si sposta sulle indagini per il delitto e Rasumihin contesta le prime conclusioni degli investigatori."
+              "recap": "La conversazione si sposta sulle indagini per il delitto e Rasumihin contesta le prime conclusioni degli investigatori.",
+              "preview": "L’indagine sul delitto diventa argomento di una vivace discussione."
             },
             {
               "id": "capitolo-11-micro-03",
@@ -9649,7 +9728,8 @@
               "seconds": 207,
               "minutes": 3,
               "title": "Gli orecchini sospetti",
-              "recap": "Rasumihin racconta le dichiarazioni raccolte riguardo a Nicola e agli orecchini finiti nelle mani di Dusckin."
+              "recap": "Rasumihin racconta le dichiarazioni raccolte riguardo a Nicola e agli orecchini finiti nelle mani di Dusckin.",
+              "preview": "Alcuni oggetti attirano l’attenzione di chi cerca di ricostruire i fatti."
             },
             {
               "id": "capitolo-11-micro-04",
@@ -9659,7 +9739,8 @@
               "seconds": 210,
               "minutes": 4,
               "title": "Il racconto degli imbianchini",
-              "recap": "Vengono ricostruite le dichiarazioni e i movimenti dei due imbianchini coinvolti nell’indagine."
+              "recap": "Vengono ricostruite le dichiarazioni e i movimenti dei due imbianchini coinvolti nell’indagine.",
+              "preview": "Le dichiarazioni di due imbianchini offrono materia di discussione."
             },
             {
               "id": "capitolo-11-micro-05",
@@ -9669,7 +9750,8 @@
               "seconds": 199,
               "minutes": 3,
               "title": "La difesa di Nicola",
-              "recap": "Rasumihin sostiene che il comportamento dei due giovani non sia compatibile con l’accusa che grava su Nicola."
+              "recap": "Rasumihin sostiene che il comportamento dei due giovani non sia compatibile con l’accusa che grava su Nicola.",
+              "preview": "Rasumihin esamina il comportamento di Nicola alla luce delle accuse."
             },
             {
               "id": "capitolo-11-micro-06",
@@ -9679,7 +9761,8 @@
               "seconds": 222,
               "minutes": 4,
               "title": "Una logica da contestare",
-              "recap": "Rasumihin e Zosimov discutono le contraddizioni dell’indagine, prima dell’arrivo di un visitatore sconosciuto."
+              "recap": "Rasumihin e Zosimov discutono le contraddizioni dell’indagine, prima dell’arrivo di un visitatore sconosciuto.",
+              "preview": "Le incongruenze dell’indagine alimentano il confronto fra i due amici."
             },
             {
               "id": "capitolo-12-micro-01",
@@ -9689,7 +9772,8 @@
               "seconds": 229,
               "minutes": 4,
               "title": "Un ospite inatteso",
-              "recap": "Lugin arriva nella soffitta e viene accolto da Rasumihin in un ambiente assai diverso da quello che si aspettava."
+              "recap": "Lugin arriva nella soffitta e viene accolto da Rasumihin in un ambiente assai diverso da quello che si aspettava.",
+              "preview": "Un visitatore arriva nella modesta stanza di Rascolnicov."
             },
             {
               "id": "capitolo-12-micro-02",
@@ -9699,7 +9783,8 @@
               "seconds": 208,
               "minutes": 3,
               "title": "Il futuro cognato",
-              "recap": "Rascolnicov osserva con ostilità l’uomo che intende sposare sua sorella."
+              "recap": "Rascolnicov osserva con ostilità l’uomo che intende sposare sua sorella.",
+              "preview": "Il giovane osserva da vicino l’uomo che vuole sposare sua sorella."
             },
             {
               "id": "capitolo-12-micro-03",
@@ -9709,7 +9794,8 @@
               "seconds": 232,
               "minutes": 4,
               "title": "Le idee della nuova generazione",
-              "recap": "Lugin cerca di impressionare i presenti esponendo le proprie opinioni sul progresso."
+              "recap": "Lugin cerca di impressionare i presenti esponendo le proprie opinioni sul progresso.",
+              "preview": "Lugin espone le proprie idee sul progresso e sulla società."
             },
             {
               "id": "capitolo-12-micro-04",
@@ -9719,7 +9805,8 @@
               "seconds": 215,
               "minutes": 4,
               "title": "Prediche e contraddizioni",
-              "recap": "Rascolnicov e Rasumihin contestano le massime di Lugin; il discorso torna sull’indagine."
+              "recap": "Rascolnicov e Rasumihin contestano le massime di Lugin; il discorso torna sull’indagine.",
+              "preview": "Le convinzioni del visitatore suscitano obiezioni fra i presenti."
             },
             {
               "id": "capitolo-12-micro-05",
@@ -9729,7 +9816,8 @@
               "seconds": 230,
               "minutes": 4,
               "title": "Il prezzo di una moglie",
-              "recap": "Dopo la discussione sul delitto, Rascolnicov affronta Lugin sulle sue intenzioni matrimoniali."
+              "recap": "Dopo la discussione sul delitto, Rascolnicov affronta Lugin sulle sue intenzioni matrimoniali.",
+              "preview": "Il discorso si sposta sulle intenzioni matrimoniali di Lugin."
             },
             {
               "id": "capitolo-12-micro-06",
@@ -9739,7 +9827,8 @@
               "seconds": 213,
               "minutes": 4,
               "title": "La rottura con Lugin",
-              "recap": "Il confronto degenera e Rascolnicov, esasperato, chiede a tutti di lasciarlo solo."
+              "recap": "Il confronto degenera e Rascolnicov, esasperato, chiede a tutti di lasciarlo solo.",
+              "preview": "Il confronto fra Rascolnicov e il futuro cognato si fa più difficile."
             },
             {
               "id": "capitolo-13-micro-01",
@@ -9749,7 +9838,8 @@
               "seconds": 221,
               "minutes": 4,
               "title": "Di nuovo per strada",
-              "recap": "Rascolnicov si veste e torna nei quartieri che gli sono familiari, ripercorrendo luoghi legati ai suoi ricordi."
+              "recap": "Rascolnicov si veste e torna nei quartieri che gli sono familiari, ripercorrendo luoghi legati ai suoi ricordi.",
+              "preview": "Il giovane torna nelle strade e nei quartieri che conosce bene."
             },
             {
               "id": "capitolo-13-micro-02",
@@ -9759,7 +9849,8 @@
               "seconds": 211,
               "minutes": 4,
               "title": "In mezzo alla miseria",
-              "recap": "Il giovane attraversa le strade popolari e incontra donne che vivono di espedienti."
+              "recap": "Il giovane attraversa le strade popolari e incontra donne che vivono di espedienti.",
+              "preview": "La città popolare offre a Rascolnicov nuovi incontri con la miseria."
             },
             {
               "id": "capitolo-13-micro-03",
@@ -9769,7 +9860,8 @@
               "seconds": 223,
               "minutes": 4,
               "title": "I giornali e Zamiotov",
-              "recap": "Dopo aver dato del denaro a una donna, Rascolnicov cerca notizie sui giornali e incontra Zamiotov."
+              "recap": "Dopo aver dato del denaro a una donna, Rascolnicov cerca notizie sui giornali e incontra Zamiotov.",
+              "preview": "La ricerca di notizie conduce il giovane a un incontro con Zamiotov."
             },
             {
               "id": "capitolo-13-micro-04",
@@ -9779,7 +9871,8 @@
               "seconds": 213,
               "minutes": 4,
               "title": "Un gioco pericoloso",
-              "recap": "Rascolnicov provoca Zamiotov con allusioni inquietanti, suscitando in lui dubbi e sospetti."
+              "recap": "Rascolnicov provoca Zamiotov con allusioni inquietanti, suscitando in lui dubbi e sospetti.",
+              "preview": "Il colloquio con Zamiotov assume un tono sempre più ambiguo."
             },
             {
               "id": "capitolo-13-micro-05",
@@ -9789,7 +9882,8 @@
               "seconds": 208,
               "minutes": 3,
               "title": "La sfida dell’intelligenza",
-              "recap": "La conversazione si trasforma in una provocatoria discussione sulla condotta di chi commette un reato."
+              "recap": "La conversazione si trasforma in una provocatoria discussione sulla condotta di chi commette un reato.",
+              "preview": "Rascolnicov mette alla prova l’intelligenza del suo interlocutore."
             },
             {
               "id": "capitolo-13-micro-06",
@@ -9799,7 +9893,8 @@
               "seconds": 220,
               "minutes": 4,
               "title": "Una confessione provocatoria",
-              "recap": "Rascolnicov sfida Zamiotov con insinuazioni sul delitto e sul proprio comportamento in commissariato."
+              "recap": "Rascolnicov sfida Zamiotov con insinuazioni sul delitto e sul proprio comportamento in commissariato.",
+              "preview": "Le allusioni del giovane rendono la conversazione particolarmente delicata."
             },
             {
               "id": "capitolo-13-micro-07",
@@ -9809,7 +9904,8 @@
               "seconds": 218,
               "minutes": 4,
               "title": "L’ira di Rasumihin",
-              "recap": "Uscendo dal locale, Rascolnicov incontra l’amico, che cerca inutilmente di convincerlo a tornare a casa."
+              "recap": "Uscendo dal locale, Rascolnicov incontra l’amico, che cerca inutilmente di convincerlo a tornare a casa.",
+              "preview": "Rasumihin incontra l’amico lontano dalla sua stanza."
             },
             {
               "id": "capitolo-13-micro-08",
@@ -9819,7 +9915,8 @@
               "seconds": 223,
               "minutes": 4,
               "title": "Sul ponte",
-              "recap": "Rasumihin teme per la salute dell’amico; rimasto solo, Rascolnicov assiste a una scena drammatica sul ponte."
+              "recap": "Rasumihin teme per la salute dell’amico; rimasto solo, Rascolnicov assiste a una scena drammatica sul ponte.",
+              "preview": "Sul ponte, Rascolnicov osserva una scena che interrompe i suoi pensieri."
             },
             {
               "id": "capitolo-13-micro-09",
@@ -9829,7 +9926,8 @@
               "seconds": 207,
               "minutes": 3,
               "title": "Una donna salvata",
-              "recap": "La folla accorre e la donna viene soccorsa. Rascolnicov riprende a vagare, tormentato dai suoi pensieri."
+              "recap": "La folla accorre e la donna viene soccorsa. Rascolnicov riprende a vagare, tormentato dai suoi pensieri.",
+              "preview": "Una folla si raccoglie attorno a una donna in difficoltà."
             },
             {
               "id": "capitolo-13-micro-10",
@@ -9839,7 +9937,8 @@
               "seconds": 218,
               "minutes": 4,
               "title": "Il ritorno all’appartamento",
-              "recap": "Rascolnicov visita il luogo del delitto, dove gli operai stanno rinnovando le stanze, e li turba con le sue domande."
+              "recap": "Rascolnicov visita il luogo del delitto, dove gli operai stanno rinnovando le stanze, e li turba con le sue domande.",
+              "preview": "Il giovane si dirige verso un luogo carico di ricordi inquietanti."
             },
             {
               "id": "capitolo-13-micro-11",
@@ -9849,7 +9948,8 @@
               "seconds": 216,
               "minutes": 4,
               "title": "Una decisione sospesa",
-              "recap": "Le persone presenti non sanno come interpretare il suo comportamento. Il giovane si allontana, ancora indeciso sul proprio destino."
+              "recap": "Le persone presenti non sanno come interpretare il suo comportamento. Il giovane si allontana, ancora indeciso sul proprio destino.",
+              "preview": "Rascolnicov continua a interrogarsi su quale strada prendere."
             },
             {
               "id": "capitolo-14-micro-01",
@@ -9859,7 +9959,8 @@
               "seconds": 216,
               "minutes": 4,
               "title": "L’incidente nella strada",
-              "recap": "Rascolnicov riconosce Marmeladov, gravemente ferito da una carrozza, e si adopera per farlo riportare a casa."
+              "recap": "Rascolnicov riconosce Marmeladov, gravemente ferito da una carrozza, e si adopera per farlo riportare a casa.",
+              "preview": "Una scena insolita in strada attira l’attenzione del giovane."
             },
             {
               "id": "capitolo-14-micro-02",
@@ -9869,7 +9970,8 @@
               "seconds": 218,
               "minutes": 4,
               "title": "La disgrazia sulla soglia",
-              "recap": "Caterina Ivànovna e i bambini vengono sconvolti dall’arrivo di Marmeladov ferito."
+              "recap": "Caterina Ivànovna e i bambini vengono sconvolti dall’arrivo di Marmeladov ferito.",
+              "preview": "Nella casa di Caterina Ivànovna, un avvenimento improvviso sconvolge la quotidianità."
             },
             {
               "id": "capitolo-14-micro-03",
@@ -9879,7 +9981,8 @@
               "seconds": 205,
               "minutes": 3,
               "title": "I primi soccorsi",
-              "recap": "Rascolnicov cerca di assistere il ferito e di tranquillizzare la famiglia, mentre accorrono i vicini."
+              "recap": "Rascolnicov cerca di assistere il ferito e di tranquillizzare la famiglia, mentre accorrono i vicini.",
+              "preview": "Rascolnicov cerca di rendersi utile mentre i vicini accorrono."
             },
             {
               "id": "capitolo-14-micro-04",
@@ -9889,7 +9992,8 @@
               "seconds": 213,
               "minutes": 4,
               "title": "L’orgoglio nella disperazione",
-              "recap": "Caterina affronta i curiosi e la padrona di casa; il medico arriva per esaminare Marmeladov."
+              "recap": "Caterina affronta i curiosi e la padrona di casa; il medico arriva per esaminare Marmeladov.",
+              "preview": "Caterina affronta le persone che si affollano nella sua abitazione."
             },
             {
               "id": "capitolo-14-micro-05",
@@ -9899,7 +10003,8 @@
               "seconds": 218,
               "minutes": 4,
               "title": "Una speranza ormai fragile",
-              "recap": "Il medico constata la gravità delle ferite e un sacerdote cerca di confortare la famiglia."
+              "recap": "Il medico constata la gravità delle ferite e un sacerdote cerca di confortare la famiglia.",
+              "preview": "La famiglia attende notizie dal medico in un clima di crescente angoscia."
             },
             {
               "id": "capitolo-14-micro-06",
@@ -9909,7 +10014,8 @@
               "seconds": 215,
               "minutes": 4,
               "title": "L’ultimo perdono",
-              "recap": "Marmeladov muore davanti ai suoi cari; Rascolnicov offre il proprio aiuto a Caterina."
+              "recap": "Marmeladov muore davanti ai suoi cari; Rascolnicov offre il proprio aiuto a Caterina.",
+              "preview": "Intorno a Marmeladov si raccolgono le persone a lui più vicine."
             },
             {
               "id": "capitolo-14-micro-07",
@@ -9919,7 +10025,8 @@
               "seconds": 206,
               "minutes": 3,
               "title": "La gratitudine di Paolina",
-              "recap": "Rascolnicov lascia denaro alla famiglia e viene raggiunto da Paolina, con cui parla dei suoi cari."
+              "recap": "Rascolnicov lascia denaro alla famiglia e viene raggiunto da Paolina, con cui parla dei suoi cari.",
+              "preview": "Rascolnicov incontra la piccola Paolina dopo aver lasciato la famiglia."
             },
             {
               "id": "capitolo-14-micro-08",
@@ -9929,7 +10036,8 @@
               "seconds": 218,
               "minutes": 4,
               "title": "Una nuova energia",
-              "recap": "Le parole della bambina restituiscono a Rascolnicov un improvviso slancio vitale; il giovane raggiunge Rasumihin."
+              "recap": "Le parole della bambina restituiscono a Rascolnicov un improvviso slancio vitale; il giovane raggiunge Rasumihin.",
+              "preview": "Le parole di una bambina accompagnano il giovane nel suo cammino."
             },
             {
               "id": "capitolo-14-micro-09",
@@ -9939,7 +10047,8 @@
               "seconds": 216,
               "minutes": 4,
               "title": "I sospetti del medico",
-              "recap": "Rasumihin racconta all’amico le preoccupazioni di Zosimov e le impressioni suscitate dal colloquio con Zamiotov."
+              "recap": "Rasumihin racconta all’amico le preoccupazioni di Zosimov e le impressioni suscitate dal colloquio con Zamiotov.",
+              "preview": "Rasumihin racconta all’amico le impressioni del medico."
             },
             {
               "id": "capitolo-14-micro-10",
@@ -9949,7 +10058,8 @@
               "seconds": 216,
               "minutes": 4,
               "title": "L’abbraccio inatteso",
-              "recap": "Tornato a casa, Rascolnicov trova la madre e la sorella ad aspettarlo; l’emozione lo sopraffà."
+              "recap": "Tornato a casa, Rascolnicov trova la madre e la sorella ad aspettarlo; l’emozione lo sopraffà.",
+              "preview": "Il ritorno nella soffitta riserva a Rascolnicov una visita inattesa."
             }
           ]
         },
@@ -9965,7 +10075,8 @@
               "seconds": 206,
               "minutes": 3,
               "title": "Un ultimatum a Dunia",
-              "recap": "Rascolnicov si riprende e racconta alla madre e alla sorella il suo scontro con Lugin."
+              "recap": "Rascolnicov si riprende e racconta alla madre e alla sorella il suo scontro con Lugin.",
+              "preview": "La presenza della madre e della sorella riporta in primo piano la questione delle nozze."
             },
             {
               "id": "capitolo-15-micro-02",
@@ -9975,7 +10086,8 @@
               "seconds": 215,
               "minutes": 4,
               "title": "Una separazione dolorosa",
-              "recap": "Il giovane ribadisce la propria opposizione alle nozze; Rasumihin accompagna le due donne fuori dalla stanza."
+              "recap": "Il giovane ribadisce la propria opposizione alle nozze; Rasumihin accompagna le due donne fuori dalla stanza.",
+              "preview": "La tensione familiare rende difficile proseguire il colloquio."
             },
             {
               "id": "capitolo-15-micro-03",
@@ -9985,7 +10097,8 @@
               "seconds": 212,
               "minutes": 4,
               "title": "La promessa di Rasumihin",
-              "recap": "Rasumihin convince le donne a lasciare riposare Rodia e promette di tenerle informate."
+              "recap": "Rasumihin convince le donne a lasciare riposare Rodia e promette di tenerle informate.",
+              "preview": "Rasumihin cerca di rassicurare le due donne sulle condizioni di Rodia."
             },
             {
               "id": "capitolo-15-micro-04",
@@ -9995,7 +10108,8 @@
               "seconds": 202,
               "minutes": 3,
               "title": "Confidenze nella notte",
-              "recap": "Durante il tragitto, Rasumihin si lascia andare a discorsi appassionati e critica l’alloggio scelto da Lugin."
+              "recap": "Durante il tragitto, Rasumihin si lascia andare a discorsi appassionati e critica l’alloggio scelto da Lugin.",
+              "preview": "Durante il tragitto notturno, l’amico si lascia andare a confidenze."
             },
             {
               "id": "capitolo-15-micro-05",
@@ -10005,7 +10119,8 @@
               "seconds": 200,
               "minutes": 3,
               "title": "Una notte di preoccupazioni",
-              "recap": "Rasumihin rassicura madre e figlia, promettendo di tornare presto con il medico."
+              "recap": "Rasumihin rassicura madre e figlia, promettendo di tornare presto con il medico.",
+              "preview": "Madre e figlia cercano conforto nelle parole di Rasumihin."
             },
             {
               "id": "capitolo-15-micro-06",
@@ -10015,7 +10130,8 @@
               "seconds": 214,
               "minutes": 4,
               "title": "Il fascino di Dunia",
-              "recap": "Il narratore descrive Dunia e sua madre, mentre Rasumihin torna con notizie e con Zosimov."
+              "recap": "Il narratore descrive Dunia e sua madre, mentre Rasumihin torna con notizie e con Zosimov.",
+              "preview": "Dunia e sua madre emergono attraverso i loro gesti e il loro carattere."
             },
             {
               "id": "capitolo-15-micro-07",
@@ -10025,7 +10141,8 @@
               "seconds": 211,
               "minutes": 4,
               "title": "Le rassicurazioni di Zosimov",
-              "recap": "Il medico tranquillizza le donne sulle condizioni di Rodia e poi discute con Rasumihin."
+              "recap": "Il medico tranquillizza le donne sulle condizioni di Rodia e poi discute con Rasumihin.",
+              "preview": "Zosimov parla alle donne della salute di Rodia."
             },
             {
               "id": "capitolo-15-micro-08",
@@ -10035,7 +10152,8 @@
               "seconds": 209,
               "minutes": 3,
               "title": "Una veglia per l’amico",
-              "recap": "Rasumihin organizza la sorveglianza notturna del malato e parla con Zosimov della padrona di casa."
+              "recap": "Rasumihin organizza la sorveglianza notturna del malato e parla con Zosimov della padrona di casa.",
+              "preview": "Rasumihin si preoccupa di organizzare le cure dell’amico durante la notte."
             },
             {
               "id": "capitolo-16-micro-01",
@@ -10045,7 +10163,8 @@
               "seconds": 190,
               "minutes": 3,
               "title": "Il mattino di Rasumihin",
-              "recap": "Risvegliatosi, Rasumihin ripensa con imbarazzo alla sera precedente e si prepara a incontrare le due donne."
+              "recap": "Risvegliatosi, Rasumihin ripensa con imbarazzo alla sera precedente e si prepara a incontrare le due donne.",
+              "preview": "Al mattino, l’amico ripensa alla propria condotta della sera precedente."
             },
             {
               "id": "capitolo-16-micro-02",
@@ -10055,7 +10174,8 @@
               "seconds": 201,
               "minutes": 3,
               "title": "Le preoccupazioni del medico",
-              "recap": "Rasumihin si prepara alla visita e discute con Zosimov del comportamento di Rodia e delle voci che circolano."
+              "recap": "Rasumihin si prepara alla visita e discute con Zosimov del comportamento di Rodia e delle voci che circolano.",
+              "preview": "Il comportamento di Rodia suscita nuove riflessioni fra Rasumihin e il medico."
             },
             {
               "id": "capitolo-16-micro-03",
@@ -10065,7 +10185,8 @@
               "seconds": 190,
               "minutes": 3,
               "title": "Una famiglia in cerca di risposte",
-              "recap": "Rasumihin incontra madre e sorella di Rodia, che gli chiedono spiegazioni sul suo stato."
+              "recap": "Rasumihin incontra madre e sorella di Rodia, che gli chiedono spiegazioni sul suo stato.",
+              "preview": "Madre e figlia cercano di comprendere ciò che sta accadendo al giovane."
             },
             {
               "id": "capitolo-16-micro-04",
@@ -10075,7 +10196,8 @@
               "seconds": 199,
               "minutes": 3,
               "title": "La povertà dietro il decoro",
-              "recap": "Rasumihin nota le difficoltà economiche delle donne e ascolta i ricordi della madre sul carattere del figlio."
+              "recap": "Rasumihin nota le difficoltà economiche delle donne e ascolta i ricordi della madre sul carattere del figlio.",
+              "preview": "Dietro le apparenze dignitose, Rasumihin intravede le difficoltà delle due donne."
             },
             {
               "id": "capitolo-16-micro-05",
@@ -10085,7 +10207,8 @@
               "seconds": 198,
               "minutes": 3,
               "title": "Una lettera inquietante",
-              "recap": "Pulcheria racconta le proprie inquietudini sul matrimonio e mostra a Rasumihin la lettera ricevuta da Lugin."
+              "recap": "Pulcheria racconta le proprie inquietudini sul matrimonio e mostra a Rasumihin la lettera ricevuta da Lugin.",
+              "preview": "Pulcheria condivide con Rasumihin una comunicazione ricevuta da Lugin."
             },
             {
               "id": "capitolo-16-micro-06",
@@ -10095,7 +10218,8 @@
               "seconds": 193,
               "minutes": 3,
               "title": "Le condizioni di Lugin",
-              "recap": "La lettera impone condizioni all’incontro familiare e accusa Rodia di aver speso il denaro in modo discutibile."
+              "recap": "La lettera impone condizioni all’incontro familiare e accusa Rodia di aver speso il denaro in modo discutibile.",
+              "preview": "Le richieste contenute nella lettera suscitano interrogativi sul prossimo incontro."
             },
             {
               "id": "capitolo-16-micro-07",
@@ -10105,7 +10229,8 @@
               "seconds": 196,
               "minutes": 3,
               "title": "Verso la casa di Rodia",
-              "recap": "Dunia decide di consultare il fratello; durante il tragitto emerge la notizia della morte di Marta Petrovna."
+              "recap": "Dunia decide di consultare il fratello; durante il tragitto emerge la notizia della morte di Marta Petrovna.",
+              "preview": "Dunia e sua madre si dirigono verso l’abitazione del giovane."
             },
             {
               "id": "capitolo-17-micro-01",
@@ -10115,7 +10240,8 @@
               "seconds": 209,
               "minutes": 3,
               "title": "Un difficile ricongiungimento",
-              "recap": "Zosimov rassicura la famiglia sulle condizioni di Rodia, che ringrazia Rasumihin per le cure ricevute."
+              "recap": "Zosimov rassicura la famiglia sulle condizioni di Rodia, che ringrazia Rasumihin per le cure ricevute.",
+              "preview": "La famiglia si ritrova nella stanza di Rodia, assistito dal medico."
             },
             {
               "id": "capitolo-17-micro-02",
@@ -10125,7 +10251,8 @@
               "seconds": 194,
               "minutes": 3,
               "title": "La riconciliazione",
-              "recap": "Rodia cerca di ristabilire la serenità con Dunia e ascolta il racconto della notte precedente."
+              "recap": "Rodia cerca di ristabilire la serenità con Dunia e ascolta il racconto della notte precedente.",
+              "preview": "Rodia cerca un nuovo equilibrio nel rapporto con la sorella."
             },
             {
               "id": "capitolo-17-micro-03",
@@ -10135,7 +10262,8 @@
               "seconds": 204,
               "minutes": 3,
               "title": "Un disagio crescente",
-              "recap": "La conversazione sulla salute e sul comportamento di Rodia lascia tutti in un silenzio imbarazzato."
+              "recap": "La conversazione sulla salute e sul comportamento di Rodia lascia tutti in un silenzio imbarazzato.",
+              "preview": "La conversazione familiare rivela un disagio difficile da nascondere."
             },
             {
               "id": "capitolo-17-micro-04",
@@ -10145,7 +10273,8 @@
               "seconds": 202,
               "minutes": 3,
               "title": "La paura negli occhi dei familiari",
-              "recap": "Rodia percepisce il timore della madre e della sorella, mentre Dunia gli parla con franchezza."
+              "recap": "Rodia percepisce il timore della madre e della sorella, mentre Dunia gli parla con franchezza.",
+              "preview": "Il giovane osserva le reazioni della madre e di Dunia."
             },
             {
               "id": "capitolo-17-micro-05",
@@ -10155,7 +10284,8 @@
               "seconds": 199,
               "minutes": 3,
               "title": "Il ricordo di un amore",
-              "recap": "Dopo la visita del medico, Rodia rievoca il suo antico legame con la figlia della padrona di casa."
+              "recap": "Dopo la visita del medico, Rodia rievoca il suo antico legame con la figlia della padrona di casa.",
+              "preview": "Un ricordo sentimentale del passato riaffiora durante il colloquio."
             },
             {
               "id": "capitolo-17-micro-06",
@@ -10165,7 +10295,8 @@
               "seconds": 213,
               "minutes": 4,
               "title": "La scelta di Dunia",
-              "recap": "Rodia ribadisce la propria opposizione alle nozze; Dunia difende la sua decisione e gli mostra la lettera di Lugin."
+              "recap": "Rodia ribadisce la propria opposizione alle nozze; Dunia difende la sua decisione e gli mostra la lettera di Lugin.",
+              "preview": "Dunia spiega al fratello la propria posizione sul matrimonio."
             },
             {
               "id": "capitolo-17-micro-07",
@@ -10175,7 +10306,8 @@
               "seconds": 199,
               "minutes": 3,
               "title": "Una spiegazione necessaria",
-              "recap": "Rodia contesta le accuse contenute nella lettera e Dunia decide di affrontare apertamente il fidanzato."
+              "recap": "Rodia contesta le accuse contenute nella lettera e Dunia decide di affrontare apertamente il fidanzato.",
+              "preview": "La lettera di Lugin richiede un confronto più aperto fra i familiari."
             },
             {
               "id": "capitolo-18-micro-01",
@@ -10185,7 +10317,8 @@
               "seconds": 219,
               "minutes": 4,
               "title": "La visita di Sonia",
-              "recap": "Sonia arriva timidamente nella stanza di Rascolnicov, davanti alla madre e alla sorella di lui."
+              "recap": "Sonia arriva timidamente nella stanza di Rascolnicov, davanti alla madre e alla sorella di lui.",
+              "preview": "Una giovane visitatrice entra timidamente nella stanza di Rascolnicov."
             },
             {
               "id": "capitolo-18-micro-02",
@@ -10195,7 +10328,8 @@
               "seconds": 220,
               "minutes": 4,
               "title": "Un invito per il funerale",
-              "recap": "Sonia riferisce le difficoltà della famiglia dopo la morte di Marmeladov; Dunia la saluta con rispetto."
+              "recap": "Sonia riferisce le difficoltà della famiglia dopo la morte di Marmeladov; Dunia la saluta con rispetto.",
+              "preview": "Sonia parla alla famiglia delle difficoltà vissute negli ultimi giorni."
             },
             {
               "id": "capitolo-18-micro-03",
@@ -10205,7 +10339,8 @@
               "seconds": 226,
               "minutes": 4,
               "title": "L’orologio di famiglia",
-              "recap": "Mentre la madre si interroga sulla nuova conoscenza, Rodia parla a Rasumihin dei propri oggetti impegnati."
+              "recap": "Mentre la madre si interroga sulla nuova conoscenza, Rodia parla a Rasumihin dei propri oggetti impegnati.",
+              "preview": "Un oggetto di valore affettivo induce Rodia a chiedere consiglio all’amico."
             },
             {
               "id": "capitolo-18-micro-04",
@@ -10215,7 +10350,8 @@
               "seconds": 219,
               "minutes": 4,
               "title": "Un incontro da organizzare",
-              "recap": "Rodia chiede consiglio per rivolgersi a Porfirio; Sonia riparte e viene seguita da uno sconosciuto."
+              "recap": "Rodia chiede consiglio per rivolgersi a Porfirio; Sonia riparte e viene seguita da uno sconosciuto.",
+              "preview": "Rodia e Rasumihin cercano il modo di rivolgersi al giudice istruttore."
             },
             {
               "id": "capitolo-18-micro-05",
@@ -10225,7 +10361,8 @@
               "seconds": 221,
               "minutes": 4,
               "title": "L’uomo misterioso",
-              "recap": "Uno sconosciuto segue Sonia, mentre Rasumihin manifesta entusiasmo per l’imminente incontro con Porfirio."
+              "recap": "Uno sconosciuto segue Sonia, mentre Rasumihin manifesta entusiasmo per l’imminente incontro con Porfirio.",
+              "preview": "Uno sconosciuto osserva Sonia mentre i due amici preparano il loro incontro."
             },
             {
               "id": "capitolo-18-micro-06",
@@ -10235,7 +10372,8 @@
               "seconds": 222,
               "minutes": 4,
               "title": "Una risata complice",
-              "recap": "Rodia scherza sull’agitazione dell’amico e i due arrivano insieme a casa del giudice istruttore."
+              "recap": "Rodia scherza sull’agitazione dell’amico e i due arrivano insieme a casa del giudice istruttore.",
+              "preview": "Le battute di Rodia accompagnano il cammino verso casa di Porfirio."
             },
             {
               "id": "capitolo-19-micro-01",
@@ -10245,7 +10383,8 @@
               "seconds": 205,
               "minutes": 3,
               "title": "In casa di Porfirio",
-              "recap": "Rodia e Rasumihin entrano ridendo, trovando Porfirio e Zamiotov ad attenderli."
+              "recap": "Rodia e Rasumihin entrano ridendo, trovando Porfirio e Zamiotov ad attenderli.",
+              "preview": "Il giovane si trova per la prima volta di fronte al giudice istruttore."
             },
             {
               "id": "capitolo-19-micro-02",
@@ -10255,7 +10394,8 @@
               "seconds": 229,
               "minutes": 4,
               "title": "Gli oggetti impegnati",
-              "recap": "Rodia espone la propria richiesta riguardo ai pegni e sottolinea il valore affettivo dell’orologio."
+              "recap": "Rodia espone la propria richiesta riguardo ai pegni e sottolinea il valore affettivo dell’orologio.",
+              "preview": "Rodia espone una richiesta relativa ai propri oggetti impegnati."
             },
             {
               "id": "capitolo-19-micro-03",
@@ -10265,7 +10405,8 @@
               "seconds": 209,
               "minutes": 3,
               "title": "Domande indiscrete",
-              "recap": "Porfirio si informa sulla famiglia e sulla malattia di Rodia, che teme di essere osservato con sospetto."
+              "recap": "Porfirio si informa sulla famiglia e sulla malattia di Rodia, che teme di essere osservato con sospetto.",
+              "preview": "Alcune domande del giudice accrescono la tensione del colloquio."
             },
             {
               "id": "capitolo-19-micro-04",
@@ -10275,7 +10416,8 @@
               "seconds": 224,
               "minutes": 4,
               "title": "Una calma apparente",
-              "recap": "Rasumihin ricorda il denaro donato ai Marmeladov, mentre Rodia cerca di interpretare ogni parola del giudice."
+              "recap": "Rasumihin ricorda il denaro donato ai Marmeladov, mentre Rodia cerca di interpretare ogni parola del giudice.",
+              "preview": "Rodia cerca di interpretare le osservazioni dei presenti senza tradire l’agitazione."
             },
             {
               "id": "capitolo-19-micro-05",
@@ -10285,7 +10427,8 @@
               "seconds": 223,
               "minutes": 4,
               "title": "Delitto e società",
-              "recap": "La discussione si sposta sulle teorie sociali e sull’influenza dell’ambiente nella genesi del delitto."
+              "recap": "La discussione si sposta sulle teorie sociali e sull’influenza dell’ambiente nella genesi del delitto.",
+              "preview": "La conversazione si sposta sul rapporto fra il crimine e la società."
             },
             {
               "id": "capitolo-19-micro-06",
@@ -10295,7 +10438,8 @@
               "seconds": 211,
               "minutes": 4,
               "title": "L’articolo dimenticato",
-              "recap": "Porfirio rivela di aver letto un articolo di Rodia e lo interroga sulle idee che vi sono esposte."
+              "recap": "Porfirio rivela di aver letto un articolo di Rodia e lo interroga sulle idee che vi sono esposte.",
+              "preview": "Un vecchio scritto di Rodia torna inaspettatamente al centro del colloquio."
             },
             {
               "id": "capitolo-19-micro-07",
@@ -10305,7 +10449,8 @@
               "seconds": 213,
               "minutes": 4,
               "title": "Il diritto degli uomini eccezionali",
-              "recap": "Rodia chiarisce la propria teoria sugli uomini capaci di oltrepassare le leggi comuni."
+              "recap": "Rodia chiarisce la propria teoria sugli uomini capaci di oltrepassare le leggi comuni.",
+              "preview": "Il giovane illustra le proprie idee sui limiti delle leggi comuni."
             },
             {
               "id": "capitolo-19-micro-08",
@@ -10315,7 +10460,8 @@
               "seconds": 212,
               "minutes": 4,
               "title": "Due categorie di uomini",
-              "recap": "Rodia distingue gli uomini ordinari da quelli straordinari, mentre Porfirio ne mette alla prova le conclusioni."
+              "recap": "Rodia distingue gli uomini ordinari da quelli straordinari, mentre Porfirio ne mette alla prova le conclusioni.",
+              "preview": "Porfirio interroga Rodia sulle distinzioni che propone fra gli uomini."
             },
             {
               "id": "capitolo-19-micro-09",
@@ -10325,7 +10471,8 @@
               "seconds": 225,
               "minutes": 4,
               "title": "Il rischio dell’errore",
-              "recap": "Porfirio solleva il problema di chi si ritenga erroneamente superiore alle regole comuni."
+              "recap": "Porfirio solleva il problema di chi si ritenga erroneamente superiore alle regole comuni.",
+              "preview": "La discussione affronta il pericolo di ritenersi superiori agli altri."
             },
             {
               "id": "capitolo-19-micro-10",
@@ -10335,7 +10482,8 @@
               "seconds": 221,
               "minutes": 4,
               "title": "Una teoria personale",
-              "recap": "Le domande del giudice diventano sempre più personali, ma Rodia cerca di sottrarsi alle implicazioni."
+              "recap": "Le domande del giudice diventano sempre più personali, ma Rodia cerca di sottrarsi alle implicazioni.",
+              "preview": "Le domande del giudice assumono un carattere più personale."
             },
             {
               "id": "capitolo-19-micro-11",
@@ -10345,7 +10493,8 @@
               "seconds": 212,
               "minutes": 4,
               "title": "L’ultima domanda di Porfirio",
-              "recap": "Prima del congedo, Porfirio pone una domanda insidiosa; i due amici escono turbati."
+              "recap": "Prima del congedo, Porfirio pone una domanda insidiosa; i due amici escono turbati.",
+              "preview": "Prima di congedarsi, Rodia deve affrontare un’ultima domanda."
             },
             {
               "id": "capitolo-20-micro-01",
@@ -10355,7 +10504,8 @@
               "seconds": 205,
               "minutes": 3,
               "title": "Dubbi sull’interrogatorio",
-              "recap": "Rodia e Rasumihin discutono del colloquio con Porfirio e delle intenzioni che potrebbero nascondersi dietro le sue domande."
+              "recap": "Rodia e Rasumihin discutono del colloquio con Porfirio e delle intenzioni che potrebbero nascondersi dietro le sue domande.",
+              "preview": "I due amici ripensano alle parole del giudice dopo aver lasciato la sua casa."
             },
             {
               "id": "capitolo-20-micro-02",
@@ -10365,7 +10515,8 @@
               "seconds": 218,
               "minutes": 4,
               "title": "Una paura persistente",
-              "recap": "Rasumihin promette di chiarire la situazione, ma Rodia continua a temere che qualcosa possa accusarlo."
+              "recap": "Rasumihin promette di chiarire la situazione, ma Rodia continua a temere che qualcosa possa accusarlo.",
+              "preview": "Rodia continua a interrogarsi sulle circostanze del colloquio."
             },
             {
               "id": "capitolo-20-micro-03",
@@ -10375,7 +10526,8 @@
               "seconds": 213,
               "minutes": 4,
               "title": "L’accusa dello sconosciuto",
-              "recap": "Un uomo sconosciuto chiama Rodia assassino, lasciandolo in preda allo sgomento."
+              "recap": "Un uomo sconosciuto chiama Rodia assassino, lasciandolo in preda allo sgomento.",
+              "preview": "L’incontro con uno sconosciuto interrompe le riflessioni del giovane."
             },
             {
               "id": "capitolo-20-micro-04",
@@ -10385,7 +10537,8 @@
               "seconds": 211,
               "minutes": 4,
               "title": "Il mito di Napoleone",
-              "recap": "Rodia ripensa alla propria teoria e al contrasto fra le sue ambizioni e la realtà delle sue azioni."
+              "recap": "Rodia ripensa alla propria teoria e al contrasto fra le sue ambizioni e la realtà delle sue azioni.",
+              "preview": "La figura di Napoleone torna al centro delle considerazioni di Rodia."
             },
             {
               "id": "capitolo-20-micro-05",
@@ -10395,7 +10548,8 @@
               "seconds": 212,
               "minutes": 4,
               "title": "Il crollo dell’illusione",
-              "recap": "Il giovane si tormenta per il fallimento delle proprie aspirazioni e per il ricordo delle vittime."
+              "recap": "Il giovane si tormenta per il fallimento delle proprie aspirazioni e per il ricordo delle vittime.",
+              "preview": "Il giovane si misura con la distanza fra le proprie idee e la realtà."
             },
             {
               "id": "capitolo-20-micro-06",
@@ -10405,7 +10559,8 @@
               "seconds": 211,
               "minutes": 4,
               "title": "Il sogno e il visitatore",
-              "recap": "Un incubo angosciante lascia il posto alla presenza inattesa di Svidrigailov."
+              "recap": "Un incubo angosciante lascia il posto alla presenza inattesa di Svidrigailov.",
+              "preview": "Nella soffitta, sogno e veglia si confondono ancora una volta."
             }
           ]
         },
@@ -10421,7 +10576,8 @@
               "seconds": 194,
               "minutes": 3,
               "title": "L’inatteso Svidrigailov",
-              "recap": "Rodia accoglie con diffidenza Svidrigailov, che cerca di giustificare il proprio comportamento verso Dunia e la moglie."
+              "recap": "Rodia accoglie con diffidenza Svidrigailov, che cerca di giustificare il proprio comportamento verso Dunia e la moglie.",
+              "preview": "Rodia deve confrontarsi con l’uomo legato al passato di Dunia."
             },
             {
               "id": "capitolo-21-micro-02",
@@ -10431,7 +10587,8 @@
               "seconds": 200,
               "minutes": 3,
               "title": "Confessioni senza pudore",
-              "recap": "Svidrigailov parla della sua condotta e suscita nel giovane crescente diffidenza."
+              "recap": "Svidrigailov parla della sua condotta e suscita nel giovane crescente diffidenza.",
+              "preview": "Il visitatore parla di sé con una franchezza che mette Rodia a disagio."
             },
             {
               "id": "capitolo-21-micro-03",
@@ -10441,7 +10598,8 @@
               "seconds": 200,
               "minutes": 3,
               "title": "Il matrimonio con Marta Petrovna",
-              "recap": "Il visitatore ripercorre i propri rapporti con la moglie e la vita trascorsa in provincia."
+              "recap": "Il visitatore ripercorre i propri rapporti con la moglie e la vita trascorsa in provincia.",
+              "preview": "Svidrigailov rievoca gli anni trascorsi con Marta Petrovna."
             },
             {
               "id": "capitolo-21-micro-04",
@@ -10451,7 +10609,8 @@
               "seconds": 197,
               "minutes": 3,
               "title": "Le apparizioni della moglie",
-              "recap": "Svidrigailov racconta di aver visto Marta Petrovna dopo la morte, lasciando Rodia perplesso."
+              "recap": "Svidrigailov racconta di aver visto Marta Petrovna dopo la morte, lasciando Rodia perplesso.",
+              "preview": "Il racconto del visitatore assume un tono insolito e perturbante."
             },
             {
               "id": "capitolo-21-micro-05",
@@ -10461,7 +10620,8 @@
               "seconds": 202,
               "minutes": 3,
               "title": "Due uomini della stessa pasta",
-              "recap": "I due discutono di fantasmi e dell’aldilà; Svidrigailov insiste su una presunta affinità fra loro."
+              "recap": "I due discutono di fantasmi e dell’aldilà; Svidrigailov insiste su una presunta affinità fra loro.",
+              "preview": "I due interlocutori si confrontano su fantasmi, aldilà e affinità personali."
             },
             {
               "id": "capitolo-21-micro-06",
@@ -10471,7 +10631,8 @@
               "seconds": 200,
               "minutes": 3,
               "title": "Un’offerta per Dunia",
-              "recap": "Svidrigailov chiarisce lo scopo della visita e propone di offrire a Dunia diecimila rubli."
+              "recap": "Svidrigailov chiarisce lo scopo della visita e propone di offrire a Dunia diecimila rubli.",
+              "preview": "Svidrigailov espone le ragioni che lo hanno condotto da Rodia."
             },
             {
               "id": "capitolo-21-micro-07",
@@ -10481,7 +10642,8 @@
               "seconds": 196,
               "minutes": 3,
               "title": "Un incontro richiesto",
-              "recap": "Rodia diffida dell’offerta, mentre Svidrigailov insiste nel desiderio di vedere Dunia."
+              "recap": "Rodia diffida dell’offerta, mentre Svidrigailov insiste nel desiderio di vedere Dunia.",
+              "preview": "Il visitatore insiste nel voler parlare con Dunia."
             },
             {
               "id": "capitolo-22-micro-01",
@@ -10491,7 +10653,8 @@
               "seconds": 214,
               "minutes": 4,
               "title": "Verso il confronto familiare",
-              "recap": "Rodia racconta a Rasumihin della visita di Svidrigailov; entrambi raggiungono madre e sorella prima del confronto con Lugin."
+              "recap": "Rodia racconta a Rasumihin della visita di Svidrigailov; entrambi raggiungono madre e sorella prima del confronto con Lugin.",
+              "preview": "Rodia e Rasumihin si preparano al colloquio fra Lugin e la famiglia."
             },
             {
               "id": "capitolo-22-micro-02",
@@ -10501,7 +10664,8 @@
               "seconds": 234,
               "minutes": 4,
               "title": "Un incontro gelido",
-              "recap": "Lugin arriva e il colloquio familiare si apre in un clima di imbarazzo e diffidenza."
+              "recap": "Lugin arriva e il colloquio familiare si apre in un clima di imbarazzo e diffidenza.",
+              "preview": "L’arrivo di Lugin rende l’atmosfera familiare particolarmente tesa."
             },
             {
               "id": "capitolo-22-micro-03",
@@ -10511,7 +10675,8 @@
               "seconds": 218,
               "minutes": 4,
               "title": "Le ombre del passato",
-              "recap": "Lugin racconta gravi voci su Svidrigailov, mentre emergono nuove informazioni che riguardano Dunia."
+              "recap": "Lugin racconta gravi voci su Svidrigailov, mentre emergono nuove informazioni che riguardano Dunia.",
+              "preview": "Il discorso riporta alla luce vicende controverse del passato."
             },
             {
               "id": "capitolo-22-micro-04",
@@ -10521,7 +10686,8 @@
               "seconds": 226,
               "minutes": 4,
               "title": "La tensione sale",
-              "recap": "Rodia riferisce la visita di Svidrigailov e Lugin reagisce con crescente irritazione alle obiezioni dei presenti."
+              "recap": "Rodia riferisce la visita di Svidrigailov e Lugin reagisce con crescente irritazione alle obiezioni dei presenti.",
+              "preview": "Le parole di Rodia alimentano il disaccordo fra i presenti."
             },
             {
               "id": "capitolo-22-micro-05",
@@ -10531,7 +10697,8 @@
               "seconds": 211,
               "minutes": 4,
               "title": "Fratello o fidanzato",
-              "recap": "Lugin pretende la precedenza sull’affetto fraterno e Rodia contesta le sue accuse sul denaro donato ai Marmeladov."
+              "recap": "Lugin pretende la precedenza sull’affetto fraterno e Rodia contesta le sue accuse sul denaro donato ai Marmeladov.",
+              "preview": "Dunia si trova davanti alle richieste del fidanzato e alle obiezioni del fratello."
             },
             {
               "id": "capitolo-22-micro-06",
@@ -10541,7 +10708,8 @@
               "seconds": 229,
               "minutes": 4,
               "title": "La fine del fidanzamento",
-              "recap": "Dunia e la madre respingono le pretese di Lugin, che si allontana ancora convinto di poter recuperare la situazione."
+              "recap": "Dunia e la madre respingono le pretese di Lugin, che si allontana ancora convinto di poter recuperare la situazione.",
+              "preview": "Il confronto familiare giunge a un punto decisivo."
             },
             {
               "id": "capitolo-23-micro-01",
@@ -10551,7 +10719,8 @@
               "seconds": 194,
               "minutes": 3,
               "title": "L’orgoglio ferito di Lugin",
-              "recap": "Lugin ripensa alla rottura e alle ambizioni sociali che aveva legato al matrimonio con Dunia."
+              "recap": "Lugin ripensa alla rottura e alle ambizioni sociali che aveva legato al matrimonio con Dunia.",
+              "preview": "Lugin ripensa alle aspettative che aveva riposto nelle nozze."
             },
             {
               "id": "capitolo-23-micro-02",
@@ -10561,7 +10730,8 @@
               "seconds": 196,
               "minutes": 3,
               "title": "Una famiglia finalmente libera",
-              "recap": "Rasumihin accoglie con gioia la fine del fidanzamento, mentre Rodia riferisce le parole di Svidrigailov."
+              "recap": "Rasumihin accoglie con gioia la fine del fidanzamento, mentre Rodia riferisce le parole di Svidrigailov.",
+              "preview": "La famiglia discute delle nuove prospettive e delle parole di Svidrigailov."
             },
             {
               "id": "capitolo-23-micro-03",
@@ -10571,7 +10741,8 @@
               "seconds": 175,
               "minutes": 3,
               "title": "Un progetto per il futuro",
-              "recap": "Rasumihin offre la propria protezione a Dunia e propone di investire insieme in un’attività editoriale."
+              "recap": "Rasumihin offre la propria protezione a Dunia e propone di investire insieme in un’attività editoriale.",
+              "preview": "Rasumihin propone un progetto che potrebbe cambiare il futuro dei presenti."
             },
             {
               "id": "capitolo-23-micro-04",
@@ -10581,7 +10752,8 @@
               "seconds": 198,
               "minutes": 3,
               "title": "Una nuova strada",
-              "recap": "Dunia accoglie con entusiasmo il progetto di Rasumihin, ma Rodia manifesta un improvviso desiderio di allontanarsi."
+              "recap": "Dunia accoglie con entusiasmo il progetto di Rasumihin, ma Rodia manifesta un improvviso desiderio di allontanarsi.",
+              "preview": "Dunia e Rasumihin parlano delle possibilità che si aprono davanti a loro."
             },
             {
               "id": "capitolo-23-micro-05",
@@ -10591,7 +10763,8 @@
               "seconds": 196,
               "minutes": 3,
               "title": "Un addio incomprensibile",
-              "recap": "Rodia chiede ai familiari di lasciarlo solo; Rasumihin si impegna a sostenerli e a prendersi cura dell’amico."
+              "recap": "Rodia chiede ai familiari di lasciarlo solo; Rasumihin si impegna a sostenerli e a prendersi cura dell’amico.",
+              "preview": "Le richieste di Rodia lasciano i familiari disorientati."
             },
             {
               "id": "capitolo-24-micro-01",
@@ -10601,7 +10774,8 @@
               "seconds": 218,
               "minutes": 4,
               "title": "Nella stanza di Sonia",
-              "recap": "Rodia raggiunge Sonia nella sua modesta abitazione e la invita a parlare con lui."
+              "recap": "Rodia raggiunge Sonia nella sua modesta abitazione e la invita a parlare con lui.",
+              "preview": "Rodia raggiunge Sonia nella sua modesta abitazione."
             },
             {
               "id": "capitolo-24-micro-02",
@@ -10611,7 +10785,8 @@
               "seconds": 215,
               "minutes": 4,
               "title": "La generosità di Sonia",
-              "recap": "Sonia difende Caterina Ivànovna e descrive la sua malattia e l’affanno per i preparativi del funerale."
+              "recap": "Sonia difende Caterina Ivànovna e descrive la sua malattia e l’affanno per i preparativi del funerale.",
+              "preview": "Sonia parla con affetto delle difficoltà di Caterina Ivànovna."
             },
             {
               "id": "capitolo-24-micro-03",
@@ -10621,7 +10796,8 @@
               "seconds": 238,
               "minutes": 4,
               "title": "Sogni contro la miseria",
-              "recap": "Sonia racconta i progetti irrealizzabili di Caterina; Rodia la confronta con il futuro incerto dei bambini."
+              "recap": "Sonia racconta i progetti irrealizzabili di Caterina; Rodia la confronta con il futuro incerto dei bambini.",
+              "preview": "I progetti di Caterina si scontrano con le preoccupazioni per i bambini."
             },
             {
               "id": "capitolo-24-micro-04",
@@ -10631,7 +10807,8 @@
               "seconds": 205,
               "minutes": 3,
               "title": "Il dolore dell’umanità",
-              "recap": "Rodia si inchina davanti a Sonia, riconoscendo nella sua sofferenza il dolore di tutta l’umanità."
+              "recap": "Rodia si inchina davanti a Sonia, riconoscendo nella sua sofferenza il dolore di tutta l’umanità.",
+              "preview": "Rodia osserva la sofferenza di Sonia cercando di comprenderne il significato."
             },
             {
               "id": "capitolo-24-micro-05",
@@ -10641,7 +10818,8 @@
               "seconds": 227,
               "minutes": 4,
               "title": "La forza della fede",
-              "recap": "Rodia cerca di comprendere come Sonia riesca a sopportare la sua condizione e la interroga sulla fede."
+              "recap": "Rodia cerca di comprendere come Sonia riesca a sopportare la sua condizione e la interroga sulla fede.",
+              "preview": "Il colloquio tocca il rapporto fra fede e sofferenza."
             },
             {
               "id": "capitolo-24-micro-06",
@@ -10651,7 +10829,8 @@
               "seconds": 228,
               "minutes": 4,
               "title": "Il Vangelo di Lisabetta",
-              "recap": "Sonia racconta il suo legame con Lisabetta e comincia a leggere a Rodia il racconto evangelico di Lazzaro."
+              "recap": "Sonia racconta il suo legame con Lisabetta e comincia a leggere a Rodia il racconto evangelico di Lazzaro.",
+              "preview": "Un libro appartenuto a Lisabetta diventa il centro dell’incontro."
             },
             {
               "id": "capitolo-24-micro-07",
@@ -10661,7 +10840,8 @@
               "seconds": 213,
               "minutes": 4,
               "title": "La resurrezione di Lazzaro",
-              "recap": "Sonia legge con crescente commozione il miracolo di Lazzaro; Rodia le parla della loro comune solitudine."
+              "recap": "Sonia legge con crescente commozione il miracolo di Lazzaro; Rodia le parla della loro comune solitudine.",
+              "preview": "Sonia legge un passo evangelico di particolare importanza per lei."
             },
             {
               "id": "capitolo-24-micro-08",
@@ -10671,7 +10851,8 @@
               "seconds": 221,
               "minutes": 4,
               "title": "Un segreto da condividere",
-              "recap": "Rodia promette a Sonia di rivelarle chi ha ucciso Lisabetta, mentre qualcuno ascolta di nascosto la conversazione."
+              "recap": "Rodia promette a Sonia di rivelarle chi ha ucciso Lisabetta, mentre qualcuno ascolta di nascosto la conversazione.",
+              "preview": "Rodia si prepara a parlare a Sonia di un argomento difficile."
             },
             {
               "id": "capitolo-25-micro-01",
@@ -10681,7 +10862,8 @@
               "seconds": 206,
               "minutes": 3,
               "title": "Di nuovo da Porfirio",
-              "recap": "Rodia si presenta all’ufficio istruttorio e attende con crescente ostilità l’incontro con il giudice."
+              "recap": "Rodia si presenta all’ufficio istruttorio e attende con crescente ostilità l’incontro con il giudice.",
+              "preview": "Il giovane torna all’ufficio istruttorio con crescente inquietudine."
             },
             {
               "id": "capitolo-25-micro-02",
@@ -10691,7 +10873,8 @@
               "seconds": 216,
               "minutes": 4,
               "title": "Una cortesia irritante",
-              "recap": "Porfirio accoglie Rodia con una familiarità e un’ilarità che rendono il giovane sempre più sospettoso."
+              "recap": "Porfirio accoglie Rodia con una familiarità e un’ilarità che rendono il giovane sempre più sospettoso.",
+              "preview": "L’accoglienza di Porfirio lascia Rodia perplesso."
             },
             {
               "id": "capitolo-25-micro-03",
@@ -10701,7 +10884,8 @@
               "seconds": 203,
               "minutes": 3,
               "title": "Il discorso sfuggente",
-              "recap": "Rodia cerca di capire le intenzioni del giudice, che si dilunga in osservazioni apparentemente innocue."
+              "recap": "Rodia cerca di capire le intenzioni del giudice, che si dilunga in osservazioni apparentemente innocue.",
+              "preview": "Il giudice conduce il colloquio attraverso osservazioni apparentemente innocue."
             },
             {
               "id": "capitolo-25-micro-04",
@@ -10711,7 +10895,8 @@
               "seconds": 213,
               "minutes": 4,
               "title": "Le regole dell’interrogatorio",
-              "recap": "Porfirio introduce il tema delle formalità giudiziarie e discute il comportamento di chi conduce un’indagine."
+              "recap": "Porfirio introduce il tema delle formalità giudiziarie e discute il comportamento di chi conduce un’indagine.",
+              "preview": "Porfirio riflette sulle procedure e sui metodi delle indagini."
             },
             {
               "id": "capitolo-25-micro-05",
@@ -10721,7 +10906,8 @@
               "seconds": 205,
               "minutes": 3,
               "title": "Il carattere del sospettato",
-              "recap": "Porfirio insiste sull’importanza della psicologia e del carattere individuale nelle indagini."
+              "recap": "Porfirio insiste sull’importanza della psicologia e del carattere individuale nelle indagini.",
+              "preview": "La psicologia individuale diventa il fulcro del ragionamento del giudice."
             },
             {
               "id": "capitolo-25-micro-06",
@@ -10731,7 +10917,8 @@
               "seconds": 206,
               "minutes": 3,
               "title": "Il gatto e il topo",
-              "recap": "Rodia interpreta il discorso sui nervi e sull’intelligenza come un tentativo di metterlo sotto pressione."
+              "recap": "Rodia interpreta il discorso sui nervi e sull’intelligenza come un tentativo di metterlo sotto pressione.",
+              "preview": "Rodia cerca di interpretare il significato nascosto delle parole di Porfirio."
             },
             {
               "id": "capitolo-25-micro-07",
@@ -10741,7 +10928,8 @@
               "seconds": 203,
               "minutes": 3,
               "title": "La tensione esplode",
-              "recap": "Le allusioni di Porfirio provocano in Rodia una risata isterica e un crescente accesso di collera."
+              "recap": "Le allusioni di Porfirio provocano in Rodia una risata isterica e un crescente accesso di collera.",
+              "preview": "Il tono del colloquio mette a dura prova il controllo del giovane."
             },
             {
               "id": "capitolo-25-micro-08",
@@ -10751,7 +10939,8 @@
               "seconds": 224,
               "minutes": 4,
               "title": "Un’accusa senza risposta",
-              "recap": "Rodia affronta apertamente il giudice sui suoi sospetti; Porfirio cerca di calmarlo."
+              "recap": "Rodia affronta apertamente il giudice sui suoi sospetti; Porfirio cerca di calmarlo.",
+              "preview": "Rodia chiede al giudice di chiarire le proprie intenzioni."
             },
             {
               "id": "capitolo-25-micro-09",
@@ -10761,7 +10950,8 @@
               "seconds": 206,
               "minutes": 3,
               "title": "Malattia o lucidità",
-              "recap": "Porfirio evoca casi di false autoaccuse, mentre Rodia insiste di essere consapevole delle proprie azioni."
+              "recap": "Porfirio evoca casi di false autoaccuse, mentre Rodia insiste di essere consapevole delle proprie azioni.",
+              "preview": "Il confronto affronta il confine fra lucidità e malattia."
             },
             {
               "id": "capitolo-25-micro-10",
@@ -10771,7 +10961,8 @@
               "seconds": 202,
               "minutes": 3,
               "title": "Il sospetto e la verità",
-              "recap": "Il giudice torna sulla visita di Rodia all’appartamento della vittima e sulle possibili interpretazioni del suo comportamento."
+              "recap": "Il giudice torna sulla visita di Rodia all’appartamento della vittima e sulle possibili interpretazioni del suo comportamento.",
+              "preview": "Porfirio torna su alcuni comportamenti del giovane che suscitano interrogativi."
             },
             {
               "id": "capitolo-25-micro-11",
@@ -10781,7 +10972,8 @@
               "seconds": 209,
               "minutes": 3,
               "title": "La sorpresa dietro la porta",
-              "recap": "Rodia pretende una risposta esplicita, ma Porfirio annuncia una sorpresa e la situazione viene interrotta da un imprevisto."
+              "recap": "Rodia pretende una risposta esplicita, ma Porfirio annuncia una sorpresa e la situazione viene interrotta da un imprevisto.",
+              "preview": "La conversazione sembra prossima a una svolta inattesa."
             },
             {
               "id": "capitolo-26-micro-01",
@@ -10791,7 +10983,8 @@
               "seconds": 209,
               "minutes": 3,
               "title": "La confessione di Nicola",
-              "recap": "Nicola irrompe nell’ufficio e si dichiara responsabile del delitto, lasciando Porfirio sbalordito."
+              "recap": "Nicola irrompe nell’ufficio e si dichiara responsabile del delitto, lasciando Porfirio sbalordito.",
+              "preview": "Un nuovo interlocutore entra improvvisamente nell’ufficio."
             },
             {
               "id": "capitolo-26-micro-02",
@@ -10801,7 +10994,8 @@
               "seconds": 214,
               "minutes": 4,
               "title": "Un congedo inatteso",
-              "recap": "Porfirio congeda Rodia, che riflette sulla sorprendente confessione e sulle sue conseguenze."
+              "recap": "Porfirio congeda Rodia, che riflette sulla sorprendente confessione e sulle sue conseguenze.",
+              "preview": "Rodia si prepara a lasciare il giudice dopo un colloquio tormentato."
             },
             {
               "id": "capitolo-26-micro-03",
@@ -10811,7 +11005,8 @@
               "seconds": 199,
               "minutes": 3,
               "title": "Un visitatore in cerca di perdono",
-              "recap": "Rodia torna a interrogarsi sui sospetti del giudice, quando lo sconosciuto che lo aveva accusato si presenta a casa sua."
+              "recap": "Rodia torna a interrogarsi sui sospetti del giudice, quando lo sconosciuto che lo aveva accusato si presenta a casa sua.",
+              "preview": "Una visita nella soffitta riporta il giovane alle sue preoccupazioni."
             },
             {
               "id": "capitolo-26-micro-04",
@@ -10821,7 +11016,8 @@
               "seconds": 220,
               "minutes": 4,
               "title": "Il segreto della sorpresa",
-              "recap": "Lo sconosciuto spiega a Rodia il proprio ruolo nell’interrogatorio e gli chiede perdono per i suoi sospetti."
+              "recap": "Lo sconosciuto spiega a Rodia il proprio ruolo nell’interrogatorio e gli chiede perdono per i suoi sospetti.",
+              "preview": "Lo sconosciuto racconta a Rodia le ragioni del proprio comportamento."
             }
           ]
         },
@@ -10837,7 +11033,8 @@
               "seconds": 201,
               "minutes": 3,
               "title": "Il rancore di Lugin",
-              "recap": "Lugin si rende conto della rottura del fidanzamento e rimugina sui propri interessi e sulle spese sostenute."
+              "recap": "Lugin si rende conto della rottura del fidanzamento e rimugina sui propri interessi e sulle spese sostenute.",
+              "preview": "Lugin ripensa alle conseguenze personali ed economiche del fidanzamento."
             },
             {
               "id": "capitolo-27-micro-02",
@@ -10847,7 +11044,8 @@
               "seconds": 203,
               "minutes": 3,
               "title": "Il timore delle idee nuove",
-              "recap": "Lugin si informa sul pranzo funebre e ripensa ai circoli progressisti che teme possano danneggiarlo."
+              "recap": "Lugin si informa sul pranzo funebre e ripensa ai circoli progressisti che teme possano danneggiarlo.",
+              "preview": "Il pranzo funebre suscita in Lugin riflessioni sui nuovi ambienti sociali."
             },
             {
               "id": "capitolo-27-micro-03",
@@ -10857,7 +11055,8 @@
               "seconds": 203,
               "minutes": 3,
               "title": "Un coinquilino da studiare",
-              "recap": "Lugin valuta l’influenza di Lebesiatnicov, che da tempo gli espone le proprie teorie sociali."
+              "recap": "Lugin valuta l’influenza di Lebesiatnicov, che da tempo gli espone le proprie teorie sociali.",
+              "preview": "Lugin osserva il giovane con cui condivide l’alloggio e le sue convinzioni."
             },
             {
               "id": "capitolo-27-micro-04",
@@ -10867,7 +11066,8 @@
               "seconds": 203,
               "minutes": 3,
               "title": "Una disputa sulla beneficenza",
-              "recap": "I due discutono del comportamento di Lebesiatnicov e del significato del pranzo funebre."
+              "recap": "I due discutono del comportamento di Lebesiatnicov e del significato del pranzo funebre.",
+              "preview": "La beneficenza diventa motivo di confronto fra i due coinquilini."
             },
             {
               "id": "capitolo-27-micro-05",
@@ -10877,7 +11077,8 @@
               "seconds": 206,
               "minutes": 3,
               "title": "La protesta come principio",
-              "recap": "Lebesiatnicov difende le proprie idee e racconta il suo tentativo di educare Sonia allo spirito della protesta."
+              "recap": "Lebesiatnicov difende le proprie idee e racconta il suo tentativo di educare Sonia allo spirito della protesta.",
+              "preview": "Lebesiatnicov espone le proprie idee sulla protesta e sull’educazione."
             },
             {
               "id": "capitolo-27-micro-06",
@@ -10887,7 +11088,8 @@
               "seconds": 204,
               "minutes": 3,
               "title": "La libertà secondo Lebesiatnicov",
-              "recap": "Il giovane espone le sue concezioni della Comune e della libertà femminile, suscitando il sarcasmo di Lugin."
+              "recap": "Il giovane espone le sue concezioni della Comune e della libertà femminile, suscitando il sarcasmo di Lugin.",
+              "preview": "Le concezioni della Comune e della libertà alimentano il dibattito."
             },
             {
               "id": "capitolo-27-micro-07",
@@ -10897,7 +11099,8 @@
               "seconds": 196,
               "minutes": 3,
               "title": "Una conversazione interrotta",
-              "recap": "La discussione sui principi della vita comunitaria viene interrotta dall’arrivo di Sonia, chiamata da Lugin."
+              "recap": "La discussione sui principi della vita comunitaria viene interrotta dall’arrivo di Sonia, chiamata da Lugin.",
+              "preview": "Una visita interrompe il confronto fra Lugin e Lebesiatnicov."
             },
             {
               "id": "capitolo-27-micro-08",
@@ -10907,7 +11110,8 @@
               "seconds": 198,
               "minutes": 3,
               "title": "Un’offerta alla vedova",
-              "recap": "Lugin accoglie Sonia e le parla della possibilità di aiutare economicamente Caterina Ivànovna."
+              "recap": "Lugin accoglie Sonia e le parla della possibilità di aiutare economicamente Caterina Ivànovna.",
+              "preview": "Lugin invita Sonia a parlare delle difficoltà della vedova."
             },
             {
               "id": "capitolo-27-micro-09",
@@ -10917,7 +11121,8 @@
               "seconds": 198,
               "minutes": 3,
               "title": "Un aiuto apparentemente generoso",
-              "recap": "Lugin discute con Sonia delle condizioni della famiglia e le offre del denaro; Lebesiatnicov assiste al colloquio."
+              "recap": "Lugin discute con Sonia delle condizioni della famiglia e le offre del denaro; Lebesiatnicov assiste al colloquio.",
+              "preview": "Il colloquio con Sonia assume il carattere di una proposta di aiuto."
             },
             {
               "id": "capitolo-27-micro-10",
@@ -10927,7 +11132,8 @@
               "seconds": 209,
               "minutes": 3,
               "title": "L’inquietudine di Lugin",
-              "recap": "Lebesiatnicov elogia il gesto di Lugin, che tuttavia appare assorto in altri pensieri."
+              "recap": "Lebesiatnicov elogia il gesto di Lugin, che tuttavia appare assorto in altri pensieri.",
+              "preview": "Dopo l’incontro, Lugin appare assorto mentre il coinquilino gli parla."
             },
             {
               "id": "capitolo-28-micro-01",
@@ -10937,7 +11143,8 @@
               "seconds": 196,
               "minutes": 3,
               "title": "Un funerale oltre le possibilità",
-              "recap": "Caterina Ivànovna destina gran parte del denaro ricevuto al pranzo funebre, spinta dal desiderio di salvaguardare la propria dignità."
+              "recap": "Caterina Ivànovna destina gran parte del denaro ricevuto al pranzo funebre, spinta dal desiderio di salvaguardare la propria dignità.",
+              "preview": "Caterina organizza il pranzo funebre nonostante le ristrettezze economiche."
             },
             {
               "id": "capitolo-28-micro-02",
@@ -10947,7 +11154,8 @@
               "seconds": 207,
               "minutes": 3,
               "title": "L’orgoglio della padrona di casa",
-              "recap": "Caterina alterna elogi e risentimenti verso Amalia, mentre i preparativi alimentano la tensione fra le due."
+              "recap": "Caterina alterna elogi e risentimenti verso Amalia, mentre i preparativi alimentano la tensione fra le due.",
+              "preview": "I preparativi mettono in risalto le divergenze fra Caterina e Amalia."
             },
             {
               "id": "capitolo-28-micro-03",
@@ -10957,7 +11165,8 @@
               "seconds": 198,
               "minutes": 3,
               "title": "Gli invitati assenti",
-              "recap": "Molte persone attese non partecipano al pranzo; Caterina ne rimane profondamente offesa."
+              "recap": "Molte persone attese non partecipano al pranzo; Caterina ne rimane profondamente offesa.",
+              "preview": "Caterina osserva con attenzione chi prende parte alla commemorazione."
             },
             {
               "id": "capitolo-28-micro-04",
@@ -10967,7 +11176,8 @@
               "seconds": 210,
               "minutes": 3,
               "title": "Un ospite gradito",
-              "recap": "Rascolnicov viene accolto calorosamente, mentre Caterina manifesta il proprio disappunto per gli altri invitati."
+              "recap": "Rascolnicov viene accolto calorosamente, mentre Caterina manifesta il proprio disappunto per gli altri invitati.",
+              "preview": "Fra gli invitati, l’arrivo di Rascolnicov ha particolare importanza per Caterina."
             },
             {
               "id": "capitolo-28-micro-05",
@@ -10977,7 +11187,8 @@
               "seconds": 192,
               "minutes": 3,
               "title": "In memoria di Marmeladov",
-              "recap": "Sonia arriva al pranzo e Caterina difende con passione la memoria del marito davanti ai commensali."
+              "recap": "Sonia arriva al pranzo e Caterina difende con passione la memoria del marito davanti ai commensali.",
+              "preview": "Sonia raggiunge i commensali riuniti per ricordare Marmeladov."
             },
             {
               "id": "capitolo-28-micro-06",
@@ -10987,7 +11198,8 @@
               "seconds": 199,
               "minutes": 3,
               "title": "La tensione a tavola",
-              "recap": "Caterina continua a rievocare il passato, mentre Rascolnicov osserva con preoccupazione Sonia e gli invitati."
+              "recap": "Caterina continua a rievocare il passato, mentre Rascolnicov osserva con preoccupazione Sonia e gli invitati.",
+              "preview": "I discorsi a tavola si intrecciano alle preoccupazioni di Rascolnicov."
             },
             {
               "id": "capitolo-28-micro-07",
@@ -10997,7 +11209,8 @@
               "seconds": 198,
               "minutes": 3,
               "title": "Una gara di rispettabilità",
-              "recap": "Caterina e Amalia si confrontano sulle rispettive origini e sui progetti per il futuro, davanti a un pubblico poco rispettoso."
+              "recap": "Caterina e Amalia si confrontano sulle rispettive origini e sui progetti per il futuro, davanti a un pubblico poco rispettoso.",
+              "preview": "Caterina e Amalia confrontano i loro ricordi e le rispettive origini."
             },
             {
               "id": "capitolo-28-micro-08",
@@ -11007,7 +11220,8 @@
               "seconds": 206,
               "minutes": 3,
               "title": "Il pranzo nella discordia",
-              "recap": "Le provocazioni reciproche fra Caterina e Amalia degenerano, fino all’arrivo inatteso di Lugin."
+              "recap": "Le provocazioni reciproche fra Caterina e Amalia degenerano, fino all’arrivo inatteso di Lugin.",
+              "preview": "L’atmosfera del pranzo diventa sempre più difficile da sostenere."
             },
             {
               "id": "capitolo-29-micro-01",
@@ -11017,7 +11231,8 @@
               "seconds": 224,
               "minutes": 4,
               "title": "L’accusa di Lugin",
-              "recap": "Lugin interrompe il pranzo funebre e accusa Sonia di aver sottratto del denaro durante la visita."
+              "recap": "Lugin interrompe il pranzo funebre e accusa Sonia di aver sottratto del denaro durante la visita.",
+              "preview": "Lugin si presenta davanti ai commensali e chiede di parlare con Sonia."
             },
             {
               "id": "capitolo-29-micro-02",
@@ -11027,7 +11242,8 @@
               "seconds": 217,
               "minutes": 4,
               "title": "Un sospetto davanti a tutti",
-              "recap": "Lugin espone le ragioni della sua accusa, mentre Sonia nega e gli invitati reagiscono."
+              "recap": "Lugin espone le ragioni della sua accusa, mentre Sonia nega e gli invitati reagiscono.",
+              "preview": "Le parole di Lugin costringono gli invitati a prendere posizione."
             },
             {
               "id": "capitolo-29-micro-03",
@@ -11037,7 +11253,8 @@
               "seconds": 231,
               "minutes": 4,
               "title": "Caterina difende Sonia",
-              "recap": "Caterina Ivànovna si oppone con tutte le forze all’accusa; la situazione precipita quando compare il denaro."
+              "recap": "Caterina Ivànovna si oppone con tutte le forze all’accusa; la situazione precipita quando compare il denaro.",
+              "preview": "Caterina interviene nel confronto che coinvolge Sonia."
             },
             {
               "id": "capitolo-29-micro-04",
@@ -11047,7 +11264,8 @@
               "seconds": 218,
               "minutes": 4,
               "title": "Una voce contro la calunnia",
-              "recap": "Sonia protesta la propria innocenza e Lebesiatnicov interviene accusando Lugin di mentire."
+              "recap": "Sonia protesta la propria innocenza e Lebesiatnicov interviene accusando Lugin di mentire.",
+              "preview": "Nel tumulto della stanza, altre persone chiedono di essere ascoltate."
             },
             {
               "id": "capitolo-29-micro-05",
@@ -11057,7 +11275,8 @@
               "seconds": 226,
               "minutes": 4,
               "title": "Il testimone inatteso",
-              "recap": "Lebesiatnicov racconta di aver visto Lugin con il biglietto da cento rubli durante il colloquio con Sonia."
+              "recap": "Lebesiatnicov racconta di aver visto Lugin con il biglietto da cento rubli durante il colloquio con Sonia.",
+              "preview": "Un testimone si prepara a riferire ciò che ha osservato."
             },
             {
               "id": "capitolo-29-micro-06",
@@ -11067,7 +11286,8 @@
               "seconds": 221,
               "minutes": 4,
               "title": "Il motivo della vendetta",
-              "recap": "Lebesiatnicov insiste sulla propria testimonianza e Rascolnicov collega la calunnia alla rottura del fidanzamento."
+              "recap": "Lebesiatnicov insiste sulla propria testimonianza e Rascolnicov collega la calunnia alla rottura del fidanzamento.",
+              "preview": "Rascolnicov cerca di comprendere le ragioni nascoste della vicenda."
             },
             {
               "id": "capitolo-29-micro-07",
@@ -11077,7 +11297,8 @@
               "seconds": 224,
               "minutes": 4,
               "title": "La sconfitta di Lugin",
-              "recap": "Rascolnicov chiarisce il movente dell’accusa e Lugin tenta invano di difendere la propria reputazione."
+              "recap": "Rascolnicov chiarisce il movente dell’accusa e Lugin tenta invano di difendere la propria reputazione.",
+              "preview": "Le parole dei presenti mettono alla prova la versione di Lugin."
             },
             {
               "id": "capitolo-29-micro-08",
@@ -11087,7 +11308,8 @@
               "seconds": 222,
               "minutes": 4,
               "title": "Dopo lo scandalo",
-              "recap": "Lugin si allontana, Amalia caccia Caterina di casa e Rascolnicov si dirige da Sonia."
+              "recap": "Lugin si allontana, Amalia caccia Caterina di casa e Rascolnicov si dirige da Sonia.",
+              "preview": "Il pranzo si avvia alla conclusione in un clima di profonda tensione."
             },
             {
               "id": "capitolo-30-micro-01",
@@ -11097,7 +11319,8 @@
               "seconds": 198,
               "minutes": 3,
               "title": "La visita dopo la calunnia",
-              "recap": "Rascolnicov raggiunge Sonia dopo averla difesa pubblicamente, ma è tormentato da un’angoscia personale."
+              "recap": "Rascolnicov raggiunge Sonia dopo averla difesa pubblicamente, ma è tormentato da un’angoscia personale.",
+              "preview": "Rascolnicov raggiunge Sonia portando con sé un tormento personale."
             },
             {
               "id": "capitolo-30-micro-02",
@@ -11107,7 +11330,8 @@
               "seconds": 214,
               "minutes": 4,
               "title": "Una domanda impossibile",
-              "recap": "Rascolnicov sottopone Sonia a domande dolorose, mentre lei cerca di capire che cosa lo tormenti."
+              "recap": "Rascolnicov sottopone Sonia a domande dolorose, mentre lei cerca di capire che cosa lo tormenti.",
+              "preview": "Il giovane pone a Sonia una questione morale difficile da affrontare."
             },
             {
               "id": "capitolo-30-micro-03",
@@ -11117,7 +11341,8 @@
               "seconds": 206,
               "minutes": 3,
               "title": "La terribile rivelazione",
-              "recap": "Rascolnicov rivela a Sonia la propria responsabilità nella morte di Elena e Lisabetta."
+              "recap": "Rascolnicov rivela a Sonia la propria responsabilità nella morte di Elena e Lisabetta.",
+              "preview": "Il colloquio si avvicina al segreto che Rodia custodisce."
             },
             {
               "id": "capitolo-30-micro-04",
@@ -11127,7 +11352,8 @@
               "seconds": 209,
               "minutes": 3,
               "title": "La pietà davanti alla colpa",
-              "recap": "Sonia reagisce con compassione e cerca di comprendere il delitto che Rascolnicov le ha confessato."
+              "recap": "Sonia reagisce con compassione e cerca di comprendere il delitto che Rascolnicov le ha confessato.",
+              "preview": "Sonia cerca di comprendere l’uomo che le sta davanti."
             },
             {
               "id": "capitolo-30-micro-05",
@@ -11137,7 +11363,8 @@
               "seconds": 202,
               "minutes": 3,
               "title": "Il modello di Napoleone",
-              "recap": "Rascolnicov tenta di spiegare le ragioni del delitto attraverso la sua idea dell’uomo eccezionale."
+              "recap": "Rascolnicov tenta di spiegare le ragioni del delitto attraverso la sua idea dell’uomo eccezionale.",
+              "preview": "Rascolnicov torna alla figura di Napoleone per spiegare le proprie idee."
             },
             {
               "id": "capitolo-30-micro-06",
@@ -11147,7 +11374,8 @@
               "seconds": 208,
               "minutes": 3,
               "title": "Le ragioni dell’isolamento",
-              "recap": "Sonia chiede spiegazioni concrete; Rascolnicov ripercorre la povertà, il risentimento e il rifiuto del lavoro."
+              "recap": "Sonia chiede spiegazioni concrete; Rascolnicov ripercorre la povertà, il risentimento e il rifiuto del lavoro.",
+              "preview": "Sonia invita il giovane a ripercorrere le ragioni della sua solitudine."
             },
             {
               "id": "capitolo-30-micro-07",
@@ -11157,7 +11385,8 @@
               "seconds": 204,
               "minutes": 3,
               "title": "Il desiderio di potere",
-              "recap": "Rascolnicov racconta come l’isolamento abbia alimentato la convinzione che il potere appartenga a chi osa."
+              "recap": "Rascolnicov racconta come l’isolamento abbia alimentato la convinzione che il potere appartenga a chi osa.",
+              "preview": "Rodia riflette su potere, volontà e ambizione."
             },
             {
               "id": "capitolo-30-micro-08",
@@ -11167,7 +11396,8 @@
               "seconds": 211,
               "minutes": 4,
               "title": "Il peso della scelta",
-              "recap": "Il giovane riconosce il fallimento delle proprie ambizioni; Sonia si preoccupa della solitudine che lo attende."
+              "recap": "Il giovane riconosce il fallimento delle proprie ambizioni; Sonia si preoccupa della solitudine che lo attende.",
+              "preview": "Il giovane cerca di dare un senso alle proprie scelte davanti a Sonia."
             },
             {
               "id": "capitolo-30-micro-09",
@@ -11177,7 +11407,8 @@
               "seconds": 203,
               "minutes": 3,
               "title": "La strada della responsabilità",
-              "recap": "Sonia promette di restargli vicina, mentre Rascolnicov esita ad assumersi pubblicamente la responsabilità del delitto."
+              "recap": "Sonia promette di restargli vicina, mentre Rascolnicov esita ad assumersi pubblicamente la responsabilità del delitto.",
+              "preview": "Sonia parla a Rodia della responsabilità e del cammino che lo attende."
             },
             {
               "id": "capitolo-31-micro-01",
@@ -11187,7 +11418,8 @@
               "seconds": 197,
               "minutes": 3,
               "title": "Una notizia urgente",
-              "recap": "Lebesiatnicov avverte Sonia del comportamento disperato di Caterina Ivànovna e lei accorre in suo aiuto."
+              "recap": "Lebesiatnicov avverte Sonia del comportamento disperato di Caterina Ivànovna e lei accorre in suo aiuto.",
+              "preview": "Una notizia su Caterina interrompe le riflessioni dei due giovani."
             },
             {
               "id": "capitolo-31-micro-02",
@@ -11197,7 +11429,8 @@
               "seconds": 207,
               "minutes": 3,
               "title": "L’affetto di Dunia",
-              "recap": "Dunia cerca di confortare il fratello e gli assicura il proprio sostegno, senza conoscere tutto il suo segreto."
+              "recap": "Dunia cerca di confortare il fratello e gli assicura il proprio sostegno, senza conoscere tutto il suo segreto.",
+              "preview": "Dunia cerca di avvicinarsi al fratello in un momento di difficoltà."
             },
             {
               "id": "capitolo-31-micro-03",
@@ -11207,7 +11440,8 @@
               "seconds": 191,
               "minutes": 3,
               "title": "La disperazione per strada",
-              "recap": "Rascolnicov raggiunge Caterina, che si esibisce per strada con i bambini davanti a una folla di curiosi."
+              "recap": "Rascolnicov raggiunge Caterina, che si esibisce per strada con i bambini davanti a una folla di curiosi.",
+              "preview": "La situazione di Caterina e dei bambini attira l’attenzione dei passanti."
             },
             {
               "id": "capitolo-31-micro-04",
@@ -11217,7 +11451,8 @@
               "seconds": 202,
               "minutes": 3,
               "title": "Il sogno infranto di Caterina",
-              "recap": "Caterina respinge i tentativi di ricondurla a casa e lamenta l’abbandono di tutti."
+              "recap": "Caterina respinge i tentativi di ricondurla a casa e lamenta l’abbandono di tutti.",
+              "preview": "Caterina si confronta con chi cerca di convincerla a tornare a casa."
             },
             {
               "id": "capitolo-31-micro-05",
@@ -11227,7 +11462,8 @@
               "seconds": 196,
               "minutes": 3,
               "title": "Un ultimo appello alla dignità",
-              "recap": "Caterina cerca di suscitare compassione attraverso le esibizioni dei bambini e riceve un’offerta da un passante."
+              "recap": "Caterina cerca di suscitare compassione attraverso le esibizioni dei bambini e riceve un’offerta da un passante.",
+              "preview": "La vedova cerca di difendere la propria dignità davanti alla folla."
             },
             {
               "id": "capitolo-31-micro-06",
@@ -11237,7 +11473,8 @@
               "seconds": 197,
               "minutes": 3,
               "title": "Il crollo di Caterina",
-              "recap": "I bambini fuggono spaventati e Caterina, nel tentativo di raggiungerli, è colpita da una grave emorragia."
+              "recap": "I bambini fuggono spaventati e Caterina, nel tentativo di raggiungerli, è colpita da una grave emorragia.",
+              "preview": "La tensione per strada raggiunge un momento particolarmente difficile."
             },
             {
               "id": "capitolo-31-micro-07",
@@ -11247,7 +11484,8 @@
               "seconds": 203,
               "minutes": 3,
               "title": "Le ultime parole",
-              "recap": "Caterina viene trasportata nella stanza di Sonia, dove si rivolge ai figli e rievoca confusamente il passato."
+              "recap": "Caterina viene trasportata nella stanza di Sonia, dove si rivolge ai figli e rievoca confusamente il passato.",
+              "preview": "Nella stanza di Sonia, Caterina si rivolge alle persone che le sono vicine."
             },
             {
               "id": "capitolo-31-micro-08",
@@ -11257,7 +11495,8 @@
               "seconds": 200,
               "minutes": 3,
               "title": "Una promessa per gli orfani",
-              "recap": "Dopo la morte di Caterina, Svidrigailov promette di occuparsi dei bambini e rivela a Rascolnicov il proprio interesse per lui."
+              "recap": "Dopo la morte di Caterina, Svidrigailov promette di occuparsi dei bambini e rivela a Rascolnicov il proprio interesse per lui.",
+              "preview": "Svidrigailov parla del futuro dei bambini e manifesta interesse per Rodia."
             }
           ]
         },
@@ -11273,7 +11512,8 @@
               "seconds": 234,
               "minutes": 4,
               "title": "Giorni nella nebbia",
-              "recap": "Dopo la morte di Caterina, Rascolnicov attraversa giorni di confusione e isolamento, mentre Svidrigailov organizza le esequie."
+              "recap": "Dopo la morte di Caterina, Rascolnicov attraversa giorni di confusione e isolamento, mentre Svidrigailov organizza le esequie.",
+              "preview": "Rascolnicov attraversa giornate confuse, segnate da solitudine e inquietudine."
             },
             {
               "id": "capitolo-32-micro-02",
@@ -11283,7 +11523,8 @@
               "seconds": 217,
               "minutes": 4,
               "title": "Il silenzio del lutto",
-              "recap": "Rascolnicov assiste alle preghiere per Caterina e continua a vagare, finché Rasumihin torna a cercarlo."
+              "recap": "Rascolnicov assiste alle preghiere per Caterina e continua a vagare, finché Rasumihin torna a cercarlo.",
+              "preview": "Le esequie di Caterina riportano il giovane a confrontarsi con chi gli è vicino."
             },
             {
               "id": "capitolo-32-micro-03",
@@ -11293,7 +11534,8 @@
               "seconds": 228,
               "minutes": 4,
               "title": "Un amico in cerca di chiarezza",
-              "recap": "Rasumihin cerca di capire le condizioni dell’amico senza costringerlo a rivelare i suoi segreti."
+              "recap": "Rasumihin cerca di capire le condizioni dell’amico senza costringerlo a rivelare i suoi segreti.",
+              "preview": "Rasumihin cerca di comprendere il comportamento dell’amico."
             },
             {
               "id": "capitolo-32-micro-04",
@@ -11303,7 +11545,8 @@
               "seconds": 221,
               "minutes": 4,
               "title": "I sospetti di Rasumihin",
-              "recap": "Rasumihin formula nuove ipotesi sul comportamento di Rodia e si interroga sulla misteriosa lettera ricevuta da Dunia."
+              "recap": "Rasumihin formula nuove ipotesi sul comportamento di Rodia e si interroga sulla misteriosa lettera ricevuta da Dunia.",
+              "preview": "La situazione di Rodia e una lettera ricevuta da Dunia alimentano nuovi interrogativi."
             },
             {
               "id": "capitolo-32-micro-05",
@@ -11313,7 +11556,8 @@
               "seconds": 227,
               "minutes": 4,
               "title": "Una visita decisiva",
-              "recap": "Rimasto solo, Rascolnicov ripensa a Porfirio, che si presenta improvvisamente nella sua stanza."
+              "recap": "Rimasto solo, Rascolnicov ripensa a Porfirio, che si presenta improvvisamente nella sua stanza.",
+              "preview": "Rodia ripensa al giudice mentre si trova solo nella propria stanza."
             },
             {
               "id": "capitolo-33-micro-01",
@@ -11323,7 +11567,8 @@
               "seconds": 201,
               "minutes": 3,
               "title": "Le scuse di Porfirio",
-              "recap": "Porfirio riconosce la tensione dei precedenti colloqui e spiega come siano maturati i suoi sospetti."
+              "recap": "Porfirio riconosce la tensione dei precedenti colloqui e spiega come siano maturati i suoi sospetti.",
+              "preview": "Porfirio affronta nuovamente il tema dei loro precedenti colloqui."
             },
             {
               "id": "capitolo-33-micro-02",
@@ -11333,7 +11578,8 @@
               "seconds": 200,
               "minutes": 3,
               "title": "Gli indizi e il carattere",
-              "recap": "Il giudice ripercorre le circostanze che lo hanno portato a interessarsi al comportamento di Rascolnicov."
+              "recap": "Il giudice ripercorre le circostanze che lo hanno portato a interessarsi al comportamento di Rascolnicov.",
+              "preview": "Il giudice ripercorre le circostanze che hanno attirato la sua attenzione."
             },
             {
               "id": "capitolo-33-micro-03",
@@ -11343,7 +11589,8 @@
               "seconds": 198,
               "minutes": 3,
               "title": "Il limite dei sospetti",
-              "recap": "Porfirio distingue le intuizioni psicologiche dalle prove e ricorda il loro primo incontro."
+              "recap": "Porfirio distingue le intuizioni psicologiche dalle prove e ricorda il loro primo incontro.",
+              "preview": "Porfirio distingue ciò che intuisce da ciò che può dimostrare."
             },
             {
               "id": "capitolo-33-micro-04",
@@ -11353,7 +11600,8 @@
               "seconds": 198,
               "minutes": 3,
               "title": "Il dubbio sulla confessione",
-              "recap": "Porfirio spiega perché non ritiene Nicola responsabile, nonostante la sua confessione."
+              "recap": "Porfirio spiega perché non ritiene Nicola responsabile, nonostante la sua confessione.",
+              "preview": "La confessione di Nicola viene riesaminata alla luce delle indagini."
             },
             {
               "id": "capitolo-33-micro-05",
@@ -11363,7 +11611,8 @@
               "seconds": 200,
               "minutes": 3,
               "title": "La sofferenza di Nicola",
-              "recap": "Il giudice racconta il carattere e le convinzioni religiose di Nicola e contrappone la sua vicenda a quella del vero colpevole."
+              "recap": "Il giudice racconta il carattere e le convinzioni religiose di Nicola e contrappone la sua vicenda a quella del vero colpevole.",
+              "preview": "Porfirio riflette sul carattere e sulle convinzioni di Nicola."
             },
             {
               "id": "capitolo-33-micro-06",
@@ -11373,7 +11622,8 @@
               "seconds": 197,
               "minutes": 3,
               "title": "L’accusa esplicita",
-              "recap": "Porfirio indica apertamente Rascolnicov come responsabile del delitto, pur riconoscendo i limiti delle prove."
+              "recap": "Porfirio indica apertamente Rascolnicov come responsabile del delitto, pur riconoscendo i limiti delle prove.",
+              "preview": "Il giudice si avvicina al punto centrale del suo ragionamento."
             },
             {
               "id": "capitolo-33-micro-07",
@@ -11383,7 +11633,8 @@
               "seconds": 202,
               "minutes": 3,
               "title": "Un invito a costituirsi",
-              "recap": "Porfirio propone a Rascolnicov di confessare spontaneamente; il giovane mette in dubbio l’utilità di quella scelta."
+              "recap": "Porfirio propone a Rascolnicov di confessare spontaneamente; il giovane mette in dubbio l’utilità di quella scelta.",
+              "preview": "Il colloquio si sposta sulle possibili scelte di Rascolnicov."
             },
             {
               "id": "capitolo-33-micro-08",
@@ -11393,7 +11644,8 @@
               "seconds": 198,
               "minutes": 3,
               "title": "Una vita ancora possibile",
-              "recap": "Il giudice esorta Rascolnicov a non rinunciare al futuro e a riconoscere il significato della sofferenza."
+              "recap": "Il giudice esorta Rascolnicov a non rinunciare al futuro e a riconoscere il significato della sofferenza.",
+              "preview": "Porfirio invita il giovane a riflettere sulla sofferenza e sul futuro."
             },
             {
               "id": "capitolo-33-micro-09",
@@ -11403,7 +11655,8 @@
               "seconds": 201,
               "minutes": 3,
               "title": "Il congedo del giudice",
-              "recap": "Porfirio conclude il colloquio; Rascolnicov attende che si allontani e parte alla ricerca di Svidrigailov."
+              "recap": "Porfirio conclude il colloquio; Rascolnicov attende che si allontani e parte alla ricerca di Svidrigailov.",
+              "preview": "Il confronto con il giudice si avvia al termine."
             },
             {
               "id": "capitolo-34-micro-01",
@@ -11413,7 +11666,8 @@
               "seconds": 234,
               "minutes": 4,
               "title": "Alla ricerca di Svidrigailov",
-              "recap": "Rascolnicov teme per Dunia e vuole chiarire le intenzioni di Svidrigailov, evitando per il momento Sonia."
+              "recap": "Rascolnicov teme per Dunia e vuole chiarire le intenzioni di Svidrigailov, evitando per il momento Sonia.",
+              "preview": "Le preoccupazioni per Dunia spingono Rascolnicov a cercare Svidrigailov."
             },
             {
               "id": "capitolo-34-micro-02",
@@ -11423,7 +11677,8 @@
               "seconds": 229,
               "minutes": 4,
               "title": "Un incontro casuale",
-              "recap": "Il giovane incontra Svidrigailov in un locale e si stupisce della coincidenza."
+              "recap": "Il giovane incontra Svidrigailov in un locale e si stupisce della coincidenza.",
+              "preview": "Un incontro in un locale interrompe la ricerca del giovane."
             },
             {
               "id": "capitolo-34-micro-03",
@@ -11433,7 +11688,8 @@
               "seconds": 231,
               "minutes": 4,
               "title": "Il ritratto di uno sconosciuto",
-              "recap": "Svidrigailov parla delle abitudini di Rascolnicov, mentre il giovane osserva con diffidenza il suo interlocutore."
+              "recap": "Svidrigailov parla delle abitudini di Rascolnicov, mentre il giovane osserva con diffidenza il suo interlocutore.",
+              "preview": "Rascolnicov osserva il proprio interlocutore mentre ascolta le sue considerazioni."
             },
             {
               "id": "capitolo-34-micro-04",
@@ -11443,7 +11699,8 @@
               "seconds": 228,
               "minutes": 4,
               "title": "Un confronto senza finzioni",
-              "recap": "Rascolnicov chiede franchezza; Svidrigailov racconta le proprie abitudini e i motivi del suo soggiorno a Pietroburgo."
+              "recap": "Rascolnicov chiede franchezza; Svidrigailov racconta le proprie abitudini e i motivi del suo soggiorno a Pietroburgo.",
+              "preview": "I due uomini parlano con crescente franchezza delle ragioni del loro incontro."
             },
             {
               "id": "capitolo-34-micro-05",
@@ -11453,7 +11710,8 @@
               "seconds": 229,
               "minutes": 4,
               "title": "Le passioni di Svidrigailov",
-              "recap": "I due discutono delle inclinazioni di Svidrigailov, che si offre di raccontare la propria storia con Dunia."
+              "recap": "I due discutono delle inclinazioni di Svidrigailov, che si offre di raccontare la propria storia con Dunia.",
+              "preview": "La conversazione tocca le inclinazioni di Svidrigailov e il passato di Dunia."
             },
             {
               "id": "capitolo-35-micro-01",
@@ -11463,7 +11721,8 @@
               "seconds": 200,
               "minutes": 3,
               "title": "Il passato di Svidrigailov",
-              "recap": "Svidrigailov racconta il debito che lo aveva condotto in prigione e i rapporti con Marta Petrovna all'arrivo di Dunia."
+              "recap": "Svidrigailov racconta il debito che lo aveva condotto in prigione e i rapporti con Marta Petrovna all'arrivo di Dunia.",
+              "preview": "Svidrigailov ripercorre gli anni precedenti al suo arrivo a Pietroburgo."
             },
             {
               "id": "capitolo-35-micro-02",
@@ -11473,7 +11732,8 @@
               "seconds": 204,
               "minutes": 3,
               "title": "La compassione di Dunia",
-              "recap": "Svidrigailov ricorda come Dunia avesse conosciuto le sue colpe e avesse cercato di ricondurlo a una vita diversa."
+              "recap": "Svidrigailov ricorda come Dunia avesse conosciuto le sue colpe e avesse cercato di ricondurlo a una vita diversa.",
+              "preview": "Il racconto ritorna al periodo in cui Dunia viveva nella sua casa."
             },
             {
               "id": "capitolo-35-micro-03",
@@ -11483,7 +11743,8 @@
               "seconds": 195,
               "minutes": 3,
               "title": "Un gioco di sentimenti",
-              "recap": "Svidrigailov descrive la propria condotta nei confronti di Dunia e le tensioni che ne erano derivate."
+              "recap": "Svidrigailov descrive la propria condotta nei confronti di Dunia e le tensioni che ne erano derivate.",
+              "preview": "Svidrigailov descrive la natura del rapporto che aveva cercato di instaurare con Dunia."
             },
             {
               "id": "capitolo-35-micro-04",
@@ -11493,7 +11754,8 @@
               "seconds": 199,
               "minutes": 3,
               "title": "Un nuovo matrimonio",
-              "recap": "Rascolnicov ascolta con crescente insofferenza il racconto di Svidrigailov, che annuncia il proprio fidanzamento."
+              "recap": "Rascolnicov ascolta con crescente insofferenza il racconto di Svidrigailov, che annuncia il proprio fidanzamento.",
+              "preview": "Rascolnicov ascolta le confidenze dell’uomo sui suoi progetti personali."
             },
             {
               "id": "capitolo-35-micro-05",
@@ -11503,7 +11765,8 @@
               "seconds": 206,
               "minutes": 3,
               "title": "Una sposa giovanissima",
-              "recap": "Svidrigailov descrive le condizioni economiche della famiglia della sua promessa sposa e il modo in cui è stato accolto."
+              "recap": "Svidrigailov descrive le condizioni economiche della famiglia della sua promessa sposa e il modo in cui è stato accolto.",
+              "preview": "Svidrigailov parla della famiglia della sua promessa sposa."
             },
             {
               "id": "capitolo-35-micro-06",
@@ -11513,7 +11776,8 @@
               "seconds": 201,
               "minutes": 3,
               "title": "Il volto dell'indifferenza",
-              "recap": "Svidrigailov espone la propria concezione della vita e racconta episodi che suscitano il disgusto di Rascolnicov."
+              "recap": "Svidrigailov espone la propria concezione della vita e racconta episodi che suscitano il disgusto di Rascolnicov.",
+              "preview": "Le considerazioni dell’uomo sulla vita suscitano disagio nel giovane."
             },
             {
               "id": "capitolo-35-micro-07",
@@ -11523,7 +11787,8 @@
               "seconds": 199,
               "minutes": 3,
               "title": "Un congedo inquietante",
-              "recap": "Rascolnicov reagisce con indignazione alle confidenze di Svidrigailov, che infine si accomiata."
+              "recap": "Rascolnicov reagisce con indignazione alle confidenze di Svidrigailov, che infine si accomiata.",
+              "preview": "La conversazione volge al termine in un clima sempre più teso."
             },
             {
               "id": "capitolo-36-micro-01",
@@ -11533,7 +11798,8 @@
               "seconds": 210,
               "minutes": 4,
               "title": "Un consiglio di fuga",
-              "recap": "Rascolnicov insiste per seguire Svidrigailov, che gli parla dell'assistenza a Sonia e gli suggerisce di partire."
+              "recap": "Rascolnicov insiste per seguire Svidrigailov, che gli parla dell'assistenza a Sonia e gli suggerisce di partire.",
+              "preview": "Svidrigailov espone a Rascolnicov alcune possibilità per il futuro."
             },
             {
               "id": "capitolo-36-micro-02",
@@ -11543,7 +11809,8 @@
               "seconds": 222,
               "minutes": 4,
               "title": "L'incontro con Dunia",
-              "recap": "Svidrigailov riesce a separarsi da Rascolnicov e incontra Dunia, alla quale aveva scritto una lettera."
+              "recap": "Svidrigailov riesce a separarsi da Rascolnicov e incontra Dunia, alla quale aveva scritto una lettera.",
+              "preview": "Dunia incontra l’uomo che le ha inviato una lettera."
             },
             {
               "id": "capitolo-36-micro-03",
@@ -11553,7 +11820,8 @@
               "seconds": 204,
               "minutes": 3,
               "title": "Una verità da ascoltare",
-              "recap": "Dunia pretende spiegazioni sul fratello e accetta di seguire Svidrigailov nella sua abitazione."
+              "recap": "Dunia pretende spiegazioni sul fratello e accetta di seguire Svidrigailov nella sua abitazione.",
+              "preview": "La giovane cerca spiegazioni sulle vicende che riguardano il fratello."
             },
             {
               "id": "capitolo-36-micro-04",
@@ -11563,7 +11831,8 @@
               "seconds": 212,
               "minutes": 4,
               "title": "Il segreto del fratello",
-              "recap": "Svidrigailov rivela di aver ascoltato la confessione di Rascolnicov a Sonia; Dunia rifiuta inizialmente di credergli."
+              "recap": "Svidrigailov rivela di aver ascoltato la confessione di Rascolnicov a Sonia; Dunia rifiuta inizialmente di credergli.",
+              "preview": "Svidrigailov affronta con Dunia un argomento delicato."
             },
             {
               "id": "capitolo-36-micro-05",
@@ -11573,7 +11842,8 @@
               "seconds": 219,
               "minutes": 4,
               "title": "La teoria di Rodia",
-              "recap": "Svidrigailov espone le idee che attribuisce a Rascolnicov e Dunia ricorda l'articolo scritto dal fratello."
+              "recap": "Svidrigailov espone le idee che attribuisce a Rascolnicov e Dunia ricorda l'articolo scritto dal fratello.",
+              "preview": "Le idee di Rascolnicov diventano materia di un difficile colloquio."
             },
             {
               "id": "capitolo-36-micro-06",
@@ -11583,7 +11853,8 @@
               "seconds": 209,
               "minutes": 3,
               "title": "Una richiesta disperata",
-              "recap": "Dunia vuole confrontarsi con Sonia e si rende conto di essere in una situazione pericolosa."
+              "recap": "Dunia vuole confrontarsi con Sonia e si rende conto di essere in una situazione pericolosa.",
+              "preview": "Dunia cerca il modo di verificare le parole che ha ascoltato."
             },
             {
               "id": "capitolo-36-micro-07",
@@ -11593,7 +11864,8 @@
               "seconds": 207,
               "minutes": 3,
               "title": "Il ricatto di Svidrigailov",
-              "recap": "Svidrigailov tenta di approfittare della disperazione di Dunia, che si oppone con fermezza alle sue pretese."
+              "recap": "Svidrigailov tenta di approfittare della disperazione di Dunia, che si oppone con fermezza alle sue pretese.",
+              "preview": "Il confronto nella stanza diventa sempre più pericoloso per Dunia."
             },
             {
               "id": "capitolo-36-micro-08",
@@ -11603,7 +11875,8 @@
               "seconds": 220,
               "minutes": 4,
               "title": "La libertà di Dunia",
-              "recap": "Dunia resiste alle minacce di Svidrigailov, che alla fine rinuncia a trattenerla e la lascia andare."
+              "recap": "Dunia resiste alle minacce di Svidrigailov, che alla fine rinuncia a trattenerla e la lascia andare.",
+              "preview": "La giovane si oppone con fermezza alle pretese del suo interlocutore."
             },
             {
               "id": "capitolo-37-micro-01",
@@ -11613,7 +11886,8 @@
               "seconds": 214,
               "minutes": 4,
               "title": "Una sera di tempesta",
-              "recap": "Svidrigailov trascorre la serata nei locali della città e poi raggiunge Sonia per offrirle un sostegno economico."
+              "recap": "Svidrigailov trascorre la serata nei locali della città e poi raggiunge Sonia per offrirle un sostegno economico.",
+              "preview": "In una serata tempestosa, Svidrigailov attraversa la città e raggiunge Sonia."
             },
             {
               "id": "capitolo-37-micro-02",
@@ -11623,7 +11897,8 @@
               "seconds": 211,
               "minutes": 4,
               "title": "Gli ultimi accordi",
-              "recap": "Svidrigailov parla a Sonia del suo futuro e si reca dalla famiglia della promessa sposa."
+              "recap": "Svidrigailov parla a Sonia del suo futuro e si reca dalla famiglia della promessa sposa.",
+              "preview": "L’uomo si occupa di alcune questioni che riguardano le persone a lui vicine."
             },
             {
               "id": "capitolo-37-micro-03",
@@ -11633,7 +11908,8 @@
               "seconds": 215,
               "minutes": 4,
               "title": "Un albergo nella notte",
-              "recap": "Dopo la visita alla fidanzata, Svidrigailov vaga sotto la pioggia e trova una stanza in un albergo."
+              "recap": "Dopo la visita alla fidanzata, Svidrigailov vaga sotto la pioggia e trova una stanza in un albergo.",
+              "preview": "Sotto la pioggia, Svidrigailov cerca un luogo dove trascorrere la notte."
             },
             {
               "id": "capitolo-37-micro-04",
@@ -11643,7 +11919,8 @@
               "seconds": 206,
               "minutes": 3,
               "title": "Una stanza senza pace",
-              "recap": "Svidrigailov tenta di riposare nella stanza soffocante, disturbato dai rumori e dai propri pensieri."
+              "recap": "Svidrigailov tenta di riposare nella stanza soffocante, disturbato dai rumori e dai propri pensieri.",
+              "preview": "L’ambiente soffocante dell’albergo non offre riposo all’uomo."
             },
             {
               "id": "capitolo-37-micro-05",
@@ -11653,7 +11930,8 @@
               "seconds": 204,
               "minutes": 3,
               "title": "I ricordi della notte",
-              "recap": "Svidrigailov ripensa a Dunia e al proprio passato, alternando veglia e sonno inquieto."
+              "recap": "Svidrigailov ripensa a Dunia e al proprio passato, alternando veglia e sonno inquieto.",
+              "preview": "Nel silenzio della notte riaffiorano ricordi e pensieri inquietanti."
             },
             {
               "id": "capitolo-37-micro-06",
@@ -11663,7 +11941,8 @@
               "seconds": 214,
               "minutes": 4,
               "title": "Un sogno angosciante",
-              "recap": "Un'immagine funebre sconvolge il sonno di Svidrigailov, che si risveglia nella notte tempestosa."
+              "recap": "Un'immagine funebre sconvolge il sonno di Svidrigailov, che si risveglia nella notte tempestosa.",
+              "preview": "Un’immagine angosciante turba il sonno di Svidrigailov."
             },
             {
               "id": "capitolo-37-micro-07",
@@ -11673,7 +11952,8 @@
               "seconds": 213,
               "minutes": 4,
               "title": "L'ultimo incubo",
-              "recap": "Svidrigailov sogna di soccorrere una bambina e si risveglia terrorizzato."
+              "recap": "Svidrigailov sogna di soccorrere una bambina e si risveglia terrorizzato.",
+              "preview": "Tra sogno e veglia, l’uomo incontra un’immagine che lo sconvolge."
             },
             {
               "id": "capitolo-37-micro-08",
@@ -11683,7 +11963,8 @@
               "seconds": 206,
               "minutes": 3,
               "title": "L'alba di Svidrigailov",
-              "recap": "Al mattino Svidrigailov lascia l'albergo e, sopraffatto dalla disperazione, si toglie la vita."
+              "recap": "Al mattino Svidrigailov lascia l'albergo e, sopraffatto dalla disperazione, si toglie la vita.",
+              "preview": "Alle prime luci del giorno, Svidrigailov lascia la sua stanza."
             },
             {
               "id": "capitolo-38-micro-01",
@@ -11693,7 +11974,8 @@
               "seconds": 221,
               "minutes": 4,
               "title": "La visita alla madre",
-              "recap": "Rascolnicov raggiunge Pulcheria, che cerca di interpretare con speranza il comportamento del figlio."
+              "recap": "Rascolnicov raggiunge Pulcheria, che cerca di interpretare con speranza il comportamento del figlio.",
+              "preview": "Rodia raggiunge la madre, che cerca di comprendere il suo comportamento."
             },
             {
               "id": "capitolo-38-micro-02",
@@ -11703,7 +11985,8 @@
               "seconds": 199,
               "minutes": 3,
               "title": "Una promessa d'amore",
-              "recap": "Rodia assicura alla madre di averle sempre voluto bene e le annuncia che dovrà partire."
+              "recap": "Rodia assicura alla madre di averle sempre voluto bene e le annuncia che dovrà partire.",
+              "preview": "Il giovane parla a Pulcheria dell’affetto che prova per lei."
             },
             {
               "id": "capitolo-38-micro-03",
@@ -11713,7 +11996,8 @@
               "seconds": 216,
               "minutes": 4,
               "title": "La benedizione",
-              "recap": "Dopo aver ricevuto la benedizione della madre, Rodia torna a casa e incontra Dunia."
+              "recap": "Dopo aver ricevuto la benedizione della madre, Rodia torna a casa e incontra Dunia.",
+              "preview": "Il colloquio con la madre assume un significato particolarmente intenso."
             },
             {
               "id": "capitolo-38-micro-04",
@@ -11723,7 +12007,8 @@
               "seconds": 202,
               "minutes": 3,
               "title": "Colpa ed espiazione",
-              "recap": "Dunia lo incoraggia ad assumersi la responsabilità delle proprie azioni, mentre Rodia continua a discutere il significato della colpa."
+              "recap": "Dunia lo incoraggia ad assumersi la responsabilità delle proprie azioni, mentre Rodia continua a discutere il significato della colpa.",
+              "preview": "Dunia e Rodia si confrontano sul senso della responsabilità e della colpa."
             },
             {
               "id": "capitolo-38-micro-05",
@@ -11733,7 +12018,8 @@
               "seconds": 211,
               "minutes": 4,
               "title": "L'ultimo saluto a Dunia",
-              "recap": "Rodia chiede perdono alla sorella e si separa da lei, ancora tormentato dai dubbi ma deciso a costituirsi."
+              "recap": "Rodia chiede perdono alla sorella e si separa da lei, ancora tormentato dai dubbi ma deciso a costituirsi.",
+              "preview": "Il fratello e la sorella si preparano a separarsi dopo un difficile colloquio."
             },
             {
               "id": "capitolo-39-micro-01",
@@ -11743,7 +12029,8 @@
               "seconds": 210,
               "minutes": 4,
               "title": "Sonia in attesa",
-              "recap": "Sonia attende Rodia con angoscia; quando lui arriva, le chiede le croci di cui avevano parlato."
+              "recap": "Sonia attende Rodia con angoscia; quando lui arriva, le chiede le croci di cui avevano parlato.",
+              "preview": "Sonia attende con inquietudine l’arrivo di Rodia."
             },
             {
               "id": "capitolo-39-micro-02",
@@ -11753,7 +12040,8 @@
               "seconds": 210,
               "minutes": 4,
               "title": "La croce di Rodia",
-              "recap": "Sonia consegna a Rodia la croce e lui si avvia verso il commissariato, profondamente turbato."
+              "recap": "Sonia consegna a Rodia la croce e lui si avvia verso il commissariato, profondamente turbato.",
+              "preview": "Il giovane si confronta con il significato delle croci di cui ha parlato con Sonia."
             },
             {
               "id": "capitolo-39-micro-03",
@@ -11763,7 +12051,8 @@
               "seconds": 205,
               "minutes": 3,
               "title": "Il gesto nella piazza",
-              "recap": "Rodia ricorda le parole di Sonia e si inchina a terra nella piazza; si accorge che lei lo segue."
+              "recap": "Rodia ricorda le parole di Sonia e si inchina a terra nella piazza; si accorge che lei lo segue.",
+              "preview": "Attraversando la piazza, Rodia ripensa alle parole della giovane."
             },
             {
               "id": "capitolo-39-micro-04",
@@ -11773,7 +12062,8 @@
               "seconds": 213,
               "minutes": 4,
               "title": "Una presenza fedele",
-              "recap": "Rodia comprende che Sonia gli resterà accanto e raggiunge il commissariato, dove incontra Elia Petròvic."
+              "recap": "Rodia comprende che Sonia gli resterà accanto e raggiunge il commissariato, dove incontra Elia Petròvic.",
+              "preview": "La presenza di Sonia accompagna il cammino di Rodia."
             },
             {
               "id": "capitolo-39-micro-05",
@@ -11783,7 +12073,8 @@
               "seconds": 202,
               "minutes": 3,
               "title": "Un colloquio inatteso",
-              "recap": "Elia Petròvic accoglie Rodia con sorprendente cordialità e si dilunga in osservazioni che ritardano la confessione."
+              "recap": "Elia Petròvic accoglie Rodia con sorprendente cordialità e si dilunga in osservazioni che ritardano la confessione.",
+              "preview": "In commissariato, il giovane si trova a parlare con Elia Petròvic."
             },
             {
               "id": "capitolo-39-micro-06",
@@ -11793,7 +12084,8 @@
               "seconds": 209,
               "minutes": 3,
               "title": "Il momento della verità",
-              "recap": "Dopo un ultimo momento di esitazione, Rodia ritorna nell'ufficio e confessa pubblicamente il duplice delitto."
+              "recap": "Dopo un ultimo momento di esitazione, Rodia ritorna nell'ufficio e confessa pubblicamente il duplice delitto.",
+              "preview": "Rodia deve misurarsi con un’ultima esitazione davanti alla propria scelta."
             }
           ]
         },
@@ -11809,7 +12101,8 @@
               "seconds": 219,
               "minutes": 4,
               "title": "La condanna in Siberia",
-              "recap": "L'epilogo ripercorre il processo di Rascolnicov e le circostanze eccezionali considerate dai giudici."
+              "recap": "L'epilogo ripercorre il processo di Rascolnicov e le circostanze eccezionali considerate dai giudici.",
+              "preview": "L’epilogo ripercorre le circostanze esaminate durante il processo."
             },
             {
               "id": "capitolo-40-micro-02",
@@ -11819,7 +12112,8 @@
               "seconds": 206,
               "minutes": 3,
               "title": "Il dolore della madre",
-              "recap": "La situazione di Rodia viene valutata durante il processo, mentre Dunia e Rasumihin cercano di proteggere Pulcheria dalla verità."
+              "recap": "La situazione di Rodia viene valutata durante il processo, mentre Dunia e Rasumihin cercano di proteggere Pulcheria dalla verità.",
+              "preview": "Dunia e Rasumihin cercano di proteggere Pulcheria da nuove sofferenze."
             },
             {
               "id": "capitolo-40-micro-03",
@@ -11829,7 +12123,8 @@
               "seconds": 227,
               "minutes": 4,
               "title": "Una partenza condivisa",
-              "recap": "Sonia si prepara a seguire Rodia in Siberia; la madre continua a sperare nel ritorno del figlio."
+              "recap": "Sonia si prepara a seguire Rodia in Siberia; la madre continua a sperare nel ritorno del figlio.",
+              "preview": "I familiari e Sonia si confrontano con la prospettiva della lontananza."
             },
             {
               "id": "capitolo-40-micro-04",
@@ -11839,7 +12134,8 @@
               "seconds": 216,
               "minutes": 4,
               "title": "Le lettere dalla Siberia",
-              "recap": "Dunia e Rasumihin ricevono da Sonia notizie della prigionia di Rodia, fino all'annuncio del suo ricovero in ospedale."
+              "recap": "Dunia e Rasumihin ricevono da Sonia notizie della prigionia di Rodia, fino all'annuncio del suo ricovero in ospedale.",
+              "preview": "Le lettere di Sonia raccontano la vita quotidiana nella prigionia di Rodia."
             },
             {
               "id": "capitolo-41-micro-01",
@@ -11849,7 +12145,8 @@
               "seconds": 193,
               "minutes": 3,
               "title": "Una prigionia interiore",
-              "recap": "Rodia soffre per il proprio isolamento e continua a interrogarsi sul significato del delitto, senza riconoscere pienamente la propria colpa."
+              "recap": "Rodia soffre per il proprio isolamento e continua a interrogarsi sul significato del delitto, senza riconoscere pienamente la propria colpa.",
+              "preview": "In Siberia, il giovane continua a interrogarsi sul significato delle sue azioni."
             },
             {
               "id": "capitolo-41-micro-02",
@@ -11859,7 +12156,8 @@
               "seconds": 190,
               "minutes": 3,
               "title": "La distanza dagli altri",
-              "recap": "Rodia riflette sul fallimento delle proprie idee e sulla volontà di vivere, mentre i compagni di prigionia gli manifestano ostilità."
+              "recap": "Rodia riflette sul fallimento delle proprie idee e sulla volontà di vivere, mentre i compagni di prigionia gli manifestano ostilità.",
+              "preview": "La vita fra gli altri detenuti mette Rodia davanti al proprio isolamento."
             },
             {
               "id": "capitolo-41-micro-03",
@@ -11869,7 +12167,8 @@
               "seconds": 191,
               "minutes": 3,
               "title": "Sonia e il sogno della febbre",
-              "recap": "La bontà di Sonia conquista i detenuti; durante la malattia Rodia sogna un mondo sconvolto dall'intolleranza e dalla discordia."
+              "recap": "La bontà di Sonia conquista i detenuti; durante la malattia Rodia sogna un mondo sconvolto dall'intolleranza e dalla discordia.",
+              "preview": "La malattia e la presenza di Sonia segnano le giornate del giovane."
             },
             {
               "id": "capitolo-41-micro-04",
@@ -11879,7 +12178,8 @@
               "seconds": 197,
               "minutes": 3,
               "title": "Una mattina sul fiume",
-              "recap": "Dopo la malattia, Rodia rivede Sonia sulla riva del fiume e le stringe la mano con una tenerezza nuova."
+              "recap": "Dopo la malattia, Rodia rivede Sonia sulla riva del fiume e le stringe la mano con una tenerezza nuova.",
+              "preview": "Una mattina, sulla riva del fiume, Rodia incontra nuovamente Sonia."
             },
             {
               "id": "capitolo-41-micro-05",
@@ -11889,7 +12189,8 @@
               "seconds": 190,
               "minutes": 3,
               "title": "L'inizio di una nuova vita",
-              "recap": "Rodia riconosce finalmente il suo amore per Sonia e intravede la possibilità di una rinascita interiore."
+              "recap": "Rodia riconosce finalmente il suo amore per Sonia e intravede la possibilità di una rinascita interiore.",
+              "preview": "Rodia si confronta con i sentimenti e le possibilità che ancora lo attendono."
             }
           ]
         }
