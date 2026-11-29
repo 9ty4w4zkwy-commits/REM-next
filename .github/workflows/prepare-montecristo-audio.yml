@@ -16,72 +16,74 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install gdown
-      - name: Download shared archive
-        run: gdown '136Ano_zm-_f-2isiIA8so3vpmFWMQd0i' -O source.zip
-      - name: Diagnose downloaded file
+      - name: Download shared M4A
+        run: gdown '136Ano_zm-_f-2isiIA8so3vpmFWMQd0i' -O source.m4a
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Inspect audio and chapter markers
         run: |
-          ls -lh source.zip
-          file source.zip
+          file source.m4a
+          mkdir -p diagnostics
+          ffprobe -v error -show_format -show_streams -show_chapters -of json source.m4a > diagnostics/probe.json
           python - <<'PY'
-          import pathlib, zipfile
-          p = pathlib.Path('source.zip')
-          with p.open('rb') as f:
-              head = f.read(512)
-          print('Downloaded bytes:', p.stat().st_size)
-          print('Signature:', head[:16].hex())
-          if not zipfile.is_zipfile(p):
-              if b'<html' in head.lower() or b'<!doctype' in head.lower():
-                  print('::error::Google Drive returned HTML instead of the archive')
-              elif head.startswith(b'Rar!'):
-                  print('::error::Source is a RAR archive, not ZIP')
-              elif head.startswith(bytes.fromhex('377abcaf271c')):
-                  print('::error::Source is a 7z archive, not ZIP')
-              else:
-                  print('::error::Unknown or incomplete archive')
-              raise SystemExit(1)
+          import json
+          p=json.load(open('diagnostics/probe.json'))
+          print('Duration seconds:',p['format']['duration'])
+          for c in p.get('chapters',[]):
+              print(c['start_time'],c['end_time'],c.get('tags',{}))
+          print('Chapter markers:',len(p.get('chapters',[])))
           PY
-      - name: Inspect archive and prepare batches
+      - uses: actions/upload-artifact@v4
+        with:
+          name: montecristo-audio-diagnostics
+          path: diagnostics/
+          retention-days: 3
+      - name: Validate markers and prepare audio batches
         run: |
           python - <<'PY'
-          import zipfile, pathlib, re, json, shutil
-          z = zipfile.ZipFile('source.zip')
-          tracks = {}
-          for item in z.infolist():
-              name = pathlib.PurePosixPath(item.filename).name
-              if item.is_dir() or item.filename.startswith('__MACOSX/') or name.startswith('._'):
-                  continue
-              if pathlib.Path(name).suffix.lower() not in ('.mp3','.m4a'):
-                  continue
-              print(name, item.file_size)
-              m = re.search(r'(?i)capitolo[ _.-]*0*(\d+)(?!\d)', name)
+          import json, pathlib, re, subprocess, zipfile, hashlib
+          p=json.load(open('diagnostics/probe.json'))
+          chapters=p.get('chapters',[])
+          duration=float(p['format']['duration'])
+          if len(chapters)!=68:
+              raise SystemExit(f'Expected 68 chapter markers; found {len(chapters)}. No audio split performed.')
+          def number(c):
+              title=c.get('tags',{}).get('title','')
+              m=re.search(r'(?i)capitolo\s*[-_. ]*0*(\d+)(?!\d)',title)
               if not m:
-                  m = re.match(r'^0*(\d+)(?:[ _.-]|$)', name)
-              if not m:
-                  raise ValueError('Unrecognized audio filename: '+name)
-              n = int(m.group(1))
-              if n in tracks:
-                  raise ValueError('Duplicate chapter '+str(n))
-              tracks[n] = item
-          assert set(tracks) == set(range(50,118)), f'Unexpected chapter set: {sorted(tracks)}'
-          out = pathlib.Path('batches')
-          out.mkdir()
-          manifest = []
+                  m=re.match(r'^\s*0*(\d+)(?:\s|[.:_-]|$)',title)
+              return int(m.group(1)) if m else None
+          nums=[number(c) for c in chapters]
+          print('Marker chapter numbers:',nums)
+          if nums!=list(range(50,118)):
+              raise SystemExit('Chapter labels do not independently confirm 50–117. No audio split performed.')
+          bounds=[float(c['start_time']) for c in chapters]+[float(chapters[-1]['end_time'])]
+          assert all(0<=a<b<=duration+.1 for a,b in zip(bounds,bounds[1:])), 'Invalid chapter bounds'
+          assert bounds[0]<=1 and abs(bounds[-1]-duration)<=2, 'Unexpected unassigned audio at start or end'
+          assert all(abs(float(c['end_time'])-bounds[i+1])<=1 for i,c in enumerate(chapters)), 'Chapter gaps or overlaps'
+          out=pathlib.Path('batches');out.mkdir()
+          tmp=pathlib.Path('tracks');tmp.mkdir()
+          manifest=[]
           for first in range(50,118,4):
-              last = min(first+3,117)
-              with zipfile.ZipFile(out/f'Montecristo_{first:03d}-{last:03d}.zip','w',compression=zipfile.ZIP_STORED) as target:
+              last=min(first+3,117)
+              zp=out/f'Montecristo_{first:03d}-{last:03d}.zip'
+              with zipfile.ZipFile(zp,'w',compression=zipfile.ZIP_STORED) as z:
                   for n in range(first,last+1):
-                      item=tracks[n]
-                      ext=pathlib.Path(item.filename).suffix.lower()
-                      name=f'capitolo-{n:02d}{ext}'
-                      with z.open(item) as src, target.open(name,'w') as dst:
-                          shutil.copyfileobj(src,dst)
-                      manifest.append({'chapter':n,'original':item.filename,'file':name,'bytes':item.file_size,'crc32':f'{item.CRC:08x}'})
-              with zipfile.ZipFile(out/f'Montecristo_{first:03d}-{last:03d}.zip') as check:
-                  assert check.testzip() is None
-                  for item in check.infolist():
-                      n=int(re.search(r'\d+',item.filename).group())
-                      assert item.CRC==tracks[n].CRC and item.file_size==tracks[n].file_size
-          (out/'manifest.json').write_text(json.dumps(manifest,indent=2,ensure_ascii=False))
+                      i=n-50
+                      start,end=bounds[i:i+2]
+                      name=f'capitolo-{n:02d}.m4a'
+                      dest=tmp/name
+                      subprocess.run(['ffmpeg','-nostdin','-v','error','-ss',str(start),'-i','source.m4a','-t',str(end-start),'-map','0:a:0','-c:a','copy','-map_chapters','-1','-map_metadata','-1','-movflags','+faststart',str(dest)],check=True)
+                      info=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_format','-show_streams','-of','json',str(dest)]))
+                      actual=float(info['format']['duration'])
+                      assert abs(actual-(end-start))<=1, f'Duration mismatch {name}'
+                      assert any(s['codec_type']=='audio' for s in info['streams'])
+                      manifest.append({'chapter':n,'file':name,'start':start,'end':end,'duration':actual,'bytes':dest.stat().st_size,'sha256':hashlib.file_digest(dest.open('rb'),'sha256').hexdigest()})
+                      z.write(dest,name)
+                      dest.unlink()
+              with zipfile.ZipFile(zp) as z:
+                  assert z.testzip() is None
+          (out/'manifest.json').write_text(json.dumps(manifest,indent=2))
           PY
       - uses: actions/upload-artifact@v4
         with:
