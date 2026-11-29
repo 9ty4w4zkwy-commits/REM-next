@@ -890,3 +890,9 @@ body.ebook-fullscreen-active .summary-shell .summary-page-frame.ebook-page-frame
 /* Audio back navigation: left-aligned in the existing sticky player dock. */
 .rem-audio-dock .rem-audio-back-row{display:flex;justify-content:flex-start;align-items:center;width:100%;margin:0;padding:2px 0}
 .rem-audio-dock .rem-audio-back-row .rem-audio-back{margin:0!important;min-width:44px!important;width:44px!important;height:44px!important;min-height:44px!important;flex:none;touch-action:manipulation}
+
+/* Back button outside the player border; both remain sticky together. */
+.rem-audio-sticky{position:sticky;top:var(--rem-audio-dock-top,0px);z-index:90;background:#0d1524;padding-top:4px;margin-bottom:16px}
+.rem-audio-sticky>.rem-audio-dock{position:relative;top:auto;z-index:auto;margin:0}
+.rem-audio-sticky>.rem-audio-back-row{display:flex;justify-content:flex-start;align-items:center;width:100%;padding:0 0 8px;margin:0}
+.rem-audio-sticky>.rem-audio-back-row .rem-audio-back{margin:0!important;min-width:44px!important;width:44px!important;height:44px!important;min-height:44px!important;flex:none;touch-action:manipulation}
