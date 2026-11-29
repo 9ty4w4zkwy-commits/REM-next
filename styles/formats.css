@@ -896,3 +896,9 @@ body.ebook-fullscreen-active .summary-shell .summary-page-frame.ebook-page-frame
 .rem-audio-sticky>.rem-audio-dock{position:relative;top:auto;z-index:auto;margin:0}
 .rem-audio-sticky>.rem-audio-back-row{display:flex;justify-content:flex-start;align-items:center;width:100%;padding:0 0 8px;margin:0}
 .rem-audio-sticky>.rem-audio-back-row .rem-audio-back{margin:0!important;min-width:44px!important;width:44px!important;height:44px!important;min-height:44px!important;flex:none;touch-action:manipulation}
+
+/* End-of-text continuation: separate from selectable text and ReadFlow offsets. */
+html body .ebook-reading-shell .ebook-page-frame.rem-has-end-next>.reading-text{padding-bottom:80px!important}
+html body .ebook-reading-shell .ebook-page-frame>.rem-ebook-end-next{position:absolute!important;z-index:5;bottom:14px;left:50%;transform:translateX(-50%);max-width:72%;width:max-content;min-height:44px;padding:10px 16px!important;border-radius:14px!important;background:#A4DFC4!important;color:#172235!important;border:1px solid #A4DFC4!important;font:700 .93rem/1.2 system-ui,sans-serif!important;box-shadow:none!important;touch-action:manipulation;white-space:normal;text-align:center}
+html body .ebook-reading-shell .ebook-page-frame>.rem-ebook-end-next[hidden]{display:none!important}
+html body .ebook-reading-shell .ebook-page-frame>.rem-ebook-end-next:focus-visible{outline:2px solid #F2B8C6!important;outline-offset:3px}
