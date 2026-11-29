@@ -5,7 +5,7 @@ import {secondsForOffset,offsetForSeconds} from './audio-word-timeline.js';
 const cache=new Map();
 function setting(key){try{return JSON.parse(getSetting(key,'null'))}catch{return null}}
 async function timelineFor(root,chapter){
- if(!(root==='./audio/delitto-e-castigo/'&&chapter.id==='introduzione')&&!/^capitolo-(0[1-9]|[1-9]\d|1[01]\d|120)$/.test(chapter.id))throw Error('Capitolo audio non riconosciuto');
+ if(!(root==='./audio/delitto-e-castigo/'&&chapter.id==='introduzione')&&!(root==='./audio/anna-karenina/'&&/^capitolo-(0[1-9]|[1-9]\d|1\d\d|2[0-3]\d)$/.test(chapter.id))&&!/^capitolo-(0[1-9]|[1-9]\d|1[01]\d|120)$/.test(chapter.id))throw Error('Capitolo audio non riconosciuto');
  const url=root+chapter.id+'.words.json';
  if(!cache.has(url))cache.set(url,fetch(url,{cache:'no-store'}).then(r=>{
   if(!r.ok)throw Error('Mappatura non disponibile');return r.json();
