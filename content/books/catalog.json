@@ -5929,7 +5929,9 @@
               "end": 4345,
               "seconds": 253,
               "minutes": 4,
-              "title": "La passeggiata di Utterson"
+              "title": "La passeggiata di Utterson",
+              "preview": "Una passeggiata domenicale conduce Utterson ed Enfield davanti a una porta insolita.",
+              "recap": "Utterson ed Enfield, durante una passeggiata, si fermano davanti a un edificio misterioso; Enfield comincia a raccontare un episodio inquietante."
             },
             {
               "id": "capitolo-01-micro-02",
@@ -5938,7 +5940,9 @@
               "end": 8798,
               "seconds": 257,
               "minutes": 4,
-              "title": "Un incontro alle tre del mattino"
+              "title": "Un incontro alle tre del mattino",
+              "preview": "Enfield racconta un incontro notturno con uno sconosciuto dal comportamento ripugnante.",
+              "recap": "Enfield sorprende un uomo che calpesta una bambina; costretto a risarcire la famiglia, lo sconosciuto presenta un assegno di un uomo rispettabile."
             },
             {
               "id": "capitolo-01-micro-03",
@@ -5947,7 +5951,9 @@
               "end": 13136,
               "seconds": 254,
               "minutes": 4,
-              "title": "L’assegno e la porta"
+              "title": "L’assegno e la porta",
+              "preview": "Un assegno sorprendente rende ancora più enigmatico il racconto di Enfield.",
+              "recap": "L'assegno risulta autentico; Enfield identifica lo sconosciuto come Hyde e i due amici promettono di non parlare più della vicenda."
             },
             {
               "id": "capitolo-02-micro-01",
@@ -5956,7 +5962,9 @@
               "end": 4184,
               "seconds": 247,
               "minutes": 4,
-              "title": "Il testamento del dottor Jekyll"
+              "title": "Il testamento del dottor Jekyll",
+              "preview": "Utterson torna a esaminare le singolari disposizioni testamentarie del suo amico.",
+              "recap": "Il testamento di Jekyll, favorevole a Hyde, inquieta Utterson, che consulta Lanyon e apprende delle divergenze scientifiche fra i due medici."
             },
             {
               "id": "capitolo-02-micro-02",
@@ -5965,7 +5973,9 @@
               "end": 8442,
               "seconds": 243,
               "minutes": 4,
-              "title": "L’incubo dell’avvocato"
+              "title": "L’incubo dell’avvocato",
+              "preview": "Il mistero di Hyde tormenta l'avvocato anche durante la notte.",
+              "recap": "Utterson è ossessionato dalla figura di Hyde e decide di sorvegliare la porta misteriosa per incontrarlo."
             },
             {
               "id": "capitolo-02-micro-03",
@@ -5974,7 +5984,9 @@
               "end": 12404,
               "seconds": 233,
               "minutes": 4,
-              "title": "Finalmente, il signor Hyde"
+              "title": "Finalmente, il signor Hyde",
+              "preview": "La paziente attesa di Utterson sembra finalmente dare i suoi frutti.",
+              "recap": "Utterson incontra Hyde, ne rimane profondamente turbato e apprende il suo indirizzo a Soho."
             },
             {
               "id": "capitolo-02-micro-04",
@@ -5983,7 +5995,9 @@
               "end": 16585,
               "seconds": 243,
               "minutes": 4,
-              "title": "Alla porta di Jekyll"
+              "title": "Alla porta di Jekyll",
+              "preview": "L'avvocato cerca risposte nella casa del vecchio amico.",
+              "recap": "Poole conferma che Hyde ha libero accesso alla casa di Jekyll; Utterson teme che il medico sia in pericolo."
             },
             {
               "id": "capitolo-03-micro-01",
@@ -5993,7 +6007,8 @@
               "seconds": 236,
               "minutes": 4,
               "title": "Una promessa dopo pranzo",
-              "recap": "Dopo un pranzo fra amici, Utterson affronta Jekyll sul testamento. Il dottore lo rassicura e gli strappa la promessa di aiutare Hyde dopo la sua morte."
+              "recap": "Jekyll difende la propria scelta testamentaria e ottiene da Utterson la promessa di aiutare Hyde dopo la sua morte.",
+              "preview": "Dopo un pranzo tra amici, Utterson trova l'occasione per parlare in privato con Jekyll."
             },
             {
               "id": "capitolo-04-micro-01",
@@ -6003,7 +6018,8 @@
               "seconds": 266,
               "minutes": 4,
               "title": "Un delitto nella notte",
-              "recap": "Una cameriera assiste all'assassinio di Carew. Utterson riconosce il bastone e accompagna la polizia verso l'abitazione di Hyde."
+              "recap": "Una cameriera assiste all'assassinio di Carew. Utterson riconosce il bastone e accompagna la polizia verso l'abitazione di Hyde.",
+              "preview": "Un grave fatto di cronaca sconvolge Londra e richiama l'attenzione di Utterson."
             },
             {
               "id": "capitolo-04-micro-02",
@@ -6013,7 +6029,8 @@
               "seconds": 269,
               "minutes": 4,
               "title": "L’ispettore a Soho",
-              "recap": "Nella casa di Hyde vengono trovati indizi del delitto, ma l'uomo è scomparso e le ricerche non permettono di rintracciarlo."
+              "recap": "Nella casa di Hyde vengono trovati indizi del delitto, ma l'uomo è scomparso e le ricerche non permettono di rintracciarlo.",
+              "preview": "Utterson e l'ispettore Newcomen raggiungono il quartiere di Soho."
             }
           ]
         },
@@ -6028,7 +6045,9 @@
               "end": 4545,
               "seconds": 276,
               "minutes": 5,
-              "title": "Jekyll fa una promessa"
+              "title": "Jekyll fa una promessa",
+              "preview": "Utterson raggiunge Jekyll per chiarire il suo legame con il ricercato.",
+              "recap": "Jekyll assicura che Hyde non tornerà più e consegna a Utterson una lettera attribuita a lui; ammette che Hyde aveva dettato le condizioni del testamento."
             },
             {
               "id": "capitolo-05-micro-02",
@@ -6038,7 +6057,8 @@
               "seconds": 278,
               "minutes": 5,
               "title": "Due grafie a confronto",
-              "recap": "Poole nega che sia stata consegnata una lettera a mano. Guest nota una somiglianza fra le grafie di Jekyll e Hyde; Utterson teme una falsificazione."
+              "recap": "Poole nega che sia stata consegnata una lettera a mano. Guest nota una somiglianza fra le grafie di Jekyll e Hyde; Utterson teme una falsificazione.",
+              "preview": "Una lettera suscita nuovi interrogativi e viene sottoposta a un esperto di grafia."
             },
             {
               "id": "capitolo-06-micro-01",
@@ -6047,7 +6067,9 @@
               "end": 3687,
               "seconds": 228,
               "minutes": 4,
-              "title": "Lanyon irriconoscibile"
+              "title": "Lanyon irriconoscibile",
+              "preview": "Dopo un periodo di tranquillità, Utterson ritrova Lanyon profondamente cambiato.",
+              "recap": "Hyde rimane irreperibile e Jekyll torna per qualche tempo alla vita sociale, poi si isola; Lanyon, gravemente provato, rifiuta di parlare di lui."
             },
             {
               "id": "capitolo-06-micro-02",
@@ -6056,7 +6078,9 @@
               "end": 7688,
               "seconds": 234,
               "minutes": 4,
-              "title": "Una busta da tenere chiusa"
+              "title": "Una busta da tenere chiusa",
+              "preview": "Una corrispondenza riservata lascia Utterson davanti a un nuovo mistero.",
+              "recap": "Jekyll chiede di essere lasciato solo; dopo la morte di Lanyon, Utterson custodisce una busta da aprire soltanto alla morte o scomparsa di Jekyll."
             },
             {
               "id": "capitolo-07-micro-01",
@@ -6066,7 +6090,8 @@
               "seconds": 168,
               "minutes": 3,
               "title": "Il dottore alla finestra",
-              "recap": "Utterson ed Enfield incontrano Jekyll alla finestra. Un improvviso mutamento della sua espressione li lascia sconvolti."
+              "recap": "Utterson ed Enfield incontrano Jekyll alla finestra. Un improvviso mutamento della sua espressione li lascia sconvolti.",
+              "preview": "Durante la solita passeggiata, i due amici scorgono Jekyll a una finestra."
             },
             {
               "id": "capitolo-08-micro-01",
@@ -6075,7 +6100,9 @@
               "end": 4096,
               "seconds": 253,
               "minutes": 4,
-              "title": "La visita di Poole"
+              "title": "La visita di Poole",
+              "preview": "Una visita serale inattesa interrompe la tranquillità dell'avvocato.",
+              "recap": "Poole, terrorizzato da quanto accade nella casa del medico, conduce Utterson da Jekyll, i cui domestici sono riuniti in preda alla paura."
             },
             {
               "id": "capitolo-08-micro-02",
@@ -6084,7 +6111,9 @@
               "end": 8359,
               "seconds": 246,
               "minutes": 4,
-              "title": "Una voce dietro la porta"
+              "title": "Una voce dietro la porta",
+              "preview": "Poole invita Utterson ad ascoltare la voce proveniente dallo studio.",
+              "recap": "La voce nello studio rifiuta di ricevere Utterson; Poole racconta le richieste insistenti di una sostanza chimica, mentre l'avvocato ipotizza una malattia."
             },
             {
               "id": "capitolo-08-micro-03",
@@ -6093,7 +6122,9 @@
               "end": 12543,
               "seconds": 246,
               "minutes": 4,
-              "title": "L’uomo con la maschera"
+              "title": "L’uomo con la maschera",
+              "preview": "Il racconto di Poole mette in dubbio l'identità di chi si nasconde nello studio.",
+              "recap": "Poole descrive l'uomo mascherato che ha intravisto e i suoi movimenti; lui e Utterson sospettano che nello studio si trovi Hyde."
             },
             {
               "id": "capitolo-08-micro-04",
@@ -6102,7 +6133,9 @@
               "end": 16659,
               "seconds": 247,
               "minutes": 4,
-              "title": "L’ascia e il gabinetto"
+              "title": "L’ascia e il gabinetto",
+              "preview": "Utterson e Poole decidono di affrontare il mistero della porta chiusa.",
+              "recap": "I due forzano la porta e trovano Hyde morto nello studio; cercano invano Jekyll e scoprono una chiave spezzata."
             },
             {
               "id": "capitolo-08-micro-05",
@@ -6111,7 +6144,9 @@
               "end": 21036,
               "seconds": 247,
               "minutes": 4,
-              "title": "Le carte sul tavolo"
+              "title": "Le carte sul tavolo",
+              "preview": "Alcuni documenti potrebbero finalmente chiarire la sorte del medico.",
+              "recap": "Utterson trova un nuovo testamento e le istruzioni scritte da Jekyll; torna a casa per leggere le dichiarazioni del medico e di Lanyon."
             }
           ]
         },
@@ -6126,7 +6161,9 @@
               "end": 4628,
               "seconds": 274,
               "minutes": 5,
-              "title": "La raccomandata di Jekyll"
+              "title": "La raccomandata di Jekyll",
+              "preview": "Lanyon racconta l'insolita richiesta ricevuta per lettera dal suo vecchio collega.",
+              "recap": "Jekyll chiede a Lanyon di recuperare un cassetto dal suo studio e di ricevere un visitatore a mezzanotte; Lanyon si reca nella sua abitazione."
             },
             {
               "id": "capitolo-09-micro-02",
@@ -6136,7 +6173,8 @@
               "seconds": 277,
               "minutes": 5,
               "title": "Un visitatore a mezzanotte",
-              "recap": "Lanyon esamina le sostanze e attende il visitatore misterioso, il cui aspetto e comportamento lo inquietano."
+              "recap": "Lanyon esamina le sostanze e attende il visitatore misterioso, il cui aspetto e comportamento lo inquietano.",
+              "preview": "Lanyon attende l'uomo annunciato nella lettera, senza conoscerne le intenzioni."
             },
             {
               "id": "capitolo-09-micro-03",
@@ -6146,7 +6184,8 @@
               "seconds": 283,
               "minutes": 5,
               "title": "La scelta di Lanyon",
-              "recap": "Il visitatore beve la pozione e si trasforma davanti a Lanyon, rivelando il segreto che sconvolge definitivamente il medico."
+              "recap": "Il visitatore beve la pozione e si trasforma davanti a Lanyon, rivelando il segreto che sconvolge definitivamente il medico.",
+              "preview": "Il visitatore propone a Lanyon di assistere a qualcosa che potrebbe cambiare le sue certezze."
             },
             {
               "id": "capitolo-10-micro-01",
@@ -6155,7 +6194,9 @@
               "end": 5015,
               "seconds": 289,
               "minutes": 5,
-              "title": "Le due nature di Jekyll"
+              "title": "Le due nature di Jekyll",
+              "preview": "Jekyll racconta le origini della sua ricerca sulla natura umana.",
+              "recap": "Jekyll descrive il contrasto fra le proprie inclinazioni e la rispettabilità pubblica, da cui nasce la teoria della separazione delle due nature."
             },
             {
               "id": "capitolo-10-micro-02",
@@ -6164,7 +6205,9 @@
               "end": 10280,
               "seconds": 299,
               "minutes": 5,
-              "title": "Il primo esperimento"
+              "title": "Il primo esperimento",
+              "preview": "Il medico decide di mettere alla prova la propria teoria, nonostante i rischi.",
+              "recap": "Jekyll sperimenta la sostanza e assume l'identità di Edward Hyde, riconoscendo in quella figura la propria natura malvagia."
             },
             {
               "id": "capitolo-10-micro-03",
@@ -6173,7 +6216,9 @@
               "end": 15482,
               "seconds": 294,
               "minutes": 5,
-              "title": "Il peso della doppia vita"
+              "title": "Il peso della doppia vita",
+              "preview": "La scoperta scientifica cambia progressivamente le abitudini del medico.",
+              "recap": "Jekyll conduce una doppia vita e si abbandona ai piaceri sotto l'identità di Hyde, finché un mattino scopre di essersi trasformato senza volerlo."
             },
             {
               "id": "capitolo-10-micro-04",
@@ -6182,7 +6227,9 @@
               "end": 20668,
               "seconds": 298,
               "minutes": 5,
-              "title": "Un risveglio inatteso"
+              "title": "Un risveglio inatteso",
+              "preview": "Un evento imprevisto costringe Jekyll a interrogarsi sul controllo delle proprie trasformazioni.",
+              "recap": "Jekyll comprende che Hyde sta diventando più forte e decide di rinunciare a quella parte di sé, ma dopo un periodo di astinenza cede alla tentazione."
             },
             {
               "id": "capitolo-10-micro-05",
@@ -6191,7 +6238,9 @@
               "end": 25770,
               "seconds": 290,
               "minutes": 5,
-              "title": "Il ritorno di Hyde"
+              "title": "Il ritorno di Hyde",
+              "preview": "Jekyll racconta le conseguenze della sua decisione di tornare alla doppia vita.",
+              "recap": "Hyde uccide Carew; sconvolto, Jekyll torna a una vita rispettabile e caritatevole, senza riuscire a liberarsi del richiamo del passato."
             },
             {
               "id": "capitolo-10-micro-06",
@@ -6200,7 +6249,9 @@
               "end": 30869,
               "seconds": 294,
               "minutes": 5,
-              "title": "Una trasformazione al parco"
+              "title": "Una trasformazione al parco",
+              "preview": "Un momento di apparente serenità lascia il medico di fronte a un nuovo pericolo.",
+              "recap": "Jekyll si trasforma involontariamente in Hyde al parco e ricorre all'aiuto di Lanyon; le trasformazioni diventano sempre più difficili da contrastare."
             },
             {
               "id": "capitolo-10-micro-07",
@@ -6209,7 +6260,9 @@
               "end": 36104,
               "seconds": 297,
               "minutes": 5,
-              "title": "L’ultima confessione"
+              "title": "L’ultima confessione",
+              "preview": "Nelle ultime pagine, Jekyll racconta la lotta per conservare la propria identità.",
+              "recap": "Jekyll non riesce più a procurarsi una sostanza efficace e perde progressivamente il controllo delle trasformazioni; conclude la propria confessione."
             }
           ]
         }
