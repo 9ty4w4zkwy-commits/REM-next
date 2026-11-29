@@ -4592,189 +4592,210 @@
               "chapterId": "libro-03-capitolo-03",
               "part": 0,
               "parts": 3,
-              "title": "Atteone e Diana · Prima della svolta",
-              "recap": "Inizia: atteone e diana.",
-              "minutes": 3
+              "title": "La grotta nel bosco",
+              "recap": "Atteone interrompe la caccia e raggiunge per caso la grotta in cui Diana si bagna con le ninfe.",
+              "minutes": 3,
+              "preview": "Durante una battuta di caccia, Atteone si allontana dai compagni."
             },
             {
               "id": "ovidio-libro-03-capitolo-03-p2",
               "chapterId": "libro-03-capitolo-03",
               "part": 1,
               "parts": 3,
-              "title": "Atteone e Diana · La tensione cresce",
-              "recap": "La vicenda di atteone e diana prosegue e si complica.",
-              "minutes": 3
+              "title": "Lo sguardo proibito",
+              "recap": "Diana trasforma Atteone in cervo; i suoi stessi cani iniziano a inseguirlo senza riconoscerlo.",
+              "minutes": 3,
+              "preview": "Atteone sorprende involontariamente Diana in un luogo appartato."
             },
             {
               "id": "ovidio-libro-03-capitolo-03-p3",
               "chapterId": "libro-03-capitolo-03",
               "part": 2,
               "parts": 3,
-              "title": "Atteone e Diana · La svolta",
-              "recap": "Il momento decisivo di atteone e diana.",
-              "minutes": 3
+              "title": "Il cacciatore e la preda",
+              "recap": "Atteone muore per opera dei propri cani, mentre i compagni ignorano la sua identità.",
+              "minutes": 3,
+              "preview": "Atteone fugge dalla muta che un tempo guidava."
             },
             {
               "id": "ovidio-libro-03-capitolo-04-p1",
               "chapterId": "libro-03-capitolo-04",
               "part": 0,
               "parts": 3,
-              "title": "Giove e Semele · Prima della svolta",
-              "recap": "Inizia: giove e semele.",
-              "minutes": 3
+              "title": "Il volto della nutrice",
+              "recap": "Giunone assume l'aspetto della nutrice Beroe e insinua in Semele il dubbio sull'identità di Giove.",
+              "minutes": 3,
+              "preview": "Giunone cerca un modo per colpire Semele senza rivelarsi."
             },
             {
               "id": "ovidio-libro-03-capitolo-04-p2",
               "chapterId": "libro-03-capitolo-04",
               "part": 1,
               "parts": 3,
-              "title": "Giove e Semele · La tensione cresce",
-              "recap": "La vicenda di giove e semele prosegue e si complica.",
-              "minutes": 3
+              "title": "Il giuramento di Giove",
+              "recap": "Giove giura sullo Stige di esaudire Semele, che gli chiede di mostrarsi nella sua gloria divina.",
+              "minutes": 3,
+              "preview": "Semele desidera una prova della natura divina del suo amante."
             },
             {
               "id": "ovidio-libro-03-capitolo-04-p3",
               "chapterId": "libro-03-capitolo-04",
               "part": 2,
               "parts": 3,
-              "title": "Giove e Semele · La svolta",
-              "recap": "Il momento decisivo di giove e semele.",
-              "minutes": 3
+              "title": "Il figlio delle fiamme",
+              "recap": "Semele muore davanti alla potenza divina di Giove, che salva il figlio Bacco e lo custodisce nella propria coscia.",
+              "minutes": 3,
+              "preview": "Giove deve mantenere una promessa di cui conosce il pericolo."
             },
             {
               "id": "ovidio-libro-03-capitolo-05-p1",
               "chapterId": "libro-03-capitolo-05",
               "part": 0,
               "parts": 3,
-              "title": "Tiresia e il dono della profezia · Prima della svolta",
-              "recap": "Inizia: tiresia e il dono della profezia.",
-              "minutes": 3
+              "title": "I serpenti di Tiresia",
+              "recap": "Per risolvere la disputa, gli dèi scelgono Tiresia, che anni prima era stato trasformato in donna dopo aver colpito due serpenti.",
+              "minutes": 3,
+              "preview": "Una disputa fra Giove e Giunone richiama un uomo dalla storia singolare."
             },
             {
               "id": "ovidio-libro-03-capitolo-05-p2",
               "chapterId": "libro-03-capitolo-05",
               "part": 1,
               "parts": 3,
-              "title": "Tiresia e il dono della profezia · La tensione cresce",
-              "recap": "La vicenda di tiresia e il dono della profezia prosegue e si complica.",
-              "minutes": 3
+              "title": "Il giudizio conteso",
+              "recap": "Tiresia torna uomo e dà ragione a Giove nella disputa; Giunone, adirata, lo priva della vista.",
+              "minutes": 3,
+              "preview": "Tiresia può rispondere agli dèi grazie alla propria esperienza."
             },
             {
               "id": "ovidio-libro-03-capitolo-05-p3",
               "chapterId": "libro-03-capitolo-05",
               "part": 2,
               "parts": 3,
-              "title": "Tiresia e il dono della profezia · La svolta",
-              "recap": "Il momento decisivo di tiresia e il dono della profezia.",
-              "minutes": 3
+              "title": "Oltre il buio",
+              "recap": "Giove dona a Tiresia la capacità di conoscere il futuro; la sua fama si diffonde e raggiunge la famiglia di Narciso.",
+              "minutes": 3,
+              "preview": "Giove cerca di compensare Tiresia per la punizione subita."
             },
             {
               "id": "ovidio-libro-03-capitolo-06-p1",
               "chapterId": "libro-03-capitolo-06",
               "part": 0,
               "parts": 3,
-              "title": "Eco e Narciso · Prima della svolta",
-              "recap": "Inizia: eco e narciso.",
-              "minutes": 3
+              "title": "Una voce fra gli alberi",
+              "recap": "Tiresia predice il destino di Narciso; Eco, punita da Giunone, può soltanto ripetere le parole altrui e cerca di avvicinarlo.",
+              "minutes": 3,
+              "preview": "Una profezia accompagna la bellezza di Narciso, mentre Eco lo osserva da lontano."
             },
             {
               "id": "ovidio-libro-03-capitolo-06-p2",
               "chapterId": "libro-03-capitolo-06",
               "part": 1,
               "parts": 3,
-              "title": "Eco e Narciso · La tensione cresce",
-              "recap": "La vicenda di eco e narciso prosegue e si complica.",
-              "minutes": 3
+              "title": "La fonte immobile",
+              "recap": "Narciso respinge Eco e, dopo la preghiera di un altro innamorato respinto, si innamora della propria immagine riflessa nell'acqua.",
+              "minutes": 3,
+              "preview": "Eco cerca di raggiungere Narciso, che non desidera ricambiare il suo amore."
             },
             {
               "id": "ovidio-libro-03-capitolo-06-p3",
               "chapterId": "libro-03-capitolo-06",
               "part": 2,
               "parts": 3,
-              "title": "Eco e Narciso · La svolta",
-              "recap": "Il momento decisivo di eco e narciso.",
-              "minutes": 3
+              "title": "Un amore irraggiungibile",
+              "recap": "Narciso si consuma per il proprio riflesso e muore; al posto del suo corpo nasce il fiore che porta il suo nome.",
+              "minutes": 3,
+              "preview": "Narciso cerca inutilmente di abbracciare l'immagine che vede nella fonte."
             },
             {
               "id": "ovidio-libro-03-capitolo-07-p1",
               "chapterId": "libro-03-capitolo-07",
               "part": 0,
               "parts": 3,
-              "title": "Penteo e Tiresia · Prima della svolta",
-              "recap": "Inizia: penteo e tiresia.",
-              "minutes": 3
+              "title": "Il re che sfida il dio",
+              "recap": "Penteo rifiuta il culto di Bacco e deride Tiresia, che cerca di metterlo in guardia.",
+              "minutes": 3,
+              "preview": "A Tebe il culto di Bacco suscita l'ostilità del sovrano Penteo."
             },
             {
               "id": "ovidio-libro-03-capitolo-07-p2",
               "chapterId": "libro-03-capitolo-07",
               "part": 1,
               "parts": 3,
-              "title": "Penteo e Tiresia · La tensione cresce",
-              "recap": "La vicenda di penteo e tiresia prosegue e si complica.",
-              "minutes": 3
+              "title": "L'orgoglio di Tebe",
+              "recap": "Tiresia annuncia il pericolo che attende Penteo; il re incita i Tebani a opporsi al nuovo culto.",
+              "minutes": 3,
+              "preview": "Penteo non intende ascoltare gli avvertimenti del profeta."
             },
             {
               "id": "ovidio-libro-03-capitolo-07-p3",
               "chapterId": "libro-03-capitolo-07",
               "part": 2,
               "parts": 3,
-              "title": "Penteo e Tiresia · La svolta",
-              "recap": "Il momento decisivo di penteo e tiresia.",
-              "minutes": 3
+              "title": "Il prigioniero di Meonia",
+              "recap": "I servi catturano Acete, seguace di Bacco, che si prepara a raccontare al re la propria esperienza.",
+              "minutes": 3,
+              "preview": "Penteo ordina ai servi di condurgli Bacco in catene."
             },
             {
               "id": "ovidio-libro-03-capitolo-08-p1",
               "chapterId": "libro-03-capitolo-08",
               "part": 0,
               "parts": 3,
-              "title": "Acete e i marinai trasformati in delfini · Prima della svolta",
-              "recap": "Inizia: acete e i marinai trasformati in delfini.",
-              "minutes": 3
+              "title": "Il giovane sulla nave",
+              "recap": "I marinai catturano un giovane per ricavarne profitto, nonostante Acete sospetti che sia una divinità.",
+              "minutes": 3,
+              "preview": "Acete racconta a Penteo un incontro avvenuto durante un viaggio per mare."
             },
             {
               "id": "ovidio-libro-03-capitolo-08-p2",
               "chapterId": "libro-03-capitolo-08",
               "part": 1,
               "parts": 3,
-              "title": "Acete e i marinai trasformati in delfini · La tensione cresce",
-              "recap": "La vicenda di acete e i marinai trasformati in delfini prosegue e si complica.",
-              "minutes": 3
+              "title": "La nave incantata",
+              "recap": "I marinai ingannano il giovane, che rivela la propria natura divina immobilizzando la nave e terrorizzando l'equipaggio.",
+              "minutes": 3,
+              "preview": "Il prigioniero chiede ai marinai di spiegargli dove lo stanno conducendo."
             },
             {
               "id": "ovidio-libro-03-capitolo-08-p3",
               "chapterId": "libro-03-capitolo-08",
               "part": 2,
               "parts": 3,
-              "title": "Acete e i marinai trasformati in delfini · La svolta",
-              "recap": "Il momento decisivo di acete e i marinai trasformati in delfini.",
-              "minutes": 3
+              "title": "Il mare di Bacco",
+              "recap": "Bacco trasforma i marinai in delfini, risparmia Acete e gli ordina di condurlo a Nasso.",
+              "minutes": 3,
+              "preview": "I marinai tentano di sottrarsi alla potenza del dio."
             },
             {
               "id": "ovidio-libro-03-capitolo-09-p1",
               "chapterId": "libro-03-capitolo-09",
               "part": 0,
               "parts": 3,
-              "title": "La morte di Penteo · Prima della svolta",
-              "recap": "Inizia: la morte di penteo.",
-              "minutes": 3
+              "title": "Verso il Citerone",
+              "recap": "Penteo ignora i segni della potenza divina e decide di raggiungere personalmente le celebrazioni sul monte Citerone.",
+              "minutes": 3,
+              "preview": "Il racconto di Acete non basta a convincere Penteo."
             },
             {
               "id": "ovidio-libro-03-capitolo-09-p2",
               "chapterId": "libro-03-capitolo-09",
               "part": 1,
               "parts": 3,
-              "title": "La morte di Penteo · La tensione cresce",
-              "recap": "La vicenda di la morte di penteo prosegue e si complica.",
-              "minutes": 3
+              "title": "Gli occhi di Agave",
+              "recap": "Agave e le altre donne scambiano Penteo per una preda e lo assalgono mentre egli cerca di farsi riconoscere.",
+              "minutes": 3,
+              "preview": "Sul monte, Penteo incontra le donne che celebrano i riti di Bacco."
             },
             {
               "id": "ovidio-libro-03-capitolo-09-p3",
               "chapterId": "libro-03-capitolo-09",
               "part": 2,
               "parts": 3,
-              "title": "La morte di Penteo · La svolta",
-              "recap": "Il momento decisivo di la morte di penteo.",
-              "minutes": 3
+              "title": "L'ultima supplica di Penteo",
+              "recap": "Penteo viene ucciso dalle donne della propria famiglia; i Tebani riconoscono la potenza di Bacco.",
+              "minutes": 3,
+              "preview": "Il re invoca i legami familiari nella speranza di essere riconosciuto."
             }
           ]
         },
@@ -4787,243 +4808,270 @@
               "chapterId": "libro-04-capitolo-01",
               "part": 0,
               "parts": 3,
-              "title": "Le figlie di Minia e Piramo e Tisbe · Prima della svolta",
-              "recap": "Inizia: le figlie di minia e piramo e tisbe.",
-              "minutes": 3
+              "title": "Un muro fra due amanti",
+              "recap": "Piramo e Tisbe si amano malgrado il divieto delle famiglie e comunicano attraverso una fessura nel muro.",
+              "minutes": 3,
+              "preview": "Le figlie di Minia rifiutano i riti di Bacco e raccontano la storia di Piramo e Tisbe."
             },
             {
               "id": "ovidio-libro-04-capitolo-01-p2",
               "chapterId": "libro-04-capitolo-01",
               "part": 1,
               "parts": 3,
-              "title": "Le figlie di Minia e Piramo e Tisbe · La tensione cresce",
-              "recap": "La vicenda di le figlie di minia e piramo e tisbe prosegue e si complica.",
-              "minutes": 3
+              "title": "L'appuntamento sotto il gelso",
+              "recap": "Tisbe raggiunge il luogo dell'appuntamento e fugge davanti a una leonessa; Piramo trova il suo velo e crede che sia morta.",
+              "minutes": 3,
+              "preview": "I due giovani cercano finalmente un modo per incontrarsi lontano dalle famiglie."
             },
             {
               "id": "ovidio-libro-04-capitolo-01-p3",
               "chapterId": "libro-04-capitolo-01",
               "part": 2,
               "parts": 3,
-              "title": "Le figlie di Minia e Piramo e Tisbe · La svolta",
-              "recap": "Il momento decisivo di le figlie di minia e piramo e tisbe.",
-              "minutes": 3
+              "title": "Il colore delle more",
+              "recap": "Piramo e Tisbe muoiono tragicamente a causa di un equivoco; il gelso conserva il ricordo del loro amore nel colore dei suoi frutti.",
+              "minutes": 3,
+              "preview": "Piramo torna sotto il gelso, sconvolto da ciò che crede sia accaduto."
             },
             {
               "id": "ovidio-libro-04-capitolo-02-p1",
               "chapterId": "libro-04-capitolo-02",
               "part": 0,
               "parts": 3,
-              "title": "Il Sole, Leucotoe e Clizia · Prima della svolta",
-              "recap": "Inizia: il sole, leucotoe e clizia.",
-              "minutes": 3
+              "title": "Il segreto degli dèi",
+              "recap": "Il Sole rivela a Vulcano l'amore di Marte e Venere; Venere si vendica facendo innamorare il Sole di Leucotoe.",
+              "minutes": 3,
+              "preview": "Una delle figlie di Minia racconta un tradimento scoperto dal Sole."
             },
             {
               "id": "ovidio-libro-04-capitolo-02-p2",
               "chapterId": "libro-04-capitolo-02",
               "part": 1,
               "parts": 3,
-              "title": "Il Sole, Leucotoe e Clizia · La tensione cresce",
-              "recap": "La vicenda di il sole, leucotoe e clizia prosegue e si complica.",
-              "minutes": 3
+              "title": "L'inganno nella stanza",
+              "recap": "Il Sole entra con l'inganno nella stanza di Leucotoe; Clizia rivela l'accaduto e il padre della giovane la condanna a morte.",
+              "minutes": 3,
+              "preview": "Il Sole cerca di raggiungere Leucotoe, custodita nella casa paterna."
             },
             {
               "id": "ovidio-libro-04-capitolo-02-p3",
               "chapterId": "libro-04-capitolo-02",
               "part": 2,
               "parts": 3,
-              "title": "Il Sole, Leucotoe e Clizia · La svolta",
-              "recap": "Il momento decisivo di il sole, leucotoe e clizia.",
-              "minutes": 3
+              "title": "Lo sguardo rivolto al Sole",
+              "recap": "Il Sole trasforma Leucotoe in una pianta profumata; Clizia, respinta, diventa un fiore che segue il cammino del Sole.",
+              "minutes": 3,
+              "preview": "Il dio cerca di soccorrere Leucotoe, mentre Clizia attende ancora il suo amore."
             },
             {
               "id": "ovidio-libro-04-capitolo-03-p1",
               "chapterId": "libro-04-capitolo-03",
               "part": 0,
               "parts": 3,
-              "title": "Salmacide ed Ermafrodito · Prima della svolta",
-              "recap": "Inizia: salmacide ed ermafrodito.",
-              "minutes": 3
+              "title": "La sorgente di Salmacide",
+              "recap": "Salmacide vede Ermafrodito e ne rimane subito attratta.",
+              "minutes": 3,
+              "preview": "Ermafrodito raggiunge una sorgente limpida abitata da una ninfa."
             },
             {
               "id": "ovidio-libro-04-capitolo-03-p2",
               "chapterId": "libro-04-capitolo-03",
               "part": 1,
               "parts": 3,
-              "title": "Salmacide ed Ermafrodito · La tensione cresce",
-              "recap": "La vicenda di salmacide ed ermafrodito prosegue e si complica.",
-              "minutes": 3
+              "title": "Un desiderio non ricambiato",
+              "recap": "Ermafrodito respinge Salmacide; la ninfa lo sorprende nell'acqua e lo trattiene contro la sua volontà.",
+              "minutes": 3,
+              "preview": "Salmacide tenta di avvicinarsi al giovane, che desidera restare solo."
             },
             {
               "id": "ovidio-libro-04-capitolo-03-p3",
               "chapterId": "libro-04-capitolo-03",
               "part": 2,
               "parts": 3,
-              "title": "Salmacide ed Ermafrodito · La svolta",
-              "recap": "Il momento decisivo di salmacide ed ermafrodito.",
-              "minutes": 3
+              "title": "Due corpi, un solo destino",
+              "recap": "Gli dèi fondono i corpi di Salmacide ed Ermafrodito; quest'ultimo chiede ai genitori che la sorgente conservi il potere della metamorfosi.",
+              "minutes": 3,
+              "preview": "Salmacide invoca gli dèi perché nessuno possa separarla dal giovane."
             },
             {
               "id": "ovidio-libro-04-capitolo-04-p1",
               "chapterId": "libro-04-capitolo-04",
               "part": 0,
               "parts": 3,
-              "title": "Le figlie di Minia e la punizione di Bacco · Prima della svolta",
-              "recap": "Inizia: le figlie di minia e la punizione di bacco.",
-              "minutes": 3
+              "title": "La festa entra nella casa",
+              "recap": "Suoni e profumi dei riti di Bacco invadono misteriosamente la casa delle sorelle.",
+              "minutes": 3,
+              "preview": "Le figlie di Minia continuano a tessere, ignorando le celebrazioni di Bacco."
             },
             {
               "id": "ovidio-libro-04-capitolo-04-p2",
               "chapterId": "libro-04-capitolo-04",
               "part": 1,
               "parts": 3,
-              "title": "Le figlie di Minia e la punizione di Bacco · La tensione cresce",
-              "recap": "La vicenda di le figlie di minia e la punizione di bacco prosegue e si complica.",
-              "minutes": 3
+              "title": "L'edera sui telai",
+              "recap": "I telai si ricoprono di vegetazione e la casa sprofonda nell'oscurità; le sorelle cercano invano riparo.",
+              "minutes": 3,
+              "preview": "Le stoffe e i telai cominciano a mutare sotto gli occhi delle sorelle."
             },
             {
               "id": "ovidio-libro-04-capitolo-04-p3",
               "chapterId": "libro-04-capitolo-04",
               "part": 2,
               "parts": 3,
-              "title": "Le figlie di Minia e la punizione di Bacco · La svolta",
-              "recap": "Il momento decisivo di le figlie di minia e la punizione di bacco.",
-              "minutes": 3
+              "title": "Ali nel crepuscolo",
+              "recap": "Bacco trasforma le sorelle in pipistrelli, creature destinate a vivere nell'oscurità.",
+              "minutes": 3,
+              "preview": "Le figlie di Minia cercano di nascondersi mentre il loro corpo cambia."
             },
             {
               "id": "ovidio-libro-04-capitolo-05-p1",
               "chapterId": "libro-04-capitolo-05",
               "part": 0,
               "parts": 3,
-              "title": "Ino e Atamante: la vendetta di Giunone · Prima della svolta",
-              "recap": "Inizia: ino e atamante: la vendetta di giunone.",
-              "minutes": 3
+              "title": "La discesa agli inferi",
+              "recap": "Giunone scende negli inferi e incarica Tisifone di sconvolgere Ino e Atamante con la follia.",
+              "minutes": 3,
+              "preview": "Giunone prepara una nuova vendetta contro la famiglia di Cadmo."
             },
             {
               "id": "ovidio-libro-04-capitolo-05-p2",
               "chapterId": "libro-04-capitolo-05",
               "part": 1,
               "parts": 3,
-              "title": "Ino e Atamante: la vendetta di Giunone · La tensione cresce",
-              "recap": "La vicenda di ino e atamante: la vendetta di giunone prosegue e si complica.",
-              "minutes": 3
+              "title": "La follia di Atamante",
+              "recap": "Atamante, impazzito, scambia la famiglia per animali; Ino fugge con Melicerte e si getta in mare.",
+              "minutes": 3,
+              "preview": "Tisifone raggiunge la casa di Ino e Atamante, portando con sé il terrore."
             },
             {
               "id": "ovidio-libro-04-capitolo-05-p3",
               "chapterId": "libro-04-capitolo-05",
               "part": 2,
               "parts": 3,
-              "title": "Ino e Atamante: la vendetta di Giunone · La svolta",
-              "recap": "Il momento decisivo di ino e atamante: la vendetta di giunone.",
-              "minutes": 3
+              "title": "La pietà di Venere",
+              "recap": "Venere ottiene da Nettuno la trasformazione di Ino e Melicerte in divinità marine; Giunone punisce le donne che piangono Ino.",
+              "minutes": 3,
+              "preview": "Venere interviene davanti alla sorte di Ino e del figlio."
             },
             {
               "id": "ovidio-libro-04-capitolo-06-p1",
               "chapterId": "libro-04-capitolo-06",
               "part": 0,
               "parts": 3,
-              "title": "Cadmo e Armonia · Prima della svolta",
-              "recap": "Inizia: cadmo e armonia.",
-              "minutes": 3
+              "title": "L'esilio di Cadmo",
+              "recap": "In Illiria, Cadmo ripensa alla morte del drago di Marte e chiede di assumere la forma di un serpente.",
+              "minutes": 3,
+              "preview": "Cadmo e Armonia lasciano Tebe dopo le sciagure della loro famiglia."
             },
             {
               "id": "ovidio-libro-04-capitolo-06-p2",
               "chapterId": "libro-04-capitolo-06",
               "part": 1,
               "parts": 3,
-              "title": "Cadmo e Armonia · La tensione cresce",
-              "recap": "La vicenda di cadmo e armonia prosegue e si complica.",
-              "minutes": 3
+              "title": "L'ultimo abbraccio",
+              "recap": "Cadmo diventa un serpente davanti alla moglie, che non fugge nonostante il dolore e la paura.",
+              "minutes": 3,
+              "preview": "Cadmo sente il proprio corpo mutare e chiama Armonia vicino a sé."
             },
             {
               "id": "ovidio-libro-04-capitolo-06-p3",
               "chapterId": "libro-04-capitolo-06",
               "part": 2,
               "parts": 3,
-              "title": "Cadmo e Armonia · La svolta",
-              "recap": "Il momento decisivo di cadmo e armonia.",
-              "minutes": 3
+              "title": "Insieme oltre la forma",
+              "recap": "Armonia diventa a sua volta un serpente e condivide la sorte di Cadmo; entrambi conservano un'indole mite.",
+              "minutes": 3,
+              "preview": "Armonia si rivolge agli dèi per non essere separata dal marito."
             },
             {
               "id": "ovidio-libro-04-capitolo-07-p1",
               "chapterId": "libro-04-capitolo-07",
               "part": 0,
               "parts": 3,
-              "title": "Perseo e Atlante · Prima della svolta",
-              "recap": "Inizia: perseo e atlante.",
-              "minutes": 3
+              "title": "Il giardino d'oro",
+              "recap": "Perseo arriva nel regno di Atlante, che custodisce frutti d'oro minacciati da una profezia.",
+              "minutes": 3,
+              "preview": "Perseo raggiunge le terre di Atlante, custode di un albero prezioso."
             },
             {
               "id": "ovidio-libro-04-capitolo-07-p2",
               "chapterId": "libro-04-capitolo-07",
               "part": 1,
               "parts": 3,
-              "title": "Perseo e Atlante · La tensione cresce",
-              "recap": "La vicenda di perseo e atlante prosegue e si complica.",
-              "minutes": 3
+              "title": "L'ospitalità negata",
+              "recap": "Atlante identifica Perseo con il figlio di Giove temuto dalla profezia e cerca di scacciarlo.",
+              "minutes": 3,
+              "preview": "Atlante ricorda la profezia e ascolta la richiesta del viaggiatore."
             },
             {
               "id": "ovidio-libro-04-capitolo-07-p3",
               "chapterId": "libro-04-capitolo-07",
               "part": 2,
               "parts": 3,
-              "title": "Perseo e Atlante · La svolta",
-              "recap": "Il momento decisivo di perseo e atlante.",
-              "minutes": 3
+              "title": "Il gigante e la montagna",
+              "recap": "Perseo usa il capo di Medusa per trasformare Atlante in una montagna e riprende il viaggio.",
+              "minutes": 3,
+              "preview": "Perseo deve affrontare la forza smisurata di Atlante."
             },
             {
               "id": "ovidio-libro-04-capitolo-08-p1",
               "chapterId": "libro-04-capitolo-08",
               "part": 0,
               "parts": 3,
-              "title": "Perseo e Andromeda · Prima della svolta",
-              "recap": "Inizia: perseo e andromeda.",
-              "minutes": 3
+              "title": "La fanciulla sulla roccia",
+              "recap": "Perseo incontra Andromeda, esposta a un mostro marino per espiare la colpa della madre.",
+              "minutes": 3,
+              "preview": "Volando lungo la costa d'Etiopia, Perseo scorge una giovane incatenata."
             },
             {
               "id": "ovidio-libro-04-capitolo-08-p2",
               "chapterId": "libro-04-capitolo-08",
               "part": 1,
               "parts": 3,
-              "title": "Perseo e Andromeda · La tensione cresce",
-              "recap": "La vicenda di perseo e andromeda prosegue e si complica.",
-              "minutes": 3
+              "title": "La sfida del mare",
+              "recap": "Perseo ottiene la promessa di sposare Andromeda e sconfigge il mostro marino.",
+              "minutes": 3,
+              "preview": "Perseo si offre di affrontare la creatura che minaccia Andromeda."
             },
             {
               "id": "ovidio-libro-04-capitolo-08-p3",
               "chapterId": "libro-04-capitolo-08",
               "part": 2,
               "parts": 3,
-              "title": "Perseo e Andromeda · La svolta",
-              "recap": "Il momento decisivo di perseo e andromeda.",
-              "minutes": 3
+              "title": "Le nozze di Andromeda",
+              "recap": "Perseo libera Andromeda, consacra offerte agli dèi e celebra le nozze; gli ospiti gli chiedono di raccontare la storia di Medusa.",
+              "minutes": 3,
+              "preview": "Dopo lo scontro, Perseo torna verso la giovane ancora incatenata."
             },
             {
               "id": "ovidio-libro-04-capitolo-09-p1",
               "chapterId": "libro-04-capitolo-09",
               "part": 0,
               "parts": 3,
-              "title": "Il racconto di Perseo: Medusa · Prima della svolta",
-              "recap": "Inizia: il racconto di perseo: medusa.",
-              "minutes": 3
+              "title": "Il viaggio verso le Gorgoni",
+              "recap": "Perseo narra il viaggio verso le Gorgoni e il pericolo rappresentato dallo sguardo di Medusa.",
+              "minutes": 3,
+              "preview": "Durante il banchetto nuziale, Perseo racconta l'impresa che lo ha reso celebre."
             },
             {
               "id": "ovidio-libro-04-capitolo-09-p2",
               "chapterId": "libro-04-capitolo-09",
               "part": 1,
               "parts": 3,
-              "title": "Il racconto di Perseo: Medusa · La tensione cresce",
-              "recap": "La vicenda di il racconto di perseo: medusa prosegue e si complica.",
-              "minutes": 3
+              "title": "Il riflesso nello scudo",
+              "recap": "Perseo sconfigge Medusa servendosi del riflesso nello scudo; gli ospiti gli chiedono l'origine dei suoi capelli di serpenti.",
+              "minutes": 3,
+              "preview": "Perseo deve affrontare Medusa senza incrociare direttamente il suo sguardo."
             },
             {
               "id": "ovidio-libro-04-capitolo-09-p3",
               "chapterId": "libro-04-capitolo-09",
               "part": 2,
               "parts": 3,
-              "title": "Il racconto di Perseo: Medusa · La svolta",
-              "recap": "Il momento decisivo di il racconto di perseo: medusa.",
-              "minutes": 3
+              "title": "Prima di essere Medusa",
+              "recap": "Perseo narra la bellezza originaria di Medusa e la trasformazione dei suoi capelli in serpenti per opera di Minerva.",
+              "minutes": 3,
+              "preview": "Perseo racconta la storia della Gorgone prima della sua metamorfosi."
             }
           ]
         }
