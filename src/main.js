@@ -116,7 +116,7 @@ function restoreEpisodeProgress(book){
 }
 
 /* Recap always uses completed story material before the selected episode; never the next episode's preview. */
-function episodeDurationRange(ep){const duration=Number.isFinite(ep.seconds)&&ep.seconds>0?ep.seconds/60:Number.isFinite(ep.minutes)&&ep.minutes>0?ep.minutes:null;if(duration===null)return 'Durata da definire';const low=Math.max(1,Math.round(duration)-1);return low+'–'+(low+2)+' min';}
+function episodeDurationRange(ep){const duration=Number.isFinite(ep.durationSeconds)&&ep.durationSeconds>0?ep.durationSeconds/60:Number.isFinite(ep.seconds)&&ep.seconds>0?ep.seconds/60:Number.isFinite(ep.minutes)&&ep.minutes>0?ep.minutes:null;if(duration===null)return 'Durata da definire';const low=Math.max(0,Math.round(duration)-1);return low+'–'+(low+2)+' min';}
 function episodeRecap(book,episode){
  if(book.id==='metamorfosi-ovidio'){const units=allEpisodes(book);const index=units.findIndex(ep=>ep.id===episode.id);if(index<=0)return null;const parts=units.slice(Math.max(0,index-2),index).filter(ep=>ep.preview&&ep.recap).map(ep=>({title:ep.title,text:ep.recap}));if(parts.length)return parts;}
  if(book.id==='la-bella-estate'||book.id==='jekyll-hyde'||book.id==='delitto-e-castigo'||book.id==='giro-del-mondo'){const units=allEpisodes(book);const index=units.findIndex(ep=>ep.id===episode.id);if(index<=0)return null;return units.slice(Math.max(0,index-2),index).filter(ep=>ep.recap).map(ep=>({title:ep.title,text:ep.recap}));}
