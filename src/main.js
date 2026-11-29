@@ -537,12 +537,13 @@ if(mode==='audio'){
   'Licenza: ',
   el('a',{text:'CC BY-NC-SA 4.0',attrs:{href:'https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it'}})
  ]):null;
- render(audioDock,el('div',{className:'rem-reader-heading'},[heading(book.title,'UN LIBRO, TANTI MODI DI VIVERLO')]),...(episodeHeading?[episodeHeading]:[]),audioPicker,shell,finishControl(id),pathChange,...(audioCredits?[audioCredits]:[]),quickSwitch);
+ const audioSticky=el('div',{className:'rem-audio-sticky'},[audioDock]);
+ render(audioSticky,el('div',{className:'rem-reader-heading'},[heading(book.title,'UN LIBRO, TANTI MODI DI VIVERLO')]),...(episodeHeading?[episodeHeading]:[]),audioPicker,shell,finishControl(id),pathChange,...(audioCredits?[audioCredits]:[]),quickSwitch);
  activeReaderTools=createReaderTools({focusOnly:true});activeReaderTools.mount(shell);
  const audioTools=shell.querySelector('.reader-tools-focus-only');
  nav.classList.add('rem-audio-back');
  const audioBackRow=el('div',{className:'rem-audio-back-row'},[nav]);
- audioDock.prepend(audioBackRow);
+ audioSticky.prepend(audioBackRow);
  audioDock.hidden=false;
  try{
   const segment=inEpisode&&episode?((Number.isSafeInteger(episode.start)||book.id==='pinocchio')?await loadEpisodeSegment(book,episode):book.id==='metamorfosi-ovidio'?await loadOvidioEpisode(book,episode):null):null;const content=segment?.content??await loadChapter(book,chapter);if(!shell.isConnected)return;
@@ -581,7 +582,6 @@ if(mode==='audio'){
   nextAudio.setAttribute('aria-label',inEpisode?'Episodio successivo':'Capitolo successivo');
   const audioNavigation=el('nav',{className:'rem-audio-dock-navigation',attrs:{'aria-label':inEpisode?'Navigazione episodi':'Navigazione capitoli'}},[previousAudio,nextAudio]);
   mountPodcastControls(player,content,audioTools.querySelector('.reader-focus-button'),audioDock,id!=='anna-karenina');
-  audioDock.prepend(audioBackRow);
   audioDock.append(audioNavigation);
   audioDock.hidden=false;
   shell.append(player,el('div',{className:'audio-inline-switches'},[button('Passa a Ebook',()=>switchFormat('ebook')),button('Passa a Cartaceo',()=>switchFormat('paper'))]));activeAudioPlayer=player;startUsage(player,{book_id:id,chapter_id:chapter.id,format:'audio',reading_path:inEpisode?'episodes':'normal'});
