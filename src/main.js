@@ -475,7 +475,7 @@ function episodes(id,selectedSeason){
  saveSetting('episode-season:'+id,selected.number);
  const saved=getProgress(id),current=currentEpisode(book);
  const seasonPicker=document.createElement('select');seasonPicker.className='season-picker';seasonPicker.setAttribute('aria-label','Seleziona stagione');
- seasons.forEach(season=>{const opt=document.createElement('option');opt.value=String(season.number);opt.textContent='Stagione '+season.number+' · '+(season.title||'')+' ('+season.episodes.length+' episodi)';seasonPicker.append(opt)});
+ seasons.forEach(season=>{const opt=document.createElement('option');opt.value=String(season.number);opt.textContent='Stagione '+season.number+' ('+season.episodes.length+' episodi)';seasonPicker.append(opt)});
  seasonPicker.value=String(selected.number);
  seasonPicker.addEventListener('change',()=>episodes(id,Number(seasonPicker.value)));
  const seasonTabs=el('div',{className:'episode-navigation-selects'},[el('label',{text:'Scegli la stagione'}),chapterPicker(seasonPicker)]);
