@@ -6755,7 +6755,9 @@
           "id": "capitolo-78",
           "title": "Parte terza · Capitolo IX",
           "file": "capitolo-78.txt",
-          "part": 3
+          "part": 3,
+          "audioSource": "r2",
+          "audioFile": "capitolo-78.mp3"
         },
         {
           "id": "capitolo-79",
@@ -6769,7 +6771,9 @@
           "id": "capitolo-80",
           "title": "Parte terza · Capitolo XI",
           "file": "capitolo-80.txt",
-          "part": 3
+          "part": 3,
+          "audioSource": "r2",
+          "audioFile": "capitolo-80.mp3"
         },
         {
           "id": "capitolo-81",
@@ -6895,7 +6899,9 @@
           "id": "capitolo-96",
           "title": "Parte terza · Capitolo XXVII",
           "file": "capitolo-96.txt",
-          "part": 3
+          "part": 3,
+          "audioSource": "r2",
+          "audioFile": "capitolo-96.mp3"
         },
         {
           "id": "capitolo-97",
