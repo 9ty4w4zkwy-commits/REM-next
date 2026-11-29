@@ -1,0 +1,737 @@
+{
+  "status": "editorial-draft-not-active",
+  "sourceCatalogSha": "98be348b5d9b188744078bbc12b8bba7a30918c4",
+  "method": "Consecutive existing narrative episode units. Duration is sum of validated ReadFlow playback windows; final composite boundaries must be validated before activation. Preview inherited from first unit and recap composed from existing recaps; cross-chapter reader and progress migration required.",
+  "seasons": [
+    {
+      "number": 1,
+      "title": "Le origini",
+      "episodes": [
+        {
+          "id": "ovidio-v2-s1e1",
+          "title": "La nascita del mondo",
+          "sourceEpisodes": [
+            "ovidio-libro-01-capitolo-01-p1",
+            "ovidio-libro-01-capitolo-01-p2",
+            "ovidio-libro-01-capitolo-01-p3"
+          ],
+          "chapterIds": [
+            "libro-01-capitolo-01"
+          ],
+          "durationSeconds": 335.04,
+          "preview": "Prima del mare e del cielo, ogni elemento è prigioniero di una massa senza ordine.",
+          "recap": "Una forza divina separa gli elementi, ponendo fine al caos originario. La terra assume forma sferica; nascono mari, fiumi, montagne e regioni climatiche. I venti ricevono le proprie regioni, il mondo si popola e nasce l’uomo, capace di guardare il cielo."
+        },
+        {
+          "id": "ovidio-v2-s1e2",
+          "title": "Le quattro età dell’umanità",
+          "sourceEpisodes": [
+            "ovidio-libro-01-capitolo-02-p1",
+            "ovidio-libro-01-capitolo-02-p2",
+            "ovidio-libro-01-capitolo-02-p3"
+          ],
+          "chapterIds": [
+            "libro-01-capitolo-02"
+          ],
+          "durationSeconds": 381.5,
+          "preview": "Un tempo lontano, gli uomini vivono senza guerre, leggi imposte o fatica.",
+          "recap": "Nell’età dell’oro la giustizia è spontanea e la natura offre tutto il necessario. Nell’età dell’argento nascono le stagioni e il lavoro; il bronzo e il ferro introducono violenza e avidità. La proprietà, la ricerca dei metalli e la guerra corrompono l’umanità; Astrea abbandona la terra."
+        },
+        {
+          "id": "ovidio-v2-s1e3",
+          "title": "I Giganti e il consiglio degli dèi",
+          "sourceEpisodes": [
+            "ovidio-libro-01-capitolo-03-p1",
+            "ovidio-libro-01-capitolo-03-p2",
+            "ovidio-libro-01-capitolo-04-p1"
+          ],
+          "chapterIds": [
+            "libro-01-capitolo-03",
+            "libro-01-capitolo-04"
+          ],
+          "durationSeconds": 239.92,
+          "preview": "I Giganti osano rivolgere le proprie ambizioni contro il regno degli dèi.",
+          "recap": "I Giganti accumulano montagne per raggiungere il cielo, ma Giove li travolge con il fulmine. Dal sangue dei Giganti la Terra genera una stirpe umana incline alla violenza. Giove annuncia all’assemblea la decisione di distruggere l’umanità corrotta."
+        },
+        {
+          "id": "ovidio-v2-s1e4",
+          "title": "L’empietà di Licaone",
+          "sourceEpisodes": [
+            "ovidio-libro-01-capitolo-04-p2",
+            "ovidio-libro-01-capitolo-04-p3"
+          ],
+          "chapterIds": [
+            "libro-01-capitolo-04"
+          ],
+          "durationSeconds": 300.74,
+          "preview": "Giove racconta il viaggio in cui ha assunto sembianze umane per conoscere la verità.",
+          "recap": "Giove giunge alla dimora di Licaone, che decide di metterne alla prova la natura divina con un gesto atroce. Giove punisce Licaone trasformandolo in lupo e promette agli dèi una nuova stirpe umana."
+        },
+        {
+          "id": "ovidio-v2-s1e5",
+          "title": "Il diluvio",
+          "sourceEpisodes": [
+            "ovidio-libro-01-capitolo-05-p1",
+            "ovidio-libro-01-capitolo-05-p2",
+            "ovidio-libro-01-capitolo-05-p3"
+          ],
+          "chapterIds": [
+            "libro-01-capitolo-05"
+          ],
+          "durationSeconds": 440.12,
+          "preview": "Giove deve scegliere come punire l’umanità senza distruggere il cielo.",
+          "recap": "Giove rinuncia al fuoco e scatena piogge incessanti sulla terra. Le acque straripano e sommergono città, campi e foreste, cancellando i confini della terra. Deucalione e Pirra sopravvivono al diluvio, raggiungono il Parnaso e rendono omaggio alle divinità."
+        },
+        {
+          "id": "ovidio-v2-s1e6",
+          "title": "Deucalione e Pirra",
+          "sourceEpisodes": [
+            "ovidio-libro-01-capitolo-06-p1",
+            "ovidio-libro-01-capitolo-06-p2"
+          ],
+          "chapterIds": [
+            "libro-01-capitolo-06"
+          ],
+          "durationSeconds": 370.74,
+          "preview": "Giove osserva i sopravvissuti, mentre le acque cominciano a ritirarsi.",
+          "recap": "Le acque si ritirano e Deucalione contempla con Pirra la desolazione del mondo rimasto senza uomini. Temi ordina di gettare dietro le spalle le ossa della grande madre; Deucalione interpreta l’enigma come un riferimento alle pietre."
+        },
+        {
+          "id": "ovidio-v2-s1e7",
+          "title": "La vita nelle pietre",
+          "sourceEpisodes": [
+            "ovidio-libro-01-capitolo-06-p3"
+          ],
+          "chapterIds": [
+            "libro-01-capitolo-06"
+          ],
+          "durationSeconds": 187.42,
+          "preview": "I due sopravvissuti tentano di obbedire alla misteriosa risposta divina.",
+          "recap": "Dalle pietre lanciate da Deucalione e Pirra nascono uomini e donne; la terra torna fertile e genera nuove creature."
+        },
+        {
+          "id": "ovidio-v2-s1e8",
+          "title": "Apollo, Pitone e le frecce di Cupido",
+          "sourceEpisodes": [
+            "ovidio-libro-01-capitolo-07-p1",
+            "ovidio-libro-01-capitolo-07-p2",
+            "ovidio-libro-01-capitolo-07-p3",
+            "ovidio-libro-01-capitolo-08-p1"
+          ],
+          "chapterIds": [
+            "libro-01-capitolo-07",
+            "libro-01-capitolo-08"
+          ],
+          "durationSeconds": 382.92,
+          "preview": "La terra tornata fertile genera una creatura mai vista prima.",
+          "recap": "Dal fango del diluvio emerge Pitone, un serpente gigantesco che terrorizza gli esseri viventi. Apollo sconfigge Pitone e istituisce giochi solenni in ricordo della vittoria. Nascono i giochi Pizi: i vincitori ricevono foglie di quercia, poiché l’alloro non è ancora sacro ad Apollo. Cupido suscita l’amore in Apollo e il rifiuto in Dafne, che desidera vivere libera come Diana."
+        },
+        {
+          "id": "ovidio-v2-s1e9",
+          "title": "La corsa di Dafne",
+          "sourceEpisodes": [
+            "ovidio-libro-01-capitolo-08-p2"
+          ],
+          "chapterIds": [
+            "libro-01-capitolo-08"
+          ],
+          "durationSeconds": 222.92,
+          "preview": "Apollo cerca di conquistare una ninfa che non desidera il suo amore.",
+          "recap": "Dafne fugge nei boschi mentre Apollo la insegue, tentando invano di persuaderla."
+        },
+        {
+          "id": "ovidio-v2-s1e10",
+          "title": "La preghiera al fiume",
+          "sourceEpisodes": [
+            "ovidio-libro-01-capitolo-08-p3"
+          ],
+          "chapterIds": [
+            "libro-01-capitolo-08"
+          ],
+          "durationSeconds": 224.96,
+          "preview": "Stremata dalla fuga, Dafne cerca una via per sottrarsi al dio.",
+          "recap": "Dafne invoca Peneo e diventa un alloro; Apollo consacra l’albero al proprio culto."
+        },
+        {
+          "id": "ovidio-v2-s1e11",
+          "title": "La nebbia di Giove",
+          "sourceEpisodes": [
+            "ovidio-libro-01-capitolo-09-p1"
+          ],
+          "chapterIds": [
+            "libro-01-capitolo-09"
+          ],
+          "durationSeconds": 256.38,
+          "preview": "Nella valle di Tempe, Giove scorge la giovane Io, figlia di Inaco.",
+          "recap": "Giove si avvicina a Io e avvolge la terra nella nebbia; Giunone sospetta un nuovo inganno."
+        },
+        {
+          "id": "ovidio-v2-s1e12",
+          "title": "La prigioniera dai cento occhi",
+          "sourceEpisodes": [
+            "ovidio-libro-01-capitolo-09-p2"
+          ],
+          "chapterIds": [
+            "libro-01-capitolo-09"
+          ],
+          "durationSeconds": 258.48,
+          "preview": "Giunone scende sulla terra per scoprire che cosa le nasconde Giove.",
+          "recap": "Giove trasforma Io in giovenca; Giunone la ottiene in dono e la affida alla sorveglianza di Argo."
+        },
+        {
+          "id": "ovidio-v2-s1e13",
+          "title": "Il ritorno al fiume paterno",
+          "sourceEpisodes": [
+            "ovidio-libro-01-capitolo-09-p3"
+          ],
+          "chapterIds": [
+            "libro-01-capitolo-09"
+          ],
+          "durationSeconds": 264.42,
+          "preview": "Io ritrova i luoghi della sua infanzia, ma non può parlare.",
+          "recap": "Io riesce a farsi riconoscere dal padre Inaco, prima che Argo la allontani nuovamente."
+        },
+        {
+          "id": "ovidio-v2-s1e14",
+          "title": "Mercurio e la storia di Siringa",
+          "sourceEpisodes": [
+            "ovidio-libro-01-capitolo-10-p1",
+            "ovidio-libro-01-capitolo-10-p2"
+          ],
+          "chapterIds": [
+            "libro-01-capitolo-10"
+          ],
+          "durationSeconds": 347.7,
+          "preview": "Giove incarica Mercurio di liberare Io dalla sorveglianza di Argo.",
+          "recap": "Mercurio si presenta come pastore e suona una melodia che comincia ad assopire Argo. Siringa rifiuta l’amore di Pan e fugge fino al fiume Ladone, dove non può proseguire."
+        },
+        {
+          "id": "ovidio-v2-s1e15",
+          "title": "Il canto delle canne e la collera di Giunone",
+          "sourceEpisodes": [
+            "ovidio-libro-01-capitolo-10-p3",
+            "ovidio-libro-01-capitolo-11-p1"
+          ],
+          "chapterIds": [
+            "libro-01-capitolo-10",
+            "libro-01-capitolo-11"
+          ],
+          "durationSeconds": 286.6,
+          "preview": "Siringa invoca l’aiuto delle ninfe, mentre Argo ascolta il racconto.",
+          "recap": "Siringa si trasforma in canne, da cui nasce il flauto di Pan; Mercurio addormenta Argo e lo uccide. Giunone onora Argo e tormenta Io, costringendola a vagare lontano dalla sua terra."
+        },
+        {
+          "id": "ovidio-v2-s1e16",
+          "title": "Una voce ritrovata",
+          "sourceEpisodes": [
+            "ovidio-libro-01-capitolo-11-p2",
+            "ovidio-libro-01-capitolo-11-p3"
+          ],
+          "chapterIds": [
+            "libro-01-capitolo-11"
+          ],
+          "durationSeconds": 229.94,
+          "preview": "Io raggiunge esausta le rive del grande fiume d’Egitto.",
+          "recap": "Giove ascolta la supplica di Io e ottiene da Giunone il permesso di restituirle la forma umana. Io riacquista aspetto e voce umani, viene venerata in Egitto e diventa madre di Epafo."
+        },
+        {
+          "id": "ovidio-v2-s1e17",
+          "title": "L’orgoglio di Fetonte",
+          "sourceEpisodes": [
+            "ovidio-libro-01-capitolo-12-p1",
+            "ovidio-libro-01-capitolo-12-p2",
+            "ovidio-libro-01-capitolo-12-p3"
+          ],
+          "chapterIds": [
+            "libro-01-capitolo-12"
+          ],
+          "durationSeconds": 307.24,
+          "preview": "Due giovani di origine divina si confrontano sulla propria discendenza.",
+          "recap": "Epafo mette in dubbio che Fetonte sia figlio del Sole, ferendone profondamente l’orgoglio. Fetonte chiede a Climene una prova della propria origine; la madre si prepara a giurare sulla luce del Sole. Climene conferma la discendenza divina di Fetonte, che parte verso oriente per incontrare il Sole."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Il prezzo del potere",
+      "episodes": [
+        {
+          "id": "ovidio-v2-s2e1",
+          "title": "Il palazzo del Sole",
+          "sourceEpisodes": [
+            "ovidio-libro-02-capitolo-01-p1",
+            "ovidio-libro-02-capitolo-01-p2",
+            "ovidio-libro-02-capitolo-01-p3"
+          ],
+          "chapterIds": [
+            "libro-02-capitolo-01"
+          ],
+          "durationSeconds": 299.8,
+          "preview": "Fetonte raggiunge un palazzo che risplende di luce e custodisce immagini dell’universo.",
+          "recap": "Fetonte entra nella magnifica dimora del Sole per ottenere una prova della propria nascita. Febo accoglie Fetonte, che gli chiede di dimostrare la propria paternità. Febo riconosce Fetonte e giura di esaudire un suo desiderio; il giovane chiede di guidare il carro solare."
+        },
+        {
+          "id": "ovidio-v2-s2e2",
+          "title": "Il giuramento e l’avvertimento",
+          "sourceEpisodes": [
+            "ovidio-libro-02-capitolo-02-p1",
+            "ovidio-libro-02-capitolo-02-p2",
+            "ovidio-libro-02-capitolo-02-p3"
+          ],
+          "chapterIds": [
+            "libro-02-capitolo-02"
+          ],
+          "durationSeconds": 268,
+          "preview": "Febo cerca di far comprendere al figlio i pericoli della sua richiesta.",
+          "recap": "Febo avverte Fetonte che il viaggio celeste supera le forze di un mortale e descrive la salita vertiginosa. Febo descrive le costellazioni minacciose, la discesa del carro e la forza indomabile dei cavalli. Fetonte rimane irremovibile nonostante le suppliche del padre; il giuramento sullo Stige vincola Febo."
+        },
+        {
+          "id": "ovidio-v2-s2e3",
+          "title": "Il carro del Sole",
+          "sourceEpisodes": [
+            "ovidio-libro-02-capitolo-03-p1",
+            "ovidio-libro-02-capitolo-03-p2",
+            "ovidio-libro-02-capitolo-03-p3"
+          ],
+          "chapterIds": [
+            "libro-02-capitolo-03"
+          ],
+          "durationSeconds": 323.36,
+          "preview": "All’alba, le Ore preparano il carro che Fetonte desidera guidare.",
+          "recap": "Febo prepara Fetonte al viaggio, proteggendolo dal calore divino e ponendogli sul capo la corona del Sole. Fetonte ascolta gli avvertimenti di Febo; Teti apre le porte celesti e il carro parte. I cavalli avvertono la mano inesperta di Fetonte e abbandonano il percorso consueto; il giovane è sopraffatto dalla paura."
+        },
+        {
+          "id": "ovidio-v2-s2e4",
+          "title": "La terra in fiamme",
+          "sourceEpisodes": [
+            "ovidio-libro-02-capitolo-04-p1",
+            "ovidio-libro-02-capitolo-04-p2",
+            "ovidio-libro-02-capitolo-04-p3"
+          ],
+          "chapterIds": [
+            "libro-02-capitolo-04"
+          ],
+          "durationSeconds": 305.92,
+          "preview": "Fetonte perde l’orientamento tra le costellazioni minacciose.",
+          "recap": "Atterrito dallo Scorpione, Fetonte perde il controllo del carro e le fiamme investono la terra. Montagne, foreste, fiumi e laghi sono devastati dall’incendio provocato dal carro solare. La Terra, minacciata dalle fiamme, invoca l’intervento di Giove per salvare il mondo."
+        },
+        {
+          "id": "ovidio-v2-s2e5",
+          "title": "La caduta di Fetonte",
+          "sourceEpisodes": [
+            "ovidio-libro-02-capitolo-05-p1",
+            "ovidio-libro-02-capitolo-05-p2",
+            "ovidio-libro-02-capitolo-05-p3"
+          ],
+          "chapterIds": [
+            "libro-02-capitolo-05"
+          ],
+          "durationSeconds": 217.52,
+          "preview": "La Terra chiede al sovrano degli dèi di ascoltare la sua sofferenza.",
+          "recap": "La Terra supplica Giove di salvare il mare, il cielo e quanto resta degli esseri viventi. Giove interviene con il fulmine e Fetonte precipita dal carro del Sole. Il carro si spezza e Fetonte cade nell’Eridano, dove le ninfe gli danno sepoltura."
+        },
+        {
+          "id": "ovidio-v2-s2e6",
+          "title": "Il lutto delle Eliadi e di Cigno",
+          "sourceEpisodes": [
+            "ovidio-libro-02-capitolo-06-p1",
+            "ovidio-libro-02-capitolo-06-p2",
+            "ovidio-libro-02-capitolo-06-p3",
+            "ovidio-libro-02-capitolo-07-p1",
+            "ovidio-libro-02-capitolo-07-p2",
+            "ovidio-libro-02-capitolo-07-p3"
+          ],
+          "chapterIds": [
+            "libro-02-capitolo-06",
+            "libro-02-capitolo-07"
+          ],
+          "durationSeconds": 285.82,
+          "preview": "La notizia della morte di Fetonte raggiunge la madre e le sorelle.",
+          "recap": "Climene raggiunge la tomba di Fetonte, dove anche le Eliadi piangono incessantemente il fratello. Le sorelle di Fetonte cominciano a trasformarsi in alberi, senza potersi sottrarre alla metamorfosi. Le Eliadi diventano alberi e le loro lacrime si solidificano in ambra, trasportata dal fiume. Cigno, legato a Fetonte da un profondo affetto, lascia il proprio regno e raggiunge la sua tomba. Cigno si trasforma in un uccello dalle piume bianche e dal lungo collo. Cigno evita il cielo e cerca rifugio nelle acque; anche Febo è sconvolto dalla perdita del figlio."
+        },
+        {
+          "id": "ovidio-v2-s2e7",
+          "title": "Il lutto del Sole e l’incontro con Callisto",
+          "sourceEpisodes": [
+            "ovidio-libro-02-capitolo-08-p1",
+            "ovidio-libro-02-capitolo-08-p2",
+            "ovidio-libro-02-capitolo-08-p3",
+            "ovidio-libro-02-capitolo-09-p1"
+          ],
+          "chapterIds": [
+            "libro-02-capitolo-08",
+            "libro-02-capitolo-09"
+          ],
+          "durationSeconds": 264.73,
+          "preview": "Febo, travolto dal lutto, mette in discussione il proprio compito.",
+          "recap": "Febo si rifiuta di guidare il carro e sfida gli dèi a sostituirlo. Febo cede alle richieste degli dèi e torna a illuminare il mondo, ancora addolorato per Fetonte. Giove ripara i danni del fuoco e, visitando l’Arcadia, incontra la cacciatrice Callisto. Giove assume l’aspetto di Diana e inganna Callisto, che in seguito torna turbata dalle compagne."
+        },
+        {
+          "id": "ovidio-v2-s2e8",
+          "title": "Il destino di Callisto",
+          "sourceEpisodes": [
+            "ovidio-libro-02-capitolo-09-p2",
+            "ovidio-libro-02-capitolo-09-p3"
+          ],
+          "chapterIds": [
+            "libro-02-capitolo-09"
+          ],
+          "durationSeconds": 239.02,
+          "preview": "La giovane cacciatrice cerca di nascondere ciò che le è accaduto.",
+          "recap": "Diana scopre la gravidanza di Callisto e la allontana; Giunone inizia a trasformarla in orsa. Callisto incontra il figlio Arcade; Giove li sottrae al pericolo trasformandoli in costellazioni. Giunone nega loro l’accesso all’oceano."
+        },
+        {
+          "id": "ovidio-v2-s2e9",
+          "title": "Il corvo e il rimorso di Apollo",
+          "sourceEpisodes": [
+            "ovidio-libro-02-capitolo-10-p1",
+            "ovidio-libro-02-capitolo-10-p2",
+            "ovidio-libro-02-capitolo-10-p3"
+          ],
+          "chapterIds": [
+            "libro-02-capitolo-10"
+          ],
+          "durationSeconds": 314.42,
+          "preview": "Un corvo porta ad Apollo una notizia che potrebbe avere conseguenze terribili.",
+          "recap": "Il corvo scopre l’infedeltà di Coronide; una cornacchia gli racconta come abbia denunciato la disobbedienza di Aglauro a Minerva. La cornacchia racconta la propria trasformazione e la perdita del favore di Minerva; il corvo ignora il consiglio e riferisce tutto ad Apollo. Apollo uccide Coronide, salva il loro bambino e lo affida a Chirone; punisce il corvo cambiandone il colore."
+        },
+        {
+          "id": "ovidio-v2-s2e10",
+          "title": "La profezia di Ociroe",
+          "sourceEpisodes": [
+            "ovidio-libro-02-capitolo-11-p1",
+            "ovidio-libro-02-capitolo-11-p2",
+            "ovidio-libro-02-capitolo-11-p3"
+          ],
+          "chapterIds": [
+            "libro-02-capitolo-11"
+          ],
+          "durationSeconds": 262.5,
+          "preview": "Chirone accoglie il bambino salvato dal rogo e ascolta sua figlia Ociroe.",
+          "recap": "Ociroe predice al bambino un futuro di guaritore capace di salvare molte vite. Ociroe predice il destino del bambino e la sofferenza di Chirone, poi avverte l’inizio della propria metamorfosi. Ociroe diventa una cavalla, perdendo la voce umana davanti al padre Chirone."
+        },
+        {
+          "id": "ovidio-v2-s2e11",
+          "title": "Mercurio, Batto ed Erse",
+          "sourceEpisodes": [
+            "ovidio-libro-02-capitolo-12-p1",
+            "ovidio-libro-02-capitolo-12-p2",
+            "ovidio-libro-02-capitolo-12-p3",
+            "ovidio-libro-02-capitolo-13-p1",
+            "ovidio-libro-02-capitolo-13-p2",
+            "ovidio-libro-02-capitolo-13-p3"
+          ],
+          "chapterIds": [
+            "libro-02-capitolo-12",
+            "libro-02-capitolo-13"
+          ],
+          "durationSeconds": 338.74,
+          "preview": "Mercurio scorge del bestiame e si accorge che un uomo lo osserva.",
+          "recap": "Mercurio sottrae la mandria e offre a Batto una vacca in cambio del silenzio. Mercurio, travestito, mette alla prova Batto con un’offerta più vantaggiosa. Batto rivela il nascondiglio della mandria; Mercurio lo punisce trasformandolo in pietra. Mercurio vede Erse, figlia di Cecrope, durante una festa ateniese. Mercurio raggiunge la dimora di Cecrope e chiede ad Aglauro di aiutarlo a incontrare Erse. Aglauro pretende oro da Mercurio; Minerva, ricordandone la disobbedienza, si dirige verso l’Invidia."
+        },
+        {
+          "id": "ovidio-v2-s2e12",
+          "title": "La dimora dell’Invidia",
+          "sourceEpisodes": [
+            "ovidio-libro-02-capitolo-14-p1",
+            "ovidio-libro-02-capitolo-14-p2",
+            "ovidio-libro-02-capitolo-14-p3"
+          ],
+          "chapterIds": [
+            "libro-02-capitolo-14"
+          ],
+          "durationSeconds": 248.22,
+          "preview": "Minerva raggiunge un luogo oscuro dove abita una creatura inquietante.",
+          "recap": "Minerva ordina all’Invidia di tormentare Aglauro per l’amore di Mercurio verso Erse. Aglauro viene consumata dalla gelosia e dall’immagine della felicità di Erse. Mercurio trasforma Aglauro in pietra quando lei gli sbarra il passaggio."
+        },
+        {
+          "id": "ovidio-v2-s2e13",
+          "title": "Il toro candido",
+          "sourceEpisodes": [
+            "ovidio-libro-02-capitolo-15-p1",
+            "ovidio-libro-02-capitolo-15-p2",
+            "ovidio-libro-02-capitolo-15-p3"
+          ],
+          "chapterIds": [
+            "libro-02-capitolo-15"
+          ],
+          "durationSeconds": 212.86,
+          "preview": "Giove affida a Mercurio un incarico e prepara un nuovo travestimento.",
+          "recap": "Giove assume l’aspetto di un toro bianco e mansueto per avvicinarsi a Europa. Europa perde ogni diffidenza verso il toro e si siede sul suo dorso. Giove, ancora trasformato in toro, porta Europa in mare aperto, lontano dalle compagne."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Gli dèi e i mortali",
+      "episodes": [
+        {
+          "id": "ovidio-v2-s3e1",
+          "title": "Cadmo e il drago di Marte",
+          "sourceEpisodes": [
+            "ovidio-libro-03-capitolo-01-p1",
+            "ovidio-libro-03-capitolo-01-p2",
+            "ovidio-libro-03-capitolo-01-p3",
+            "ovidio-libro-03-capitolo-02-p1",
+            "ovidio-libro-03-capitolo-02-p2",
+            "ovidio-libro-03-capitolo-02-p3"
+          ],
+          "chapterIds": [
+            "libro-03-capitolo-01",
+            "libro-03-capitolo-02"
+          ],
+          "durationSeconds": 424.78,
+          "preview": "Agenore affida a Cadmo il compito di ritrovare la sorella scomparsa.",
+          "recap": "Cadmo cerca invano Europa e si rivolge all’oracolo di Apollo per conoscere la terra in cui stabilirsi. Cadmo incontra la giovenca annunciata dall’oracolo e la segue senza guidarla. La giovenca si ferma e Cadmo riconosce il luogo destinato alla nuova città; manda i compagni a cercare acqua per il sacrificio. Il drago di Marte uccide i compagni di Cadmo, che giura di vendicarli. Cadmo uccide il drago, ode un presagio misterioso e riceve la visita di Pallade. Dai denti del drago nascono guerrieri che si combattono; i superstiti aiutano Cadmo a fondare la città."
+        },
+        {
+          "id": "ovidio-v2-s3e2",
+          "title": "Atteone e Diana",
+          "sourceEpisodes": [
+            "ovidio-libro-03-capitolo-03-p1",
+            "ovidio-libro-03-capitolo-03-p2",
+            "ovidio-libro-03-capitolo-03-p3"
+          ],
+          "chapterIds": [
+            "libro-03-capitolo-03"
+          ],
+          "durationSeconds": 380.6,
+          "preview": "Durante una battuta di caccia, Atteone si allontana dai compagni.",
+          "recap": "Atteone interrompe la caccia e raggiunge per caso la grotta in cui Diana si bagna con le ninfe. Diana trasforma Atteone in cervo; i suoi stessi cani iniziano a inseguirlo senza riconoscerlo. Atteone muore per opera dei propri cani, mentre i compagni ignorano la sua identità."
+        },
+        {
+          "id": "ovidio-v2-s3e3",
+          "title": "Giove e Semele",
+          "sourceEpisodes": [
+            "ovidio-libro-03-capitolo-04-p1",
+            "ovidio-libro-03-capitolo-04-p2",
+            "ovidio-libro-03-capitolo-04-p3"
+          ],
+          "chapterIds": [
+            "libro-03-capitolo-04"
+          ],
+          "durationSeconds": 284.18,
+          "preview": "Giunone cerca un modo per colpire Semele senza rivelarsi.",
+          "recap": "Giunone assume l'aspetto della nutrice Beroe e insinua in Semele il dubbio sull'identità di Giove. Giove giura sullo Stige di esaudire Semele, che gli chiede di mostrarsi nella sua gloria divina. Semele muore davanti alla potenza divina di Giove, che salva il figlio Bacco e lo custodisce nella propria coscia."
+        },
+        {
+          "id": "ovidio-v2-s3e4",
+          "title": "Tiresia e la voce di Eco",
+          "sourceEpisodes": [
+            "ovidio-libro-03-capitolo-05-p1",
+            "ovidio-libro-03-capitolo-05-p2",
+            "ovidio-libro-03-capitolo-05-p3",
+            "ovidio-libro-03-capitolo-06-p1"
+          ],
+          "chapterIds": [
+            "libro-03-capitolo-05",
+            "libro-03-capitolo-06"
+          ],
+          "durationSeconds": 272.98,
+          "preview": "Una disputa fra Giove e Giunone richiama un uomo dalla storia singolare.",
+          "recap": "Per risolvere la disputa, gli dèi scelgono Tiresia, che anni prima era stato trasformato in donna dopo aver colpito due serpenti. Tiresia torna uomo e dà ragione a Giove nella disputa; Giunone, adirata, lo priva della vista. Giove dona a Tiresia la capacità di conoscere il futuro; la sua fama si diffonde e raggiunge la famiglia di Narciso. Tiresia predice il destino di Narciso; Eco, punita da Giunone, può soltanto ripetere le parole altrui e cerca di avvicinarlo."
+        },
+        {
+          "id": "ovidio-v2-s3e5",
+          "title": "La fonte di Narciso",
+          "sourceEpisodes": [
+            "ovidio-libro-03-capitolo-06-p2",
+            "ovidio-libro-03-capitolo-06-p3"
+          ],
+          "chapterIds": [
+            "libro-03-capitolo-06"
+          ],
+          "durationSeconds": 301.02,
+          "preview": "Eco cerca di raggiungere Narciso, che non desidera ricambiare il suo amore.",
+          "recap": "Narciso respinge Eco e, dopo la preghiera di un altro innamorato respinto, si innamora della propria immagine riflessa nell'acqua. Narciso si consuma per il proprio riflesso e muore; al posto del suo corpo nasce il fiore che porta il suo nome."
+        },
+        {
+          "id": "ovidio-v2-s3e6",
+          "title": "Il re che sfida il dio",
+          "sourceEpisodes": [
+            "ovidio-libro-03-capitolo-07-p1",
+            "ovidio-libro-03-capitolo-07-p2",
+            "ovidio-libro-03-capitolo-07-p3"
+          ],
+          "chapterIds": [
+            "libro-03-capitolo-07"
+          ],
+          "durationSeconds": 276.58,
+          "preview": "A Tebe il culto di Bacco suscita l'ostilità del sovrano Penteo.",
+          "recap": "Penteo rifiuta il culto di Bacco e deride Tiresia, che cerca di metterlo in guardia. Tiresia annuncia il pericolo che attende Penteo; il re incita i Tebani a opporsi al nuovo culto. I servi catturano Acete, seguace di Bacco, che si prepara a raccontare al re la propria esperienza."
+        },
+        {
+          "id": "ovidio-v2-s3e7",
+          "title": "La nave di Bacco",
+          "sourceEpisodes": [
+            "ovidio-libro-03-capitolo-08-p1",
+            "ovidio-libro-03-capitolo-08-p2",
+            "ovidio-libro-03-capitolo-08-p3"
+          ],
+          "chapterIds": [
+            "libro-03-capitolo-08"
+          ],
+          "durationSeconds": 386.52,
+          "preview": "Acete racconta a Penteo un incontro avvenuto durante un viaggio per mare.",
+          "recap": "I marinai catturano un giovane per ricavarne profitto, nonostante Acete sospetti che sia una divinità. I marinai ingannano il giovane, che rivela la propria natura divina immobilizzando la nave e terrorizzando l'equipaggio. Bacco trasforma i marinai in delfini, risparmia Acete e gli ordina di condurlo a Nasso."
+        },
+        {
+          "id": "ovidio-v2-s3e8",
+          "title": "L’ultima supplica di Penteo",
+          "sourceEpisodes": [
+            "ovidio-libro-03-capitolo-09-p1",
+            "ovidio-libro-03-capitolo-09-p2",
+            "ovidio-libro-03-capitolo-09-p3"
+          ],
+          "chapterIds": [
+            "libro-03-capitolo-09"
+          ],
+          "durationSeconds": 231.7,
+          "preview": "Il racconto di Acete non basta a convincere Penteo.",
+          "recap": "Penteo ignora i segni della potenza divina e decide di raggiungere personalmente le celebrazioni sul monte Citerone. Agave e le altre donne scambiano Penteo per una preda e lo assalgono mentre egli cerca di farsi riconoscere. Penteo viene ucciso dalle donne della propria famiglia; i Tebani riconoscono la potenza di Bacco."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Amore e trasformazione",
+      "episodes": [
+        {
+          "id": "ovidio-v2-s4e1",
+          "title": "Piramo e Tisbe",
+          "sourceEpisodes": [
+            "ovidio-libro-04-capitolo-01-p1",
+            "ovidio-libro-04-capitolo-01-p2",
+            "ovidio-libro-04-capitolo-01-p3"
+          ],
+          "chapterIds": [
+            "libro-04-capitolo-01"
+          ],
+          "durationSeconds": 494,
+          "preview": "Le figlie di Minia rifiutano i riti di Bacco e raccontano la storia di Piramo e Tisbe.",
+          "recap": "Piramo e Tisbe si amano malgrado il divieto delle famiglie e comunicano attraverso una fessura nel muro. Tisbe raggiunge il luogo dell'appuntamento e fugge davanti a una leonessa; Piramo trova il suo velo e crede che sia morta. Piramo e Tisbe muoiono tragicamente a causa di un equivoco; il gelso conserva il ricordo del loro amore nel colore dei suoi frutti."
+        },
+        {
+          "id": "ovidio-v2-s4e2",
+          "title": "Il Sole, Leucotoe e Clizia",
+          "sourceEpisodes": [
+            "ovidio-libro-04-capitolo-02-p1",
+            "ovidio-libro-04-capitolo-02-p2",
+            "ovidio-libro-04-capitolo-02-p3"
+          ],
+          "chapterIds": [
+            "libro-04-capitolo-02"
+          ],
+          "durationSeconds": 364.88,
+          "preview": "Una delle figlie di Minia racconta un tradimento scoperto dal Sole.",
+          "recap": "Il Sole rivela a Vulcano l'amore di Marte e Venere; Venere si vendica facendo innamorare il Sole di Leucotoe. Il Sole entra con l'inganno nella stanza di Leucotoe; Clizia rivela l'accaduto e il padre della giovane la condanna a morte. Il Sole trasforma Leucotoe in una pianta profumata; Clizia, respinta, diventa un fiore che segue il cammino del Sole."
+        },
+        {
+          "id": "ovidio-v2-s4e3",
+          "title": "Salmacide ed Ermafrodito",
+          "sourceEpisodes": [
+            "ovidio-libro-04-capitolo-03-p1",
+            "ovidio-libro-04-capitolo-03-p2",
+            "ovidio-libro-04-capitolo-03-p3"
+          ],
+          "chapterIds": [
+            "libro-04-capitolo-03"
+          ],
+          "durationSeconds": 326.46,
+          "preview": "Ermafrodito raggiunge una sorgente limpida abitata da una ninfa.",
+          "recap": "Salmacide vede Ermafrodito e ne rimane subito attratta. Ermafrodito respinge Salmacide; la ninfa lo sorprende nell'acqua e lo trattiene contro la sua volontà. Gli dèi fondono i corpi di Salmacide ed Ermafrodito; quest'ultimo chiede ai genitori che la sorgente conservi il potere della metamorfosi."
+        },
+        {
+          "id": "ovidio-v2-s4e4",
+          "title": "Le figlie di Minia",
+          "sourceEpisodes": [
+            "ovidio-libro-04-capitolo-04-p1",
+            "ovidio-libro-04-capitolo-04-p2",
+            "ovidio-libro-04-capitolo-04-p3"
+          ],
+          "chapterIds": [
+            "libro-04-capitolo-04"
+          ],
+          "durationSeconds": 245.92,
+          "preview": "Le figlie di Minia continuano a tessere, ignorando le celebrazioni di Bacco.",
+          "recap": "Suoni e profumi dei riti di Bacco invadono misteriosamente la casa delle sorelle. I telai si ricoprono di vegetazione e la casa sprofonda nell'oscurità; le sorelle cercano invano riparo. Bacco trasforma le sorelle in pipistrelli, creature destinate a vivere nell'oscurità."
+        },
+        {
+          "id": "ovidio-v2-s4e5",
+          "title": "La vendetta di Giunone",
+          "sourceEpisodes": [
+            "ovidio-libro-04-capitolo-05-p1",
+            "ovidio-libro-04-capitolo-05-p2",
+            "ovidio-libro-04-capitolo-05-p3"
+          ],
+          "chapterIds": [
+            "libro-04-capitolo-05"
+          ],
+          "durationSeconds": 314.7,
+          "preview": "Giunone prepara una nuova vendetta contro la famiglia di Cadmo.",
+          "recap": "Giunone scende negli inferi e incarica Tisifone di sconvolgere Ino e Atamante con la follia. Atamante, impazzito, scambia la famiglia per animali; Ino fugge con Melicerte e si getta in mare. Venere ottiene da Nettuno la trasformazione di Ino e Melicerte in divinità marine; Giunone punisce le donne che piangono Ino."
+        },
+        {
+          "id": "ovidio-v2-s4e6",
+          "title": "Cadmo e Armonia",
+          "sourceEpisodes": [
+            "ovidio-libro-04-capitolo-06-p1",
+            "ovidio-libro-04-capitolo-06-p2",
+            "ovidio-libro-04-capitolo-06-p3"
+          ],
+          "chapterIds": [
+            "libro-04-capitolo-06"
+          ],
+          "durationSeconds": 225.72,
+          "preview": "Cadmo e Armonia lasciano Tebe dopo le sciagure della loro famiglia.",
+          "recap": "In Illiria, Cadmo ripensa alla morte del drago di Marte e chiede di assumere la forma di un serpente. Cadmo diventa un serpente davanti alla moglie, che non fugge nonostante il dolore e la paura. Armonia diventa a sua volta un serpente e condivide la sorte di Cadmo; entrambi conservano un'indole mite."
+        },
+        {
+          "id": "ovidio-v2-s4e7",
+          "title": "Perseo e Atlante",
+          "sourceEpisodes": [
+            "ovidio-libro-04-capitolo-07-p1",
+            "ovidio-libro-04-capitolo-07-p2",
+            "ovidio-libro-04-capitolo-07-p3"
+          ],
+          "chapterIds": [
+            "libro-04-capitolo-07"
+          ],
+          "durationSeconds": 222.14,
+          "preview": "Perseo raggiunge le terre di Atlante, custode di un albero prezioso.",
+          "recap": "Perseo arriva nel regno di Atlante, che custodisce frutti d'oro minacciati da una profezia. Atlante identifica Perseo con il figlio di Giove temuto dalla profezia e cerca di scacciarlo. Perseo usa il capo di Medusa per trasformare Atlante in una montagna e riprende il viaggio."
+        },
+        {
+          "id": "ovidio-v2-s4e8",
+          "title": "Perseo e Andromeda",
+          "sourceEpisodes": [
+            "ovidio-libro-04-capitolo-08-p1",
+            "ovidio-libro-04-capitolo-08-p2",
+            "ovidio-libro-04-capitolo-08-p3"
+          ],
+          "chapterIds": [
+            "libro-04-capitolo-08"
+          ],
+          "durationSeconds": 374.18,
+          "preview": "Volando lungo la costa d'Etiopia, Perseo scorge una giovane incatenata.",
+          "recap": "Perseo incontra Andromeda, esposta a un mostro marino per espiare la colpa della madre. Perseo ottiene la promessa di sposare Andromeda e sconfigge il mostro marino. Perseo libera Andromeda, consacra offerte agli dèi e celebra le nozze; gli ospiti gli chiedono di raccontare la storia di Medusa."
+        },
+        {
+          "id": "ovidio-v2-s4e9",
+          "title": "Il racconto di Medusa",
+          "sourceEpisodes": [
+            "ovidio-libro-04-capitolo-09-p1",
+            "ovidio-libro-04-capitolo-09-p2",
+            "ovidio-libro-04-capitolo-09-p3"
+          ],
+          "chapterIds": [
+            "libro-04-capitolo-09"
+          ],
+          "durationSeconds": 257.24,
+          "preview": "Durante il banchetto nuziale, Perseo racconta l'impresa che lo ha reso celebre.",
+          "recap": "Perseo narra il viaggio verso le Gorgoni e il pericolo rappresentato dallo sguardo di Medusa. Perseo sconfigge Medusa servendosi del riflesso nello scudo; gli ospiti gli chiedono l'origine dei suoi capelli di serpenti. Perseo narra la bellezza originaria di Medusa e la trasformazione dei suoi capelli in serpenti per opera di Minerva."
+        }
+      ]
+    }
+  ]
+}
