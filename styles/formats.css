@@ -904,3 +904,7 @@ html body .ebook-reading-shell .ebook-page-frame>.rem-ebook-end-next[hidden]{dis
 html body .ebook-reading-shell .ebook-page-frame>.rem-ebook-end-next:focus-visible{outline:2px solid #F2B8C6!important;outline-offset:3px}
 
 html body .ebook-reading-shell .ebook-page-frame>.rem-ebook-end-next{width:44px!important;height:44px!important;min-height:44px!important;padding:0!important;border-radius:50%!important;font:500 1.55rem/1 system-ui,sans-serif!important;display:inline-flex;align-items:center;justify-content:center}
+
+/* Keep continuation away from the hidden-toolbar reveal hit area. */
+html body.ebook-fullscreen-active .ebook-reading-shell .ebook-page-frame>.rem-ebook-end-next{bottom:calc(env(safe-area-inset-bottom,0px) + 52px)!important;z-index:15!important;pointer-events:auto!important}
+html body.ebook-fullscreen-active .ebook-reading-shell .ebook-page-frame.rem-has-end-next>.reading-text{padding-bottom:126px!important}
