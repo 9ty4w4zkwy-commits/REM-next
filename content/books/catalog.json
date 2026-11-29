@@ -2377,7 +2377,9 @@
               "end": 4521,
               "seconds": 276,
               "minutes": 5,
-              "title": "L’enigma di Savile Row"
+              "title": "L’enigma di Savile Row",
+              "preview": "Un misterioso gentiluomo londinese conduce una vita regolata da abitudini rigorose.",
+              "recap": "Phileas Fogg, membro del Reform Club, vive a Londra con estrema precisione e riservatezza, dedicandosi soprattutto al whist."
             },
             {
               "id": "capitolo-01-micro-02",
@@ -2386,7 +2388,9 @@
               "end": 9574,
               "seconds": 287,
               "minutes": 5,
-              "title": "Un nuovo domestico"
+              "title": "Un nuovo domestico",
+              "preview": "Fogg cerca un domestico capace di rispettare le sue abitudini.",
+              "recap": "Gambalesta entra al servizio di Fogg, sostituendo James Forster, e rimane solo nella casa di Savile Row."
             },
             {
               "id": "capitolo-02-micro-01",
@@ -2395,7 +2399,9 @@
               "end": 3845,
               "seconds": 230,
               "minutes": 4,
-              "title": "Il passato di Gambalesta"
+              "title": "Il passato di Gambalesta",
+              "preview": "Gambalesta osserva il nuovo padrone e ripensa alle proprie esperienze.",
+              "recap": "Gambalesta, dopo una vita movimentata e numerosi impieghi, spera di trovare finalmente tranquillità al servizio di Fogg."
             },
             {
               "id": "capitolo-02-micro-02",
@@ -2404,7 +2410,9 @@
               "end": 7723,
               "seconds": 227,
               "minutes": 4,
-              "title": "Una casa regolata a orologio"
+              "title": "Una casa regolata a orologio",
+              "preview": "Il nuovo domestico esplora la casa e scopre le regole del suo lavoro.",
+              "recap": "Gambalesta trova una casa organizzata con precisione e si rallegra di essere al servizio di un uomo metodico."
             },
             {
               "id": "capitolo-03-micro-01",
@@ -2413,7 +2421,9 @@
               "end": 4677,
               "seconds": 270,
               "minutes": 5,
-              "title": "Il furto alla Banca d’Inghilterra"
+              "title": "Il furto alla Banca d’Inghilterra",
+              "preview": "Al Reform Club si discute di un furto che ha fatto scalpore.",
+              "recap": "I soci del Reform Club commentano il furto alla Banca d’Inghilterra e le ricerche del responsabile."
             },
             {
               "id": "capitolo-03-micro-02",
@@ -2422,7 +2432,9 @@
               "end": 8993,
               "seconds": 250,
               "minutes": 4,
-              "title": "La notizia al tavolo da whist"
+              "title": "La notizia al tavolo da whist",
+              "preview": "La discussione sul ladro si trasforma in un confronto sulle possibilità dei moderni trasporti.",
+              "recap": "I soci discutono dei progressi dei trasporti e Fogg sostiene che il giro del mondo sia possibile in ottanta giorni, secondo un itinerario pubblicato sui giornali."
             },
             {
               "id": "capitolo-03-micro-03",
@@ -2431,7 +2443,9 @@
               "end": 13410,
               "seconds": 248,
               "minutes": 4,
-              "title": "La scommessa degli ottanta giorni"
+              "title": "La scommessa degli ottanta giorni",
+              "preview": "Fogg difende i propri calcoli davanti agli amici increduli.",
+              "recap": "Fogg scommette ventimila sterline di poter compiere il giro del mondo in ottanta giorni e decide di partire quella stessa sera."
             },
             {
               "id": "capitolo-04-micro-01",
@@ -2440,7 +2454,9 @@
               "end": 3065,
               "seconds": 198,
               "minutes": 3,
-              "title": "Una valigia in dieci minuti"
+              "title": "Una valigia in dieci minuti",
+              "preview": "Fogg torna a casa con un ordine del tutto inatteso per Gambalesta.",
+              "recap": "Fogg ordina al domestico di preparare una piccola sacca per il viaggio intorno al mondo, lasciandolo sbalordito."
             },
             {
               "id": "capitolo-04-micro-02",
@@ -2449,7 +2465,9 @@
               "end": 6604,
               "seconds": 194,
               "minutes": 3,
-              "title": "Il treno della sera"
+              "title": "Il treno della sera",
+              "preview": "Padrone e domestico si dirigono verso la stazione per iniziare il viaggio.",
+              "recap": "Fogg e Gambalesta raggiungono la stazione, dove incontrano i soci del Reform Club prima di partire in treno."
             },
             {
               "id": "capitolo-05-micro-01",
@@ -2458,7 +2476,9 @@
               "end": 3194,
               "seconds": 185,
               "minutes": 3,
-              "title": "Londra scopre la scommessa"
+              "title": "Londra scopre la scommessa",
+              "preview": "La notizia dell’impresa di Fogg si diffonde rapidamente nella capitale.",
+              "recap": "La scommessa suscita un dibattito pubblico a Londra; giornali e cittadini discutono la possibilità di rispettare tutte le coincidenze."
             },
             {
               "id": "capitolo-05-micro-02",
@@ -2467,7 +2487,9 @@
               "end": 6394,
               "seconds": 185,
               "minutes": 3,
-              "title": "Un telegramma da Suez"
+              "title": "Un telegramma da Suez",
+              "preview": "Mentre Londra discute della scommessa, dalla lontana Suez arriva una notizia.",
+              "recap": "Un telegramma da Suez induce la polizia a sospettare che il viaggio di Fogg sia un pretesto per sfuggire alle ricerche del ladro della banca."
             }
           ]
         },
@@ -2482,7 +2504,9 @@
               "end": 4480,
               "seconds": 264,
               "minutes": 4,
-              "title": "Il sospetto dell’ispettore Fix"
+              "title": "Il sospetto dell’ispettore Fix",
+              "preview": "Un detective attende l’arrivo di un piroscafo nel porto di Suez.",
+              "recap": "L’ispettore Fix, incaricato di cercare il ladro della banca, discute con il console e attende il Mongolia."
             },
             {
               "id": "capitolo-06-micro-02",
@@ -2491,7 +2515,9 @@
               "end": 9030,
               "seconds": 253,
               "minutes": 4,
-              "title": "Una pista sul molo"
+              "title": "Una pista sul molo",
+              "preview": "L’arrivo del Mongolia offre a Fix l’occasione di verificare i suoi sospetti.",
+              "recap": "Sul molo di Suez, Fix incontra Gambalesta, che gli mostra il passaporto del padrone per chiedere indicazioni sul visto."
             },
             {
               "id": "capitolo-07-micro-01",
@@ -2500,7 +2526,9 @@
               "end": 4846,
               "seconds": 298,
               "minutes": 5,
-              "title": "Il timbro sul passaporto"
+              "title": "Il timbro sul passaporto",
+              "preview": "Fix si rivolge al console dopo aver esaminato il passaporto del viaggiatore.",
+              "recap": "Fogg ottiene il visto sul passaporto, mentre Fix cerca invano di convincere il console dei propri sospetti e il viaggiatore torna a bordo."
             },
             {
               "id": "capitolo-08-micro-01",
@@ -2509,7 +2537,9 @@
               "end": 3011,
               "seconds": 196,
               "minutes": 3,
-              "title": "L’orologio di Greenwich"
+              "title": "L’orologio di Greenwich",
+              "preview": "Fix avvicina Gambalesta sul molo e cerca di conoscere meglio il suo padrone.",
+              "recap": "Gambalesta parla con Fix del viaggio, del denaro di Fogg e del proprio orologio, ancora regolato sull’ora di Greenwich."
             },
             {
               "id": "capitolo-08-micro-02",
@@ -2518,7 +2548,9 @@
               "end": 6326,
               "seconds": 189,
               "minutes": 3,
-              "title": "Un padrone assunto da poco"
+              "title": "Un padrone assunto da poco",
+              "preview": "Fix continua a interrogare il domestico sulle circostanze della partenza.",
+              "recap": "Le informazioni di Gambalesta rafforzano i sospetti di Fix, che telegrafa a Londra per ottenere un mandato e si imbarca sul Mongolia."
             },
             {
               "id": "capitolo-09-micro-01",
@@ -2527,7 +2559,9 @@
               "end": 3335,
               "seconds": 203,
               "minutes": 3,
-              "title": "Da Suez verso Aden"
+              "title": "Da Suez verso Aden",
+              "preview": "Il Mongolia attraversa il Mar Rosso verso Aden.",
+              "recap": "Il piroscafo procede rapidamente nel Mar Rosso nonostante le difficoltà della navigazione."
             },
             {
               "id": "capitolo-09-micro-02",
@@ -2536,7 +2570,9 @@
               "end": 6825,
               "seconds": 214,
               "minutes": 4,
-              "title": "Fogg e Fix sul Mongolia"
+              "title": "Fogg e Fix sul Mongolia",
+              "preview": "A bordo, Fogg mantiene le proprie abitudini e Gambalesta ritrova Fix.",
+              "recap": "Fogg trascorre il viaggio fra pasti e whist; Fix coltiva la conoscenza di Gambalesta mentre il Mongolia si avvicina a Mocha."
             },
             {
               "id": "capitolo-09-micro-03",
@@ -2545,7 +2581,9 @@
               "end": 10823,
               "seconds": 211,
               "minutes": 4,
-              "title": "Una sosta ad Aden"
+              "title": "Una sosta ad Aden",
+              "preview": "La sosta ad Aden offre a Gambalesta l’occasione di osservare luoghi sconosciuti.",
+              "recap": "Il Mongolia raggiunge Aden, Gambalesta visita la città e il viaggio riprende verso Bombay."
             },
             {
               "id": "capitolo-10-micro-01",
@@ -2554,7 +2592,9 @@
               "end": 4804,
               "seconds": 294,
               "minutes": 5,
-              "title": "La rotta delle ferrovie indiane"
+              "title": "La rotta delle ferrovie indiane",
+              "preview": "L’arrivo in India apre una nuova tappa del viaggio, questa volta per ferrovia.",
+              "recap": "Fogg raggiunge Bombay in anticipo e si prepara a proseguire verso Calcutta; Fix si reca dalla polizia locale."
             },
             {
               "id": "capitolo-10-micro-02",
@@ -2563,7 +2603,9 @@
               "end": 10464,
               "seconds": 300,
               "minutes": 5,
-              "title": "Gambalesta a Bombay"
+              "title": "Gambalesta a Bombay",
+              "preview": "Gambalesta approfitta della sosta a Bombay per esplorare la città.",
+              "recap": "Fix non trova il mandato atteso; Gambalesta entra incautamente in una pagoda, viene aggredito e riesce a raggiungere il treno."
             },
             {
               "id": "capitolo-11-micro-01",
@@ -2572,7 +2614,9 @@
               "end": 4260,
               "seconds": 247,
               "minutes": 4,
-              "title": "Un ufficiale sul treno"
+              "title": "Un ufficiale sul treno",
+              "preview": "Sul treno indiano Fogg incontra un compagno di viaggio inglese.",
+              "recap": "Sir Francis Cromarty viaggia con Fogg e discute con lui dell’impresa e dell’incidente di Gambalesta nella pagoda."
             }
           ]
         },
@@ -2587,7 +2631,9 @@
               "end": 8457,
               "seconds": 240,
               "minutes": 4,
-              "title": "Di notte attraverso i Ghati"
+              "title": "Di notte attraverso i Ghati",
+              "preview": "Il treno attraversa montagne e territori dell’India centrale.",
+              "recap": "I viaggiatori attraversano i Ghati e il Khandesh, mentre Gambalesta continua a consultare il suo orologio regolato su Greenwich."
             },
             {
               "id": "capitolo-11-micro-03",
@@ -2596,7 +2642,9 @@
               "end": 12538,
               "seconds": 243,
               "minutes": 4,
-              "title": "Il binario interrotto"
+              "title": "Il binario interrotto",
+              "preview": "Un arresto imprevisto del treno mette in discussione i calcoli di Fogg.",
+              "recap": "La ferrovia risulta incompleta fra Kholby e Allahabad; Gambalesta individua un elefante come possibile mezzo di trasporto."
             },
             {
               "id": "capitolo-11-micro-04",
@@ -2605,7 +2653,9 @@
               "end": 17038,
               "seconds": 247,
               "minutes": 4,
-              "title": "Un elefante per proseguire"
+              "title": "Un elefante per proseguire",
+              "preview": "Fogg cerca di procurarsi un mezzo per attraversare il tratto privo di ferrovia.",
+              "recap": "Fogg acquista l’elefante Kiuni, assume una guida e parte con Gambalesta e Cromarty attraverso la foresta."
             },
             {
               "id": "capitolo-12-micro-01",
@@ -2614,7 +2664,9 @@
               "end": 4186,
               "seconds": 253,
               "minutes": 4,
-              "title": "La scorciatoia nella giungla"
+              "title": "La scorciatoia nella giungla",
+              "preview": "La guida conduce i viaggiatori lungo un percorso lontano dalla ferrovia.",
+              "recap": "Il gruppo attraversa la giungla in groppa a Kiuni e si accampa per la notte."
             },
             {
               "id": "capitolo-12-micro-02",
@@ -2623,7 +2675,9 @@
               "end": 8763,
               "seconds": 266,
               "minutes": 4,
-              "title": "Le torce nella foresta"
+              "title": "Le torce nella foresta",
+              "preview": "Una processione interrompe il viaggio attraverso la foresta.",
+              "recap": "I viaggiatori si nascondono per osservare una processione di bramini che conduce con sé una giovane donna."
             },
             {
               "id": "capitolo-12-micro-03",
@@ -2632,7 +2686,9 @@
               "end": 13312,
               "seconds": 271,
               "minutes": 5,
-              "title": "La sorte di Auda"
+              "title": "La sorte di Auda",
+              "preview": "Fogg e i compagni scoprono quale destino attende la donna della processione.",
+              "recap": "La guida spiega che Auda rischia di essere sacrificata sulla pira del marito; Fogg decide di dedicare il tempo guadagnato a salvarla."
             },
             {
               "id": "capitolo-13-micro-01",
