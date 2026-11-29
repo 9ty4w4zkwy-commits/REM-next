@@ -1,0 +1,58 @@
+name: Align Montecristo 50-117
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/align-montecristo-50-117.yml'
+permissions:
+  contents: read
+jobs:
+  align:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        first: [50,54,58,62,66,70,74,78,82,86,90,94,98,102,106,110,114]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify all source texts
+        run: |
+          for n in $(seq 50 117); do test -s "content/books/montecristo/capitolo-$n.txt" || exit 1; done
+      - name: Install transcription tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install openai-whisper
+      - name: Download R2 audio
+        run: |
+          mkdir -p alignment-input
+          first=${{ matrix.first }}
+          for n in $(seq "$first" "$((first+3))"); do
+            curl --fail --retry 3 -L "https://rem-audio.9ty4w4zkwy.workers.dev/montecristo/capitolo-$n.m4a" -o "alignment-input/capitolo-$n.m4a"
+            ffprobe -v error -show_entries format=duration "alignment-input/capitolo-$n.m4a"
+          done
+      - name: Align real word timestamps
+        run: |
+          rm -f audio/montecristo/*.words.json
+          first=${{ matrix.first }}
+          python scripts/align_montecristo_50_117.py --first "$first" --last "$((first+3))"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: montecristo-diagnostics-${{ matrix.first }}
+          path: retry-diagnostics/
+          if-no-files-found: ignore
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: montecristo-maps-${{ matrix.first }}
+          path: |
+            audio/montecristo/capitolo-*.words.json
+          if-no-files-found: ignore
