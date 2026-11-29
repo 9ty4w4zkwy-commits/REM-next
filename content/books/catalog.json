@@ -8128,7 +8128,3020 @@
           "part": 7
         }
       ],
-      "audioAvailable": true
+      "audioAvailable": true,
+      "seasons": [
+        {
+          "number": 1,
+          "title": "Introduzione",
+          "episodes": [
+            {
+              "id": "introduzione-micro-01",
+              "chapterId": "introduzione",
+              "start": 0,
+              "end": 3438,
+              "seconds": 204,
+              "minutes": 3,
+              "title": "L’eccellenza di tutta la vastissima opera di Teodoro…"
+            },
+            {
+              "id": "introduzione-micro-02",
+              "chapterId": "introduzione",
+              "start": 3438,
+              "end": 7209,
+              "seconds": 213,
+              "minutes": 4,
+              "title": "In Leone Tolstoi questa passività deliberata si tradusse…"
+            },
+            {
+              "id": "introduzione-micro-03",
+              "chapterId": "introduzione",
+              "start": 7209,
+              "end": 10502,
+              "seconds": 189,
+              "minutes": 3,
+              "title": "Come è noto, questa ricevette un’impronta particolare dall’arresto…"
+            },
+            {
+              "id": "introduzione-micro-04",
+              "chapterId": "introduzione",
+              "start": 10502,
+              "end": 14366,
+              "seconds": 223,
+              "minutes": 4,
+              "title": "Per le sue qualità artistiche, e si potrebbe…"
+            },
+            {
+              "id": "introduzione-micro-05",
+              "chapterId": "introduzione",
+              "start": 14366,
+              "end": 17825,
+              "seconds": 197,
+              "minutes": 3,
+              "title": "Meglio di tutti i suoi colleghi in letteratura…"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Parte prima",
+          "episodes": [
+            {
+              "id": "capitolo-01-micro-01",
+              "chapterId": "capitolo-01",
+              "start": 0,
+              "end": 3177,
+              "seconds": 191,
+              "minutes": 3,
+              "title": "In una sera caldissima dei primi di luglio…"
+            },
+            {
+              "id": "capitolo-01-micro-02",
+              "chapterId": "capitolo-01",
+              "start": 3177,
+              "end": 6532,
+              "seconds": 193,
+              "minutes": 3,
+              "title": "Solo di tanto in tanto borbottava qualche parola…"
+            },
+            {
+              "id": "capitolo-01-micro-03",
+              "chapterId": "capitolo-01",
+              "start": 6532,
+              "end": 9977,
+              "seconds": 196,
+              "minutes": 3,
+              "title": "Era una scala di servizio, buia e stretta…"
+            },
+            {
+              "id": "capitolo-01-micro-04",
+              "chapterId": "capitolo-01",
+              "start": 9977,
+              "end": 13008,
+              "seconds": 185,
+              "minutes": 3,
+              "title": "In un angolo, davanti a una piccola icona…"
+            },
+            {
+              "id": "capitolo-01-micro-05",
+              "chapterId": "capitolo-01",
+              "start": 13008,
+              "end": 16573,
+              "seconds": 188,
+              "minutes": 3,
+              "title": "E che cosa volete da lei?» «No, niente…"
+            },
+            {
+              "id": "capitolo-02-micro-01",
+              "chapterId": "capitolo-02",
+              "start": 0,
+              "end": 3676,
+              "seconds": 212,
+              "minutes": 4,
+              "title": "Rascolnicov, come si è già detto, da un…"
+            },
+            {
+              "id": "capitolo-02-micro-02",
+              "chapterId": "capitolo-02",
+              "start": 3676,
+              "end": 7408,
+              "seconds": 220,
+              "minutes": 4,
+              "title": "Ah, bravo!» esclamò l’altro. «Studente, o ex studente…"
+            },
+            {
+              "id": "capitolo-02-micro-03",
+              "chapterId": "capitolo-02",
+              "start": 7408,
+              "end": 11043,
+              "seconds": 215,
+              "minutes": 4,
+              "title": "Ma a che scopo andarci?» lo interruppe Rascolnicov…"
+            },
+            {
+              "id": "capitolo-02-micro-04",
+              "chapterId": "capitolo-02",
+              "start": 11043,
+              "end": 14726,
+              "seconds": 217,
+              "minutes": 4,
+              "title": "Sappiate dunque che la compagna della mia vita…"
+            },
+            {
+              "id": "capitolo-02-micro-05",
+              "chapterId": "capitolo-02",
+              "start": 14726,
+              "end": 18410,
+              "seconds": 218,
+              "minutes": 4,
+              "title": "Quattro anni fa provai a studiare con lei…"
+            },
+            {
+              "id": "capitolo-02-micro-06",
+              "chapterId": "capitolo-02",
+              "start": 18410,
+              "end": 21944,
+              "seconds": 214,
+              "minutes": 4,
+              "title": "Perché nemmeno la padrona di casa, Amalia Fiòdorovna…"
+            },
+            {
+              "id": "capitolo-02-micro-07",
+              "chapterId": "capitolo-02",
+              "start": 21944,
+              "end": 25646,
+              "seconds": 218,
+              "minutes": 4,
+              "title": "Simone va in ufficio, Simone riscuote lo stipendio…"
+            },
+            {
+              "id": "capitolo-02-micro-08",
+              "chapterId": "capitolo-02",
+              "start": 25646,
+              "end": 29217,
+              "seconds": 215,
+              "minutes": 4,
+              "title": "Ebbene, io, suo padre, proprio io le ho…"
+            },
+            {
+              "id": "capitolo-02-micro-09",
+              "chapterId": "capitolo-02",
+              "start": 29217,
+              "end": 33008,
+              "seconds": 218,
+              "minutes": 4,
+              "title": "E poi anche le macchie rosse sulla faccia…"
+            },
+            {
+              "id": "capitolo-02-micro-10",
+              "chapterId": "capitolo-02",
+              "start": 33008,
+              "end": 36742,
+              "seconds": 216,
+              "minutes": 4,
+              "title": "Ma pensando forse che fosse diretto alle stanze…"
+            },
+            {
+              "id": "capitolo-03-micro-01",
+              "chapterId": "capitolo-03",
+              "start": 0,
+              "end": 3539,
+              "seconds": 209,
+              "minutes": 3,
+              "title": "Il giorno dopo si svegliò tardi, dopo un…"
+            },
+            {
+              "id": "capitolo-03-micro-02",
+              "chapterId": "capitolo-03",
+              "start": 3539,
+              "end": 7065,
+              "seconds": 207,
+              "minutes": 3,
+              "title": "Nastasia si tenne la pancia dal ridere. Era…"
+            },
+            {
+              "id": "capitolo-03-micro-03",
+              "chapterId": "capitolo-03",
+              "start": 7065,
+              "end": 10664,
+              "seconds": 206,
+              "minutes": 3,
+              "title": "Il guaio più grosso era che Dunia, l’anno…"
+            },
+            {
+              "id": "capitolo-03-micro-04",
+              "chapterId": "capitolo-03",
+              "start": 10664,
+              "end": 14309,
+              "seconds": 208,
+              "minutes": 3,
+              "title": "Tutti i conoscenti ci voltavano le spalle, nessuno…"
+            },
+            {
+              "id": "capitolo-03-micro-05",
+              "chapterId": "capitolo-03",
+              "start": 14309,
+              "end": 18018,
+              "seconds": 210,
+              "minutes": 4,
+              "title": "Sappi, caro Rodia, che un signore di qui…"
+            },
+            {
+              "id": "capitolo-03-micro-06",
+              "chapterId": "capitolo-03",
+              "start": 18018,
+              "end": 21816,
+              "seconds": 210,
+              "minutes": 4,
+              "title": "A dire il vero, si espresse in termini…"
+            },
+            {
+              "id": "capitolo-03-micro-07",
+              "chapterId": "capitolo-03",
+              "start": 21816,
+              "end": 25331,
+              "seconds": 204,
+              "minutes": 3,
+              "title": "Semmai verrò a stare vicino a voi due…"
+            },
+            {
+              "id": "capitolo-04-micro-01",
+              "chapterId": "capitolo-04",
+              "start": 0,
+              "end": 3498,
+              "seconds": 210,
+              "minutes": 4,
+              "title": "La lettera della madre lo aveva sconvolto. Ma…"
+            },
+            {
+              "id": "capitolo-04-micro-02",
+              "chapterId": "capitolo-04",
+              "start": 3498,
+              "end": 7331,
+              "seconds": 218,
+              "minutes": 4,
+              "title": "Capisco, voi siete un uomo d’affari… società a…"
+            },
+            {
+              "id": "capitolo-04-micro-03",
+              "chapterId": "capitolo-04",
+              "start": 7331,
+              "end": 10620,
+              "seconds": 198,
+              "minutes": 3,
+              "title": "Fosse anche d’oro zecchino, fosse di brillanti il…"
+            },
+            {
+              "id": "capitolo-04-micro-04",
+              "chapterId": "capitolo-04",
+              "start": 10620,
+              "end": 14320,
+              "seconds": 220,
+              "minutes": 4,
+              "title": "E come le salverai dai loro artigli, tu…"
+            },
+            {
+              "id": "capitolo-04-micro-05",
+              "chapterId": "capitolo-04",
+              "start": 14320,
+              "end": 17641,
+              "seconds": 195,
+              "minutes": 3,
+              "title": "Rascolnicov se ne stava irresoluto, non avendo nessuna…"
+            },
+            {
+              "id": "capitolo-04-micro-06",
+              "chapterId": "capitolo-04",
+              "start": 17641,
+              "end": 21274,
+              "seconds": 211,
+              "minutes": 4,
+              "title": "Date retta” disse Rascolnicov, frugandosi in tasca e…"
+            },
+            {
+              "id": "capitolo-04-micro-07",
+              "chapterId": "capitolo-04",
+              "start": 21274,
+              "end": 24834,
+              "seconds": 210,
+              "minutes": 4,
+              "title": "Poi, subito dopo, l’ospedale (come segue a tutte…"
+            },
+            {
+              "id": "capitolo-05-micro-01",
+              "chapterId": "capitolo-05",
+              "start": 0,
+              "end": 3485,
+              "seconds": 205,
+              "minutes": 3,
+              "title": "Il fatto è» pensava Rascolnicov, «che non molto…"
+            },
+            {
+              "id": "capitolo-05-micro-02",
+              "chapterId": "capitolo-05",
+              "start": 3485,
+              "end": 7042,
+              "seconds": 203,
+              "minutes": 3,
+              "title": "Si avviò verso casa; ma arrivato all’isola Petrovski…"
+            },
+            {
+              "id": "capitolo-05-micro-03",
+              "chapterId": "capitolo-05",
+              "start": 7042,
+              "end": 10263,
+              "seconds": 200,
+              "minutes": 3,
+              "title": "Ma ecco all’improvviso un baccano assordante: dalla bettola…"
+            },
+            {
+              "id": "capitolo-05-micro-04",
+              "chapterId": "capitolo-05",
+              "start": 10263,
+              "end": 13727,
+              "seconds": 207,
+              "minutes": 3,
+              "title": "All’improvviso scoppia una risata generale che copre tutte…"
+            },
+            {
+              "id": "capitolo-05-micro-05",
+              "chapterId": "capitolo-05",
+              "start": 13727,
+              "end": 17413,
+              "seconds": 215,
+              "minutes": 4,
+              "title": "Il piccolo Rascolnicov è fuori di sé. Si…"
+            },
+            {
+              "id": "capitolo-05-micro-06",
+              "chapterId": "capitolo-05",
+              "start": 17413,
+              "end": 20856,
+              "seconds": 197,
+              "minutes": 3,
+              "title": "Erano circa le nove quando si trovò a…"
+            },
+            {
+              "id": "capitolo-06-micro-01",
+              "chapterId": "capitolo-06",
+              "start": 0,
+              "end": 3550,
+              "seconds": 203,
+              "minutes": 3,
+              "title": "Qualche tempo dopo Rascolnicov venne a sapere perché…"
+            },
+            {
+              "id": "capitolo-06-micro-02",
+              "chapterId": "capitolo-06",
+              "start": 3550,
+              "end": 7030,
+              "seconds": 207,
+              "minutes": 3,
+              "title": "Sgobbava giorno e notte per la sorella, faceva…"
+            },
+            {
+              "id": "capitolo-06-micro-03",
+              "chapterId": "capitolo-06",
+              "start": 7030,
+              "end": 10498,
+              "seconds": 206,
+              "minutes": 3,
+              "title": "Naturalmente no! Parlo in teoria, per amore di…"
+            },
+            {
+              "id": "capitolo-06-micro-04",
+              "chapterId": "capitolo-06",
+              "start": 10498,
+              "end": 14158,
+              "seconds": 210,
+              "minutes": 4,
+              "title": "Andò in punta di piedi verso la porta…"
+            },
+            {
+              "id": "capitolo-06-micro-05",
+              "chapterId": "capitolo-06",
+              "start": 14158,
+              "end": 17786,
+              "seconds": 205,
+              "minutes": 3,
+              "title": "Anzi: se gli fosse capitato di esaminare e…"
+            },
+            {
+              "id": "capitolo-06-micro-06",
+              "chapterId": "capitolo-06",
+              "start": 17786,
+              "end": 21384,
+              "seconds": 207,
+              "minutes": 3,
+              "title": "Tralasciamo tutto il percorso attraverso cui arrivò alla…"
+            },
+            {
+              "id": "capitolo-06-micro-07",
+              "chapterId": "capitolo-06",
+              "start": 21384,
+              "end": 24942,
+              "seconds": 207,
+              "minutes": 3,
+              "title": "Ma perché» si chiese poi, «perché la gente…"
+            },
+            {
+              "id": "capitolo-07-micro-01",
+              "chapterId": "capitolo-07",
+              "start": 0,
+              "end": 3674,
+              "seconds": 224,
+              "minutes": 4,
+              "title": "La porta, come l’altra volta, si aprì appena…"
+            },
+            {
+              "id": "capitolo-07-micro-02",
+              "chapterId": "capitolo-07",
+              "start": 3674,
+              "end": 7592,
+              "seconds": 226,
+              "minutes": 4,
+              "title": "Lui fece un passo indietro e si chinò…"
+            },
+            {
+              "id": "capitolo-07-micro-03",
+              "chapterId": "capitolo-07",
+              "start": 7592,
+              "end": 11586,
+              "seconds": 227,
+              "minutes": 4,
+              "title": "Alcuni in astucci, altri avvolti in pezzi di…"
+            },
+            {
+              "id": "capitolo-07-micro-04",
+              "chapterId": "capitolo-07",
+              "start": 11586,
+              "end": 15215,
+              "seconds": 219,
+              "minutes": 4,
+              "title": "Fuggire, fuggire… non c’è altro!» balbettò, e in…"
+            },
+            {
+              "id": "capitolo-07-micro-05",
+              "chapterId": "capitolo-07",
+              "start": 15215,
+              "end": 18948,
+              "seconds": 227,
+              "minutes": 4,
+              "title": "E di nuovo, quasi furioso, si attaccò al…"
+            },
+            {
+              "id": "capitolo-07-micro-06",
+              "chapterId": "capitolo-07",
+              "start": 18948,
+              "end": 22805,
+              "seconds": 224,
+              "minutes": 4,
+              "title": "Qualcuno sbucava a precipizio da un appartamento e…"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Parte seconda",
+          "episodes": [
+            {
+              "id": "capitolo-08-micro-01",
+              "chapterId": "capitolo-08",
+              "start": 0,
+              "end": 3282,
+              "seconds": 196,
+              "minutes": 3,
+              "title": "Rimase a lungo così, immobile. A tratti si…"
+            },
+            {
+              "id": "capitolo-08-micro-02",
+              "chapterId": "capitolo-08",
+              "start": 3282,
+              "end": 6768,
+              "seconds": 206,
+              "minutes": 3,
+              "title": "Cinque minuti dopo balzò di nuovo in piedi…"
+            },
+            {
+              "id": "capitolo-08-micro-03",
+              "chapterId": "capitolo-08",
+              "start": 6768,
+              "end": 10062,
+              "seconds": 200,
+              "minutes": 3,
+              "title": "Proprio così: il portinaio e Nastasia. Nastasia lo…"
+            },
+            {
+              "id": "capitolo-08-micro-04",
+              "chapterId": "capitolo-08",
+              "start": 10062,
+              "end": 13443,
+              "seconds": 196,
+              "minutes": 3,
+              "title": "Sulle scale si ricordò di aver lasciato tutti…"
+            },
+            {
+              "id": "capitolo-08-micro-05",
+              "chapterId": "capitolo-08",
+              "start": 13443,
+              "end": 16954,
+              "seconds": 203,
+              "minutes": 3,
+              "title": "Una parola, un gesto, una qualsiasi stupida imprudenza…"
+            },
+            {
+              "id": "capitolo-08-micro-06",
+              "chapterId": "capitolo-08",
+              "start": 16954,
+              "end": 20454,
+              "seconds": 201,
+              "minutes": 3,
+              "title": "Il capufficio li guardava tutti e due sorridendo…"
+            },
+            {
+              "id": "capitolo-08-micro-07",
+              "chapterId": "capitolo-08",
+              "start": 20454,
+              "end": 23885,
+              "seconds": 207,
+              "minutes": 3,
+              "title": "Non affennero a casa mia» sciorinò all’improvviso con…"
+            },
+            {
+              "id": "capitolo-08-micro-08",
+              "chapterId": "capitolo-08",
+              "start": 23885,
+              "end": 27136,
+              "seconds": 189,
+              "minutes": 3,
+              "title": "La povertà non è un vizio, amico mio…"
+            },
+            {
+              "id": "capitolo-08-micro-09",
+              "chapterId": "capitolo-08",
+              "start": 27136,
+              "end": 30701,
+              "seconds": 205,
+              "minutes": 3,
+              "title": "Tutti questi particolari patetici, egregio signore, qui sono…"
+            },
+            {
+              "id": "capitolo-08-micro-10",
+              "chapterId": "capitolo-08",
+              "start": 30701,
+              "end": 34201,
+              "seconds": 200,
+              "minutes": 3,
+              "title": "Per denunciarsi? Per astuzia? Ma via, il troppo…"
+            },
+            {
+              "id": "capitolo-09-micro-01",
+              "chapterId": "capitolo-09",
+              "start": 0,
+              "end": 3382,
+              "seconds": 202,
+              "minutes": 3,
+              "title": "E se la perquisizione l’avessero già fatta? Se…"
+            },
+            {
+              "id": "capitolo-09-micro-02",
+              "chapterId": "capitolo-09",
+              "start": 3382,
+              "end": 7105,
+              "seconds": 213,
+              "minutes": 4,
+              "title": "In fondo in fondo, dalla palizzata sporgeva lo…"
+            },
+            {
+              "id": "capitolo-09-micro-03",
+              "chapterId": "capitolo-09",
+              "start": 7105,
+              "end": 10420,
+              "seconds": 196,
+              "minutes": 3,
+              "title": "Era così, sì… proprio così. Lo sapeva anche…"
+            },
+            {
+              "id": "capitolo-09-micro-04",
+              "chapterId": "capitolo-09",
+              "start": 10420,
+              "end": 14070,
+              "seconds": 215,
+              "minutes": 4,
+              "title": "Piano, un momento, spazzacamino che non sei altro…"
+            },
+            {
+              "id": "capitolo-09-micro-05",
+              "chapterId": "capitolo-09",
+              "start": 14070,
+              "end": 17674,
+              "seconds": 209,
+              "minutes": 3,
+              "title": "Ma mentre, addossato al parapetto, si strofinava la…"
+            },
+            {
+              "id": "capitolo-09-micro-06",
+              "chapterId": "capitolo-09",
+              "start": 17674,
+              "end": 21298,
+              "seconds": 205,
+              "minutes": 3,
+              "title": "All’improvviso Rascolnicov sussultò e tremò come una canna…"
+            },
+            {
+              "id": "capitolo-10-micro-01",
+              "chapterId": "capitolo-10",
+              "start": 0,
+              "end": 3683,
+              "seconds": 215,
+              "minutes": 4,
+              "title": "Non che durante la malattia fosse rimasto sempre…"
+            },
+            {
+              "id": "capitolo-10-micro-02",
+              "chapterId": "capitolo-10",
+              "start": 3683,
+              "end": 7203,
+              "seconds": 214,
+              "minutes": 4,
+              "title": "Nota bene, Rodia, che dal negozio di questo…"
+            },
+            {
+              "id": "capitolo-10-micro-03",
+              "chapterId": "capitolo-10",
+              "start": 7203,
+              "end": 10854,
+              "seconds": 214,
+              "minutes": 4,
+              "title": "Guarda che sete ha lo spilungone!» brontolò Nastasia…"
+            },
+            {
+              "id": "capitolo-10-micro-04",
+              "chapterId": "capitolo-10",
+              "start": 10854,
+              "end": 14484,
+              "seconds": 217,
+              "minutes": 4,
+              "title": "casa Charlamov. Cerco Charlamov, e scopro, figurati, che…"
+            },
+            {
+              "id": "capitolo-10-micro-05",
+              "chapterId": "capitolo-10",
+              "start": 14484,
+              "end": 18004,
+              "seconds": 210,
+              "minutes": 4,
+              "title": "E hai fatto benissimo. Ma il diavolo ha…"
+            },
+            {
+              "id": "capitolo-10-micro-06",
+              "chapterId": "capitolo-10",
+              "start": 18004,
+              "end": 21268,
+              "seconds": 204,
+              "minutes": 3,
+              "title": "E poi chiedevi anche le frange dei calzoni…"
+            },
+            {
+              "id": "capitolo-10-micro-07",
+              "chapterId": "capitolo-10",
+              "start": 21268,
+              "end": 24905,
+              "seconds": 216,
+              "minutes": 4,
+              "title": "Afferrò la bottiglia e bevve avidamente, d’un fiato…"
+            },
+            {
+              "id": "capitolo-10-micro-08",
+              "chapterId": "capitolo-10",
+              "start": 24905,
+              "end": 28525,
+              "seconds": 222,
+              "minutes": 4,
+              "title": "Venti copechi, stupidissima creatura! Ma oggi, cara mia…"
+            },
+            {
+              "id": "capitolo-11-micro-01",
+              "chapterId": "capitolo-11",
+              "start": 0,
+              "end": 3427,
+              "seconds": 213,
+              "minutes": 4,
+              "title": "Zosimov era un pezzo d’uomo massiccio: faccia tonda…"
+            },
+            {
+              "id": "capitolo-11-micro-02",
+              "chapterId": "capitolo-11",
+              "start": 3427,
+              "end": 6993,
+              "seconds": 211,
+              "minutes": 4,
+              "title": "E di pochi scrupoli.» «Sissignore, di pochi scrupoli…"
+            },
+            {
+              "id": "capitolo-11-micro-03",
+              "chapterId": "capitolo-11",
+              "start": 6993,
+              "end": 10530,
+              "seconds": 207,
+              "minutes": 3,
+              "title": "Ma non scaldarti… Li hanno trattenuti un momento…"
+            },
+            {
+              "id": "capitolo-11-micro-04",
+              "chapterId": "capitolo-11",
+              "start": 10530,
+              "end": 14188,
+              "seconds": 210,
+              "minutes": 4,
+              "title": "‘E dove hai dormito stanotte?’ ‘Laggiù, dai Kolomenski.’…"
+            },
+            {
+              "id": "capitolo-11-micro-05",
+              "chapterId": "capitolo-11",
+              "start": 14188,
+              "end": 17632,
+              "seconds": 199,
+              "minutes": 3,
+              "title": "Poi Mitka mi è sgusciato da sotto ed…"
+            },
+            {
+              "id": "capitolo-11-micro-06",
+              "chapterId": "capitolo-11",
+              "start": 17632,
+              "end": 21544,
+              "seconds": 222,
+              "minutes": 4,
+              "title": "Se gli assassini fossero stati quei due, o…"
+            },
+            {
+              "id": "capitolo-12-micro-01",
+              "chapterId": "capitolo-12",
+              "start": 0,
+              "end": 3825,
+              "seconds": 229,
+              "minutes": 4,
+              "title": "Era un uomo di mezza età, compassato, impettito…"
+            },
+            {
+              "id": "capitolo-12-micro-02",
+              "chapterId": "capitolo-12",
+              "start": 3825,
+              "end": 7464,
+              "seconds": 208,
+              "minutes": 3,
+              "title": "Niente soggezione» lo incoraggiò questi. «Rodia è stato…"
+            },
+            {
+              "id": "capitolo-12-micro-03",
+              "chapterId": "capitolo-12",
+              "start": 7464,
+              "end": 11386,
+              "seconds": 232,
+              "minutes": 4,
+              "title": "Mi dispiace di cuore trovarvi in questo stato…"
+            },
+            {
+              "id": "capitolo-12-micro-04",
+              "chapterId": "capitolo-12",
+              "start": 11386,
+              "end": 15059,
+              "seconds": 215,
+              "minutes": 4,
+              "title": "Predicozzo!… Posa!» brontolò all’improvviso Rascolnicov. «Come?» si voltò…"
+            },
+            {
+              "id": "capitolo-12-micro-05",
+              "chapterId": "capitolo-12",
+              "start": 15059,
+              "end": 19171,
+              "seconds": 230,
+              "minutes": 4,
+              "title": "Ma no, niente affatto, proprio il contrario. È…"
+            },
+            {
+              "id": "capitolo-12-micro-06",
+              "chapterId": "capitolo-12",
+              "start": 19171,
+              "end": 22749,
+              "seconds": 213,
+              "minutes": 4,
+              "title": "Signore!» protestò Lugin, diventando rosso come la brace…"
+            },
+            {
+              "id": "capitolo-13-micro-01",
+              "chapterId": "capitolo-13",
+              "start": 0,
+              "end": 3751,
+              "seconds": 221,
+              "minutes": 4,
+              "title": "Appena la donna fu uscita, Rascolnicov si alzò…"
+            },
+            {
+              "id": "capitolo-13-micro-02",
+              "chapterId": "capitolo-13",
+              "start": 3751,
+              "end": 7435,
+              "seconds": 211,
+              "minutes": 4,
+              "title": "C’è qui, all’angolo, un tale che fa commercio…"
+            },
+            {
+              "id": "capitolo-13-micro-03",
+              "chapterId": "capitolo-13",
+              "start": 7435,
+              "end": 11004,
+              "seconds": 223,
+              "minutes": 4,
+              "title": "Rascolnicov tirò fuori a caso tre pezzi da…"
+            },
+            {
+              "id": "capitolo-13-micro-04",
+              "chapterId": "capitolo-13",
+              "start": 11004,
+              "end": 14561,
+              "seconds": 213,
+              "minutes": 4,
+              "title": "Ma che argento vivo! Che demonio!» «Chi? Il…"
+            },
+            {
+              "id": "capitolo-13-micro-05",
+              "chapterId": "capitolo-13",
+              "start": 14561,
+              "end": 18104,
+              "seconds": 208,
+              "minutes": 3,
+              "title": "Oppure? Che cosa volete dire con il vostro…"
+            },
+            {
+              "id": "capitolo-13-micro-06",
+              "chapterId": "capitolo-13",
+              "start": 18104,
+              "end": 21769,
+              "seconds": 220,
+              "minutes": 4,
+              "title": "Smettetela, via» pregò Zamiotov ridendo. «A sentirvi mi…"
+            },
+            {
+              "id": "capitolo-13-micro-07",
+              "chapterId": "capitolo-13",
+              "start": 21769,
+              "end": 25510,
+              "seconds": 218,
+              "minutes": 4,
+              "title": "Trenta copechi» rispose quello, accorrendo. «E venti di…"
+            },
+            {
+              "id": "capitolo-13-micro-08",
+              "chapterId": "capitolo-13",
+              "start": 25510,
+              "end": 29217,
+              "seconds": 223,
+              "minutes": 4,
+              "title": "In ogni circostanza vi sforzate prima di tutto…"
+            },
+            {
+              "id": "capitolo-13-micro-09",
+              "chapterId": "capitolo-13",
+              "start": 29217,
+              "end": 32666,
+              "seconds": 207,
+              "minutes": 3,
+              "title": "Annega, annega!» gridarono dieci voci. In un attimo…"
+            },
+            {
+              "id": "capitolo-13-micro-10",
+              "chapterId": "capitolo-13",
+              "start": 32666,
+              "end": 36305,
+              "seconds": 218,
+              "minutes": 4,
+              "title": "Chiuso: la porta è dipinta di fresco; vuol…"
+            },
+            {
+              "id": "capitolo-13-micro-11",
+              "chapterId": "capitolo-13",
+              "start": 36305,
+              "end": 39957,
+              "seconds": 216,
+              "minutes": 4,
+              "title": "È ora, Alessio» disse il più anziano. «Abbiamo…"
+            },
+            {
+              "id": "capitolo-14-micro-01",
+              "chapterId": "capitolo-14",
+              "start": 0,
+              "end": 3488,
+              "seconds": 216,
+              "minutes": 4,
+              "title": "In mezzo alla strada spiccava una carrozza elegante…"
+            },
+            {
+              "id": "capitolo-14-micro-02",
+              "chapterId": "capitolo-14",
+              "start": 3488,
+              "end": 7165,
+              "seconds": 218,
+              "minutes": 4,
+              "title": "Caterina Ivànovna, come faceva sempre quando aveva un…"
+            },
+            {
+              "id": "capitolo-14-micro-03",
+              "chapterId": "capitolo-14",
+              "start": 7165,
+              "end": 10676,
+              "seconds": 205,
+              "minutes": 3,
+              "title": "Sistemato Marmeladov, Rascolnicov si avvicinò a Caterina Ivànovna…"
+            },
+            {
+              "id": "capitolo-14-micro-04",
+              "chapterId": "capitolo-14",
+              "start": 10676,
+              "end": 14298,
+              "seconds": 213,
+              "minutes": 4,
+              "title": "Dietro la porta qualcuno accennò all’ospedale, osservando che…"
+            },
+            {
+              "id": "capitolo-14-micro-05",
+              "chapterId": "capitolo-14",
+              "start": 14298,
+              "end": 18061,
+              "seconds": 218,
+              "minutes": 4,
+              "title": "Alcune costole a destra erano rotte; a sinistra…"
+            },
+            {
+              "id": "capitolo-14-micro-06",
+              "chapterId": "capitolo-14",
+              "start": 18061,
+              "end": 21644,
+              "seconds": 215,
+              "minutes": 4,
+              "title": "Dio è misericordioso. Abbiate fede nell’aiuto dell’Onnipotente.» «Misericordioso…"
+            },
+            {
+              "id": "capitolo-14-micro-07",
+              "chapterId": "capitolo-14",
+              "start": 21644,
+              "end": 25125,
+              "seconds": 206,
+              "minutes": 3,
+              "title": "lasciate che io possa compiere un sacro dovere…"
+            },
+            {
+              "id": "capitolo-14-micro-08",
+              "chapterId": "capitolo-14",
+              "start": 25125,
+              "end": 28848,
+              "seconds": 218,
+              "minutes": 4,
+              "title": "Altroché, da un pezzo. Io, che sono la…"
+            },
+            {
+              "id": "capitolo-14-micro-09",
+              "chapterId": "capitolo-14",
+              "start": 28848,
+              "end": 32478,
+              "seconds": 216,
+              "minutes": 4,
+              "title": "Quello lì?… E chi lo conosce? Sarà un…"
+            },
+            {
+              "id": "capitolo-14-micro-10",
+              "chapterId": "capitolo-14",
+              "start": 32478,
+              "end": 36088,
+              "seconds": 216,
+              "minutes": 4,
+              "title": "Cioè, pazzo no… Io, si vede, ho chiacchierato…"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Parte terza",
+          "episodes": [
+            {
+              "id": "capitolo-15-micro-01",
+              "chapterId": "capitolo-15",
+              "start": 0,
+              "end": 3308,
+              "seconds": 206,
+              "minutes": 3,
+              "title": "Rascolnicov si tirò su a sedere sul divano…"
+            },
+            {
+              "id": "capitolo-15-micro-02",
+              "chapterId": "capitolo-15",
+              "start": 3308,
+              "end": 6945,
+              "seconds": 215,
+              "minutes": 4,
+              "title": "A domani, Rodia» disse Dunia, fra compassionevole e…"
+            },
+            {
+              "id": "capitolo-15-micro-03",
+              "chapterId": "capitolo-15",
+              "start": 6945,
+              "end": 10363,
+              "seconds": 212,
+              "minutes": 4,
+              "title": "Impossibile, assurdo andare dalla padrona!» rispose vivacemente a…"
+            },
+            {
+              "id": "capitolo-15-micro-04",
+              "chapterId": "capitolo-15",
+              "start": 10363,
+              "end": 13698,
+              "seconds": 202,
+              "minutes": 3,
+              "title": "Che cosa dite!» esclamò la madre. «Davvero? Il…"
+            },
+            {
+              "id": "capitolo-15-micro-05",
+              "chapterId": "capitolo-15",
+              "start": 13698,
+              "end": 17115,
+              "seconds": 200,
+              "minutes": 3,
+              "title": "È un vero scandalo! Sapete che razza di…"
+            },
+            {
+              "id": "capitolo-15-micro-06",
+              "chapterId": "capitolo-15",
+              "start": 17115,
+              "end": 20833,
+              "seconds": 214,
+              "minutes": 4,
+              "title": "Non c’è dubbio che Rasumihin fosse ridicolo con…"
+            },
+            {
+              "id": "capitolo-15-micro-07",
+              "chapterId": "capitolo-15",
+              "start": 20833,
+              "end": 24389,
+              "seconds": 211,
+              "minutes": 4,
+              "title": "Ma il suo amor proprio fu subito rassicurato…"
+            },
+            {
+              "id": "capitolo-15-micro-08",
+              "chapterId": "capitolo-15",
+              "start": 24389,
+              "end": 27773,
+              "seconds": 209,
+              "minutes": 3,
+              "title": "Dammi retta: stanotte la passerai nell’appartamentino della padrona…"
+            },
+            {
+              "id": "capitolo-16-micro-01",
+              "chapterId": "capitolo-16",
+              "start": 0,
+              "end": 3259,
+              "seconds": 190,
+              "minutes": 3,
+              "title": "La mattina dopo, alle otto, Rasumihin si svegliò…"
+            },
+            {
+              "id": "capitolo-16-micro-02",
+              "chapterId": "capitolo-16",
+              "start": 3259,
+              "end": 6616,
+              "seconds": 201,
+              "minutes": 3,
+              "title": "Trovato del sapone da Nastasia, lo usò senza…"
+            },
+            {
+              "id": "capitolo-16-micro-03",
+              "chapterId": "capitolo-16",
+              "start": 6616,
+              "end": 9940,
+              "seconds": 190,
+              "minutes": 3,
+              "title": "A proposito, hai qualche influenza su quelle due…"
+            },
+            {
+              "id": "capitolo-16-micro-04",
+              "chapterId": "capitolo-16",
+              "start": 9940,
+              "end": 13417,
+              "seconds": 199,
+              "minutes": 3,
+              "title": "È naturalissimo» rispose Rasumihin. «Io non ho madre…"
+            },
+            {
+              "id": "capitolo-16-micro-05",
+              "chapterId": "capitolo-16",
+              "start": 13417,
+              "end": 16936,
+              "seconds": 198,
+              "minutes": 3,
+              "title": "Credete forse» continuò con calore la madre «che…"
+            },
+            {
+              "id": "capitolo-16-micro-06",
+              "chapterId": "capitolo-16",
+              "start": 16936,
+              "end": 20388,
+              "seconds": 193,
+              "minutes": 3,
+              "title": "Voi conoscete il carattere di Rodia meglio di…"
+            },
+            {
+              "id": "capitolo-16-micro-07",
+              "chapterId": "capitolo-16",
+              "start": 20388,
+              "end": 23780,
+              "seconds": 196,
+              "minutes": 3,
+              "title": "Sarà meglio, mamma, che andiamo noi da lui…"
+            },
+            {
+              "id": "capitolo-17-micro-01",
+              "chapterId": "capitolo-17",
+              "start": 0,
+              "end": 3649,
+              "seconds": 209,
+              "minutes": 3,
+              "title": "Sta bene, sta benone!» annunciò allegramente Zosimov, vedendole…"
+            },
+            {
+              "id": "capitolo-17-micro-02",
+              "chapterId": "capitolo-17",
+              "start": 3649,
+              "end": 6944,
+              "seconds": 194,
+              "minutes": 3,
+              "title": "Come! È venuto da voi di notte?» chiese…"
+            },
+            {
+              "id": "capitolo-17-micro-03",
+              "chapterId": "capitolo-17",
+              "start": 6944,
+              "end": 10391,
+              "seconds": 204,
+              "minutes": 3,
+              "title": "Sì, sì, tutto questo è certo deplorevole» balbettò…"
+            },
+            {
+              "id": "capitolo-17-micro-04",
+              "chapterId": "capitolo-17",
+              "start": 10391,
+              "end": 13763,
+              "seconds": 202,
+              "minutes": 3,
+              "title": "Hanno proprio paura di me» pensava Rascolnicov, guardando…"
+            },
+            {
+              "id": "capitolo-17-micro-05",
+              "chapterId": "capitolo-17",
+              "start": 13763,
+              "end": 17048,
+              "seconds": 199,
+              "minutes": 3,
+              "title": "Niente… niente… mi è passata per la testa…"
+            },
+            {
+              "id": "capitolo-17-micro-06",
+              "chapterId": "capitolo-17",
+              "start": 17048,
+              "end": 20621,
+              "seconds": 213,
+              "minutes": 4,
+              "title": "Ecco, Dunia» cominciò serio e risoluto, «resta inteso…"
+            },
+            {
+              "id": "capitolo-17-micro-07",
+              "chapterId": "capitolo-17",
+              "start": 20621,
+              "end": 24015,
+              "seconds": 199,
+              "minutes": 3,
+              "title": "Non ci capisco niente» disse Rascolnicov dopo un…"
+            },
+            {
+              "id": "capitolo-18-micro-01",
+              "chapterId": "capitolo-18",
+              "start": 0,
+              "end": 3721,
+              "seconds": 219,
+              "minutes": 4,
+              "title": "La porta si aprì piano ed entrò una…"
+            },
+            {
+              "id": "capitolo-18-micro-02",
+              "chapterId": "capitolo-18",
+              "start": 3721,
+              "end": 7367,
+              "seconds": 220,
+              "minutes": 4,
+              "title": "No, niente. Le cause della morte erano evidenti…"
+            },
+            {
+              "id": "capitolo-18-micro-03",
+              "chapterId": "capitolo-18",
+              "start": 7367,
+              "end": 11259,
+              "seconds": 226,
+              "minutes": 4,
+              "title": "Benissimo!» disse Rascolnicov, tornando nella stanza e guardando…"
+            },
+            {
+              "id": "capitolo-18-micro-04",
+              "chapterId": "capitolo-18",
+              "start": 11259,
+              "end": 14903,
+              "seconds": 219,
+              "minutes": 4,
+              "title": "La poveretta ne farebbe una malattia, se andasse…"
+            },
+            {
+              "id": "capitolo-18-micro-05",
+              "chapterId": "capitolo-18",
+              "start": 14903,
+              "end": 18535,
+              "seconds": 221,
+              "minutes": 4,
+              "title": "Era un uomo sulla cinquantina, di statura più…"
+            },
+            {
+              "id": "capitolo-18-micro-06",
+              "chapterId": "capitolo-18",
+              "start": 18535,
+              "end": 22213,
+              "seconds": 222,
+              "minutes": 4,
+              "title": "e quando ha saputo che studiavi legge e…"
+            },
+            {
+              "id": "capitolo-19-micro-01",
+              "chapterId": "capitolo-19",
+              "start": 0,
+              "end": 3492,
+              "seconds": 205,
+              "minutes": 3,
+              "title": "Rascolnicov entrò facendo sforzi inauditi per non scoppiare…"
+            },
+            {
+              "id": "capitolo-19-micro-02",
+              "chapterId": "capitolo-19",
+              "start": 3492,
+              "end": 7580,
+              "seconds": 229,
+              "minutes": 4,
+              "title": "Porfirio Petrovic era in vestaglia, biancheria pulita e…"
+            },
+            {
+              "id": "capitolo-19-micro-03",
+              "chapterId": "capitolo-19",
+              "start": 7580,
+              "end": 11167,
+              "seconds": 209,
+              "minutes": 3,
+              "title": "(«Sono stato naturale? Spontaneo? Non ho esagerato?» trepidava…"
+            },
+            {
+              "id": "capitolo-19-micro-04",
+              "chapterId": "capitolo-19",
+              "start": 11167,
+              "end": 14934,
+              "seconds": 224,
+              "minutes": 4,
+              "title": "Bravo! L’impiegato!» esclamò Rasumihin. «Puoi sostenere di essere…"
+            },
+            {
+              "id": "capitolo-19-micro-05",
+              "chapterId": "capitolo-19",
+              "start": 14934,
+              "end": 18727,
+              "seconds": 223,
+              "minutes": 4,
+              "title": "Porfirio Petrovic tornò poco dopo. Sembrava di ottimo…"
+            },
+            {
+              "id": "capitolo-19-micro-06",
+              "chapterId": "capitolo-19",
+              "start": 18727,
+              "end": 22329,
+              "seconds": 211,
+              "minutes": 4,
+              "title": "Lo so da me che conta molto. Ma…"
+            },
+            {
+              "id": "capitolo-19-micro-07",
+              "chapterId": "capitolo-19",
+              "start": 22329,
+              "end": 26090,
+              "seconds": 213,
+              "minutes": 4,
+              "title": "cioè, non che possano, ma hanno pienissimo diritto…"
+            },
+            {
+              "id": "capitolo-19-micro-08",
+              "chapterId": "capitolo-19",
+              "start": 26090,
+              "end": 29711,
+              "seconds": 212,
+              "minutes": 4,
+              "title": "Quanto alle mie due categorie di uomini, ordinari…"
+            },
+            {
+              "id": "capitolo-19-micro-09",
+              "chapterId": "capitolo-19",
+              "start": 29711,
+              "end": 33619,
+              "seconds": 225,
+              "minutes": 4,
+              "title": "Non c’è di che… Tenete conto però che…"
+            },
+            {
+              "id": "capitolo-19-micro-10",
+              "chapterId": "capitolo-19",
+              "start": 33619,
+              "end": 37356,
+              "seconds": 221,
+              "minutes": 4,
+              "title": "Eppure mi preoccupano sempre i casi pratici, i…"
+            },
+            {
+              "id": "capitolo-19-micro-11",
+              "chapterId": "capitolo-19",
+              "start": 37356,
+              "end": 40907,
+              "seconds": 212,
+              "minutes": 4,
+              "title": "Ma via! E chi di noi, in Russia…"
+            },
+            {
+              "id": "capitolo-20-micro-01",
+              "chapterId": "capitolo-20",
+              "start": 0,
+              "end": 3349,
+              "seconds": 205,
+              "minutes": 3,
+              "title": "Non ci credo! No, non posso crederci» si…"
+            },
+            {
+              "id": "capitolo-20-micro-02",
+              "chapterId": "capitolo-20",
+              "start": 3349,
+              "end": 7145,
+              "seconds": 218,
+              "minutes": 4,
+              "title": "Ebbene, andrò io stesso da Porfirio. Lo metterò…"
+            },
+            {
+              "id": "capitolo-20-micro-03",
+              "chapterId": "capitolo-20",
+              "start": 7145,
+              "end": 10729,
+              "seconds": 213,
+              "minutes": 4,
+              "title": "In piedi in mezzo alla stanza, fantasticava, mentre…"
+            },
+            {
+              "id": "capitolo-20-micro-04",
+              "chapterId": "capitolo-20",
+              "start": 10729,
+              "end": 14368,
+              "seconds": 211,
+              "minutes": 4,
+              "title": "Le immagini si alternavano e si mescolavano. Alcune…"
+            },
+            {
+              "id": "capitolo-20-micro-05",
+              "chapterId": "capitolo-20",
+              "start": 14368,
+              "end": 17904,
+              "seconds": 212,
+              "minutes": 4,
+              "title": "Eh, no, io non sono che un pidocchio…"
+            },
+            {
+              "id": "capitolo-20-micro-06",
+              "chapterId": "capitolo-20",
+              "start": 17904,
+              "end": 21438,
+              "seconds": 211,
+              "minutes": 4,
+              "title": "Infatti, due rampe più su, si sentivano dei…"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Parte quarta",
+          "episodes": [
+            {
+              "id": "capitolo-21-micro-01",
+              "chapterId": "capitolo-21",
+              "start": 0,
+              "end": 3244,
+              "seconds": 194,
+              "minutes": 3,
+              "title": "Possibile che sia un seguito del sogno?» si…"
+            },
+            {
+              "id": "capitolo-21-micro-02",
+              "chapterId": "capitolo-21",
+              "start": 3244,
+              "end": 6810,
+              "seconds": 200,
+              "minutes": 3,
+              "title": "Perché ridete? Le ho dato appena due frustate…"
+            },
+            {
+              "id": "capitolo-21-micro-03",
+              "chapterId": "capitolo-21",
+              "start": 6810,
+              "end": 10202,
+              "seconds": 200,
+              "minutes": 3,
+              "title": "Sì, non lo nego, ho delle conoscenze. In…"
+            },
+            {
+              "id": "capitolo-21-micro-04",
+              "chapterId": "capitolo-21",
+              "start": 10202,
+              "end": 13447,
+              "seconds": 197,
+              "minutes": 3,
+              "title": "A quanto pare, sentite dolorosamente la perdita di…"
+            },
+            {
+              "id": "capitolo-21-micro-05",
+              "chapterId": "capitolo-21",
+              "start": 13447,
+              "end": 16908,
+              "seconds": 202,
+              "minutes": 3,
+              "title": "Ne siete capacissimo, Arcadio Ivànovic; ma non vi…"
+            },
+            {
+              "id": "capitolo-21-micro-06",
+              "chapterId": "capitolo-21",
+              "start": 16908,
+              "end": 20423,
+              "seconds": 200,
+              "minutes": 3,
+              "title": "Fatemi il piacere» riprese Rascolnicov con rabbia, «spiegatevi…"
+            },
+            {
+              "id": "capitolo-21-micro-07",
+              "chapterId": "capitolo-21",
+              "start": 20423,
+              "end": 23750,
+              "seconds": 196,
+              "minutes": 3,
+              "title": "In secondo luogo, li offro senza secondi fini…"
+            },
+            {
+              "id": "capitolo-22-micro-01",
+              "chapterId": "capitolo-22",
+              "start": 0,
+              "end": 3543,
+              "seconds": 214,
+              "minutes": 4,
+              "title": "Erano circa le otto. I due amici si…"
+            },
+            {
+              "id": "capitolo-22-micro-02",
+              "chapterId": "capitolo-22",
+              "start": 3543,
+              "end": 7641,
+              "seconds": 234,
+              "minutes": 4,
+              "title": "Lugin, più compassato che mai, si inchinò alle…"
+            },
+            {
+              "id": "capitolo-22-micro-03",
+              "chapterId": "capitolo-22",
+              "start": 7641,
+              "end": 11493,
+              "seconds": 218,
+              "minutes": 4,
+              "title": "È stato solo grazie ai suoi sforzi e…"
+            },
+            {
+              "id": "capitolo-22-micro-04",
+              "chapterId": "capitolo-22",
+              "start": 11493,
+              "end": 15433,
+              "seconds": 226,
+              "minutes": 4,
+              "title": "Poi ha detto di non essere ricco e…"
+            },
+            {
+              "id": "capitolo-22-micro-05",
+              "chapterId": "capitolo-22",
+              "start": 15433,
+              "end": 19135,
+              "seconds": 211,
+              "minutes": 4,
+              "title": "L’amore per il futuro compagno di vita deve…"
+            },
+            {
+              "id": "capitolo-22-micro-06",
+              "chapterId": "capitolo-22",
+              "start": 19135,
+              "end": 23031,
+              "seconds": 229,
+              "minutes": 4,
+              "title": "Voi parlate da padrone, signor Lugin. Dunia vi…"
+            },
+            {
+              "id": "capitolo-23-micro-01",
+              "chapterId": "capitolo-23",
+              "start": 0,
+              "end": 3379,
+              "seconds": 194,
+              "minutes": 3,
+              "title": "Il fatto è che il colpo lo aveva…"
+            },
+            {
+              "id": "capitolo-23-micro-02",
+              "chapterId": "capitolo-23",
+              "start": 3379,
+              "end": 6783,
+              "seconds": 196,
+              "minutes": 3,
+              "title": "Il fascino di una moglie bella, virtuosa, colta…"
+            },
+            {
+              "id": "capitolo-23-micro-03",
+              "chapterId": "capitolo-23",
+              "start": 6783,
+              "end": 9775,
+              "seconds": 175,
+              "minutes": 3,
+              "title": "Ma tu che cosa ne pensi? Che impressione…"
+            },
+            {
+              "id": "capitolo-23-micro-04",
+              "chapterId": "capitolo-23",
+              "start": 9775,
+              "end": 13159,
+              "seconds": 198,
+              "minutes": 3,
+              "title": "Qui Rasumihin si lanciò nell’esposizione del suo piano…"
+            },
+            {
+              "id": "capitolo-23-micro-05",
+              "chapterId": "capitolo-23",
+              "start": 13159,
+              "end": 16400,
+              "seconds": 196,
+              "minutes": 3,
+              "title": "Devo… sono costretto a lasciarvi» balbettò incerto, cercando…"
+            },
+            {
+              "id": "capitolo-24-micro-01",
+              "chapterId": "capitolo-24",
+              "start": 0,
+              "end": 3613,
+              "seconds": 218,
+              "minutes": 4,
+              "title": "Rascolnicov andò dritto alla casa sul canale dove…"
+            },
+            {
+              "id": "capitolo-24-micro-02",
+              "chapterId": "capitolo-24",
+              "start": 3613,
+              "end": 7212,
+              "seconds": 215,
+              "minutes": 4,
+              "title": "Come siete magra! Che mano delicata avete, quasi…"
+            },
+            {
+              "id": "capitolo-24-micro-03",
+              "chapterId": "capitolo-24",
+              "start": 7212,
+              "end": 11301,
+              "seconds": 238,
+              "minutes": 4,
+              "title": "Poi si calma di nuovo, spera e conta…"
+            },
+            {
+              "id": "capitolo-24-micro-04",
+              "chapterId": "capitolo-24",
+              "start": 11301,
+              "end": 14837,
+              "seconds": 205,
+              "minutes": 3,
+              "title": "Oh, no, Dio non lo permetterà!» E la…"
+            },
+            {
+              "id": "capitolo-24-micro-05",
+              "chapterId": "capitolo-24",
+              "start": 14837,
+              "end": 18704,
+              "seconds": 227,
+              "minutes": 4,
+              "title": "D’altra parte vedeva chiaramente che Sonia, per l’onestà…"
+            },
+            {
+              "id": "capitolo-24-micro-06",
+              "chapterId": "capitolo-24",
+              "start": 18704,
+              "end": 22526,
+              "seconds": 228,
+              "minutes": 4,
+              "title": "Ci andrò, invece. Anche la settimana scorsa sono…"
+            },
+            {
+              "id": "capitolo-24-micro-07",
+              "chapterId": "capitolo-24",
+              "start": 22526,
+              "end": 26119,
+              "seconds": 213,
+              "minutes": 4,
+              "title": "Rascolnicov si voltò a guardarla, commosso. La vide…"
+            },
+            {
+              "id": "capitolo-24-micro-08",
+              "chapterId": "capitolo-24",
+              "start": 26119,
+              "end": 29879,
+              "seconds": 221,
+              "minutes": 4,
+              "title": "e l’hai distrutta. Potevi vivere obbedendo agli impulsi…"
+            },
+            {
+              "id": "capitolo-25-micro-01",
+              "chapterId": "capitolo-25",
+              "start": 0,
+              "end": 3554,
+              "seconds": 206,
+              "minutes": 3,
+              "title": "Quando il giorno dopo, alle undici in punto…"
+            },
+            {
+              "id": "capitolo-25-micro-02",
+              "chapterId": "capitolo-25",
+              "start": 3554,
+              "end": 7223,
+              "seconds": 216,
+              "minutes": 4,
+              "title": "Si osservavano a vicenda, ma appena i loro…"
+            },
+            {
+              "id": "capitolo-25-micro-03",
+              "chapterId": "capitolo-25",
+              "start": 7223,
+              "end": 10726,
+              "seconds": 203,
+              "minutes": 3,
+              "title": "Del resto era imprudente anche l’altro, che gli…"
+            },
+            {
+              "id": "capitolo-25-micro-04",
+              "chapterId": "capitolo-25",
+              "start": 10726,
+              "end": 14422,
+              "seconds": 213,
+              "minutes": 4,
+              "title": "Da che cosa dipende? Ci mancano forse interessi…"
+            },
+            {
+              "id": "capitolo-25-micro-05",
+              "chapterId": "capitolo-25",
+              "start": 14422,
+              "end": 18071,
+              "seconds": 205,
+              "minutes": 3,
+              "title": "Sì, studiavo legge.» «Ebbene, eccovi un piccolo esempio…"
+            },
+            {
+              "id": "capitolo-25-micro-06",
+              "chapterId": "capitolo-25",
+              "start": 18071,
+              "end": 21640,
+              "seconds": 206,
+              "minutes": 3,
+              "title": "E i nervi, dove me li mettete i…"
+            },
+            {
+              "id": "capitolo-25-micro-07",
+              "chapterId": "capitolo-25",
+              "start": 21640,
+              "end": 25165,
+              "seconds": 203,
+              "minutes": 3,
+              "title": "È lo stesso caso del famoso consiglio di…"
+            },
+            {
+              "id": "capitolo-25-micro-08",
+              "chapterId": "capitolo-25",
+              "start": 25165,
+              "end": 28922,
+              "seconds": 224,
+              "minutes": 4,
+              "title": "Porfirio Petrovic!» scandì ad alta voce, benché si…"
+            },
+            {
+              "id": "capitolo-25-micro-09",
+              "chapterId": "capitolo-25",
+              "start": 28922,
+              "end": 32520,
+              "seconds": 206,
+              "minutes": 3,
+              "title": "Sì, un caso simile, psicologico, si è verificato…"
+            },
+            {
+              "id": "capitolo-25-micro-10",
+              "chapterId": "capitolo-25",
+              "start": 32520,
+              "end": 36027,
+              "seconds": 202,
+              "minutes": 3,
+              "title": "Oh, oh, che girandola! Ma con voi, perbacco…"
+            },
+            {
+              "id": "capitolo-25-micro-11",
+              "chapterId": "capitolo-25",
+              "start": 36027,
+              "end": 39366,
+              "seconds": 209,
+              "minutes": 3,
+              "title": "Tagliamo corto!» disse risoluto, alzandosi e quasi respingendolo…"
+            },
+            {
+              "id": "capitolo-26-micro-01",
+              "chapterId": "capitolo-26",
+              "start": 0,
+              "end": 3394,
+              "seconds": 209,
+              "minutes": 3,
+              "title": "Qualche tempo dopo, raccogliendo i ricordi confusi, ecco…"
+            },
+            {
+              "id": "capitolo-26-micro-02",
+              "chapterId": "capitolo-26",
+              "start": 3394,
+              "end": 7012,
+              "seconds": 214,
+              "minutes": 4,
+              "title": "Ah, scusatemi, Rodione Romanovic! Voi… la vostra presenza…"
+            },
+            {
+              "id": "capitolo-26-micro-03",
+              "chapterId": "capitolo-26",
+              "start": 7012,
+              "end": 10483,
+              "seconds": 199,
+              "minutes": 3,
+              "title": "Ma la falsità dell’affermazione non poteva non venire…"
+            },
+            {
+              "id": "capitolo-26-micro-04",
+              "chapterId": "capitolo-26",
+              "start": 10483,
+              "end": 14430,
+              "seconds": 220,
+              "minutes": 4,
+              "title": "Dei miei cattivi pensieri… Ero arrabbiato. Quando siete…"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Parte quinta",
+          "episodes": [
+            {
+              "id": "capitolo-27-micro-01",
+              "chapterId": "capitolo-27",
+              "start": 0,
+              "end": 3567,
+              "seconds": 201,
+              "minutes": 3,
+              "title": "La mattina dopo la disastrosa spiegazione con Dunia…"
+            },
+            {
+              "id": "capitolo-27-micro-02",
+              "chapterId": "capitolo-27",
+              "start": 3567,
+              "end": 7156,
+              "seconds": 203,
+              "minutes": 3,
+              "title": "Ne aveva sentito parlare qua e là il…"
+            },
+            {
+              "id": "capitolo-27-micro-03",
+              "chapterId": "capitolo-27",
+              "start": 7156,
+              "end": 10714,
+              "seconds": 203,
+              "minutes": 3,
+              "title": "Aveva un suo scopo personale. Gli serviva chiarire…"
+            },
+            {
+              "id": "capitolo-27-micro-04",
+              "chapterId": "capitolo-27",
+              "start": 10714,
+              "end": 14242,
+              "seconds": 203,
+              "minutes": 3,
+              "title": "Qualche osservazione breve e sconnessa gli sfiorava le…"
+            },
+            {
+              "id": "capitolo-27-micro-05",
+              "chapterId": "capitolo-27",
+              "start": 14242,
+              "end": 17845,
+              "seconds": 206,
+              "minutes": 3,
+              "title": "Niente affatto per prendermi gioco, ma semplicemente per…"
+            },
+            {
+              "id": "capitolo-27-micro-06",
+              "chapterId": "capitolo-27",
+              "start": 17845,
+              "end": 21388,
+              "seconds": 204,
+              "minutes": 3,
+              "title": "Volevate attirarla nella Comune, eh?» «Voi prendete sempre…"
+            },
+            {
+              "id": "capitolo-27-micro-07",
+              "chapterId": "capitolo-27",
+              "start": 21388,
+              "end": 24780,
+              "seconds": 196,
+              "minutes": 3,
+              "title": "E che roba è questa?» «Ne abbiamo discusso…"
+            },
+            {
+              "id": "capitolo-27-micro-08",
+              "chapterId": "capitolo-27",
+              "start": 24780,
+              "end": 28175,
+              "seconds": 198,
+              "minutes": 3,
+              "title": "Le fece subito coraggio, pregandola di sedersi al…"
+            },
+            {
+              "id": "capitolo-27-micro-09",
+              "chapterId": "capitolo-27",
+              "start": 28175,
+              "end": 31589,
+              "seconds": 198,
+              "minutes": 3,
+              "title": "Nemmeno per sogno: anzi, in un certo senso…"
+            },
+            {
+              "id": "capitolo-27-micro-10",
+              "chapterId": "capitolo-27",
+              "start": 31589,
+              "end": 35218,
+              "seconds": 209,
+              "minutes": 3,
+              "title": "Ho sentito tutto, ho visto tutto. Il vostro…"
+            },
+            {
+              "id": "capitolo-28-micro-01",
+              "chapterId": "capitolo-28",
+              "start": 0,
+              "end": 3417,
+              "seconds": 196,
+              "minutes": 3,
+              "title": "Sarebbe difficile capire i motivi che nel cervello…"
+            },
+            {
+              "id": "capitolo-28-micro-02",
+              "chapterId": "capitolo-28",
+              "start": 3417,
+              "end": 7082,
+              "seconds": 207,
+              "minutes": 3,
+              "title": "Caterina Ivànovna era fatta così: portava alle stelle…"
+            },
+            {
+              "id": "capitolo-28-micro-03",
+              "chapterId": "capitolo-28",
+              "start": 7082,
+              "end": 10588,
+              "seconds": 198,
+              "minutes": 3,
+              "title": "Dopo Lugin, e probabilmente per il contagio del…"
+            },
+            {
+              "id": "capitolo-28-micro-04",
+              "chapterId": "capitolo-28",
+              "start": 10588,
+              "end": 14209,
+              "seconds": 210,
+              "minutes": 4,
+              "title": "Un inizio del genere non prometteva niente di…"
+            },
+            {
+              "id": "capitolo-28-micro-05",
+              "chapterId": "capitolo-28",
+              "start": 14209,
+              "end": 17552,
+              "seconds": 192,
+              "minutes": 3,
+              "title": "Non riesco a capire perché Lugin non sia…"
+            },
+            {
+              "id": "capitolo-28-micro-06",
+              "chapterId": "capitolo-28",
+              "start": 17552,
+              "end": 21035,
+              "seconds": 199,
+              "minutes": 3,
+              "title": "E per questa bontà, purtroppo, dava fiducia al…"
+            },
+            {
+              "id": "capitolo-28-micro-07",
+              "chapterId": "capitolo-28",
+              "start": 21035,
+              "end": 24564,
+              "seconds": 198,
+              "minutes": 3,
+              "title": "Caterina Ivànovna sorrise, osservando però che la signora…"
+            },
+            {
+              "id": "capitolo-28-micro-08",
+              "chapterId": "capitolo-28",
+              "start": 24564,
+              "end": 28331,
+              "seconds": 206,
+              "minutes": 3,
+              "title": "Caterina Ivànovna, che era davvero eccitata e stanca…"
+            },
+            {
+              "id": "capitolo-29-micro-01",
+              "chapterId": "capitolo-29",
+              "start": 0,
+              "end": 3815,
+              "seconds": 224,
+              "minutes": 4,
+              "title": "Pietro Petrovic» gridò, «proteggetemi voi! Fate capire a…"
+            },
+            {
+              "id": "capitolo-29-micro-02",
+              "chapterId": "capitolo-29",
+              "start": 3815,
+              "end": 7638,
+              "seconds": 217,
+              "minutes": 4,
+              "title": "In quel momento siete arrivata voi (chiamata da…"
+            },
+            {
+              "id": "capitolo-29-micro-03",
+              "chapterId": "capitolo-29",
+              "start": 7638,
+              "end": 11347,
+              "seconds": 231,
+              "minutes": 4,
+              "title": "Come!» proruppe all’improvviso Caterina Ivànovna, e con un…"
+            },
+            {
+              "id": "capitolo-29-micro-04",
+              "chapterId": "capitolo-29",
+              "start": 11347,
+              "end": 14997,
+              "seconds": 218,
+              "minutes": 4,
+              "title": "No, non sono stata io! Non ho preso…"
+            },
+            {
+              "id": "capitolo-29-micro-05",
+              "chapterId": "capitolo-29",
+              "start": 14997,
+              "end": 18942,
+              "seconds": 226,
+              "minutes": 4,
+              "title": "Se intendete me… se mai… Ma insomma, che…"
+            },
+            {
+              "id": "capitolo-29-micro-06",
+              "chapterId": "capitolo-29",
+              "start": 18942,
+              "end": 22803,
+              "seconds": 221,
+              "minutes": 4,
+              "title": "ce ne sono parecchi fra i benefattori a…"
+            },
+            {
+              "id": "capitolo-29-micro-07",
+              "chapterId": "capitolo-29",
+              "start": 22803,
+              "end": 26723,
+              "seconds": 224,
+              "minutes": 4,
+              "title": "Ho aggiunto che questo signor Lugin, con tutte…"
+            },
+            {
+              "id": "capitolo-29-micro-08",
+              "chapterId": "capitolo-29",
+              "start": 26723,
+              "end": 30503,
+              "seconds": 222,
+              "minutes": 4,
+              "title": "Tenete bene a mente che in camera mia…"
+            },
+            {
+              "id": "capitolo-30-micro-01",
+              "chapterId": "capitolo-30",
+              "start": 0,
+              "end": 3412,
+              "seconds": 198,
+              "minutes": 3,
+              "title": "Rascolnicov era stato un avvocato ardente ed efficace…"
+            },
+            {
+              "id": "capitolo-30-micro-02",
+              "chapterId": "capitolo-30",
+              "start": 3412,
+              "end": 7044,
+              "seconds": 214,
+              "minutes": 4,
+              "title": "E se vi avessero mandata in prigione?… Vi…"
+            },
+            {
+              "id": "capitolo-30-micro-03",
+              "chapterId": "capitolo-30",
+              "start": 7044,
+              "end": 10440,
+              "seconds": 206,
+              "minutes": 3,
+              "title": "Pallido come un cadavere, Rascolnicov si voltò verso…"
+            },
+            {
+              "id": "capitolo-30-micro-04",
+              "chapterId": "capitolo-30",
+              "start": 10440,
+              "end": 13823,
+              "seconds": 209,
+              "minutes": 3,
+              "title": "Certo non poteva dire di aspettarsi una rivelazione…"
+            },
+            {
+              "id": "capitolo-30-micro-05",
+              "chapterId": "capitolo-30",
+              "start": 13823,
+              "end": 17195,
+              "seconds": 202,
+              "minutes": 3,
+              "title": "E allora perché… come mai volevate rubare, se…"
+            },
+            {
+              "id": "capitolo-30-micro-06",
+              "chapterId": "capitolo-30",
+              "start": 17195,
+              "end": 20618,
+              "seconds": 208,
+              "minutes": 3,
+              "title": "Sarà meglio che mi parliate più chiaramente, senza…"
+            },
+            {
+              "id": "capitolo-30-micro-07",
+              "chapterId": "capitolo-30",
+              "start": 20618,
+              "end": 24160,
+              "seconds": 204,
+              "minutes": 3,
+              "title": "Mi ero rintanato come un ragno. Tu sei…"
+            },
+            {
+              "id": "capitolo-30-micro-08",
+              "chapterId": "capitolo-30",
+              "start": 24160,
+              "end": 27597,
+              "seconds": 211,
+              "minutes": 4,
+              "title": "Tormentandomi per giorni e giorni per stabilire se…"
+            },
+            {
+              "id": "capitolo-30-micro-09",
+              "chapterId": "capitolo-30",
+              "start": 27597,
+              "end": 30965,
+              "seconds": 203,
+              "minutes": 3,
+              "title": "Non fare la bambina, Sonia. Di che colpa…"
+            },
+            {
+              "id": "capitolo-31-micro-01",
+              "chapterId": "capitolo-31",
+              "start": 0,
+              "end": 3307,
+              "seconds": 197,
+              "minutes": 3,
+              "title": "Lebesiatnicov sembrava sconvolto. «Cercavo proprio voi, Sofia Semiònovna…"
+            },
+            {
+              "id": "capitolo-31-micro-02",
+              "chapterId": "capitolo-31",
+              "start": 3307,
+              "end": 6824,
+              "seconds": 207,
+              "minutes": 3,
+              "title": "Rascolnicov da un pezzo non lo ascoltava più…"
+            },
+            {
+              "id": "capitolo-31-micro-03",
+              "chapterId": "capitolo-31",
+              "start": 6824,
+              "end": 10077,
+              "seconds": 191,
+              "minutes": 3,
+              "title": "Un giorno forse, ricordando il mio abbraccio, potrebbe…"
+            },
+            {
+              "id": "capitolo-31-micro-04",
+              "chapterId": "capitolo-31",
+              "start": 10077,
+              "end": 13571,
+              "seconds": 202,
+              "minutes": 3,
+              "title": "La padella di cui aveva parlato Lebesiatnicov non…"
+            },
+            {
+              "id": "capitolo-31-micro-05",
+              "chapterId": "capitolo-31",
+              "start": 13571,
+              "end": 16825,
+              "seconds": 196,
+              "minutes": 3,
+              "title": "Lo sapete il fatto del calamaio?… Era lì…"
+            },
+            {
+              "id": "capitolo-31-micro-06",
+              "chapterId": "capitolo-31",
+              "start": 16825,
+              "end": 20045,
+              "seconds": 197,
+              "minutes": 3,
+              "title": "Obbligatissima, magnanimo signore… Le ragioni che ci spingono…"
+            },
+            {
+              "id": "capitolo-31-micro-07",
+              "chapterId": "capitolo-31",
+              "start": 20045,
+              "end": 23320,
+              "seconds": 203,
+              "minutes": 3,
+              "title": "Qui, qui, da me!» supplicava Sonia. «A due…"
+            },
+            {
+              "id": "capitolo-31-micro-08",
+              "chapterId": "capitolo-31",
+              "start": 23320,
+              "end": 26635,
+              "seconds": 200,
+              "minutes": 3,
+              "title": "Giù nella valle del Daghestano sotto la sferza…"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Parte sesta",
+          "episodes": [
+            {
+              "id": "capitolo-32-micro-01",
+              "chapterId": "capitolo-32",
+              "start": 0,
+              "end": 4059,
+              "seconds": 234,
+              "minutes": 4,
+              "title": "Per Rascolnicov cominciò un periodo strano. Sembrava che…"
+            },
+            {
+              "id": "capitolo-32-micro-02",
+              "chapterId": "capitolo-32",
+              "start": 4059,
+              "end": 7764,
+              "seconds": 217,
+              "minutes": 4,
+              "title": "Si fermò sulla soglia. Con un bisbiglio triste…"
+            },
+            {
+              "id": "capitolo-32-micro-03",
+              "chapterId": "capitolo-32",
+              "start": 7764,
+              "end": 11713,
+              "seconds": 228,
+              "minutes": 4,
+              "title": "Me ne infischio. Non voglio sapere niente. Anche…"
+            },
+            {
+              "id": "capitolo-32-micro-04",
+              "chapterId": "capitolo-32",
+              "start": 11713,
+              "end": 15424,
+              "seconds": 221,
+              "minutes": 4,
+              "title": "Agitato e perplesso, Rasumihin intanto almanaccava: «Dev’essere un…"
+            },
+            {
+              "id": "capitolo-32-micro-05",
+              "chapterId": "capitolo-32",
+              "start": 15424,
+              "end": 19367,
+              "seconds": 227,
+              "minutes": 4,
+              "title": "Il pensiero di Dunia gli gelava il sangue…"
+            },
+            {
+              "id": "capitolo-33-micro-01",
+              "chapterId": "capitolo-33",
+              "start": 0,
+              "end": 3328,
+              "seconds": 201,
+              "minutes": 3,
+              "title": "Maledette sigarette!» ruppe infine il silenzio Porfirio, buttando…"
+            },
+            {
+              "id": "capitolo-33-micro-02",
+              "chapterId": "capitolo-33",
+              "start": 3328,
+              "end": 6842,
+              "seconds": 200,
+              "minutes": 3,
+              "title": "Voi, Rodione Romanic, dotato di tante qualità di…"
+            },
+            {
+              "id": "capitolo-33-micro-03",
+              "chapterId": "capitolo-33",
+              "start": 6842,
+              "end": 10190,
+              "seconds": 198,
+              "minutes": 3,
+              "title": "Cento conigli, dicono gli inglesi, non faranno mai…"
+            },
+            {
+              "id": "capitolo-33-micro-04",
+              "chapterId": "capitolo-33",
+              "start": 10190,
+              "end": 13536,
+              "seconds": 198,
+              "minutes": 3,
+              "title": "Se non fossi stato prevenuto non ci avrei…"
+            },
+            {
+              "id": "capitolo-33-micro-05",
+              "chapterId": "capitolo-33",
+              "start": 13536,
+              "end": 17057,
+              "seconds": 200,
+              "minutes": 3,
+              "title": "Quel giorno ha rubato e non sapeva di…"
+            },
+            {
+              "id": "capitolo-33-micro-06",
+              "chapterId": "capitolo-33",
+              "start": 17057,
+              "end": 20401,
+              "seconds": 197,
+              "minutes": 3,
+              "title": "Uccide, non sa rubare, e quel poco che…"
+            },
+            {
+              "id": "capitolo-33-micro-07",
+              "chapterId": "capitolo-33",
+              "start": 20401,
+              "end": 23870,
+              "seconds": 202,
+              "minutes": 3,
+              "title": "Questa benedetta psicologia, ve l’ho detto più di…"
+            },
+            {
+              "id": "capitolo-33-micro-08",
+              "chapterId": "capitolo-33",
+              "start": 23870,
+              "end": 27222,
+              "seconds": 198,
+              "minutes": 3,
+              "title": "L’avvenire! Quale avvenire?» «La vita! Non siete un…"
+            },
+            {
+              "id": "capitolo-33-micro-09",
+              "chapterId": "capitolo-33",
+              "start": 27222,
+              "end": 30654,
+              "seconds": 201,
+              "minutes": 3,
+              "title": "Il sole, prima di tutto, ha il dovere…"
+            },
+            {
+              "id": "capitolo-34-micro-01",
+              "chapterId": "capitolo-34",
+              "start": 0,
+              "end": 3967,
+              "seconds": 234,
+              "minutes": 4,
+              "title": "Che cosa potesse sperare da quell’uomo non lo…"
+            },
+            {
+              "id": "capitolo-34-micro-02",
+              "chapterId": "capitolo-34",
+              "start": 3967,
+              "end": 7922,
+              "seconds": 229,
+              "minutes": 4,
+              "title": "Rascolnicov era così sfinito dalle lotte continue che…"
+            },
+            {
+              "id": "capitolo-34-micro-03",
+              "chapterId": "capitolo-34",
+              "start": 7922,
+              "end": 11981,
+              "seconds": 231,
+              "minutes": 4,
+              "title": "Perché non dite più francamente: è un miracolo…"
+            },
+            {
+              "id": "capitolo-34-micro-04",
+              "chapterId": "capitolo-34",
+              "start": 11981,
+              "end": 15985,
+              "seconds": 228,
+              "minutes": 4,
+              "title": "Possibile che anche con voi debba tirare di…"
+            },
+            {
+              "id": "capitolo-34-micro-05",
+              "chapterId": "capitolo-34",
+              "start": 15985,
+              "end": 19826,
+              "seconds": 229,
+              "minutes": 4,
+              "title": "Subito dopo aver seppellito vostra moglie?» «E perché…"
+            },
+            {
+              "id": "capitolo-35-micro-01",
+              "chapterId": "capitolo-35",
+              "start": 0,
+              "end": 3372,
+              "seconds": 200,
+              "minutes": 3,
+              "title": "Voi forse sapete, e del resto ve l’ho…"
+            },
+            {
+              "id": "capitolo-35-micro-02",
+              "chapterId": "capitolo-35",
+              "start": 3372,
+              "end": 6977,
+              "seconds": 204,
+              "minutes": 3,
+              "title": "Naturalmente aveva raccontato alla nuova governante un sacco…"
+            },
+            {
+              "id": "capitolo-35-micro-03",
+              "chapterId": "capitolo-35",
+              "start": 6977,
+              "end": 10339,
+              "seconds": 195,
+              "minutes": 3,
+              "title": "Fu a questo punto, che da un altro…"
+            },
+            {
+              "id": "capitolo-35-micro-04",
+              "chapterId": "capitolo-35",
+              "start": 10339,
+              "end": 13791,
+              "seconds": 199,
+              "minutes": 3,
+              "title": "Ah, Rodione Romanic, se vedeste una sola volta…"
+            },
+            {
+              "id": "capitolo-35-micro-05",
+              "chapterId": "capitolo-35",
+              "start": 13791,
+              "end": 17256,
+              "seconds": 206,
+              "minutes": 3,
+              "title": "Io? Non me lo ricordo. Ma allora non…"
+            },
+            {
+              "id": "capitolo-35-micro-06",
+              "chapterId": "capitolo-35",
+              "start": 17256,
+              "end": 20819,
+              "seconds": 201,
+              "minutes": 3,
+              "title": "Ah, ah! Un paio di volte ho discorso…"
+            },
+            {
+              "id": "capitolo-35-micro-07",
+              "chapterId": "capitolo-35",
+              "start": 20819,
+              "end": 24129,
+              "seconds": 199,
+              "minutes": 3,
+              "title": "Un altro le fa da vis-à-vis. La mamma…"
+            },
+            {
+              "id": "capitolo-36-micro-01",
+              "chapterId": "capitolo-36",
+              "start": 0,
+              "end": 3525,
+              "seconds": 210,
+              "minutes": 4,
+              "title": "Rascolnicov lo seguì. «Che cosa significa?» esclamò Svidrigailov…"
+            },
+            {
+              "id": "capitolo-36-micro-02",
+              "chapterId": "capitolo-36",
+              "start": 3525,
+              "end": 7221,
+              "seconds": 222,
+              "minutes": 4,
+              "title": "Capisco… non pretendo che vi sbottoniate… capisco quali…"
+            },
+            {
+              "id": "capitolo-36-micro-03",
+              "chapterId": "capitolo-36",
+              "start": 7221,
+              "end": 10684,
+              "seconds": 204,
+              "minutes": 3,
+              "title": "Abbiamo girato l’angolo» lo interruppe Dunia. «Mio fratello…"
+            },
+            {
+              "id": "capitolo-36-micro-04",
+              "chapterId": "capitolo-36",
+              "start": 10684,
+              "end": 14218,
+              "seconds": 212,
+              "minutes": 4,
+              "title": "Subito dietro la porta c’è il tavolo dove…"
+            },
+            {
+              "id": "capitolo-36-micro-05",
+              "chapterId": "capitolo-36",
+              "start": 14218,
+              "end": 17976,
+              "seconds": 219,
+              "minutes": 4,
+              "title": "Quello del ladro è un mestiere che ammette…"
+            },
+            {
+              "id": "capitolo-36-micro-06",
+              "chapterId": "capitolo-36",
+              "start": 17976,
+              "end": 21260,
+              "seconds": 209,
+              "minutes": 3,
+              "title": "Voglio vedere Sofia Semiònovna… Di qua, non è…"
+            },
+            {
+              "id": "capitolo-36-micro-07",
+              "chapterId": "capitolo-36",
+              "start": 21260,
+              "end": 24734,
+              "seconds": 207,
+              "minutes": 3,
+              "title": "Non c’è nessuno in casa” disse con voce…"
+            },
+            {
+              "id": "capitolo-36-micro-08",
+              "chapterId": "capitolo-36",
+              "start": 24734,
+              "end": 28329,
+              "seconds": 220,
+              "minutes": 4,
+              "title": "Dunia alzò la rivoltella. Pallida come un cadavere…"
+            },
+            {
+              "id": "capitolo-37-micro-01",
+              "chapterId": "capitolo-37",
+              "start": 0,
+              "end": 3682,
+              "seconds": 214,
+              "minutes": 4,
+              "title": "Fino alle dieci passò tutta quella sera girando…"
+            },
+            {
+              "id": "capitolo-37-micro-02",
+              "chapterId": "capitolo-37",
+              "start": 3682,
+              "end": 7254,
+              "seconds": 211,
+              "minutes": 4,
+              "title": "Avete colmato di tanti benefici me, la buonanima…"
+            },
+            {
+              "id": "capitolo-37-micro-03",
+              "chapterId": "capitolo-37",
+              "start": 7254,
+              "end": 11036,
+              "seconds": 215,
+              "minutes": 4,
+              "title": "Questa strategia per lo piú riusciva a maraviglia…"
+            },
+            {
+              "id": "capitolo-37-micro-04",
+              "chapterId": "capitolo-37",
+              "start": 11036,
+              "end": 14590,
+              "seconds": 206,
+              "minutes": 3,
+              "title": "Avete del tè?» chiese Svidrigailov. «Ne abbiamo.» «E…"
+            },
+            {
+              "id": "capitolo-37-micro-05",
+              "chapterId": "capitolo-37",
+              "start": 14590,
+              "end": 18172,
+              "seconds": 204,
+              "minutes": 3,
+              "title": "E si ricordò di aver provato lo stesso…"
+            },
+            {
+              "id": "capitolo-37-micro-06",
+              "chapterId": "capitolo-37",
+              "start": 18172,
+              "end": 21818,
+              "seconds": 214,
+              "minutes": 4,
+              "title": "Si tirò su a sedere sul bordo del…"
+            },
+            {
+              "id": "capitolo-37-micro-07",
+              "chapterId": "capitolo-37",
+              "start": 21818,
+              "end": 25541,
+              "seconds": 213,
+              "minutes": 4,
+              "title": "Eh, eh, fra un’ora farà giorno. Che cosa…"
+            },
+            {
+              "id": "capitolo-37-micro-08",
+              "chapterId": "capitolo-37",
+              "start": 25541,
+              "end": 29002,
+              "seconds": 206,
+              "minutes": 3,
+              "title": "Era sempre disteso sul letto, sempre avvolto nella…"
+            },
+            {
+              "id": "capitolo-38-micro-01",
+              "chapterId": "capitolo-38",
+              "start": 0,
+              "end": 3661,
+              "seconds": 221,
+              "minutes": 4,
+              "title": "Quello stesso giorno, verso le sette di sera…"
+            },
+            {
+              "id": "capitolo-38-micro-02",
+              "chapterId": "capitolo-38",
+              "start": 3661,
+              "end": 7056,
+              "seconds": 199,
+              "minutes": 3,
+              "title": "Dunia è fuori, mamma?» «Sì, Rodia, sì. È…"
+            },
+            {
+              "id": "capitolo-38-micro-03",
+              "chapterId": "capitolo-38",
+              "start": 7056,
+              "end": 10634,
+              "seconds": 216,
+              "minutes": 4,
+              "title": "Lascia almeno che ti benedica, figlio mio… Così…"
+            },
+            {
+              "id": "capitolo-38-micro-04",
+              "chapterId": "capitolo-38",
+              "start": 10634,
+              "end": 14072,
+              "seconds": 202,
+              "minutes": 3,
+              "title": "Non è abietto chi è pronto ad affrontare…"
+            },
+            {
+              "id": "capitolo-38-micro-05",
+              "chapterId": "capitolo-38",
+              "start": 14072,
+              "end": 17653,
+              "seconds": 211,
+              "minutes": 4,
+              "title": "Dunia, cara! Se sono colpevole, perdonami, anche se…"
+            },
+            {
+              "id": "capitolo-39-micro-01",
+              "chapterId": "capitolo-39",
+              "start": 0,
+              "end": 3519,
+              "seconds": 210,
+              "minutes": 4,
+              "title": "Quando arrivò da Sonia stava già facendo buio…"
+            },
+            {
+              "id": "capitolo-39-micro-02",
+              "chapterId": "capitolo-39",
+              "start": 3519,
+              "end": 7046,
+              "seconds": 210,
+              "minutes": 4,
+              "title": "Sembrava fuori di sé. Non riusciva a stare…"
+            },
+            {
+              "id": "capitolo-39-micro-03",
+              "chapterId": "capitolo-39",
+              "start": 7046,
+              "end": 10582,
+              "seconds": 205,
+              "minutes": 3,
+              "title": "Girava gli occhi smarriti di qua e di…"
+            },
+            {
+              "id": "capitolo-39-micro-04",
+              "chapterId": "capitolo-39",
+              "start": 10582,
+              "end": 14145,
+              "seconds": 213,
+              "minutes": 4,
+              "title": "Capì allora e sentì, una volta per sempre…"
+            },
+            {
+              "id": "capitolo-39-micro-05",
+              "chapterId": "capitolo-39",
+              "start": 14145,
+              "end": 17518,
+              "seconds": 202,
+              "minutes": 3,
+              "title": "Sì, mia madre e mia sorella.» «Ho anzi…"
+            },
+            {
+              "id": "capitolo-39-micro-06",
+              "chapterId": "capitolo-39",
+              "start": 17518,
+              "end": 20889,
+              "seconds": 209,
+              "minutes": 3,
+              "title": "Elia Petròvic rise, soddisfatto di essere così spiritoso…"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Epilogo",
+          "episodes": [
+            {
+              "id": "capitolo-40-micro-01",
+              "chapterId": "capitolo-40",
+              "start": 0,
+              "end": 3795,
+              "seconds": 219,
+              "minutes": 4,
+              "title": "La Siberia. Sulle rive di un ampio fiume…"
+            },
+            {
+              "id": "capitolo-40-micro-02",
+              "chapterId": "capitolo-40",
+              "start": 3795,
+              "end": 7518,
+              "seconds": 206,
+              "minutes": 3,
+              "title": "Sullo stato morboso e sulle ristrettezze dell’imputato prima…"
+            },
+            {
+              "id": "capitolo-40-micro-03",
+              "chapterId": "capitolo-40",
+              "start": 7518,
+              "end": 11502,
+              "seconds": 227,
+              "minutes": 4,
+              "title": "Due volte però accadde che l’inferma portasse il…"
+            },
+            {
+              "id": "capitolo-40-micro-04",
+              "chapterId": "capitolo-40",
+              "start": 11502,
+              "end": 15268,
+              "seconds": 216,
+              "minutes": 4,
+              "title": "Cominciò quindi a preparare tutto per riceverlo degnamente…"
+            },
+            {
+              "id": "capitolo-41-micro-01",
+              "chapterId": "capitolo-41",
+              "start": 0,
+              "end": 3303,
+              "seconds": 193,
+              "minutes": 3,
+              "title": "Era ammalato da molto tempo; ma non erano…"
+            },
+            {
+              "id": "capitolo-41-micro-02",
+              "chapterId": "capitolo-41",
+              "start": 3303,
+              "end": 6705,
+              "seconds": 190,
+              "minutes": 3,
+              "title": "Ebbene, eccovi la mia testa e facciamola finita…"
+            },
+            {
+              "id": "capitolo-41-micro-03",
+              "chapterId": "capitolo-41",
+              "start": 6705,
+              "end": 9924,
+              "seconds": 191,
+              "minutes": 3,
+              "title": "Non crede in Dio, no!» gridavano. «Non ci…"
+            },
+            {
+              "id": "capitolo-41-micro-04",
+              "chapterId": "capitolo-41",
+              "start": 9924,
+              "end": 13315,
+              "seconds": 197,
+              "minutes": 3,
+              "title": "Officine e botteghe deserte, campi abbandonati, dottrine e…"
+            },
+            {
+              "id": "capitolo-41-micro-05",
+              "chapterId": "capitolo-41",
+              "start": 13315,
+              "end": 16550,
+              "seconds": 190,
+              "minutes": 3,
+              "title": "Rascolnicov lanciò a Sonia un rapido sguardo, non…"
+            }
+          ]
+        }
+      ],
+      "previousEpisodes": [
+        {
+          "id": "introduzione",
+          "chapterId": "introduzione",
+          "start": 0,
+          "end": 17825
+        },
+        {
+          "id": "capitolo-01",
+          "chapterId": "capitolo-01",
+          "start": 0,
+          "end": 16573
+        },
+        {
+          "id": "capitolo-02",
+          "chapterId": "capitolo-02",
+          "start": 0,
+          "end": 36742
+        },
+        {
+          "id": "capitolo-03",
+          "chapterId": "capitolo-03",
+          "start": 0,
+          "end": 25331
+        },
+        {
+          "id": "capitolo-04",
+          "chapterId": "capitolo-04",
+          "start": 0,
+          "end": 24834
+        },
+        {
+          "id": "capitolo-05",
+          "chapterId": "capitolo-05",
+          "start": 0,
+          "end": 20856
+        },
+        {
+          "id": "capitolo-06",
+          "chapterId": "capitolo-06",
+          "start": 0,
+          "end": 24942
+        },
+        {
+          "id": "capitolo-07",
+          "chapterId": "capitolo-07",
+          "start": 0,
+          "end": 22805
+        },
+        {
+          "id": "capitolo-08",
+          "chapterId": "capitolo-08",
+          "start": 0,
+          "end": 34201
+        },
+        {
+          "id": "capitolo-09",
+          "chapterId": "capitolo-09",
+          "start": 0,
+          "end": 21298
+        },
+        {
+          "id": "capitolo-10",
+          "chapterId": "capitolo-10",
+          "start": 0,
+          "end": 28525
+        },
+        {
+          "id": "capitolo-11",
+          "chapterId": "capitolo-11",
+          "start": 0,
+          "end": 21544
+        },
+        {
+          "id": "capitolo-12",
+          "chapterId": "capitolo-12",
+          "start": 0,
+          "end": 22749
+        },
+        {
+          "id": "capitolo-13",
+          "chapterId": "capitolo-13",
+          "start": 0,
+          "end": 39957
+        },
+        {
+          "id": "capitolo-14",
+          "chapterId": "capitolo-14",
+          "start": 0,
+          "end": 36088
+        },
+        {
+          "id": "capitolo-15",
+          "chapterId": "capitolo-15",
+          "start": 0,
+          "end": 27773
+        },
+        {
+          "id": "capitolo-16",
+          "chapterId": "capitolo-16",
+          "start": 0,
+          "end": 23780
+        },
+        {
+          "id": "capitolo-17",
+          "chapterId": "capitolo-17",
+          "start": 0,
+          "end": 24015
+        },
+        {
+          "id": "capitolo-18",
+          "chapterId": "capitolo-18",
+          "start": 0,
+          "end": 22213
+        },
+        {
+          "id": "capitolo-19",
+          "chapterId": "capitolo-19",
+          "start": 0,
+          "end": 40907
+        },
+        {
+          "id": "capitolo-20",
+          "chapterId": "capitolo-20",
+          "start": 0,
+          "end": 21438
+        },
+        {
+          "id": "capitolo-21",
+          "chapterId": "capitolo-21",
+          "start": 0,
+          "end": 23750
+        },
+        {
+          "id": "capitolo-22",
+          "chapterId": "capitolo-22",
+          "start": 0,
+          "end": 23031
+        },
+        {
+          "id": "capitolo-23",
+          "chapterId": "capitolo-23",
+          "start": 0,
+          "end": 16400
+        },
+        {
+          "id": "capitolo-24",
+          "chapterId": "capitolo-24",
+          "start": 0,
+          "end": 29879
+        },
+        {
+          "id": "capitolo-25",
+          "chapterId": "capitolo-25",
+          "start": 0,
+          "end": 39366
+        },
+        {
+          "id": "capitolo-26",
+          "chapterId": "capitolo-26",
+          "start": 0,
+          "end": 14430
+        },
+        {
+          "id": "capitolo-27",
+          "chapterId": "capitolo-27",
+          "start": 0,
+          "end": 35218
+        },
+        {
+          "id": "capitolo-28",
+          "chapterId": "capitolo-28",
+          "start": 0,
+          "end": 28331
+        },
+        {
+          "id": "capitolo-29",
+          "chapterId": "capitolo-29",
+          "start": 0,
+          "end": 30503
+        },
+        {
+          "id": "capitolo-30",
+          "chapterId": "capitolo-30",
+          "start": 0,
+          "end": 30965
+        },
+        {
+          "id": "capitolo-31",
+          "chapterId": "capitolo-31",
+          "start": 0,
+          "end": 26635
+        },
+        {
+          "id": "capitolo-32",
+          "chapterId": "capitolo-32",
+          "start": 0,
+          "end": 19367
+        },
+        {
+          "id": "capitolo-33",
+          "chapterId": "capitolo-33",
+          "start": 0,
+          "end": 30654
+        },
+        {
+          "id": "capitolo-34",
+          "chapterId": "capitolo-34",
+          "start": 0,
+          "end": 19826
+        },
+        {
+          "id": "capitolo-35",
+          "chapterId": "capitolo-35",
+          "start": 0,
+          "end": 24129
+        },
+        {
+          "id": "capitolo-36",
+          "chapterId": "capitolo-36",
+          "start": 0,
+          "end": 28329
+        },
+        {
+          "id": "capitolo-37",
+          "chapterId": "capitolo-37",
+          "start": 0,
+          "end": 29002
+        },
+        {
+          "id": "capitolo-38",
+          "chapterId": "capitolo-38",
+          "start": 0,
+          "end": 17653
+        },
+        {
+          "id": "capitolo-39",
+          "chapterId": "capitolo-39",
+          "start": 0,
+          "end": 20889
+        },
+        {
+          "id": "capitolo-40",
+          "chapterId": "capitolo-40",
+          "start": 0,
+          "end": 15268
+        },
+        {
+          "id": "capitolo-41",
+          "chapterId": "capitolo-41",
+          "start": 0,
+          "end": 16550
+        }
+      ]
     }
   ]
 }
