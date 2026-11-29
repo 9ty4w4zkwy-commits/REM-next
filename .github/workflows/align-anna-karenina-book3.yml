@@ -1,0 +1,130 @@
+name: Align Anna Karenina book 3 chapters
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/align-anna-karenina-book3.yml'
+      - 'scripts/align_anna_karenina_book3.py'
+      - 'content/books/anna-karenina/**'
+permissions:
+  contents: read
+concurrency:
+  group: anna-karenina-book3-alignment
+  cancel-in-progress: false
+jobs:
+  check-inputs:
+    runs-on: ubuntu-latest
+    outputs:
+      ready: ${{ steps.check.outputs.ready }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: check
+        run: |
+          ready=true
+          for n in $(seq 70 101); do
+            stem="capitolo-$n"
+            test -s "content/books/anna-karenina/$stem.txt" || ready=false
+            curl --fail --silent --show-error --retry 3 --range 0-1 --max-time 60 -o /dev/null "https://rem-audio.9ty4w4zkwy.workers.dev/anna-karenina/$stem.mp3" || ready=false
+          done
+          if [ "$ready" != true ]; then echo "::error::Missing ebook or R2 audio"; exit 1; fi
+          echo "ready=$ready" >> "$GITHUB_OUTPUT"
+  align:
+    needs: check-inputs
+    if: needs.check-inputs.outputs.ready == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - first: 70
+            last: 73
+          - first: 74
+            last: 77
+          - first: 78
+            last: 81
+          - first: 82
+            last: 85
+          - first: 86
+            last: 89
+          - first: 90
+            last: 93
+          - first: 94
+            last: 97
+          - first: 98
+            last: 101
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install openai-whisper
+      - name: Download original R2 tracks
+        run: |
+          mkdir -p alignment-input
+          for n in $(seq ${{ matrix.first }} ${{ matrix.last }}); do
+            stem=$(printf 'capitolo-%02d' "$n")
+            curl --fail --silent --show-error --retry 3 --max-time 600 -o "alignment-input/$stem.mp3" "https://rem-audio.9ty4w4zkwy.workers.dev/anna-karenina/$stem.mp3"
+            test -s "alignment-input/$stem.mp3"
+          done
+      - run: python scripts/align_anna_karenina_book3.py --first ${{ matrix.first }} --last ${{ matrix.last }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: anna-karenina-${{ matrix.first }}-${{ matrix.last }}
+          path: |
+            audio/anna-karenina/*.words.json
+          if-no-files-found: error
+  collect:
+    needs: align
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Check original inputs have not changed
+        run: |
+          git diff --quiet "${{ github.sha }}" HEAD -- content/books/anna-karenina/ audio/anna-karenina/ scripts/align_anna_karenina_book3.py
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: anna-karenina-*
+          merge-multiple: true
+          path: alignment-output
+      - name: Validate maps and build coverage report
+        run: |
+          python - <<'PY'
+          import json, pathlib, shutil
+          root = pathlib.Path('audio/anna-karenina')
+          out = pathlib.Path('alignment-output')
+          report = []
+          root.mkdir(parents=True, exist_ok=True)
+          for n in range(70,102):
+              stem = f'capitolo-{n:02d}'
+              source = out / (stem + '.words.json')
+              data = json.loads(source.read_text())
+              assert data['chapter'] == stem
+              words = data['words']
+              assert all(w['offset'] >= 0 and 0 <= w['start'] <= w['end'] <= data['duration'] + .001 for w in words)
+              assert all(a['offset'] < b['offset'] and a['start'] <= b['start'] for a,b in zip(words,words[1:]))
+              report.append({k:data[k] for k in ('chapter','coverage','duration','matched','total')})
+              if data['coverage'] >= .55 and words:
+                  shutil.copyfile(source, root / source.name)
+              else:
+                  print(f"::warning::{stem}: low coverage {data['coverage']:.1%}; map not activated")
+          (root/'alignment-report-book3.json').write_text(json.dumps(report, indent=2) + '\n')
+          print(json.dumps(report, indent=2))
+          PY
+      - name: Save verified maps
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for n in $(seq 70 101); do
+            f="audio/anna-karenina/capitolo-$n.words.json"
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
+          git add audio/anna-karenina/alignment-report-book3.json
+          git diff --cached --quiet || (git commit -m "Add Anna Karenina book 3 word timelines and coverage report" && git push origin main)
