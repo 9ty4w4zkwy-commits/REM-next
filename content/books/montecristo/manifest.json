@@ -1,0 +1,478 @@
+[
+  {
+    "id": "capitolo-50",
+    "title": "Capitolo 50 · Piramo e Tisbe",
+    "file": "capitolo-50.txt",
+    "paragraphs": 73,
+    "sha256": "da692870be0ecf75f167122bc70e6746b73e4aefd96486b7d3381104f39b3e8b"
+  },
+  {
+    "id": "capitolo-51",
+    "title": "Capitolo 51 · Tossicologia",
+    "file": "capitolo-51.txt",
+    "paragraphs": 144,
+    "sha256": "daa747681e4a661005e9cc01afc242fe273b66d20342068d2a4e228c8aa8eea7"
+  },
+  {
+    "id": "capitolo-52",
+    "title": "Capitolo 52 · Roberto il diavolo",
+    "file": "capitolo-52.txt",
+    "paragraphs": 238,
+    "sha256": "d106f447e97ca1c0715bc340b37e306a3ea92e2620bcecd0033f778f71fe971b"
+  },
+  {
+    "id": "capitolo-53",
+    "title": "Capitolo 53 · Rialzi e ribassi",
+    "file": "capitolo-53.txt",
+    "paragraphs": 146,
+    "sha256": "142383befd3a753bbb99771d478c78dd5a1d7fce901777125e51231e8d578763"
+  },
+  {
+    "id": "capitolo-54",
+    "title": "Capitolo 54 · Il maggiore Cavalcanti",
+    "file": "capitolo-54.txt",
+    "paragraphs": 229,
+    "sha256": "cf4fc625f3f3a142f0cfd87520368d6f0880725404ffc4f06cfc1a35b72c3111"
+  },
+  {
+    "id": "capitolo-55",
+    "title": "Capitolo 55 · Andrea Cavalcanti",
+    "file": "capitolo-55.txt",
+    "paragraphs": 204,
+    "sha256": "15ef95e5fecfb8e7a38ce03c4cdb7602ea7e7a981c5fad264b84f1fec9d6f61e"
+  },
+  {
+    "id": "capitolo-56",
+    "title": "Capitolo 56 · Il campo di trifoglio",
+    "file": "capitolo-56.txt",
+    "paragraphs": 111,
+    "sha256": "027e792cb952ef21930eca984de40f9c12bf737063002b35463aab4f2536d607"
+  },
+  {
+    "id": "capitolo-57",
+    "title": "Capitolo 57 · Il signor Noirtier de Villefort",
+    "file": "capitolo-57.txt",
+    "paragraphs": 123,
+    "sha256": "f01269e42e1ceb591d0c831954cab6e25aa716da4b8fa15d3ff7e66fda9319be"
+  },
+  {
+    "id": "capitolo-58",
+    "title": "Capitolo 58 · Il testamento",
+    "file": "capitolo-58.txt",
+    "paragraphs": 143,
+    "sha256": "bede1a0bc0875c03fe5ddb76173de7b269af5902276598a3168ae49678944ecb"
+  },
+  {
+    "id": "capitolo-59",
+    "title": "Capitolo 59 · Il telegrafo",
+    "file": "capitolo-59.txt",
+    "paragraphs": 126,
+    "sha256": "a022bd017379ef7fa3a01c2625c7645da9ddf7b7819ac932197bb21b810d8b6f"
+  },
+  {
+    "id": "capitolo-60",
+    "title": "Capitolo 60 · Come liberare un giardiniere dai ghiri che gli mangiano le pesche",
+    "file": "capitolo-60.txt",
+    "paragraphs": 179,
+    "sha256": "9d956032360a0f777420a41872c376292a7fd4fe322522193884877b8edbd79a"
+  },
+  {
+    "id": "capitolo-61",
+    "title": "Capitolo 61 · I fantasmi",
+    "file": "capitolo-61.txt",
+    "paragraphs": 126,
+    "sha256": "824d5e773d6a86122059005ae8d84bce656d18f52cf37dd6dae0a6651ec2c4ca"
+  },
+  {
+    "id": "capitolo-62",
+    "title": "Capitolo 62 · Il pranzo",
+    "file": "capitolo-62.txt",
+    "paragraphs": 142,
+    "sha256": "d584e3fa66645044e9fe7fc0d460ce2a9fc9a91914e1e1a09d760c7da66e3712"
+  },
+  {
+    "id": "capitolo-63",
+    "title": "Capitolo 63 · Il mendicante",
+    "file": "capitolo-63.txt",
+    "paragraphs": 137,
+    "sha256": "7f4b93d5bcb95d4e069375b78472bb4e89c4a712a1216e9bb27b059adc92331a"
+  },
+  {
+    "id": "capitolo-64",
+    "title": "Capitolo 64 · Scena coniugale",
+    "file": "capitolo-64.txt",
+    "paragraphs": 103,
+    "sha256": "0695969e3991bb517ec87c8ee9b0647a72a9ee2e0789a68e138dafbc5020ce1f"
+  },
+  {
+    "id": "capitolo-65",
+    "title": "Capitolo 65 · Progetti di matrimonio",
+    "file": "capitolo-65.txt",
+    "paragraphs": 149,
+    "sha256": "a45802050e50dcf00a11093db6003b97c073ab8a620ec1357de0196d78cf5303"
+  },
+  {
+    "id": "capitolo-66",
+    "title": "Capitolo 66 · L’ufficio del procuratore del re",
+    "file": "capitolo-66.txt",
+    "paragraphs": 103,
+    "sha256": "e6ed944b0a06f2ef8cf0625b0d90be023d3d77c3d07859b1b438b5567d73469b"
+  },
+  {
+    "id": "capitolo-67",
+    "title": "Capitolo 67 · Un ballo d’estate",
+    "file": "capitolo-67.txt",
+    "paragraphs": 145,
+    "sha256": "b1dd7bc6cd627254a7a613d7e4e5dd0e29382c14246528f46e2c28dca301eacb"
+  },
+  {
+    "id": "capitolo-68",
+    "title": "Capitolo 68 · Le informazioni",
+    "file": "capitolo-68.txt",
+    "paragraphs": 161,
+    "sha256": "d4edb81ee9dd5c363d3cec160b80ba8287a15025fa75b6297ac5bfccbaf96faa"
+  },
+  {
+    "id": "capitolo-69",
+    "title": "Capitolo 69 · Il ballo",
+    "file": "capitolo-69.txt",
+    "paragraphs": 157,
+    "sha256": "dd5a5999c90db8d19947ecec8af2ba324cd35f76a912ffc8cabc5cd7692a21be"
+  },
+  {
+    "id": "capitolo-70",
+    "title": "Capitolo 70 · Il pane e il sale",
+    "file": "capitolo-70.txt",
+    "paragraphs": 84,
+    "sha256": "6298e93aeba85a25e0d53e68cb41d887499495cff15ef0cc345334369e307c63"
+  },
+  {
+    "id": "capitolo-71",
+    "title": "Capitolo 71 · La signora de Saint-Méran",
+    "file": "capitolo-71.txt",
+    "paragraphs": 170,
+    "sha256": "8b660469b0c40477774cf618a41ce35dd5961c762e3e8171084b5a5f30bbb934"
+  },
+  {
+    "id": "capitolo-72",
+    "title": "Capitolo 72 · La promessa",
+    "file": "capitolo-72.txt",
+    "paragraphs": 375,
+    "sha256": "957e79c6019e92a74d3a7e9e0f5956326450e5fb80cee3b3a8c4b8e9e60b9a61"
+  },
+  {
+    "id": "capitolo-73",
+    "title": "Capitolo 73 · La tomba della famiglia Villefort",
+    "file": "capitolo-73.txt",
+    "paragraphs": 112,
+    "sha256": "91244e437af983020c823f25477b29485150e6e60405c0f2d48af7c38198fa1f"
+  },
+  {
+    "id": "capitolo-74",
+    "title": "Capitolo 74 · Il verbale",
+    "file": "capitolo-74.txt",
+    "paragraphs": 205,
+    "sha256": "dae6e36c1ff0a16a9132528a7f316cfd3e8fcc3a1ca0f2620ca7f669b3e7533b"
+  },
+  {
+    "id": "capitolo-75",
+    "title": "Capitolo 75 · I progressi del signor Cavalcanti figlio",
+    "file": "capitolo-75.txt",
+    "paragraphs": 176,
+    "sha256": "f3366e117e1831ed8b36c8091d1176f87951de0d46fe6cb02f13c66a6a1b92a2"
+  },
+  {
+    "id": "capitolo-76",
+    "title": "Capitolo 76 · Haydée",
+    "file": "capitolo-76.txt",
+    "paragraphs": 346,
+    "sha256": "12218b5175d15740c5a51df341246bd339ce32a9ad32f48253423aa72b0778bd"
+  },
+  {
+    "id": "capitolo-77",
+    "title": "Capitolo 77 · «Ci scrivono da Giannina»",
+    "file": "capitolo-77.txt",
+    "paragraphs": 333,
+    "sha256": "ab2dc228520c4587ac1a7b6b5ddc2194166960e1844f54b9c7ad68666a8b3673"
+  },
+  {
+    "id": "capitolo-78",
+    "title": "Capitolo 78 · La limonata",
+    "file": "capitolo-78.txt",
+    "paragraphs": 236,
+    "sha256": "1ba3270f8f9380d2f8464d3942e934dcecbb0460ae014d6d4a334dba014f40a1"
+  },
+  {
+    "id": "capitolo-79",
+    "title": "Capitolo 79 · L’accusa",
+    "file": "capitolo-79.txt",
+    "paragraphs": 67,
+    "sha256": "32f819688c3447733b8699a65c618ac690f3395f80c06e1192ef27dfbe4944cd"
+  },
+  {
+    "id": "capitolo-80",
+    "title": "Capitolo 80 · La camera del fornaio a riposo",
+    "file": "capitolo-80.txt",
+    "paragraphs": 366,
+    "sha256": "942cc6f612f8260a8625136c15eb4d8b64c4677b8e6445b04a2b41e2f647300d"
+  },
+  {
+    "id": "capitolo-81",
+    "title": "Capitolo 81 · Lo scasso",
+    "file": "capitolo-81.txt",
+    "paragraphs": 231,
+    "sha256": "882feb640c7002571f852495ce485d049d6d8ccc721ed58f4d13631f7820f19b"
+  },
+  {
+    "id": "capitolo-82",
+    "title": "Capitolo 82 · La mano di Dio",
+    "file": "capitolo-82.txt",
+    "paragraphs": 98,
+    "sha256": "24dc685fe639003b694ff87fbee1efbc6cf2ff0823f7cec87da50d596a747f46"
+  },
+  {
+    "id": "capitolo-83",
+    "title": "Capitolo 83 · Beauchamp",
+    "file": "capitolo-83.txt",
+    "paragraphs": 91,
+    "sha256": "5c26522d5cb0b68d62ee57bbe4326314187603c03cd43bd66c7eac23e1937b9f"
+  },
+  {
+    "id": "capitolo-84",
+    "title": "Capitolo 84 · Il viaggio",
+    "file": "capitolo-84.txt",
+    "paragraphs": 168,
+    "sha256": "5263768c6c0be6aa3f461f60753e0624688403fd3ba0c55e7e711038dbfabb01"
+  },
+  {
+    "id": "capitolo-85",
+    "title": "Capitolo 85 · Il giudizio",
+    "file": "capitolo-85.txt",
+    "paragraphs": 161,
+    "sha256": "2b43c548afa67c0b1159449c2db662694b1b19fec40c5147dd438cd43f57927b"
+  },
+  {
+    "id": "capitolo-86",
+    "title": "Capitolo 86 · La sfida",
+    "file": "capitolo-86.txt",
+    "paragraphs": 77,
+    "sha256": "48af806d67bc9ff832ecc0a4981c1cf8b4a4605ff15e0295002dd25b1a4eb2d6"
+  },
+  {
+    "id": "capitolo-87",
+    "title": "Capitolo 87 · L’insulto",
+    "file": "capitolo-87.txt",
+    "paragraphs": 157,
+    "sha256": "89457d1fbe717620712ad1b41cc1988c3332f15aa76826bbe672304cdb2205be"
+  },
+  {
+    "id": "capitolo-88",
+    "title": "Capitolo 88 · La notte",
+    "file": "capitolo-88.txt",
+    "paragraphs": 89,
+    "sha256": "0ca0df9434a339ed3b961efe62ddded19f137817a9827c43bea79ac6331452f4"
+  },
+  {
+    "id": "capitolo-89",
+    "title": "Capitolo 89 · L’incontro",
+    "file": "capitolo-89.txt",
+    "paragraphs": 196,
+    "sha256": "6cb0737a31db025bd082b2fd94b31ea48a6a3d4dd2362058d7082365095fd2c4"
+  },
+  {
+    "id": "capitolo-90",
+    "title": "Capitolo 90 · La madre e il figlio",
+    "file": "capitolo-90.txt",
+    "paragraphs": 73,
+    "sha256": "35532defe5c5bb039aa79822cb5379a50451f054618e61ddb69923ce94184ba6"
+  },
+  {
+    "id": "capitolo-91",
+    "title": "Capitolo 91 · Il suicidio",
+    "file": "capitolo-91.txt",
+    "paragraphs": 138,
+    "sha256": "d8b7f82cb60f05c32c4b0cde8a961f4e7afe84f11ac507a334a2663b9cdc2755"
+  },
+  {
+    "id": "capitolo-92",
+    "title": "Capitolo 92 · Valentina",
+    "file": "capitolo-92.txt",
+    "paragraphs": 107,
+    "sha256": "aee9aff42a5a0e9ecfb9900af5411721422909ca025692e6b17b28a8cec9cd80"
+  },
+  {
+    "id": "capitolo-93",
+    "title": "Capitolo 93 · La confessione",
+    "file": "capitolo-93.txt",
+    "paragraphs": 202,
+    "sha256": "cb12548d1d88decac8b86aad86075dbce1fb0ecd5a5e846f24866632009bf39e"
+  },
+  {
+    "id": "capitolo-94",
+    "title": "Capitolo 94 · Il padre e la figlia",
+    "file": "capitolo-94.txt",
+    "paragraphs": 86,
+    "sha256": "7b149a5b52988e4d18b13a1dbd6ac6eb6236aa968e2faa070b4cf23cc9c82020"
+  },
+  {
+    "id": "capitolo-95",
+    "title": "Capitolo 95 · Il contratto",
+    "file": "capitolo-95.txt",
+    "paragraphs": 169,
+    "sha256": "32ce5632e82fea1c15426439b10cd8e07384a753841f4228f47dd5558627feef"
+  },
+  {
+    "id": "capitolo-96",
+    "title": "Capitolo 96 · La strada del Belgio",
+    "file": "capitolo-96.txt",
+    "paragraphs": 98,
+    "sha256": "1029804af6171506993c94eab317790b7196fffe3314d21f15ba135e612bf3e3"
+  },
+  {
+    "id": "capitolo-97",
+    "title": "Capitolo 97 · L’albergo della Campana e della Bottiglia",
+    "file": "capitolo-97.txt",
+    "paragraphs": 177,
+    "sha256": "226e826f9ddf658b1b8f90e2b8da3c8540a541c69d11adaafee450f6ac8c30ea"
+  },
+  {
+    "id": "capitolo-98",
+    "title": "Capitolo 98 · La legge",
+    "file": "capitolo-98.txt",
+    "paragraphs": 144,
+    "sha256": "ce3bf0c169720d40794b75f2afc89387a9ebe9a1fe6bf0419ceaed6525e367f0"
+  },
+  {
+    "id": "capitolo-99",
+    "title": "Capitolo 99 · L’apparizione",
+    "file": "capitolo-99.txt",
+    "paragraphs": 91,
+    "sha256": "09f4dc003ea39472106754a2bf75501f4aae6d602c808ab66cfdc71185854fe0"
+  },
+  {
+    "id": "capitolo-100",
+    "title": "Capitolo 100 · Locusta",
+    "file": "capitolo-100.txt",
+    "paragraphs": 93,
+    "sha256": "a904a47670277665353889848959183a7d4af48feb6db466753ab68a6a5276d2"
+  },
+  {
+    "id": "capitolo-101",
+    "title": "Capitolo 101 · Valentina",
+    "file": "capitolo-101.txt",
+    "paragraphs": 99,
+    "sha256": "9f31c143a2828ea4b5f89ab1524c22fd5ab8e8845b5a292934dcfcf1ece9c9a0"
+  },
+  {
+    "id": "capitolo-102",
+    "title": "Capitolo 102 · Massimiliano",
+    "file": "capitolo-102.txt",
+    "paragraphs": 141,
+    "sha256": "72c0a2b333c6114a1383bc1f66964444e32924795cbda8cff8b365886b3e1df9"
+  },
+  {
+    "id": "capitolo-103",
+    "title": "Capitolo 103 · La firma di Danglars",
+    "file": "capitolo-103.txt",
+    "paragraphs": 196,
+    "sha256": "0a05d268fe8cac65a86f1892a2e8b080f5a0d1bda6857fe9131cf996fd82ba4e"
+  },
+  {
+    "id": "capitolo-104",
+    "title": "Capitolo 104 · Il cimitero del Père-Lachaise",
+    "file": "capitolo-104.txt",
+    "paragraphs": 199,
+    "sha256": "110fb7d63a9f75680ef9fc1985d5d125fe7f8b660662a9df67829455a67dfc78"
+  },
+  {
+    "id": "capitolo-105",
+    "title": "Capitolo 105 · La divisione",
+    "file": "capitolo-105.txt",
+    "paragraphs": 198,
+    "sha256": "97a734f59dc2debbf8aaff54be80f7573323536b6adf382e6d7aabbd9c2ca85b"
+  },
+  {
+    "id": "capitolo-106",
+    "title": "Capitolo 106 · La fossa dei leoni",
+    "file": "capitolo-106.txt",
+    "paragraphs": 114,
+    "sha256": "724376e525c823d467f9e88fa322221b0f0c029c7924c8270e2d5b8af48797d9"
+  },
+  {
+    "id": "capitolo-107",
+    "title": "Capitolo 107 · Il giudice",
+    "file": "capitolo-107.txt",
+    "paragraphs": 151,
+    "sha256": "cbf603a684799eb4c887258f8bdbfaf61071e484d442387318ac1fc9784e59fe"
+  },
+  {
+    "id": "capitolo-108",
+    "title": "Capitolo 108 · Le assise",
+    "file": "capitolo-108.txt",
+    "paragraphs": 100,
+    "sha256": "055819e6d49efb6ffd34d9132875e80a3ec001ba2b5d42d1b53c1e5d19aa0143"
+  },
+  {
+    "id": "capitolo-109",
+    "title": "Capitolo 109 · L’atto d’accusa",
+    "file": "capitolo-109.txt",
+    "paragraphs": 96,
+    "sha256": "d26f8a4373f2b1cd60640568721649ecc20d358e8a89c3022b4c361b98b7bbf2"
+  },
+  {
+    "id": "capitolo-110",
+    "title": "Capitolo 110 · L’espiazione",
+    "file": "capitolo-110.txt",
+    "paragraphs": 147,
+    "sha256": "767c82f34cefbffa9c110a06e8984664b6e29c126af644443ac46e5fdd574b6b"
+  },
+  {
+    "id": "capitolo-111",
+    "title": "Capitolo 111 · La partenza",
+    "file": "capitolo-111.txt",
+    "paragraphs": 71,
+    "sha256": "cc113bd7a7c1c08dbb30fb1035d685aa933f2cc2794e309017da9f3e4123d57e"
+  },
+  {
+    "id": "capitolo-112",
+    "title": "Capitolo 112 · La casa delle Allées de Meilhan",
+    "file": "capitolo-112.txt",
+    "paragraphs": 90,
+    "sha256": "16d36c4af3b70232e0d5fec17dc3da8e51947269495980a973fd6881b70ff588"
+  },
+  {
+    "id": "capitolo-113",
+    "title": "Capitolo 113 · Il passato",
+    "file": "capitolo-113.txt",
+    "paragraphs": 208,
+    "sha256": "c9df97be61665ed4896f45b661cca89e3fab6f4b5ea6173b435dc123071378e3"
+  },
+  {
+    "id": "capitolo-114",
+    "title": "Capitolo 114 · Peppino",
+    "file": "capitolo-114.txt",
+    "paragraphs": 199,
+    "sha256": "2942a02dfec228b21bc488fb36d678853c9ee89aaded2d581126a922997745d0"
+  },
+  {
+    "id": "capitolo-115",
+    "title": "Capitolo 115 · La carta di Luigi Vampa",
+    "file": "capitolo-115.txt",
+    "paragraphs": 138,
+    "sha256": "4c52a2139753b4b275a2656bc7f753e7a41d62fadf74f644a177917585847b4d"
+  },
+  {
+    "id": "capitolo-116",
+    "title": "Capitolo 116 · Il perdono",
+    "file": "capitolo-116.txt",
+    "paragraphs": 128,
+    "sha256": "32d9925e094a88d8b4124295fd1fb0304fbe7fe6a306fe61b861605ca8c2fd2e"
+  },
+  {
+    "id": "capitolo-117",
+    "title": "Capitolo 117 · Il cinque ottobre",
+    "file": "capitolo-117.txt",
+    "paragraphs": 220,
+    "sha256": "9f9d59f4421b92a07e6520183b89394c94c3501150d8f97b8845189df48e0108"
+  }
+]
