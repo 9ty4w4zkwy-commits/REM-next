@@ -7727,256 +7727,298 @@
           "id": "introduzione",
           "title": "Introduzione",
           "file": "introduzione.txt",
+          "audioSource": "r2",
           "part": 0
         },
         {
           "id": "capitolo-01",
           "title": "Parte prima · Capitolo I",
           "file": "capitolo-01.txt",
+          "audioSource": "r2",
           "part": 1
         },
         {
           "id": "capitolo-02",
           "title": "Parte prima · Capitolo II",
           "file": "capitolo-02.txt",
+          "audioSource": "r2",
           "part": 1
         },
         {
           "id": "capitolo-03",
           "title": "Parte prima · Capitolo III",
           "file": "capitolo-03.txt",
+          "audioSource": "r2",
           "part": 1
         },
         {
           "id": "capitolo-04",
           "title": "Parte prima · Capitolo IV",
           "file": "capitolo-04.txt",
+          "audioSource": "r2",
           "part": 1
         },
         {
           "id": "capitolo-05",
           "title": "Parte prima · Capitolo V",
           "file": "capitolo-05.txt",
+          "audioSource": "r2",
           "part": 1
         },
         {
           "id": "capitolo-06",
           "title": "Parte prima · Capitolo VI",
           "file": "capitolo-06.txt",
+          "audioSource": "r2",
           "part": 1
         },
         {
           "id": "capitolo-07",
           "title": "Parte prima · Capitolo VII",
           "file": "capitolo-07.txt",
+          "audioSource": "r2",
           "part": 1
         },
         {
           "id": "capitolo-08",
           "title": "Parte seconda · Capitolo I",
           "file": "capitolo-08.txt",
+          "audioSource": "r2",
           "part": 2
         },
         {
           "id": "capitolo-09",
           "title": "Parte seconda · Capitolo II",
           "file": "capitolo-09.txt",
+          "audioSource": "r2",
           "part": 2
         },
         {
           "id": "capitolo-10",
           "title": "Parte seconda · Capitolo III",
           "file": "capitolo-10.txt",
+          "audioSource": "r2",
           "part": 2
         },
         {
           "id": "capitolo-11",
           "title": "Parte seconda · Capitolo IV",
           "file": "capitolo-11.txt",
+          "audioSource": "r2",
           "part": 2
         },
         {
           "id": "capitolo-12",
           "title": "Parte seconda · Capitolo V",
           "file": "capitolo-12.txt",
+          "audioSource": "r2",
           "part": 2
         },
         {
           "id": "capitolo-13",
           "title": "Parte seconda · Capitolo VI",
           "file": "capitolo-13.txt",
+          "audioSource": "r2",
           "part": 2
         },
         {
           "id": "capitolo-14",
           "title": "Parte seconda · Capitolo VII",
           "file": "capitolo-14.txt",
+          "audioSource": "r2",
           "part": 2
         },
         {
           "id": "capitolo-15",
           "title": "Parte terza · Capitolo I",
           "file": "capitolo-15.txt",
+          "audioSource": "r2",
           "part": 3
         },
         {
           "id": "capitolo-16",
           "title": "Parte terza · Capitolo II",
           "file": "capitolo-16.txt",
+          "audioSource": "r2",
           "part": 3
         },
         {
           "id": "capitolo-17",
           "title": "Parte terza · Capitolo III",
           "file": "capitolo-17.txt",
+          "audioSource": "r2",
           "part": 3
         },
         {
           "id": "capitolo-18",
           "title": "Parte terza · Capitolo IV",
           "file": "capitolo-18.txt",
+          "audioSource": "r2",
           "part": 3
         },
         {
           "id": "capitolo-19",
           "title": "Parte terza · Capitolo V",
           "file": "capitolo-19.txt",
+          "audioSource": "r2",
           "part": 3
         },
         {
           "id": "capitolo-20",
           "title": "Parte terza · Capitolo VI",
           "file": "capitolo-20.txt",
+          "audioSource": "r2",
           "part": 3
         },
         {
           "id": "capitolo-21",
           "title": "Parte quarta · Capitolo I",
           "file": "capitolo-21.txt",
+          "audioSource": "r2",
           "part": 4
         },
         {
           "id": "capitolo-22",
           "title": "Parte quarta · Capitolo II",
           "file": "capitolo-22.txt",
+          "audioSource": "r2",
           "part": 4
         },
         {
           "id": "capitolo-23",
           "title": "Parte quarta · Capitolo III",
           "file": "capitolo-23.txt",
+          "audioSource": "r2",
           "part": 4
         },
         {
           "id": "capitolo-24",
           "title": "Parte quarta · Capitolo IV",
           "file": "capitolo-24.txt",
+          "audioSource": "r2",
           "part": 4
         },
         {
           "id": "capitolo-25",
           "title": "Parte quarta · Capitolo V",
           "file": "capitolo-25.txt",
+          "audioSource": "r2",
           "part": 4
         },
         {
           "id": "capitolo-26",
           "title": "Parte quarta · Capitolo VI",
           "file": "capitolo-26.txt",
+          "audioSource": "r2",
           "part": 4
         },
         {
           "id": "capitolo-27",
           "title": "Parte quinta · Capitolo I",
           "file": "capitolo-27.txt",
+          "audioSource": "r2",
           "part": 5
         },
         {
           "id": "capitolo-28",
           "title": "Parte quinta · Capitolo II",
           "file": "capitolo-28.txt",
+          "audioSource": "r2",
           "part": 5
         },
         {
           "id": "capitolo-29",
           "title": "Parte quinta · Capitolo III",
           "file": "capitolo-29.txt",
+          "audioSource": "r2",
           "part": 5
         },
         {
           "id": "capitolo-30",
           "title": "Parte quinta · Capitolo IV",
           "file": "capitolo-30.txt",
+          "audioSource": "r2",
           "part": 5
         },
         {
           "id": "capitolo-31",
           "title": "Parte quinta · Capitolo V",
           "file": "capitolo-31.txt",
+          "audioSource": "r2",
           "part": 5
         },
         {
           "id": "capitolo-32",
           "title": "Parte sesta · Capitolo I",
           "file": "capitolo-32.txt",
+          "audioSource": "r2",
           "part": 6
         },
         {
           "id": "capitolo-33",
           "title": "Parte sesta · Capitolo II",
           "file": "capitolo-33.txt",
+          "audioSource": "r2",
           "part": 6
         },
         {
           "id": "capitolo-34",
           "title": "Parte sesta · Capitolo III",
           "file": "capitolo-34.txt",
+          "audioSource": "r2",
           "part": 6
         },
         {
           "id": "capitolo-35",
           "title": "Parte sesta · Capitolo IV",
           "file": "capitolo-35.txt",
+          "audioSource": "r2",
           "part": 6
         },
         {
           "id": "capitolo-36",
           "title": "Parte sesta · Capitolo V",
           "file": "capitolo-36.txt",
+          "audioSource": "r2",
           "part": 6
         },
         {
           "id": "capitolo-37",
           "title": "Parte sesta · Capitolo VI",
           "file": "capitolo-37.txt",
+          "audioSource": "r2",
           "part": 6
         },
         {
           "id": "capitolo-38",
           "title": "Parte sesta · Capitolo VII",
           "file": "capitolo-38.txt",
+          "audioSource": "r2",
           "part": 6
         },
         {
           "id": "capitolo-39",
           "title": "Parte sesta · Capitolo VIII",
           "file": "capitolo-39.txt",
+          "audioSource": "r2",
           "part": 6
         },
         {
           "id": "capitolo-40",
           "title": "Epilogo · Capitolo I",
           "file": "capitolo-40.txt",
+          "audioSource": "r2",
           "part": 7
         },
         {
           "id": "capitolo-41",
           "title": "Epilogo · Capitolo II",
           "file": "capitolo-41.txt",
+          "audioSource": "r2",
           "part": 7
         }
       ],
-      "audioAvailable": false
+      "audioAvailable": true
     }
   ]
 }
