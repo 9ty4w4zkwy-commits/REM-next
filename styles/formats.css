@@ -886,3 +886,7 @@ body.ebook-fullscreen-active .summary-shell .summary-page-frame.ebook-page-frame
  line-height:1.45;
 }
 .rem-audio-credits a{color:inherit;text-decoration:underline}
+
+/* Audio back navigation: right-aligned in the existing sticky player dock. */
+.rem-audio-dock .rem-audio-back-row{display:flex;justify-content:flex-end;align-items:center;width:100%;margin:0;padding:2px 0}
+.rem-audio-dock .rem-audio-back-row .rem-audio-back{margin:0!important;min-width:44px!important;width:44px!important;height:44px!important;min-height:44px!important;flex:none;touch-action:manipulation}
