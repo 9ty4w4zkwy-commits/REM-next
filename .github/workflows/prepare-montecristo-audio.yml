@@ -1,0 +1,70 @@
+name: Prepare Montecristo audio 50-117
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/prepare-montecristo-audio.yml'
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install gdown
+      - name: Download shared archive
+        run: gdown '136Ano_zm-_f-2isiIA8so3vpmFWMQd0i' -O source.zip
+      - name: Inspect archive and prepare batches
+        run: |
+          python - <<'PY'
+          import zipfile, pathlib, re, json, shutil
+          z = zipfile.ZipFile('source.zip')
+          tracks = {}
+          for item in z.infolist():
+              name = pathlib.PurePosixPath(item.filename).name
+              if item.is_dir() or item.filename.startswith('__MACOSX/') or name.startswith('._'):
+                  continue
+              if pathlib.Path(name).suffix.lower() not in ('.mp3','.m4a'):
+                  continue
+              print(name, item.file_size)
+              m = re.search(r'(?i)capitolo[ _.-]*0*(\d+)(?!\d)', name)
+              if not m:
+                  m = re.match(r'^0*(\d+)(?:[ _.-]|$)', name)
+              if not m:
+                  raise ValueError('Unrecognized audio filename: '+name)
+              n = int(m.group(1))
+              if n in tracks:
+                  raise ValueError('Duplicate chapter '+str(n))
+              tracks[n] = item
+          assert set(tracks) == set(range(50,118)), f'Unexpected chapter set: {sorted(tracks)}'
+          out = pathlib.Path('batches')
+          out.mkdir()
+          manifest = []
+          for first in range(50,118,4):
+              last = min(first+3,117)
+              with zipfile.ZipFile(out/f'Montecristo_{first:03d}-{last:03d}.zip','w',compression=zipfile.ZIP_STORED) as target:
+                  for n in range(first,last+1):
+                      item=tracks[n]
+                      ext=pathlib.Path(item.filename).suffix.lower()
+                      name=f'capitolo-{n:02d}{ext}'
+                      with z.open(item) as src, target.open(name,'w') as dst:
+                          shutil.copyfileobj(src,dst)
+                      manifest.append({'chapter':n,'original':item.filename,'file':name,'bytes':item.file_size,'crc32':f'{item.CRC:08x}'})
+              with zipfile.ZipFile(out/f'Montecristo_{first:03d}-{last:03d}.zip') as check:
+                  assert check.testzip() is None
+                  for item in check.infolist():
+                      n=int(re.search(r'\d+',item.filename).group())
+                      assert item.CRC==tracks[n].CRC and item.file_size==tracks[n].file_size
+          (out/'manifest.json').write_text(json.dumps(manifest,indent=2,ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: montecristo-audio-batches
+          path: batches/
+          compression-level: 0
+          retention-days: 3
+          if-no-files-found: error
