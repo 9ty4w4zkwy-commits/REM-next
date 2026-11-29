@@ -6,7 +6,7 @@ on:
     paths:
       - '.github/workflows/align-delitto-e-castigo.yml'
       - 'scripts/align_delitto_e_castigo.py'
-      - 'content/books/la-delitto-e-castigo/**'
+      - 'content/books/delitto-e-castigo/**'
 permissions:
   contents: read
 concurrency:
@@ -82,7 +82,7 @@ jobs:
         with:
           name: delitto-e-castigo-${{ matrix.first }}-${{ matrix.last }}
           path: |
-            audio/la-delitto-e-castigo/*.words.json
+            audio/delitto-e-castigo/*.words.json
           if-no-files-found: error
   collect:
     needs: align
@@ -96,7 +96,7 @@ jobs:
           fetch-depth: 0
       - name: Check original inputs have not changed
         run: |
-          git diff --quiet "${{ github.sha }}" HEAD -- content/books/la-delitto-e-castigo/ audio/la-delitto-e-castigo/ scripts/align_delitto_e_castigo.py
+          git diff --quiet "${{ github.sha }}" HEAD -- content/books/delitto-e-castigo/ audio/delitto-e-castigo/ scripts/align_delitto_e_castigo.py
       - uses: actions/download-artifact@v4
         with:
           pattern: delitto-e-castigo-*
@@ -106,7 +106,7 @@ jobs:
         run: |
           python - <<'PY'
           import json, pathlib, shutil
-          root = pathlib.Path('audio/la-delitto-e-castigo')
+          root = pathlib.Path('audio/delitto-e-castigo')
           out = pathlib.Path('alignment-output')
           report = []
           root.mkdir(parents=True, exist_ok=True)
@@ -130,5 +130,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add audio/la-delitto-e-castigo/
+          git add audio/delitto-e-castigo/*.words.json audio/delitto-e-castigo/alignment-report.json
           git diff --cached --quiet || (git commit -m "Add Delitto e castigo word timelines and coverage report" && git push origin main)
