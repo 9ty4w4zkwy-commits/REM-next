@@ -1,0 +1,105 @@
+{
+  "report": [
+    {
+      "chapter": "capitolo-78",
+      "coverage": 0.903,
+      "duration": 429.087,
+      "matched": 883,
+      "total": 978
+    },
+    {
+      "chapter": "capitolo-80",
+      "coverage": 0.908,
+      "duration": 467.853,
+      "matched": 973,
+      "total": 1071
+    },
+    {
+      "chapter": "capitolo-96",
+      "coverage": 0.908,
+      "duration": 835.814,
+      "matched": 1910,
+      "total": 2104
+    }
+  ],
+  "diagnostics": [
+    {
+      "chapter": "capitolo-78",
+      "spoken_words": 998,
+      "best_matches": [
+        {
+          "chapter": "capitolo-78",
+          "coverage": 0.903
+        },
+        {
+          "chapter": "capitolo-88",
+          "coverage": 0.057
+        },
+        {
+          "chapter": "capitolo-101",
+          "coverage": 0.051
+        },
+        {
+          "chapter": "capitolo-98",
+          "coverage": 0.047
+        },
+        {
+          "chapter": "capitolo-70",
+          "coverage": 0.046
+        }
+      ]
+    },
+    {
+      "chapter": "capitolo-80",
+      "spoken_words": 1077,
+      "best_matches": [
+        {
+          "chapter": "capitolo-80",
+          "coverage": 0.908
+        },
+        {
+          "chapter": "capitolo-71",
+          "coverage": 0.054
+        },
+        {
+          "chapter": "capitolo-78",
+          "coverage": 0.051
+        },
+        {
+          "chapter": "capitolo-93",
+          "coverage": 0.048
+        },
+        {
+          "chapter": "capitolo-88",
+          "coverage": 0.046
+        }
+      ]
+    },
+    {
+      "chapter": "capitolo-96",
+      "spoken_words": 2162,
+      "best_matches": [
+        {
+          "chapter": "capitolo-96",
+          "coverage": 0.908
+        },
+        {
+          "chapter": "capitolo-101",
+          "coverage": 0.098
+        },
+        {
+          "chapter": "capitolo-71",
+          "coverage": 0.081
+        },
+        {
+          "chapter": "capitolo-81",
+          "coverage": 0.064
+        },
+        {
+          "chapter": "capitolo-92",
+          "coverage": 0.063
+        }
+      ]
+    }
+  ]
+}
