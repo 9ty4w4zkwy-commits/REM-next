@@ -4226,270 +4226,300 @@
               "chapterId": "libro-02-capitolo-06",
               "part": 0,
               "parts": 3,
-              "title": "Il pianto delle Eliadi · Prima della svolta",
-              "recap": "Inizia: il pianto delle eliadi.",
-              "minutes": 3
+              "title": "Le lacrime di Climene",
+              "recap": "Climene raggiunge la tomba di Fetonte, dove anche le Eliadi piangono incessantemente il fratello.",
+              "minutes": 3,
+              "preview": "La notizia della morte di Fetonte raggiunge la madre e le sorelle."
             },
             {
               "id": "ovidio-libro-02-capitolo-06-p2",
               "chapterId": "libro-02-capitolo-06",
               "part": 1,
               "parts": 3,
-              "title": "Il pianto delle Eliadi · La tensione cresce",
-              "recap": "La vicenda di il pianto delle eliadi prosegue e si complica.",
-              "minutes": 3
+              "title": "Radici sulla riva",
+              "recap": "Le sorelle di Fetonte cominciano a trasformarsi in alberi, senza potersi sottrarre alla metamorfosi.",
+              "minutes": 3,
+              "preview": "Il lungo lutto delle Eliadi assume una forma inattesa."
             },
             {
               "id": "ovidio-libro-02-capitolo-06-p3",
               "chapterId": "libro-02-capitolo-06",
               "part": 2,
               "parts": 3,
-              "title": "Il pianto delle Eliadi · La svolta",
-              "recap": "Il momento decisivo di il pianto delle eliadi.",
-              "minutes": 3
+              "title": "L’ambra dell’Eridano",
+              "recap": "Le Eliadi diventano alberi e le loro lacrime si solidificano in ambra, trasportata dal fiume.",
+              "minutes": 3,
+              "preview": "Climene cerca disperatamente di soccorrere le figlie."
             },
             {
               "id": "ovidio-libro-02-capitolo-07-p1",
               "chapterId": "libro-02-capitolo-07",
               "part": 0,
               "parts": 3,
-              "title": "Cigno e la trasformazione · Prima della svolta",
-              "recap": "Inizia: cigno e la trasformazione.",
-              "minutes": 3
+              "title": "Il dolore di Cigno",
+              "recap": "Cigno, legato a Fetonte da un profondo affetto, lascia il proprio regno e raggiunge la sua tomba.",
+              "minutes": 3,
+              "preview": "Un altro giovane raggiunge il luogo in cui riposa Fetonte."
             },
             {
               "id": "ovidio-libro-02-capitolo-07-p2",
               "chapterId": "libro-02-capitolo-07",
               "part": 1,
               "parts": 3,
-              "title": "Cigno e la trasformazione · La tensione cresce",
-              "recap": "La vicenda di cigno e la trasformazione prosegue e si complica.",
-              "minutes": 3
+              "title": "Piume nel vento",
+              "recap": "Cigno si trasforma in un uccello dalle piume bianche e dal lungo collo.",
+              "minutes": 3,
+              "preview": "Il dolore di Cigno sulle rive dell’Eridano diventa inconsolabile."
             },
             {
               "id": "ovidio-libro-02-capitolo-07-p3",
               "chapterId": "libro-02-capitolo-07",
               "part": 2,
               "parts": 3,
-              "title": "Cigno e la trasformazione · La svolta",
-              "recap": "Il momento decisivo di cigno e la trasformazione.",
-              "minutes": 3
+              "title": "Il rifugio nell’acqua",
+              "recap": "Cigno evita il cielo e cerca rifugio nelle acque; anche Febo è sconvolto dalla perdita del figlio.",
+              "minutes": 3,
+              "preview": "Il ricordo del fulmine di Giove continua a tormentare Cigno."
             },
             {
               "id": "ovidio-libro-02-capitolo-08-p1",
               "chapterId": "libro-02-capitolo-08",
               "part": 0,
               "parts": 3,
-              "title": "Il lutto del Sole · Prima della svolta",
-              "recap": "Inizia: il lutto del sole.",
-              "minutes": 3
+              "title": "Un giorno senza Sole",
+              "recap": "Febo si rifiuta di guidare il carro e sfida gli dèi a sostituirlo.",
+              "minutes": 3,
+              "preview": "Febo, travolto dal lutto, mette in discussione il proprio compito."
             },
             {
               "id": "ovidio-libro-02-capitolo-08-p2",
               "chapterId": "libro-02-capitolo-08",
               "part": 1,
               "parts": 3,
-              "title": "Il lutto del Sole · La tensione cresce",
-              "recap": "La vicenda di il lutto del sole prosegue e si complica.",
-              "minutes": 3
+              "title": "Il ritorno della luce",
+              "recap": "Febo cede alle richieste degli dèi e torna a illuminare il mondo, ancora addolorato per Fetonte.",
+              "minutes": 3,
+              "preview": "Gli dèi cercano di persuadere Febo a riprendere il suo viaggio."
             },
             {
               "id": "ovidio-libro-02-capitolo-08-p3",
               "chapterId": "libro-02-capitolo-08",
               "part": 2,
               "parts": 3,
-              "title": "Il lutto del Sole · La svolta",
-              "recap": "Il momento decisivo di il lutto del sole.",
-              "minutes": 3
+              "title": "Le ferite della Terra",
+              "recap": "Giove ripara i danni del fuoco e, visitando l’Arcadia, incontra la cacciatrice Callisto.",
+              "minutes": 3,
+              "preview": "Giove osserva le regioni devastate dall’incendio celeste."
             },
             {
               "id": "ovidio-libro-02-capitolo-09-p1",
               "chapterId": "libro-02-capitolo-09",
               "part": 0,
               "parts": 3,
-              "title": "Giove e Callisto · Prima della svolta",
-              "recap": "Inizia: giove e callisto.",
-              "minutes": 3
+              "title": "L’inganno nel bosco",
+              "recap": "Giove assume l’aspetto di Diana e inganna Callisto, che in seguito torna turbata dalle compagne.",
+              "minutes": 3,
+              "preview": "Callisto, compagna di Diana, incontra una figura dall’aspetto familiare."
             },
             {
               "id": "ovidio-libro-02-capitolo-09-p2",
               "chapterId": "libro-02-capitolo-09",
               "part": 1,
               "parts": 3,
-              "title": "Giove e Callisto · La tensione cresce",
-              "recap": "La vicenda di giove e callisto prosegue e si complica.",
-              "minutes": 3
+              "title": "Il segreto di Callisto",
+              "recap": "Diana scopre la gravidanza di Callisto e la allontana; Giunone inizia a trasformarla in orsa.",
+              "minutes": 3,
+              "preview": "La giovane cacciatrice cerca di nascondere ciò che le è accaduto."
             },
             {
               "id": "ovidio-libro-02-capitolo-09-p3",
               "chapterId": "libro-02-capitolo-09",
               "part": 2,
               "parts": 3,
-              "title": "Giove e Callisto · La svolta",
-              "recap": "Il momento decisivo di giove e callisto.",
-              "minutes": 3
+              "title": "Una madre tra le stelle",
+              "recap": "Callisto incontra il figlio Arcade; Giove li sottrae al pericolo trasformandoli in costellazioni. Giunone nega loro l’accesso all’oceano.",
+              "minutes": 3,
+              "preview": "Callisto conserva i sentimenti umani nonostante il suo nuovo aspetto."
             },
             {
               "id": "ovidio-libro-02-capitolo-10-p1",
               "chapterId": "libro-02-capitolo-10",
               "part": 0,
               "parts": 3,
-              "title": "Il corvo, la cornacchia e Coronide · Prima della svolta",
-              "recap": "Inizia: il corvo, la cornacchia e coronide.",
-              "minutes": 3
+              "title": "Il messaggero indiscreto",
+              "recap": "Il corvo scopre l’infedeltà di Coronide; una cornacchia gli racconta come abbia denunciato la disobbedienza di Aglauro a Minerva.",
+              "minutes": 3,
+              "preview": "Un corvo porta ad Apollo una notizia che potrebbe avere conseguenze terribili."
             },
             {
               "id": "ovidio-libro-02-capitolo-10-p2",
               "chapterId": "libro-02-capitolo-10",
               "part": 1,
               "parts": 3,
-              "title": "Il corvo, la cornacchia e Coronide · La tensione cresce",
-              "recap": "La vicenda di il corvo, la cornacchia e coronide prosegue e si complica.",
-              "minutes": 3
+              "title": "L’avvertimento della cornacchia",
+              "recap": "La cornacchia racconta la propria trasformazione e la perdita del favore di Minerva; il corvo ignora il consiglio e riferisce tutto ad Apollo.",
+              "minutes": 3,
+              "preview": "La cornacchia cerca di convincere il corvo a non ripetere il suo errore."
             },
             {
               "id": "ovidio-libro-02-capitolo-10-p3",
               "chapterId": "libro-02-capitolo-10",
               "part": 2,
               "parts": 3,
-              "title": "Il corvo, la cornacchia e Coronide · La svolta",
-              "recap": "Il momento decisivo di il corvo, la cornacchia e coronide.",
-              "minutes": 3
+              "title": "Il rimorso di Apollo",
+              "recap": "Apollo uccide Coronide, salva il loro bambino e lo affida a Chirone; punisce il corvo cambiandone il colore.",
+              "minutes": 3,
+              "preview": "La notizia ricevuta dal corvo scatena la collera del dio."
             },
             {
               "id": "ovidio-libro-02-capitolo-11-p1",
               "chapterId": "libro-02-capitolo-11",
               "part": 0,
               "parts": 3,
-              "title": "Chirone e la profezia di Ociroe · Prima della svolta",
-              "recap": "Inizia: chirone e la profezia di ociroe.",
-              "minutes": 3
+              "title": "La figlia del centauro",
+              "recap": "Ociroe predice al bambino un futuro di guaritore capace di salvare molte vite.",
+              "minutes": 3,
+              "preview": "Chirone accoglie il bambino salvato dal rogo e ascolta sua figlia Ociroe."
             },
             {
               "id": "ovidio-libro-02-capitolo-11-p2",
               "chapterId": "libro-02-capitolo-11",
               "part": 1,
               "parts": 3,
-              "title": "Chirone e la profezia di Ociroe · La tensione cresce",
-              "recap": "La vicenda di chirone e la profezia di ociroe prosegue e si complica.",
-              "minutes": 3
+              "title": "Il peso della profezia",
+              "recap": "Ociroe predice il destino del bambino e la sofferenza di Chirone, poi avverte l’inizio della propria metamorfosi.",
+              "minutes": 3,
+              "preview": "Ociroe continua a rivelare un futuro che nessuno dovrebbe conoscere."
             },
             {
               "id": "ovidio-libro-02-capitolo-11-p3",
               "chapterId": "libro-02-capitolo-11",
               "part": 2,
               "parts": 3,
-              "title": "Chirone e la profezia di Ociroe · La svolta",
-              "recap": "Il momento decisivo di chirone e la profezia di ociroe.",
-              "minutes": 3
+              "title": "Una voce che cambia",
+              "recap": "Ociroe diventa una cavalla, perdendo la voce umana davanti al padre Chirone.",
+              "minutes": 3,
+              "preview": "Ociroe tenta di parlare mentre il suo corpo assume una forma nuova."
             },
             {
               "id": "ovidio-libro-02-capitolo-12-p1",
               "chapterId": "libro-02-capitolo-12",
               "part": 0,
               "parts": 3,
-              "title": "Mercurio e Batto · Prima della svolta",
-              "recap": "Inizia: mercurio e batto.",
-              "minutes": 3
+              "title": "Il segreto della mandria",
+              "recap": "Mercurio sottrae la mandria e offre a Batto una vacca in cambio del silenzio.",
+              "minutes": 3,
+              "preview": "Mercurio scorge del bestiame e si accorge che un uomo lo osserva."
             },
             {
               "id": "ovidio-libro-02-capitolo-12-p2",
               "chapterId": "libro-02-capitolo-12",
               "part": 1,
               "parts": 3,
-              "title": "Mercurio e Batto · La tensione cresce",
-              "recap": "La vicenda di mercurio e batto prosegue e si complica.",
-              "minutes": 3
+              "title": "Una parola messa alla prova",
+              "recap": "Mercurio, travestito, mette alla prova Batto con un’offerta più vantaggiosa.",
+              "minutes": 3,
+              "preview": "Batto ha promesso di tacere, ma un nuovo arrivato gli offre una ricompensa."
             },
             {
               "id": "ovidio-libro-02-capitolo-12-p3",
               "chapterId": "libro-02-capitolo-12",
               "part": 2,
               "parts": 3,
-              "title": "Mercurio e Batto · La svolta",
-              "recap": "Il momento decisivo di mercurio e batto.",
-              "minutes": 3
+              "title": "La pietra del tradimento",
+              "recap": "Batto rivela il nascondiglio della mandria; Mercurio lo punisce trasformandolo in pietra.",
+              "minutes": 3,
+              "preview": "Batto deve affrontare le conseguenze della propria scelta."
             },
             {
               "id": "ovidio-libro-02-capitolo-13-p1",
               "chapterId": "libro-02-capitolo-13",
               "part": 0,
               "parts": 3,
-              "title": "Mercurio ed Erse · Prima della svolta",
-              "recap": "Inizia: mercurio ed erse.",
-              "minutes": 3
+              "title": "La festa di Atene",
+              "recap": "Mercurio vede Erse, figlia di Cecrope, durante una festa ateniese.",
+              "minutes": 3,
+              "preview": "Mercurio sorvola una città in festa e nota una giovane tra le altre."
             },
             {
               "id": "ovidio-libro-02-capitolo-13-p2",
               "chapterId": "libro-02-capitolo-13",
               "part": 1,
               "parts": 3,
-              "title": "Mercurio ed Erse · La tensione cresce",
-              "recap": "La vicenda di mercurio ed erse prosegue e si complica.",
-              "minutes": 3
+              "title": "Sulla soglia di Cecrope",
+              "recap": "Mercurio raggiunge la dimora di Cecrope e chiede ad Aglauro di aiutarlo a incontrare Erse.",
+              "minutes": 3,
+              "preview": "Mercurio cerca di incontrare Erse e si rivolge a sua sorella."
             },
             {
               "id": "ovidio-libro-02-capitolo-13-p3",
               "chapterId": "libro-02-capitolo-13",
               "part": 2,
               "parts": 3,
-              "title": "Mercurio ed Erse · La svolta",
-              "recap": "Il momento decisivo di mercurio ed erse.",
-              "minutes": 3
+              "title": "Il prezzo dell’incontro",
+              "recap": "Aglauro pretende oro da Mercurio; Minerva, ricordandone la disobbedienza, si dirige verso l’Invidia.",
+              "minutes": 3,
+              "preview": "Aglauro vuole ricavare un vantaggio dalla visita del dio."
             },
             {
               "id": "ovidio-libro-02-capitolo-14-p1",
               "chapterId": "libro-02-capitolo-14",
               "part": 0,
               "parts": 3,
-              "title": "L’Invidia e la punizione di Aglauro · Prima della svolta",
-              "recap": "Inizia: l’invidia e la punizione di aglauro.",
-              "minutes": 3
+              "title": "La dimora dell’Invidia",
+              "recap": "Minerva ordina all’Invidia di tormentare Aglauro per l’amore di Mercurio verso Erse.",
+              "minutes": 3,
+              "preview": "Minerva raggiunge un luogo oscuro dove abita una creatura inquietante."
             },
             {
               "id": "ovidio-libro-02-capitolo-14-p2",
               "chapterId": "libro-02-capitolo-14",
               "part": 1,
               "parts": 3,
-              "title": "L’Invidia e la punizione di Aglauro · La tensione cresce",
-              "recap": "La vicenda di l’invidia e la punizione di aglauro prosegue e si complica.",
-              "minutes": 3
+              "title": "Un fuoco dentro l’anima",
+              "recap": "Aglauro viene consumata dalla gelosia e dall’immagine della felicità di Erse.",
+              "minutes": 3,
+              "preview": "L’Invidia raggiunge Aglauro e alimenta il suo risentimento verso la sorella."
             },
             {
               "id": "ovidio-libro-02-capitolo-14-p3",
               "chapterId": "libro-02-capitolo-14",
               "part": 2,
               "parts": 3,
-              "title": "L’Invidia e la punizione di Aglauro · La svolta",
-              "recap": "Il momento decisivo di l’invidia e la punizione di aglauro.",
-              "minutes": 3
+              "title": "La soglia di pietra",
+              "recap": "Mercurio trasforma Aglauro in pietra quando lei gli sbarra il passaggio.",
+              "minutes": 3,
+              "preview": "Aglauro è decisa a impedire a Mercurio di raggiungere sua sorella."
             },
             {
               "id": "ovidio-libro-02-capitolo-15-p1",
               "chapterId": "libro-02-capitolo-15",
               "part": 0,
               "parts": 3,
-              "title": "Il ratto di Europa · Prima della svolta",
-              "recap": "Inizia: il ratto di europa.",
-              "minutes": 3
+              "title": "Il toro candido",
+              "recap": "Giove assume l’aspetto di un toro bianco e mansueto per avvicinarsi a Europa.",
+              "minutes": 3,
+              "preview": "Giove affida a Mercurio un incarico e prepara un nuovo travestimento."
             },
             {
               "id": "ovidio-libro-02-capitolo-15-p2",
               "chapterId": "libro-02-capitolo-15",
               "part": 1,
               "parts": 3,
-              "title": "Il ratto di Europa · La tensione cresce",
-              "recap": "La vicenda di il ratto di europa prosegue e si complica.",
-              "minutes": 3
+              "title": "Un gioco sulla spiaggia",
+              "recap": "Europa perde ogni diffidenza verso il toro e si siede sul suo dorso.",
+              "minutes": 3,
+              "preview": "Europa si avvicina incuriosita all’animale dall’aspetto rassicurante."
             },
             {
               "id": "ovidio-libro-02-capitolo-15-p3",
               "chapterId": "libro-02-capitolo-15",
               "part": 2,
               "parts": 3,
-              "title": "Il ratto di Europa · La svolta",
-              "recap": "Il momento decisivo di il ratto di europa.",
-              "minutes": 3
+              "title": "Oltre la riva",
+              "recap": "Giove, ancora trasformato in toro, porta Europa in mare aperto, lontano dalle compagne.",
+              "minutes": 3,
+              "preview": "Il toro comincia ad allontanarsi dalla spiaggia con Europa."
             }
           ]
         },
@@ -4502,54 +4532,60 @@
               "chapterId": "libro-03-capitolo-01",
               "part": 0,
               "parts": 3,
-              "title": "Cadmo e l’oracolo · Prima della svolta",
-              "recap": "Inizia: cadmo e l’oracolo.",
-              "minutes": 3
+              "title": "La ricerca di Europa",
+              "recap": "Cadmo cerca invano Europa e si rivolge all’oracolo di Apollo per conoscere la terra in cui stabilirsi.",
+              "minutes": 3,
+              "preview": "Agenore affida a Cadmo il compito di ritrovare la sorella scomparsa."
             },
             {
               "id": "ovidio-libro-03-capitolo-01-p2",
               "chapterId": "libro-03-capitolo-01",
               "part": 1,
               "parts": 3,
-              "title": "Cadmo e l’oracolo · La tensione cresce",
-              "recap": "La vicenda di cadmo e l’oracolo prosegue e si complica.",
-              "minutes": 3
+              "title": "Il segno della giovenca",
+              "recap": "Cadmo incontra la giovenca annunciata dall’oracolo e la segue senza guidarla.",
+              "minutes": 3,
+              "preview": "Apollo indica a Cadmo una guida insolita per il suo viaggio."
             },
             {
               "id": "ovidio-libro-03-capitolo-01-p3",
               "chapterId": "libro-03-capitolo-01",
               "part": 2,
               "parts": 3,
-              "title": "Cadmo e l’oracolo · La svolta",
-              "recap": "Il momento decisivo di cadmo e l’oracolo.",
-              "minutes": 3
+              "title": "Una terra da chiamare patria",
+              "recap": "La giovenca si ferma e Cadmo riconosce il luogo destinato alla nuova città; manda i compagni a cercare acqua per il sacrificio.",
+              "minutes": 3,
+              "preview": "Cadmo attende che la giovenca indichi il luogo della sua nuova dimora."
             },
             {
               "id": "ovidio-libro-03-capitolo-02-p1",
               "chapterId": "libro-03-capitolo-02",
               "part": 0,
               "parts": 3,
-              "title": "Il drago di Marte e i guerrieri nati dalla terra · Prima della svolta",
-              "recap": "Inizia: il drago di marte e i guerrieri nati dalla terra.",
-              "minutes": 3
+              "title": "Il custode della sorgente",
+              "recap": "Il drago di Marte uccide i compagni di Cadmo, che giura di vendicarli.",
+              "minutes": 3,
+              "preview": "I compagni di Cadmo entrano in un bosco che nasconde una creatura temibile."
             },
             {
               "id": "ovidio-libro-03-capitolo-02-p2",
               "chapterId": "libro-03-capitolo-02",
               "part": 1,
               "parts": 3,
-              "title": "Il drago di Marte e i guerrieri nati dalla terra · La tensione cresce",
-              "recap": "La vicenda di il drago di marte e i guerrieri nati dalla terra prosegue e si complica.",
-              "minutes": 3
+              "title": "La sfida al drago",
+              "recap": "Cadmo uccide il drago, ode un presagio misterioso e riceve la visita di Pallade.",
+              "minutes": 3,
+              "preview": "Cadmo affronta il mostro e scopre quanto sia difficile sconfiggerlo."
             },
             {
               "id": "ovidio-libro-03-capitolo-02-p3",
               "chapterId": "libro-03-capitolo-02",
               "part": 2,
               "parts": 3,
-              "title": "Il drago di Marte e i guerrieri nati dalla terra · La svolta",
-              "recap": "Il momento decisivo di il drago di marte e i guerrieri nati dalla terra.",
-              "minutes": 3
+              "title": "I guerrieri della terra",
+              "recap": "Dai denti del drago nascono guerrieri che si combattono; i superstiti aiutano Cadmo a fondare la città.",
+              "minutes": 3,
+              "preview": "Pallade indica a Cadmo come far nascere una nuova stirpe."
             },
             {
               "id": "ovidio-libro-03-capitolo-03-p1",
