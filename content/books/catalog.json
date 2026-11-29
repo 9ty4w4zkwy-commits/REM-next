@@ -340,7 +340,9 @@
               "start": 0,
               "end": 5569,
               "part": 0,
-              "parts": 3
+              "parts": 3,
+              "seconds": 366,
+              "minutes": 6
             },
             {
               "id": "capitolo-01-parte-02",
@@ -349,7 +351,9 @@
               "start": 5569,
               "end": 11332,
               "part": 1,
-              "parts": 3
+              "parts": 3,
+              "seconds": 364,
+              "minutes": 6
             },
             {
               "id": "capitolo-01-parte-03",
@@ -358,7 +362,9 @@
               "start": 11332,
               "end": 17009,
               "part": 2,
-              "parts": 3
+              "parts": 3,
+              "seconds": 368,
+              "minutes": 6
             },
             {
               "id": "capitolo-02-parte-01",
@@ -367,7 +373,9 @@
               "start": 0,
               "end": 6515,
               "part": 0,
-              "parts": 2
+              "parts": 2,
+              "seconds": 431,
+              "minutes": 7
             },
             {
               "id": "capitolo-02-parte-02",
@@ -376,7 +384,9 @@
               "start": 6515,
               "end": 12766,
               "part": 1,
-              "parts": 2
+              "parts": 2,
+              "seconds": 402,
+              "minutes": 7
             },
             {
               "id": "capitolo-03-parte-01",
@@ -385,7 +395,9 @@
               "start": 0,
               "end": 5974,
               "part": 0,
-              "parts": 3
+              "parts": 3,
+              "seconds": 384,
+              "minutes": 6
             },
             {
               "id": "capitolo-03-parte-02",
@@ -394,7 +406,9 @@
               "start": 5974,
               "end": 11813,
               "part": 1,
-              "parts": 3
+              "parts": 3,
+              "seconds": 388,
+              "minutes": 6
             },
             {
               "id": "capitolo-03-parte-03",
@@ -403,7 +417,9 @@
               "start": 11813,
               "end": 17946,
               "part": 2,
-              "parts": 3
+              "parts": 3,
+              "seconds": 409,
+              "minutes": 7
             },
             {
               "id": "capitolo-04-parte-01",
@@ -412,7 +428,9 @@
               "start": 0,
               "end": 5834,
               "part": 0,
-              "parts": 2
+              "parts": 2,
+              "seconds": 394,
+              "minutes": 7
             },
             {
               "id": "capitolo-04-parte-02",
@@ -421,7 +439,9 @@
               "start": 5834,
               "end": 11596,
               "part": 1,
-              "parts": 2
+              "parts": 2,
+              "seconds": 380,
+              "minutes": 6
             },
             {
               "id": "capitolo-05-parte-01",
@@ -430,7 +450,9 @@
               "start": 0,
               "end": 8075,
               "part": 0,
-              "parts": 3
+              "parts": 3,
+              "seconds": 529,
+              "minutes": 9
             },
             {
               "id": "capitolo-05-parte-02",
@@ -439,7 +461,9 @@
               "start": 8075,
               "end": 16482,
               "part": 1,
-              "parts": 3
+              "parts": 3,
+              "seconds": 544,
+              "minutes": 9
             },
             {
               "id": "capitolo-05-parte-03",
@@ -448,7 +472,9 @@
               "start": 16482,
               "end": 24550,
               "part": 2,
-              "parts": 3
+              "parts": 3,
+              "seconds": 531,
+              "minutes": 9
             },
             {
               "id": "capitolo-06-parte-01",
@@ -457,7 +483,9 @@
               "start": 0,
               "end": 7228,
               "part": 0,
-              "parts": 3
+              "parts": 3,
+              "seconds": 467,
+              "minutes": 8
             },
             {
               "id": "capitolo-06-parte-02",
@@ -466,7 +494,9 @@
               "start": 7228,
               "end": 14496,
               "part": 1,
-              "parts": 3
+              "parts": 3,
+              "seconds": 471,
+              "minutes": 8
             },
             {
               "id": "capitolo-06-parte-03",
@@ -475,7 +505,9 @@
               "start": 14496,
               "end": 21788,
               "part": 2,
-              "parts": 3
+              "parts": 3,
+              "seconds": 465,
+              "minutes": 8
             },
             {
               "id": "capitolo-07-parte-01",
@@ -484,7 +516,9 @@
               "start": 0,
               "end": 8192,
               "part": 0,
-              "parts": 3
+              "parts": 3,
+              "seconds": 521,
+              "minutes": 9
             },
             {
               "id": "capitolo-07-parte-02",
@@ -493,7 +527,9 @@
               "start": 8192,
               "end": 15781,
               "part": 1,
-              "parts": 3
+              "parts": 3,
+              "seconds": 479,
+              "minutes": 8
             },
             {
               "id": "capitolo-07-parte-03",
@@ -502,7 +538,9 @@
               "start": 15781,
               "end": 24663,
               "part": 2,
-              "parts": 3
+              "parts": 3,
+              "seconds": 571,
+              "minutes": 10
             },
             {
               "id": "capitolo-08-parte-01",
@@ -511,7 +549,9 @@
               "start": 0,
               "end": 8220,
               "part": 0,
-              "parts": 3
+              "parts": 3,
+              "seconds": 528,
+              "minutes": 9
             },
             {
               "id": "capitolo-08-parte-02",
@@ -520,7 +560,9 @@
               "start": 8220,
               "end": 16313,
               "part": 1,
-              "parts": 3
+              "parts": 3,
+              "seconds": 514,
+              "minutes": 9
             },
             {
               "id": "capitolo-08-parte-03",
@@ -529,7 +571,9 @@
               "start": 16313,
               "end": 24250,
               "part": 2,
-              "parts": 3
+              "parts": 3,
+              "seconds": 508,
+              "minutes": 8
             },
             {
               "id": "capitolo-09-parte-01",
@@ -538,7 +582,9 @@
               "start": 0,
               "end": 6896,
               "part": 0,
-              "parts": 2
+              "parts": 2,
+              "seconds": 444,
+              "minutes": 7
             },
             {
               "id": "capitolo-09-parte-02",
@@ -547,7 +593,9 @@
               "start": 6896,
               "end": 13171,
               "part": 1,
-              "parts": 2
+              "parts": 2,
+              "seconds": 398,
+              "minutes": 7
             },
             {
               "id": "capitolo-10-parte-01",
@@ -556,7 +604,9 @@
               "start": 0,
               "end": 6142,
               "part": 0,
-              "parts": 2
+              "parts": 2,
+              "seconds": 406,
+              "minutes": 7
             },
             {
               "id": "capitolo-10-parte-02",
@@ -565,7 +615,9 @@
               "start": 6142,
               "end": 12377,
               "part": 1,
-              "parts": 2
+              "parts": 2,
+              "seconds": 410,
+              "minutes": 7
             }
           ]
         },
@@ -580,7 +632,9 @@
               "start": 0,
               "end": 7779,
               "part": 0,
-              "parts": 2
+              "parts": 2,
+              "seconds": 508,
+              "minutes": 8
             },
             {
               "id": "capitolo-11-parte-02",
@@ -589,7 +643,9 @@
               "start": 7779,
               "end": 15682,
               "part": 1,
-              "parts": 2
+              "parts": 2,
+              "seconds": 507,
+              "minutes": 8
             },
             {
               "id": "capitolo-12-parte-01",
@@ -598,7 +654,9 @@
               "start": 0,
               "end": 7086,
               "part": 0,
-              "parts": 2
+              "parts": 2,
+              "seconds": 463,
+              "minutes": 8
             },
             {
               "id": "capitolo-12-parte-02",
@@ -607,7 +665,9 @@
               "start": 7086,
               "end": 14420,
               "part": 1,
-              "parts": 2
+              "parts": 2,
+              "seconds": 473,
+              "minutes": 8
             },
             {
               "id": "capitolo-13-parte-01",
@@ -616,7 +676,9 @@
               "start": 0,
               "end": 6560,
               "part": 0,
-              "parts": 3
+              "parts": 3,
+              "seconds": 424,
+              "minutes": 7
             },
             {
               "id": "capitolo-13-parte-02",
@@ -625,7 +687,9 @@
               "start": 6560,
               "end": 13201,
               "part": 1,
-              "parts": 3
+              "parts": 3,
+              "seconds": 422,
+              "minutes": 7
             },
             {
               "id": "capitolo-13-parte-03",
@@ -634,7 +698,9 @@
               "start": 13201,
               "end": 19867,
               "part": 2,
-              "parts": 3
+              "parts": 3,
+              "seconds": 428,
+              "minutes": 7
             },
             {
               "id": "capitolo-14-parte-01",
@@ -643,7 +709,9 @@
               "start": 0,
               "end": 6851,
               "part": 0,
-              "parts": 3
+              "parts": 3,
+              "seconds": 450,
+              "minutes": 8
             },
             {
               "id": "capitolo-14-parte-02",
@@ -652,7 +720,9 @@
               "start": 6851,
               "end": 14470,
               "part": 1,
-              "parts": 3
+              "parts": 3,
+              "seconds": 486,
+              "minutes": 8
             },
             {
               "id": "capitolo-14-parte-03",
@@ -661,7 +731,9 @@
               "start": 14470,
               "end": 21791,
               "part": 2,
-              "parts": 3
+              "parts": 3,
+              "seconds": 463,
+              "minutes": 8
             },
             {
               "id": "capitolo-15-parte-01",
@@ -670,7 +742,9 @@
               "start": 0,
               "end": 7914,
               "part": 0,
-              "parts": 4
+              "parts": 4,
+              "seconds": 512,
+              "minutes": 9
             },
             {
               "id": "capitolo-15-parte-02",
@@ -679,7 +753,9 @@
               "start": 7914,
               "end": 15580,
               "part": 1,
-              "parts": 4
+              "parts": 4,
+              "seconds": 492,
+              "minutes": 8
             },
             {
               "id": "capitolo-15-parte-03",
@@ -688,7 +764,9 @@
               "start": 15580,
               "end": 23672,
               "part": 2,
-              "parts": 4
+              "parts": 4,
+              "seconds": 517,
+              "minutes": 9
             },
             {
               "id": "capitolo-15-parte-04",
@@ -697,7 +775,9 @@
               "start": 23672,
               "end": 31163,
               "part": 3,
-              "parts": 4
+              "parts": 4,
+              "seconds": 494,
+              "minutes": 8
             },
             {
               "id": "capitolo-16-parte-01",
@@ -706,7 +786,9 @@
               "start": 0,
               "end": 6551,
               "part": 0,
-              "parts": 3
+              "parts": 3,
+              "seconds": 425,
+              "minutes": 7
             },
             {
               "id": "capitolo-16-parte-02",
@@ -715,7 +797,9 @@
               "start": 6551,
               "end": 12911,
               "part": 1,
-              "parts": 3
+              "parts": 3,
+              "seconds": 400,
+              "minutes": 7
             },
             {
               "id": "capitolo-16-parte-03",
@@ -724,7 +808,9 @@
               "start": 12911,
               "end": 19640,
               "part": 2,
-              "parts": 3
+              "parts": 3,
+              "seconds": 433,
+              "minutes": 7
             },
             {
               "id": "capitolo-17-parte-01",
@@ -733,7 +819,9 @@
               "start": 0,
               "end": 9389,
               "part": 0,
-              "parts": 4
+              "parts": 4,
+              "seconds": 599,
+              "minutes": 10
             },
             {
               "id": "capitolo-17-parte-02",
@@ -742,7 +830,9 @@
               "start": 9389,
               "end": 19078,
               "part": 1,
-              "parts": 4
+              "parts": 4,
+              "seconds": 625,
+              "minutes": 10
             },
             {
               "id": "capitolo-17-parte-03",
@@ -751,7 +841,9 @@
               "start": 19078,
               "end": 28972,
               "part": 2,
-              "parts": 4
+              "parts": 4,
+              "seconds": 631,
+              "minutes": 11
             },
             {
               "id": "capitolo-17-parte-04",
@@ -760,7 +852,9 @@
               "start": 28972,
               "end": 38312,
               "part": 3,
-              "parts": 4
+              "parts": 4,
+              "seconds": 619,
+              "minutes": 10
             },
             {
               "id": "capitolo-18-parte-01",
@@ -769,7 +863,9 @@
               "start": 0,
               "end": 6698,
               "part": 0,
-              "parts": 3
+              "parts": 3,
+              "seconds": 436,
+              "minutes": 7
             },
             {
               "id": "capitolo-18-parte-02",
@@ -778,7 +874,9 @@
               "start": 6698,
               "end": 13932,
               "part": 1,
-              "parts": 3
+              "parts": 3,
+              "seconds": 451,
+              "minutes": 8
             },
             {
               "id": "capitolo-18-parte-03",
@@ -787,7 +885,9 @@
               "start": 13932,
               "end": 21225,
               "part": 2,
-              "parts": 3
+              "parts": 3,
+              "seconds": 471,
+              "minutes": 8
             },
             {
               "id": "capitolo-19-parte-01",
@@ -796,7 +896,9 @@
               "start": 0,
               "end": 7228,
               "part": 0,
-              "parts": 3
+              "parts": 3,
+              "seconds": 462,
+              "minutes": 8
             },
             {
               "id": "capitolo-19-parte-02",
@@ -805,7 +907,9 @@
               "start": 7228,
               "end": 13989,
               "part": 1,
-              "parts": 3
+              "parts": 3,
+              "seconds": 444,
+              "minutes": 7
             },
             {
               "id": "capitolo-19-parte-03",
@@ -814,7 +918,9 @@
               "start": 13989,
               "end": 21522,
               "part": 2,
-              "parts": 3
+              "parts": 3,
+              "seconds": 478,
+              "minutes": 8
             },
             {
               "id": "capitolo-20-parte-01",
@@ -823,7 +929,9 @@
               "start": 0,
               "end": 5616,
               "part": 0,
-              "parts": 2
+              "parts": 2,
+              "seconds": 360,
+              "minutes": 6
             },
             {
               "id": "capitolo-20-parte-02",
@@ -832,7 +940,9 @@
               "start": 5616,
               "end": 10819,
               "part": 1,
-              "parts": 2
+              "parts": 2,
+              "seconds": 329,
+              "minutes": 5
             }
           ]
         }
@@ -2302,7 +2412,7 @@
               "start": 0,
               "end": 4677,
               "seconds": 270,
-              "minutes": 4,
+              "minutes": 5,
               "title": "Il furto alla Banca d’Inghilterra"
             },
             {
@@ -5191,7 +5301,7 @@
               "start": 6839,
               "end": 10474,
               "seconds": 210,
-              "minutes": 4,
+              "minutes": 3,
               "title": "Una telefonata all’atelier"
             },
             {
@@ -8372,7 +8482,7 @@
               "start": 14309,
               "end": 18018,
               "seconds": 210,
-              "minutes": 4,
+              "minutes": 3,
               "title": "Sappi, caro Rodia, che un signore di qui…"
             },
             {
@@ -8399,7 +8509,7 @@
               "start": 0,
               "end": 3498,
               "seconds": 210,
-              "minutes": 4,
+              "minutes": 3,
               "title": "La lettera della madre lo aveva sconvolto. Ma…"
             },
             {
@@ -8543,7 +8653,7 @@
               "start": 10498,
               "end": 14158,
               "seconds": 210,
-              "minutes": 4,
+              "minutes": 3,
               "title": "Andò in punta di piedi verso la porta…"
             },
             {
@@ -8819,7 +8929,7 @@
               "start": 14484,
               "end": 18004,
               "seconds": 210,
-              "minutes": 4,
+              "minutes": 3,
               "title": "E hai fatto benissimo. Ma il diavolo ha…"
             },
             {
@@ -10061,7 +10171,7 @@
               "start": 10588,
               "end": 14209,
               "seconds": 210,
-              "minutes": 4,
+              "minutes": 3,
               "title": "Un inizio del genere non prometteva niente di…"
             },
             {
