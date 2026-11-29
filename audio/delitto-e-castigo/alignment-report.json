@@ -1,0 +1,296 @@
+[
+  {
+    "chapter": "introduzione",
+    "coverage": 0.886,
+    "duration": 1026.176,
+    "matched": 2371,
+    "total": 2677
+  },
+  {
+    "chapter": "capitolo-01",
+    "coverage": 0.91,
+    "duration": 952.464,
+    "matched": 2444,
+    "total": 2685
+  },
+  {
+    "chapter": "capitolo-02",
+    "coverage": 0.922,
+    "duration": 2163.011,
+    "matched": 5620,
+    "total": 6094
+  },
+  {
+    "chapter": "capitolo-03",
+    "coverage": 0.946,
+    "duration": 1454.394,
+    "matched": 4117,
+    "total": 4353
+  },
+  {
+    "chapter": "capitolo-04",
+    "coverage": 0.907,
+    "duration": 1461.496,
+    "matched": 3731,
+    "total": 4113
+  },
+  {
+    "chapter": "capitolo-05",
+    "coverage": 0.919,
+    "duration": 1227.411,
+    "matched": 3149,
+    "total": 3425
+  },
+  {
+    "chapter": "capitolo-06",
+    "coverage": 0.935,
+    "duration": 1444.065,
+    "matched": 3770,
+    "total": 4034
+  },
+  {
+    "chapter": "capitolo-07",
+    "coverage": 0.918,
+    "duration": 1346.629,
+    "matched": 3439,
+    "total": 3745
+  },
+  {
+    "chapter": "capitolo-08",
+    "coverage": 0.909,
+    "duration": 2001.993,
+    "matched": 5095,
+    "total": 5607
+  },
+  {
+    "chapter": "capitolo-09",
+    "coverage": 0.923,
+    "duration": 1240.227,
+    "matched": 3250,
+    "total": 3523
+  },
+  {
+    "chapter": "capitolo-10",
+    "coverage": 0.915,
+    "duration": 1711.433,
+    "matched": 4324,
+    "total": 4728
+  },
+  {
+    "chapter": "capitolo-11",
+    "coverage": 0.901,
+    "duration": 1262.799,
+    "matched": 3236,
+    "total": 3592
+  },
+  {
+    "chapter": "capitolo-12",
+    "coverage": 0.911,
+    "duration": 1325.48,
+    "matched": 3298,
+    "total": 3621
+  },
+  {
+    "chapter": "capitolo-13",
+    "coverage": 0.912,
+    "duration": 2377.9,
+    "matched": 5902,
+    "total": 6470
+  },
+  {
+    "chapter": "capitolo-14",
+    "coverage": 0.923,
+    "duration": 2140.521,
+    "matched": 5471,
+    "total": 5929
+  },
+  {
+    "chapter": "capitolo-15",
+    "coverage": 0.931,
+    "duration": 1668.143,
+    "matched": 4307,
+    "total": 4624
+  },
+  {
+    "chapter": "capitolo-16",
+    "coverage": 0.928,
+    "duration": 1366.213,
+    "matched": 3638,
+    "total": 3920
+  },
+  {
+    "chapter": "capitolo-17",
+    "coverage": 0.927,
+    "duration": 1420.941,
+    "matched": 3614,
+    "total": 3899
+  },
+  {
+    "chapter": "capitolo-18",
+    "coverage": 0.928,
+    "duration": 1326.531,
+    "matched": 3316,
+    "total": 3573
+  },
+  {
+    "chapter": "capitolo-19",
+    "coverage": 0.923,
+    "duration": 2385.165,
+    "matched": 6060,
+    "total": 6567
+  },
+  {
+    "chapter": "capitolo-20",
+    "coverage": 0.924,
+    "duration": 1270.92,
+    "matched": 3271,
+    "total": 3539
+  },
+  {
+    "chapter": "capitolo-21",
+    "coverage": 0.935,
+    "duration": 1388.717,
+    "matched": 3678,
+    "total": 3933
+  },
+  {
+    "chapter": "capitolo-22",
+    "coverage": 0.92,
+    "duration": 1331.578,
+    "matched": 3438,
+    "total": 3737
+  },
+  {
+    "chapter": "capitolo-23",
+    "coverage": 0.915,
+    "duration": 959.593,
+    "matched": 2397,
+    "total": 2620
+  },
+  {
+    "chapter": "capitolo-24",
+    "coverage": 0.921,
+    "duration": 1765.241,
+    "matched": 4567,
+    "total": 4961
+  },
+  {
+    "chapter": "capitolo-25",
+    "coverage": 0.936,
+    "duration": 2293.975,
+    "matched": 6022,
+    "total": 6432
+  },
+  {
+    "chapter": "capitolo-26",
+    "coverage": 0.922,
+    "duration": 842.941,
+    "matched": 2125,
+    "total": 2304
+  },
+  {
+    "chapter": "capitolo-27",
+    "coverage": 0.927,
+    "duration": 2020.629,
+    "matched": 5295,
+    "total": 5712
+  },
+  {
+    "chapter": "capitolo-28",
+    "coverage": 0.908,
+    "duration": 1607.755,
+    "matched": 4153,
+    "total": 4575
+  },
+  {
+    "chapter": "capitolo-29",
+    "coverage": 0.913,
+    "duration": 1783.036,
+    "matched": 4439,
+    "total": 4862
+  },
+  {
+    "chapter": "capitolo-30",
+    "coverage": 0.934,
+    "duration": 1853.989,
+    "matched": 4800,
+    "total": 5138
+  },
+  {
+    "chapter": "capitolo-31",
+    "coverage": 0.906,
+    "duration": 1593.505,
+    "matched": 3908,
+    "total": 4312
+  },
+  {
+    "chapter": "capitolo-32",
+    "coverage": 0.926,
+    "duration": 1127.279,
+    "matched": 2977,
+    "total": 3214
+  },
+  {
+    "chapter": "capitolo-33",
+    "coverage": 0.927,
+    "duration": 1795.242,
+    "matched": 4688,
+    "total": 5055
+  },
+  {
+    "chapter": "capitolo-34",
+    "coverage": 0.942,
+    "duration": 1151.835,
+    "matched": 3056,
+    "total": 3244
+  },
+  {
+    "chapter": "capitolo-35",
+    "coverage": 0.908,
+    "duration": 1404.84,
+    "matched": 3608,
+    "total": 3975
+  },
+  {
+    "chapter": "capitolo-36",
+    "coverage": 0.911,
+    "duration": 1702.059,
+    "matched": 4237,
+    "total": 4651
+  },
+  {
+    "chapter": "capitolo-37",
+    "coverage": 0.918,
+    "duration": 1681.258,
+    "matched": 4398,
+    "total": 4789
+  },
+  {
+    "chapter": "capitolo-38",
+    "coverage": 0.935,
+    "duration": 1049.49,
+    "matched": 2781,
+    "total": 2973
+  },
+  {
+    "chapter": "capitolo-39",
+    "coverage": 0.926,
+    "duration": 1249.078,
+    "matched": 3171,
+    "total": 3426
+  },
+  {
+    "chapter": "capitolo-40",
+    "coverage": 0.922,
+    "duration": 867.97,
+    "matched": 2201,
+    "total": 2386
+  },
+  {
+    "chapter": "capitolo-41",
+    "coverage": 0.939,
+    "duration": 961.241,
+    "matched": 2488,
+    "total": 2651
+  }
+]
