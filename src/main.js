@@ -551,7 +551,15 @@ if(mode==='audio'){
 
  const shell=el('section',{className:'reading-shell audio-sync-shell'});
  const audioDock=el('section',{className:'rem-audio-dock',attrs:{hidden:'','aria-label':'Comandi audiolibro'}});
- render(audioDock,el('div',{className:'rem-reader-heading'},[heading(book.title,'UN LIBRO, TANTI MODI DI VIVERLO')]),...(episodeHeading?[episodeHeading]:[]),audioPicker,shell,finishControl(id),pathChange,quickSwitch);
+ const audioCredits=id==='anna-karenina'?el('p',{className:'rem-audio-credits'},[
+  'Audiolibro tratto da ',
+  el('a',{text:'Liber Liber',attrs:{href:'https://liberliber.it/autori/autori-t/lev-nikolaevic-tolstoj/anna-karenina-audiolibro/'}}),
+  '.',el('br'),
+  'Voce: Silvia Cecchini · Traduzione: Maria Bianca Luporini · Musica: Ivan Genesio.',el('br'),
+  'Licenza: ',
+  el('a',{text:'CC BY-NC-SA 4.0',attrs:{href:'https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it'}})
+ ]):null;
+ render(audioDock,el('div',{className:'rem-reader-heading'},[heading(book.title,'UN LIBRO, TANTI MODI DI VIVERLO')]),...(episodeHeading?[episodeHeading]:[]),audioPicker,shell,finishControl(id),pathChange,...(audioCredits?[audioCredits]:[]),quickSwitch);
  activeReaderTools=createReaderTools({focusOnly:true});activeReaderTools.mount(shell);
  const audioTools=shell.querySelector('.reader-tools-focus-only');
  audioTools.prepend(nav);

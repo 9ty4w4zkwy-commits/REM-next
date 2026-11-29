@@ -878,3 +878,11 @@ body.ebook-fullscreen-active .summary-shell .summary-page-frame.ebook-page-frame
 .rem-audio-dock .rem-podcast-transport{margin:2px 0}
 .rem-audio-dock .rem-podcast-transport .rem-podcast-play{height:54px}
 .rem-audio-dock .rem-podcast-volume input{height:28px}
+
+.rem-audio-credits{
+ margin:16px 0 0;
+ color:#aab8c9;
+ font-size:.6875rem;
+ line-height:1.45;
+}
+.rem-audio-credits a{color:inherit;text-decoration:underline}
