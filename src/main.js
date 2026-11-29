@@ -117,6 +117,7 @@ function restoreEpisodeProgress(book){
 
 /* Recap always uses completed story material before the selected episode; never the next episode's preview. */
 function episodeRecap(book,episode){
+ if(book.id==='metamorfosi-ovidio'){const units=allEpisodes(book);const index=units.findIndex(ep=>ep.id===episode.id);if(index<=0)return null;const parts=units.slice(Math.max(0,index-2),index).filter(ep=>ep.preview&&ep.recap).map(ep=>({title:ep.title,text:ep.recap}));if(parts.length)return parts;}
  if(book.id==='la-bella-estate'||book.id==='jekyll-hyde'||book.id==='delitto-e-castigo'){const units=allEpisodes(book);const index=units.findIndex(ep=>ep.id===episode.id);if(index<=0)return null;return units.slice(Math.max(0,index-2),index).filter(ep=>ep.recap).map(ep=>({title:ep.title,text:ep.recap}));}
  const currentChapterId=episode.chapterId||episode.id;
  const prior=allEpisodes(book).slice(0,allEpisodes(book).findIndex(ep=>ep.id===episode.id)).filter(ep=>(ep.chapterId||ep.id)!==currentChapterId);
@@ -492,7 +493,7 @@ function episodes(id,selectedSeason){
      completionToggle(book,item,true)
     ]),
     el('h3',{},[el('button',{className:'episode-title-open',text:ep.title||('Episodio '+(i+1)),onClick:()=>open('ebook'),attrs:{type:'button','aria-label':'Leggi '+(ep.title||('episodio '+(i+1)))}})]),
-    ...(ep.recap?[para(ep.recap,'episode-recap')]:book.previousEpisodes?[]:[para('Il recap di questo episodio sarà disponibile presto.','episode-recap')]),
+    ...(ep.preview?[para(ep.preview,'episode-recap')]:book.id==='metamorfosi-ovidio'?[]:ep.recap?[para(ep.recap,'episode-recap')]:book.previousEpisodes?[]:[para('Il recap di questo episodio sarà disponibile presto.','episode-recap')]),
     el('div',{className:'episode-meta'},[el('span',{text:Number.isFinite(ep.seconds)?Math.floor(ep.seconds/60)+' min '+String(Math.round(ep.seconds)%60).padStart(2,'0')+' s':ep.minutes?'circa '+ep.minutes+' min':'Durata da definire'}),...(isCurrent?[el('span',{className:'episode-current',text:'Sei qui'})]:[])]),
     el('div',{className:'episode-actions'},[
      button('Ebook',()=>open('ebook')),
