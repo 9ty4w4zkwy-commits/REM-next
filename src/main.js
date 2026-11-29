@@ -117,7 +117,7 @@ function restoreEpisodeProgress(book){
 
 /* Recap always uses completed story material before the selected episode; never the next episode's preview. */
 function episodeRecap(book,episode){
- if(book.id==='la-bella-estate'||book.id==='jekyll-hyde'){const units=allEpisodes(book);const index=units.findIndex(ep=>ep.id===episode.id);if(index<=0)return null;return units.slice(Math.max(0,index-2),index).filter(ep=>ep.recap).map(ep=>({title:ep.title,text:ep.recap}));}
+ if(book.id==='la-bella-estate'||book.id==='jekyll-hyde'||book.id==='delitto-e-castigo'){const units=allEpisodes(book);const index=units.findIndex(ep=>ep.id===episode.id);if(index<=0)return null;return units.slice(Math.max(0,index-2),index).filter(ep=>ep.recap).map(ep=>({title:ep.title,text:ep.recap}));}
  const currentChapterId=episode.chapterId||episode.id;
  const prior=allEpisodes(book).slice(0,allEpisodes(book).findIndex(ep=>ep.id===episode.id)).filter(ep=>(ep.chapterId||ep.id)!==currentChapterId);
  if(!prior.length)return null;
