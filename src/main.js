@@ -116,6 +116,7 @@ function restoreEpisodeProgress(book){
 }
 
 /* Recap always uses completed story material before the selected episode; never the next episode's preview. */
+function episodeDurationRange(ep){const duration=Number.isFinite(ep.seconds)&&ep.seconds>0?ep.seconds/60:Number.isFinite(ep.minutes)&&ep.minutes>0?ep.minutes:null;if(duration===null)return 'Durata da definire';const low=Math.max(1,Math.round(duration)-1);return low+'–'+(low+2)+' min';}
 function episodeRecap(book,episode){
  if(book.id==='metamorfosi-ovidio'){const units=allEpisodes(book);const index=units.findIndex(ep=>ep.id===episode.id);if(index<=0)return null;const parts=units.slice(Math.max(0,index-2),index).filter(ep=>ep.preview&&ep.recap).map(ep=>({title:ep.title,text:ep.recap}));if(parts.length)return parts;}
  if(book.id==='la-bella-estate'||book.id==='jekyll-hyde'||book.id==='delitto-e-castigo'||book.id==='giro-del-mondo'){const units=allEpisodes(book);const index=units.findIndex(ep=>ep.id===episode.id);if(index<=0)return null;return units.slice(Math.max(0,index-2),index).filter(ep=>ep.recap).map(ep=>({title:ep.title,text:ep.recap}));}
@@ -494,7 +495,7 @@ function episodes(id,selectedSeason){
     ]),
     el('h3',{},[el('button',{className:'episode-title-open',text:ep.title||('Episodio '+(i+1)),onClick:()=>open('ebook'),attrs:{type:'button','aria-label':'Leggi '+(ep.title||('episodio '+(i+1)))}})]),
     ...(ep.preview?[para(ep.preview,'episode-recap')]:book.id==='metamorfosi-ovidio'?[]:ep.recap?[para(ep.recap,'episode-recap')]:book.previousEpisodes?[]:[para('Il recap di questo episodio sarà disponibile presto.','episode-recap')]),
-    el('div',{className:'episode-meta'},[el('span',{text:Number.isFinite(ep.seconds)?Math.floor(ep.seconds/60)+' min '+String(Math.round(ep.seconds)%60).padStart(2,'0')+' s':Number.isFinite(ep.minutes)&&ep.minutes>0?Math.max(1,Math.floor(ep.minutes)-1)+'–'+(Math.ceil(ep.minutes)+1)+' min':'Durata da definire'}),...(isCurrent?[el('span',{className:'episode-current',text:'Sei qui'})]:[])]),
+    el('div',{className:'episode-meta'},[el('span',{text:episodeDurationRange(ep)}),...(isCurrent?[el('span',{className:'episode-current',text:'Sei qui'})]:[])]),
     el('div',{className:'episode-actions'},[
      button('Ebook',()=>open('ebook')),
      ...(chapterHasAudio(book,chapter)?[button('Audio',()=>open('audio'))]:[]),
