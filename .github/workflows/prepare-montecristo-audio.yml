@@ -56,7 +56,9 @@ jobs:
           nums=[number(c) for c in chapters]
           print('Marker chapter numbers:',nums)
           if nums!=list(range(50,118)):
-              raise SystemExit('Chapter labels do not independently confirm 50–117. No audio split performed.')
+              if any(n is not None and n!=50+i for i,n in enumerate(nums)):
+                  raise SystemExit('Explicit chapter labels conflict with expected sequence.')
+              print('::warning::Assigning chapters 50–117 by marker order; identity must be verified by Whisper before activation.')
           bounds=[float(c['start_time']) for c in chapters]+[float(chapters[-1]['end_time'])]
           assert all(0<=a<b<=duration+.1 for a,b in zip(bounds,bounds[1:])), 'Invalid chapter bounds'
           assert bounds[0]<=1 and abs(bounds[-1]-duration)<=2, 'Unexpected unassigned audio at start or end'
@@ -78,7 +80,7 @@ jobs:
                       actual=float(info['format']['duration'])
                       assert abs(actual-(end-start))<=1, f'Duration mismatch {name}'
                       assert any(s['codec_type']=='audio' for s in info['streams'])
-                      manifest.append({'chapter':n,'file':name,'start':start,'end':end,'duration':actual,'bytes':dest.stat().st_size,'sha256':hashlib.file_digest(dest.open('rb'),'sha256').hexdigest()})
+                      manifest.append({'chapter':n,'identity_verified':nums[i]==n,'marker_title':chapters[i].get('tags',{}).get('title',''),'file':name,'start':start,'end':end,'duration':actual,'bytes':dest.stat().st_size,'sha256':hashlib.file_digest(dest.open('rb'),'sha256').hexdigest()})
                       z.write(dest,name)
                       dest.unlink()
               with zipfile.ZipFile(zp) as z:
@@ -87,8 +89,126 @@ jobs:
           PY
       - uses: actions/upload-artifact@v4
         with:
-          name: montecristo-audio-batches
-          path: batches/
+          name: Montecristo_050-053
+          path: batches/Montecristo_050-053.zip
           compression-level: 0
+          retention-days: 3
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Montecristo_054-057
+          path: batches/Montecristo_054-057.zip
+          compression-level: 0
+          retention-days: 3
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Montecristo_058-061
+          path: batches/Montecristo_058-061.zip
+          compression-level: 0
+          retention-days: 3
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Montecristo_062-065
+          path: batches/Montecristo_062-065.zip
+          compression-level: 0
+          retention-days: 3
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Montecristo_066-069
+          path: batches/Montecristo_066-069.zip
+          compression-level: 0
+          retention-days: 3
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Montecristo_070-073
+          path: batches/Montecristo_070-073.zip
+          compression-level: 0
+          retention-days: 3
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Montecristo_074-077
+          path: batches/Montecristo_074-077.zip
+          compression-level: 0
+          retention-days: 3
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Montecristo_078-081
+          path: batches/Montecristo_078-081.zip
+          compression-level: 0
+          retention-days: 3
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Montecristo_082-085
+          path: batches/Montecristo_082-085.zip
+          compression-level: 0
+          retention-days: 3
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Montecristo_086-089
+          path: batches/Montecristo_086-089.zip
+          compression-level: 0
+          retention-days: 3
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Montecristo_090-093
+          path: batches/Montecristo_090-093.zip
+          compression-level: 0
+          retention-days: 3
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Montecristo_094-097
+          path: batches/Montecristo_094-097.zip
+          compression-level: 0
+          retention-days: 3
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Montecristo_098-101
+          path: batches/Montecristo_098-101.zip
+          compression-level: 0
+          retention-days: 3
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Montecristo_102-105
+          path: batches/Montecristo_102-105.zip
+          compression-level: 0
+          retention-days: 3
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Montecristo_106-109
+          path: batches/Montecristo_106-109.zip
+          compression-level: 0
+          retention-days: 3
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Montecristo_110-113
+          path: batches/Montecristo_110-113.zip
+          compression-level: 0
+          retention-days: 3
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Montecristo_114-117
+          path: batches/Montecristo_114-117.zip
+          compression-level: 0
+          retention-days: 3
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: montecristo-manifest
+          path: batches/manifest.json
           retention-days: 3
           if-no-files-found: error
