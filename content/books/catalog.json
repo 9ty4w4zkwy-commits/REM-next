@@ -3150,7 +3150,9 @@
               "end": 3529,
               "seconds": 208,
               "minutes": 3,
-              "title": "Da oceano a oceano"
+              "title": "Da oceano a oceano",
+              "preview": "La ferrovia transcontinentale apre ai viaggiatori la strada verso la costa atlantica.",
+              "recap": "Il racconto descrive la grande ferrovia americana e i suoi vagoni; Fogg e i compagni partono da Oakland."
             },
             {
               "id": "capitolo-26-micro-02",
@@ -3159,7 +3161,9 @@
               "end": 7175,
               "seconds": 205,
               "minutes": 3,
-              "title": "La corsa del Pacific Express"
+              "title": "La corsa del Pacific Express",
+              "preview": "Il Pacific Express attraversa i paesaggi montuosi della California.",
+              "recap": "Il treno attraversa la Sierra Nevada seguendo un percorso che asseconda la conformazione delle montagne."
             },
             {
               "id": "capitolo-26-micro-03",
@@ -3168,7 +3172,9 @@
               "end": 10954,
               "seconds": 211,
               "minutes": 4,
-              "title": "I bisonti sui binari"
+              "title": "I bisonti sui binari",
+              "preview": "Un ostacolo inatteso rallenta il viaggio attraverso il Nevada.",
+              "recap": "Una mandria di bisonti blocca temporaneamente il convoglio, che riprende la corsa verso lo Utah."
             },
             {
               "id": "capitolo-27-micro-01",
@@ -3177,7 +3183,9 @@
               "end": 4284,
               "seconds": 260,
               "minutes": 4,
-              "title": "Una conferenza in carrozza"
+              "title": "Una conferenza in carrozza",
+              "preview": "Un missionario invita i passeggeri ad ascoltare una conferenza.",
+              "recap": "Gambalesta assiste a una conferenza sulla storia del movimento mormone e del suo fondatore Joseph Smith."
             },
             {
               "id": "capitolo-27-micro-02",
@@ -3186,7 +3194,9 @@
               "end": 8503,
               "seconds": 247,
               "minutes": 4,
-              "title": "Gli ultimi ascoltatori"
+              "title": "Gli ultimi ascoltatori",
+              "preview": "La conferenza prosegue mentre l'uditorio si assottiglia.",
+              "recap": "Il missionario continua il suo racconto nonostante la progressiva partenza degli ascoltatori; Gambalesta rimane fino alle ultime battute."
             },
             {
               "id": "capitolo-27-micro-03",
@@ -3195,7 +3205,9 @@
               "end": 12655,
               "seconds": 236,
               "minutes": 4,
-              "title": "Una sosta a Ogden"
+              "title": "Una sosta a Ogden",
+              "preview": "Una lunga fermata permette ai viaggiatori di esplorare la regione del Gran Lago Salato.",
+              "recap": "Il gruppo visita Salt Lake City durante la sosta a Ogden; Gambalesta incontra poi un uomo che racconta di essere fuggito dalla propria moglie."
             },
             {
               "id": "capitolo-28-micro-01",
@@ -3204,7 +3216,9 @@
               "end": 4151,
               "seconds": 243,
               "minutes": 4,
-              "title": "La neve sui binari"
+              "title": "La neve sui binari",
+              "preview": "Il maltempo e un volto conosciuto suscitano nuove preoccupazioni.",
+              "recap": "Gambalesta teme ritardi dovuti alla neve; Auda riconosce il colonnello Proctor e chiede a Fix e Gambalesta di evitare un confronto con Fogg."
             },
             {
               "id": "capitolo-28-micro-02",
@@ -3213,7 +3227,9 @@
               "end": 8152,
               "seconds": 239,
               "minutes": 4,
-              "title": "Una partita in carrozza"
+              "title": "Una partita in carrozza",
+              "preview": "I compagni cercano di distrarre Fogg durante il viaggio.",
+              "recap": "Auda e Fix organizzano una partita a whist con Fogg per impedirgli di incontrare Proctor, mentre il treno attraversa le montagne."
             },
             {
               "id": "capitolo-28-micro-03",
@@ -3222,7 +3238,9 @@
               "end": 12212,
               "seconds": 232,
               "minutes": 4,
-              "title": "Un ponte pericolante"
+              "title": "Un ponte pericolante",
+              "preview": "Il convoglio si ferma davanti a un passaggio che sembra impraticabile.",
+              "recap": "Un ponte pericolante interrompe il viaggio; il macchinista Forster propone una soluzione rischiosa."
             },
             {
               "id": "capitolo-28-micro-04",
@@ -3231,7 +3249,9 @@
               "end": 15970,
               "seconds": 231,
               "minutes": 4,
-              "title": "La corsa sul ponte"
+              "title": "La corsa sul ponte",
+              "preview": "I passeggeri discutono la proposta del macchinista.",
+              "recap": "Il convoglio attraversa il ponte ad alta velocità; la struttura crolla subito dopo il passaggio del treno."
             }
           ]
         },
@@ -3246,7 +3266,9 @@
               "end": 4240,
               "seconds": 257,
               "minutes": 4,
-              "title": "Verso Fort Kearney"
+              "title": "Verso Fort Kearney",
+              "preview": "Il viaggio prosegue attraverso le pianure, ma una vecchia rivalità torna a farsi sentire.",
+              "recap": "Proctor interviene durante la partita a carte e provoca Fogg; Fix cerca di assumersi la responsabilità del confronto."
             },
             {
               "id": "capitolo-29-micro-02",
@@ -3255,7 +3277,9 @@
               "end": 8570,
               "seconds": 264,
               "minutes": 4,
-              "title": "Un duello sul treno"
+              "title": "Un duello sul treno",
+              "preview": "Fogg e Proctor intendono risolvere la loro disputa senza interrompere il viaggio.",
+              "recap": "Fogg e Proctor organizzano un duello in un vagone, mentre Auda e gli altri compagni attendono con apprensione."
             },
             {
               "id": "capitolo-29-micro-03",
@@ -3264,7 +3288,9 @@
               "end": 13112,
               "seconds": 262,
               "minutes": 4,
-              "title": "Fermare il convoglio"
+              "title": "Fermare il convoglio",
+              "preview": "Un improvviso pericolo sconvolge il convoglio e i suoi passeggeri.",
+              "recap": "L'attacco al treno interrompe il duello; Gambalesta riesce a far fermare il convoglio, ma risulta scomparso insieme ad altri due viaggiatori."
             },
             {
               "id": "capitolo-30-micro-01",
@@ -3273,7 +3299,9 @@
               "end": 4499,
               "seconds": 277,
               "minutes": 5,
-              "title": "Tre viaggiatori scomparsi"
+              "title": "Tre viaggiatori scomparsi",
+              "preview": "Dopo l'attacco, Fogg deve decidere come affrontare la scomparsa del domestico.",
+              "recap": "Fogg rinuncia a proseguire immediatamente e organizza con alcuni soldati una spedizione per ritrovare Gambalesta e gli altri dispersi."
             },
             {
               "id": "capitolo-30-micro-02",
@@ -3282,7 +3310,9 @@
               "end": 9101,
               "seconds": 271,
               "minutes": 5,
-              "title": "Fogg parte alla ricerca"
+              "title": "Fogg parte alla ricerca",
+              "preview": "Mentre Fogg è lontano, Auda e Fix attendono notizie alla stazione.",
+              "recap": "Auda ammira la generosità di Fogg; il treno viene rimesso in servizio, ma Fix esita ad abbandonare il viaggiatore."
             },
             {
               "id": "capitolo-30-micro-03",
@@ -3291,7 +3321,9 @@
               "end": 13598,
               "seconds": 267,
               "minutes": 4,
-              "title": "La lunga attesa a Fort Kearney"
+              "title": "La lunga attesa a Fort Kearney",
+              "preview": "Le ore passano e la stazione rimane teatro di un'attesa angosciante.",
+              "recap": "Fix e Auda aspettano tutta la notte; Fogg ritorna con Gambalesta e gli altri prigionieri liberati, ma il treno è ormai partito."
             },
             {
               "id": "capitolo-31-micro-01",
@@ -3300,7 +3332,9 @@
               "end": 3725,
               "seconds": 225,
               "minutes": 4,
-              "title": "Una slitta a vela"
+              "title": "Una slitta a vela",
+              "preview": "Il ritardo accumulato impone di trovare un mezzo di trasporto alternativo.",
+              "recap": "Fix suggerisce di ricorrere alla slitta a vela di Mudge per raggiungere Omaha senza attendere il prossimo treno."
             },
             {
               "id": "capitolo-31-micro-02",
@@ -3309,7 +3343,9 @@
               "end": 7602,
               "seconds": 221,
               "minutes": 4,
-              "title": "A tutta velocità sul ghiaccio"
+              "title": "A tutta velocità sul ghiaccio",
+              "preview": "I viaggiatori attraversano la pianura innevata a bordo di una slitta spinta dal vento.",
+              "recap": "La slitta corre sulla neve verso Omaha; Gambalesta riflette sul sacrificio compiuto dal padrone per salvarlo."
             },
             {
               "id": "capitolo-31-micro-03",
@@ -3318,7 +3354,9 @@
               "end": 11567,
               "seconds": 230,
               "minutes": 4,
-              "title": "L’ultimo tratto verso Omaha"
+              "title": "L’ultimo tratto verso Omaha",
+              "preview": "La corsa verso Omaha lascia ancora aperta la possibilità di raggiungere l'Atlantico.",
+              "recap": "Il gruppo raggiunge Omaha e prosegue in treno fino a New York, dove scopre che il China è partito da quarantacinque minuti."
             },
             {
               "id": "capitolo-32-micro-01",
@@ -3327,7 +3365,9 @@
               "end": 3786,
               "seconds": 221,
               "minutes": 4,
-              "title": "Il China è già partito"
+              "title": "Il China è già partito",
+              "preview": "La partenza del China sembra compromettere l'ultima coincidenza.",
+              "recap": "Fogg rassicura Gambalesta e, il mattino seguente, individua nel porto una nave mercantile pronta a salpare."
             },
             {
               "id": "capitolo-32-micro-02",
@@ -3336,7 +3376,9 @@
               "end": 7321,
               "seconds": 206,
               "minutes": 3,
-              "title": "Una proposta al capitano Speedy"
+              "title": "Una proposta al capitano Speedy",
+              "preview": "Fogg cerca di convincere il capitano di una nave mercantile ad accoglierlo a bordo.",
+              "recap": "Il capitano Speedy rifiuta di dirigersi a Liverpool, ma accetta di trasportare Fogg e i compagni fino a Bordeaux dietro un compenso elevato."
             }
           ]
         },
@@ -3351,7 +3393,9 @@
               "end": 4002,
               "seconds": 235,
               "minutes": 4,
-              "title": "Una nuova rotta per l’Henrietta"
+              "title": "Una nuova rotta per l’Henrietta",
+              "preview": "L'Henrietta lascia New York, ma Fogg ha in mente una destinazione diversa.",
+              "recap": "Fogg assume il controllo dell'Henrietta e modifica la rotta verso Liverpool; Fix comincia a dubitare delle intenzioni del viaggiatore."
             },
             {
               "id": "capitolo-33-micro-02",
@@ -3360,7 +3404,9 @@
               "end": 7759,
               "seconds": 222,
               "minutes": 4,
-              "title": "Speedy nella sua cabina"
+              "title": "Speedy nella sua cabina",
+              "preview": "La traversata dell'Atlantico procede fra tensioni e condizioni meteorologiche difficili.",
+              "recap": "Speedy rimane confinato nella cabina, mentre il vento contrario e il consumo di carbone minacciano il viaggio."
             },
             {
               "id": "capitolo-33-micro-03",
@@ -3369,7 +3415,9 @@
               "end": 11681,
               "seconds": 229,
               "minutes": 4,
-              "title": "Il prezzo del combustibile"
+              "title": "Il prezzo del combustibile",
+              "preview": "Le riserve di combustibile stanno per esaurirsi e Fogg cerca una soluzione.",
+              "recap": "Fogg acquista l'Henrietta dal capitano Speedy per poter utilizzare le parti in legno della nave come combustibile."
             },
             {
               "id": "capitolo-33-micro-04",
@@ -3378,7 +3426,9 @@
               "end": 15647,
               "seconds": 229,
               "minutes": 4,
-              "title": "Una deviazione per Queenstown"
+              "title": "Una deviazione per Queenstown",
+              "preview": "Fogg cerca di sfruttare un'ultima possibilità per raggiungere l'Inghilterra.",
+              "recap": "Fogg raggiunge Queenstown e prosegue verso Liverpool, dove Fix finalmente esegue il mandato d'arresto."
             },
             {
               "id": "capitolo-34-micro-01",
@@ -3387,7 +3437,9 @@
               "end": 3110,
               "seconds": 188,
               "minutes": 3,
-              "title": "Nella guardina della dogana"
+              "title": "Nella guardina della dogana",
+              "preview": "Fogg si trova trattenuto a Liverpool proprio quando ogni minuto è decisivo.",
+              "recap": "Fogg viene rinchiuso nella dogana di Liverpool; Auda e Gambalesta sono sconvolti, mentre lui osserva in silenzio il proprio orologio."
             },
             {
               "id": "capitolo-34-micro-02",
@@ -3396,7 +3448,9 @@
               "end": 6218,
               "seconds": 187,
               "minutes": 3,
-              "title": "Una corsa verso Londra"
+              "title": "Una corsa verso Londra",
+              "preview": "Una notizia inattesa può cambiare la situazione del viaggiatore.",
+              "recap": "Fix scopre che il vero ladro è stato arrestato e libera Fogg; questi raggiunge Londra con un treno speciale, credendo di essere arrivato dieci minuti troppo tardi."
             },
             {
               "id": "capitolo-35-micro-01",
@@ -3405,7 +3459,9 @@
               "end": 4937,
               "seconds": 290,
               "minutes": 5,
-              "title": "Il mattino a Savile Row"
+              "title": "Il mattino a Savile Row",
+              "preview": "Fogg torna nella sua casa di Savile Row e cerca di sistemare i propri affari.",
+              "recap": "Convinto di aver perso la scommessa, Fogg si ritira in casa e valuta le conseguenze economiche del viaggio."
             },
             {
               "id": "capitolo-35-micro-02",
@@ -3414,7 +3470,9 @@
               "end": 9739,
               "seconds": 288,
               "minutes": 5,
-              "title": "Auda prende la parola"
+              "title": "Auda prende la parola",
+              "preview": "Auda desidera parlare a Fogg del loro futuro.",
+              "recap": "Auda propone a Fogg di sposarla e lui le dichiara il proprio amore; Gambalesta viene mandato a organizzare il matrimonio per il giorno seguente."
             },
             {
               "id": "capitolo-36-micro-01",
@@ -3423,7 +3481,9 @@
               "end": 3549,
               "seconds": 215,
               "minutes": 4,
-              "title": "Il Reform Club aspetta"
+              "title": "Il Reform Club aspetta",
+              "preview": "Al Reform Club i soci attendono di conoscere l'esito della scommessa.",
+              "recap": "La cattura del vero ladro riabilita Fogg presso l'opinione pubblica; i soci del Reform Club si riuniscono in attesa della scadenza."
             },
             {
               "id": "capitolo-36-micro-02",
@@ -3432,7 +3492,9 @@
               "end": 7051,
               "seconds": 208,
               "minutes": 3,
-              "title": "Gli ultimi secondi"
+              "title": "Gli ultimi secondi",
+              "preview": "Gli amici di Fogg osservano l'orologio mentre si avvicina il termine della scommessa.",
+              "recap": "All'ultimo istante prima della scadenza, Fogg compare al Reform Club e vince la scommessa."
             },
             {
               "id": "capitolo-37-micro-01",
@@ -3441,7 +3503,9 @@
               "end": 2883,
               "seconds": 180,
               "minutes": 3,
-              "title": "Fogg sulla soglia"
+              "title": "Fogg sulla soglia",
+              "preview": "Il racconto torna agli ultimi momenti trascorsi nella casa di Savile Row.",
+              "recap": "Gambalesta scopre che è ancora sabato e avverte Fogg, che raggiunge in tempo il Reform Club; viaggiando verso est, i viaggiatori hanno guadagnato un giorno."
             },
             {
               "id": "capitolo-37-micro-02",
@@ -3450,7 +3514,9 @@
               "end": 5757,
               "seconds": 176,
               "minutes": 3,
-              "title": "Il giorno che mancava"
+              "title": "Il giorno che mancava",
+              "preview": "L'impresa si è conclusa e Fogg può finalmente fare i conti con ciò che il viaggio gli ha lasciato.",
+              "recap": "Il racconto spiega il giorno guadagnato; Fogg divide il modesto guadagno della scommessa, sposa Auda e trova nel loro amore la vera ricompensa del viaggio."
             }
           ]
         }
