@@ -2368,6 +2368,7 @@ html body.ebook-fullscreen-active .ebook-reading-shell>.rem-immersive-toolbar>.r
 html body.ebook-fullscreen-active .ebook-reading-shell>.rem-immersive-toolbar>.rem-toolbar-highlighter[aria-pressed="true"]{
  background:transparent!important;background-color:transparent!important;border:1px solid transparent!important;outline:none!important;box-shadow:none!important;color:#F2B8C6!important;
 }
-html body.ebook-fullscreen-active .ebook-reading-shell>.rem-immersive-toolbar>.rem-toolbar-highlighter[aria-pressed="true"] svg{fill:#F2B8C6!important;stroke:#0B1322!important;filter:drop-shadow(0 0 1px #F2B8C6)}
+html body.ebook-fullscreen-active .ebook-reading-shell>.rem-immersive-toolbar>.rem-toolbar-highlighter[aria-pressed="true"]{border:1.5px solid #F2B8C6!important}
+html body.ebook-fullscreen-active .ebook-reading-shell>.rem-immersive-toolbar>.rem-toolbar-highlighter[aria-pressed="true"] svg{fill:none!important;stroke:#F2B8C6!important;filter:none!important}
 html body.ebook-fullscreen-active .ebook-reading-shell>.rem-immersive-toolbar>.rem-toolbar-highlighter[aria-pressed="true"] svg path{stroke:#F2B8C6!important}
 html body.ebook-fullscreen-active .ebook-reading-shell>.rem-immersive-toolbar>.rem-toolbar-highlighter:focus-visible{outline:2px solid #F2B8C6!important}
