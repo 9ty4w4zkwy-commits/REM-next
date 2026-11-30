@@ -13362,61 +13362,81 @@
           "id": "capitolo-131",
           "title": "Parte quinta · Capitolo VII",
           "file": "capitolo-131.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-131.mp3"
         },
         {
           "id": "capitolo-132",
           "title": "Parte quinta · Capitolo VIII",
           "file": "capitolo-132.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-132.mp3"
         },
         {
           "id": "capitolo-133",
           "title": "Parte quinta · Capitolo IX",
           "file": "capitolo-133.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-133.mp3"
         },
         {
           "id": "capitolo-134",
           "title": "Parte quinta · Capitolo X",
           "file": "capitolo-134.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-134.mp3"
         },
         {
           "id": "capitolo-135",
           "title": "Parte quinta · Capitolo XI",
           "file": "capitolo-135.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-135.mp3"
         },
         {
           "id": "capitolo-136",
           "title": "Parte quinta · Capitolo XII",
           "file": "capitolo-136.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-136.mp3"
         },
         {
           "id": "capitolo-137",
           "title": "Parte quinta · Capitolo XIII",
           "file": "capitolo-137.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-137.mp3"
         },
         {
           "id": "capitolo-138",
           "title": "Parte quinta · Capitolo XIV",
           "file": "capitolo-138.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-138.mp3"
         },
         {
           "id": "capitolo-139",
           "title": "Parte quinta · Capitolo XV",
           "file": "capitolo-139.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-139.mp3"
         },
         {
           "id": "capitolo-140",
           "title": "Parte quinta · Capitolo XVI",
           "file": "capitolo-140.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-140.mp3"
         },
         {
           "id": "capitolo-141",
@@ -16745,6 +16765,188 @@
               "minutes": 5,
               "preview": "Il rito nuziale prosegue tra preghiere, canti e gesti simbolici.",
               "recap": "Kitty e Levin ricevono le corone, concludono la cerimonia e si baciano come marito e moglie. Dopo il pranzo partono per la campagna."
+            },
+            {
+              "id": "capitolo-131-parte-01",
+              "chapterId": "capitolo-131",
+              "title": "Un incontro in Italia",
+              "start": 0,
+              "end": 5329,
+              "part": 0,
+              "parts": 2,
+              "seconds": 354.2,
+              "durationSeconds": 354.2,
+              "minutes": 6,
+              "preview": "Anna e Vronskij si stabiliscono in una cittadina italiana dopo mesi di viaggio.",
+              "recap": "Vronskij incontra Golenišcev, un vecchio conoscente, e valuta con sollievo il suo atteggiamento verso la situazione della coppia."
+            },
+            {
+              "id": "capitolo-131-parte-02",
+              "chapterId": "capitolo-131",
+              "title": "Una nuova compagnia",
+              "start": 5329,
+              "end": 11207,
+              "part": 1,
+              "parts": 2,
+              "seconds": 375.58,
+              "durationSeconds": 375.58,
+              "minutes": 6,
+              "preview": "Vronskij presenta Golenišcev ad Anna.",
+              "recap": "Anna accoglie cordialmente il nuovo conoscente. I tre visitano la casa presa in affitto e discutono della passione di Vronskij per la pittura."
+            },
+            {
+              "id": "capitolo-132-parte-01",
+              "chapterId": "capitolo-132",
+              "title": "Due modi di essere felici",
+              "start": 0,
+              "end": 7287,
+              "part": 0,
+              "parts": 1,
+              "seconds": 499.46,
+              "durationSeconds": 499.46,
+              "minutes": 8,
+              "preview": "La nuova vita all’estero offre ad Anna e Vronskij occasioni di libertà.",
+              "recap": "Anna assapora la felicità ritrovata, mentre Vronskij scopre che il suo desiderio appagato non basta a riempirgli la vita e si dedica alla pittura."
+            },
+            {
+              "id": "capitolo-133-parte-01",
+              "chapterId": "capitolo-133",
+              "title": "Alla ricerca di un pittore",
+              "start": 0,
+              "end": 6710,
+              "part": 0,
+              "parts": 1,
+              "seconds": 435.38,
+              "durationSeconds": 435.38,
+              "minutes": 7,
+              "preview": "Nel palazzo italiano la conversazione si sposta sull’arte.",
+              "recap": "Golenišcev parla del pittore Michajlov e delle sue idee; Vronskij pensa di commissionargli un ritratto e Anna propone di visitare il suo studio."
+            },
+            {
+              "id": "capitolo-134-parte-01",
+              "chapterId": "capitolo-134",
+              "title": "Dietro la porta dello studio",
+              "start": 0,
+              "end": 5562,
+              "part": 0,
+              "parts": 1,
+              "seconds": 371.64,
+              "durationSeconds": 371.64,
+              "minutes": 6,
+              "preview": "Michajlov è immerso nel lavoro quando riceve i biglietti dei visitatori.",
+              "recap": "Il pittore affronta le preoccupazioni domestiche e vive con inquietudine l’attesa del giudizio degli ospiti, che infine accoglie nel suo studio."
+            },
+            {
+              "id": "capitolo-135-parte-01",
+              "chapterId": "capitolo-135",
+              "title": "Cristo davanti a Pilato",
+              "start": 0,
+              "end": 5557,
+              "part": 0,
+              "parts": 2,
+              "seconds": 369.56,
+              "durationSeconds": 369.56,
+              "minutes": 6,
+              "preview": "Michajlov mostra ai visitatori il quadro a cui sta lavorando.",
+              "recap": "Gli ospiti osservano il dipinto e Golenišcev esprime il proprio giudizio sulla figura di Pilato, suscitando una forte emozione nel pittore."
+            },
+            {
+              "id": "capitolo-135-parte-02",
+              "chapterId": "capitolo-135",
+              "title": "Il senso dell’arte",
+              "start": 5557,
+              "end": 11520,
+              "part": 1,
+              "parts": 2,
+              "seconds": 380.15,
+              "durationSeconds": 380.15,
+              "minutes": 6,
+              "preview": "Il giudizio dei visitatori apre una discussione sulla pittura.",
+              "recap": "Michajlov ascolta le osservazioni sulla tecnica e sulla rappresentazione di Cristo, senza riuscire a difendere pienamente la propria concezione artistica."
+            },
+            {
+              "id": "capitolo-136-parte-01",
+              "chapterId": "capitolo-136",
+              "title": "Gli occhi dell’artista",
+              "start": 0,
+              "end": 4280,
+              "part": 0,
+              "parts": 1,
+              "seconds": 308.79,
+              "durationSeconds": 308.79,
+              "minutes": 5,
+              "preview": "Anna e Vronskij si soffermano su un altro quadro di Michajlov.",
+              "recap": "Gli ospiti ammirano il quadro dei ragazzi e Vronskij desidera acquistarlo. Rimasto solo, Michajlov torna al proprio lavoro e riscopre la gioia dell’ispirazione."
+            },
+            {
+              "id": "capitolo-137-parte-01",
+              "chapterId": "capitolo-137",
+              "title": "Il ritratto di Anna",
+              "start": 0,
+              "end": 5977,
+              "part": 0,
+              "parts": 1,
+              "seconds": 418.43,
+              "durationSeconds": 418.43,
+              "minutes": 7,
+              "preview": "Michajlov accetta di dipingere Anna e inizia le sedute.",
+              "recap": "Il ritratto colpisce tutti per la sua bellezza. Vronskij abbandona progressivamente la pittura e la coppia decide di tornare in Russia."
+            },
+            {
+              "id": "capitolo-138-parte-01",
+              "chapterId": "capitolo-138",
+              "title": "La felicità quotidiana",
+              "start": 0,
+              "end": 4961,
+              "part": 0,
+              "parts": 2,
+              "seconds": 342.24,
+              "durationSeconds": 342.24,
+              "minutes": 6,
+              "preview": "Dopo tre mesi di matrimonio, Levin confronta la realtà con le proprie aspettative.",
+              "recap": "Levin scopre una felicità diversa da quella immaginata e fatica a comprendere l’entusiasmo di Kitty per l’organizzazione della loro casa."
+            },
+            {
+              "id": "capitolo-138-parte-02",
+              "chapterId": "capitolo-138",
+              "title": "Imparare a vivere insieme",
+              "start": 4961,
+              "end": 9630,
+              "part": 1,
+              "parts": 2,
+              "seconds": 308.29,
+              "durationSeconds": 308.29,
+              "minutes": 5,
+              "preview": "La convivenza mette alla prova le aspettative dei due sposi.",
+              "recap": "Levin ricorda il primo litigio e le incomprensioni della luna di miele. Soltanto nel terzo mese la vita comune comincia a diventare più serena."
+            },
+            {
+              "id": "capitolo-139-parte-01",
+              "chapterId": "capitolo-139",
+              "title": "Amore e indipendenza",
+              "start": 0,
+              "end": 8601,
+              "part": 0,
+              "parts": 1,
+              "seconds": 588.72,
+              "durationSeconds": 588.72,
+              "minutes": 10,
+              "preview": "Kitty e Levin trascorrono insieme un momento tranquillo nella loro casa di campagna.",
+              "recap": "La tenerezza della coppia si intreccia con le inquietudini di Levin, che teme di trascurare il lavoro e fatica a comprendere le aspirazioni della moglie."
+            },
+            {
+              "id": "capitolo-140-parte-01",
+              "chapterId": "capitolo-140",
+              "title": "Una notizia inattesa",
+              "start": 0,
+              "end": 6345,
+              "part": 0,
+              "parts": 1,
+              "seconds": 429.58,
+              "durationSeconds": 429.58,
+              "minutes": 7,
+              "preview": "La quotidianità domestica viene interrotta dall’arrivo della posta.",
+              "recap": "Levin apprende che il fratello Nikolaj sta morendo. Kitty insiste per accompagnarlo e, dopo un doloroso litigio, i due decidono di partire insieme."
             }
           ]
         }
