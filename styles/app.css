@@ -2290,3 +2290,26 @@ html body .ebook-reading-shell .ebook-inline-switches{
  display:flex;gap:10px;justify-content:center;flex-wrap:wrap;
 }
 html body.ebook-fullscreen-active .ebook-reading-shell .ebook-inline-switches{display:none!important}
+
+/* Integrated pink highlighter, standard and immersive reading toolbars. */
+html body .ebook-reading-shell .rem-toolbar-highlighter{
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ flex:0 1 36px;min-width:30px!important;width:36px;height:40px;min-height:40px!important;
+ padding:0!important;border-radius:10px!important;
+ background:#22364D!important;border:1px solid #F2B8C6!important;color:#F2B8C6!important;
+ box-shadow:none!important;touch-action:manipulation;
+}
+html body .ebook-reading-shell .rem-toolbar-highlighter[aria-pressed="true"]{
+ background:#F2B8C6!important;color:#0B1322!important;border-color:#F2B8C6!important;outline:none!important;
+}
+html body .ebook-reading-shell .rem-toolbar-highlighter svg{width:24px!important;height:24px!important;stroke:currentColor!important;flex-shrink:0}
+html body .ebook-reading-shell .reader-tools-row:has(.rem-toolbar-highlighter){flex-wrap:wrap!important;gap:6px}
+html body.ebook-fullscreen-active .ebook-reading-shell .rem-immersive-toolbar>.rem-toolbar-highlighter{
+ flex:1 1 0!important;min-width:0!important;max-width:40px!important;width:auto!important;
+}
+html body.ebook-fullscreen-active .ebook-reading-shell .rem-immersive-toolbar>.rem-toolbar-highlighter svg{width:21px!important;height:21px!important}
+@media(max-width:420px){
+ html body.ebook-fullscreen-active .ebook-reading-shell>.rem-immersive-toolbar{gap:2px!important;padding-left:5px!important;padding-right:5px!important}
+ html body.ebook-fullscreen-active .ebook-reading-shell .rem-immersive-tool.rem-immersive-arrow{flex-basis:36px!important;max-width:36px!important}
+ html body.ebook-fullscreen-active .ebook-reading-shell .rem-immersive-tool svg{max-width:21px!important}
+}
