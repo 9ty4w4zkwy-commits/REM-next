@@ -2354,5 +2354,20 @@ html body .ebook-reading-shell .reader-tools-row>:is(.reader-theme-button,.reade
  display:flex!important;align-items:center!important;justify-content:center!important;height:32px!important;width:32px!important;line-height:1!important;
 }
 html body .ebook-reading-shell .reader-tools-row>:is(.reader-theme-button,.reader-focus-button)>span:last-child{line-height:18px!important;height:18px!important;margin:0!important}
-html body .ebook-reading-shell .reader-tools-row .reader-focus-vector svg{width:32px!important;height:32px!important;display:block}
-html body.ebook-fullscreen-active .ebook-reading-shell .rem-immersive-toolbar>button[aria-label="Timer Focus"] svg{width:30px!important;height:30px!important;max-width:30px!important}
+html body .ebook-reading-shell .reader-tools-row .reader-focus-vector svg{width:26px!important;height:26px!important;display:block}
+html body.ebook-fullscreen-active .ebook-reading-shell .rem-immersive-toolbar>button[aria-label="Timer Focus"] svg{width:25px!important;height:25px!important;max-width:25px!important}
+
+/* Evenly distributed immersive controls; pen uses icon-only active state. */
+html body.ebook-fullscreen-active .ebook-reading-shell>.rem-immersive-toolbar{
+ display:flex!important;justify-content:space-between!important;gap:3px!important;padding-left:6px!important;padding-right:6px!important;
+}
+html body.ebook-fullscreen-active .ebook-reading-shell>.rem-immersive-toolbar>.rem-immersive-tool{
+ flex:1 1 0!important;min-width:0!important;max-width:none!important;width:auto!important;box-sizing:border-box!important;
+}
+html body.ebook-fullscreen-active .ebook-reading-shell>.rem-immersive-toolbar>.rem-toolbar-highlighter,
+html body.ebook-fullscreen-active .ebook-reading-shell>.rem-immersive-toolbar>.rem-toolbar-highlighter[aria-pressed="true"]{
+ background:transparent!important;background-color:transparent!important;border:1px solid transparent!important;outline:none!important;box-shadow:none!important;color:#F2B8C6!important;
+}
+html body.ebook-fullscreen-active .ebook-reading-shell>.rem-immersive-toolbar>.rem-toolbar-highlighter[aria-pressed="true"] svg{fill:#F2B8C6!important;stroke:#0B1322!important;filter:drop-shadow(0 0 1px #F2B8C6)}
+html body.ebook-fullscreen-active .ebook-reading-shell>.rem-immersive-toolbar>.rem-toolbar-highlighter[aria-pressed="true"] svg path{stroke:#F2B8C6!important}
+html body.ebook-fullscreen-active .ebook-reading-shell>.rem-immersive-toolbar>.rem-toolbar-highlighter:focus-visible{outline:2px solid #F2B8C6!important}
