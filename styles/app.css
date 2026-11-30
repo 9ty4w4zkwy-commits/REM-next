@@ -2229,3 +2229,32 @@ body.ebook-fullscreen-active .reader-focus-overlay{z-index:10020!important}
 html body.ebook-fullscreen-active .ebook-reading-shell.rem-immersive-controls-open > .reader-focus-active:not([hidden]){
  display:flex!important;position:absolute;left:8px;right:8px;bottom:calc(env(safe-area-inset-bottom,0px) + 70px);z-index:13;margin:0;
 }
+
+/* Pink highlighter redesign: appearance only; existing placement and actions unchanged. */
+html body .ebook-reading-shell>.rem-floating-highlighter,
+html body.ebook-fullscreen-active .ebook-reading-shell>.rem-floating-highlighter{
+ border-radius:10px!important;
+}
+html body .ebook-reading-shell .rem-floating-highlighter[aria-pressed="false"],
+html body.ebook-fullscreen-active .ebook-reading-shell>.rem-floating-highlighter[aria-pressed="false"]{
+ background:#22364D!important;background-color:#22364D!important;
+ border:1px solid #435A70!important;color:#F2B8C6!important;
+}
+html body .ebook-reading-shell .rem-floating-highlighter[aria-pressed="false"] svg,
+html body.ebook-fullscreen-active .ebook-reading-shell>.rem-floating-highlighter[aria-pressed="false"] svg{
+ color:#F2B8C6!important;stroke:#F2B8C6!important;
+}
+html body .ebook-reading-shell .rem-floating-highlighter[aria-pressed="true"],
+html body.ebook-fullscreen-active .ebook-reading-shell>.rem-floating-highlighter[aria-pressed="true"],
+html body .ebook-reading-shell.rem-highlighter-on .rem-floating-highlighter[aria-pressed="true"]{
+ background:#F2B8C6!important;background-color:#F2B8C6!important;
+ border:1px solid #F2B8C6!important;color:#0B1322!important;
+}
+html body .ebook-reading-shell .rem-floating-highlighter[aria-pressed="true"] svg,
+html body.ebook-fullscreen-active .ebook-reading-shell>.rem-floating-highlighter[aria-pressed="true"] svg{
+ color:#0B1322!important;stroke:#0B1322!important;
+}
+html body .ebook-reading-shell>.rem-floating-highlighter svg,
+html body.ebook-fullscreen-active .ebook-reading-shell>.rem-floating-highlighter svg{
+ width:23px!important;height:23px!important;
+}
