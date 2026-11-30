@@ -13658,61 +13658,81 @@
           "id": "capitolo-168",
           "title": "Parte sesta · Capitolo XI",
           "file": "capitolo-168.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-168.mp3"
         },
         {
           "id": "capitolo-169",
           "title": "Parte sesta · Capitolo XII",
           "file": "capitolo-169.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-169.mp3"
         },
         {
           "id": "capitolo-170",
           "title": "Parte sesta · Capitolo XIII",
           "file": "capitolo-170.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-170.mp3"
         },
         {
           "id": "capitolo-171",
           "title": "Parte sesta · Capitolo XIV",
           "file": "capitolo-171.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-171.mp3"
         },
         {
           "id": "capitolo-172",
           "title": "Parte sesta · Capitolo XV",
           "file": "capitolo-172.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-172.mp3"
         },
         {
           "id": "capitolo-173",
           "title": "Parte sesta · Capitolo XVI",
           "file": "capitolo-173.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-173.mp3"
         },
         {
           "id": "capitolo-174",
           "title": "Parte sesta · Capitolo XVII",
           "file": "capitolo-174.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-174.mp3"
         },
         {
           "id": "capitolo-175",
           "title": "Parte sesta · Capitolo XVIII",
           "file": "capitolo-175.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-175.mp3"
         },
         {
           "id": "capitolo-176",
           "title": "Parte sesta · Capitolo XIX",
           "file": "capitolo-176.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-176.mp3"
         },
         {
           "id": "capitolo-177",
           "title": "Parte sesta · Capitolo XX",
           "file": "capitolo-177.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-177.mp3"
         },
         {
           "id": "capitolo-178",
@@ -17539,6 +17559,258 @@
               "minutes": 6,
               "preview": "La caccia continua tra la fatica e la crescente irritazione di Levin.",
               "recap": "Veslovskij accetta l’invito dei contadini a fermarsi, mentre Levin continua a cacciare senza successo soddisfacente. Alla fine incontra Stiva, che ha ottenuto risultati migliori."
+            },
+            {
+              "id": "capitolo-168-parte-01",
+              "chapterId": "capitolo-168",
+              "title": "Il prezzo della ricchezza",
+              "start": 0,
+              "end": 6889,
+              "part": 0,
+              "parts": 2,
+              "seconds": 439.62,
+              "durationSeconds": 439.62,
+              "minutes": 7,
+              "preview": "I tre amici si ritrovano nell’alloggio dei contadini dopo la caccia.",
+              "recap": "Levin discute con Stiva e Veslovskij della ricchezza, del lavoro e delle disuguaglianze, cercando di conciliare le proprie convinzioni con i doveri verso la terra e la famiglia."
+            },
+            {
+              "id": "capitolo-168-parte-02",
+              "chapterId": "capitolo-168",
+              "title": "Una notte di discussioni",
+              "start": 6889,
+              "end": 12758,
+              "part": 1,
+              "parts": 2,
+              "seconds": 412.97,
+              "durationSeconds": 412.97,
+              "minutes": 7,
+              "preview": "La conversazione prosegue mentre fuori si anima la notte.",
+              "recap": "Veslovskij e Stiva cercano divertimento nel villaggio; Levin riflette ancora sulle obiezioni dell’amico e sul proprio rapporto con Kitty, prima di addormentarsi."
+            },
+            {
+              "id": "capitolo-169-parte-01",
+              "chapterId": "capitolo-169",
+              "title": "Prima del sorgere del sole",
+              "start": 0,
+              "end": 3453,
+              "part": 0,
+              "parts": 2,
+              "seconds": 249.18,
+              "durationSeconds": 249.18,
+              "minutes": 4,
+              "preview": "Levin si sveglia all’alba e cerca di partire per la caccia.",
+              "recap": "Non riuscendo a svegliare i compagni, Levin parte con Laska e raggiunge la palude nella quiete del mattino."
+            },
+            {
+              "id": "capitolo-169-parte-02",
+              "chapterId": "capitolo-169",
+              "title": "L’intesa con Laska",
+              "start": 3453,
+              "end": 9299,
+              "part": 1,
+              "parts": 2,
+              "seconds": 379.22,
+              "durationSeconds": 379.22,
+              "minutes": 6,
+              "preview": "Nella palude, Laska segue le tracce degli uccelli.",
+              "recap": "La caccia procede felicemente grazie all’intesa tra Levin e il cane. Il paesaggio si illumina e un ragazzo assiste ammirato ai successi del cacciatore."
+            },
+            {
+              "id": "capitolo-170-parte-01",
+              "chapterId": "capitolo-170",
+              "title": "Il ritorno a casa",
+              "start": 0,
+              "end": 4295,
+              "part": 0,
+              "parts": 1,
+              "seconds": 300.15,
+              "durationSeconds": 300.15,
+              "minutes": 5,
+              "preview": "Levin rientra dalla caccia soddisfatto e affamato.",
+              "recap": "Un biglietto di Kitty e il buon esito della caccia lo rallegrano. Superato il disappunto per le provviste consumate, torna a casa con i compagni in piena cordialità."
+            },
+            {
+              "id": "capitolo-171-parte-01",
+              "chapterId": "capitolo-171",
+              "title": "Il turbamento di Levin",
+              "start": 0,
+              "end": 4698,
+              "part": 0,
+              "parts": 2,
+              "seconds": 308.6,
+              "durationSeconds": 308.6,
+              "minutes": 5,
+              "preview": "La mattina dopo la caccia, Levin trascorre del tempo con il suo ospite.",
+              "recap": "La principessa discute con Levin del trasferimento a Mosca per il parto. Intanto gli atteggiamenti di Veslovskij verso Kitty risvegliano la gelosia del marito."
+            },
+            {
+              "id": "capitolo-171-parte-02",
+              "chapterId": "capitolo-171",
+              "title": "Una panchina nel giardino",
+              "start": 4698,
+              "end": 8726,
+              "part": 1,
+              "parts": 2,
+              "seconds": 260.92,
+              "durationSeconds": 260.92,
+              "minutes": 4,
+              "preview": "Kitty cerca un momento per parlare a suo marito.",
+              "recap": "Kitty e Levin si spiegano in giardino. Lei riconosce il tono sconveniente dell’ospite ma respinge ogni colpa; i due ritrovano la serenità."
+            },
+            {
+              "id": "capitolo-172-parte-01",
+              "chapterId": "capitolo-172",
+              "title": "La decisione di Levin",
+              "start": 0,
+              "end": 3384,
+              "part": 0,
+              "parts": 2,
+              "seconds": 234.78,
+              "durationSeconds": 234.78,
+              "minutes": 4,
+              "preview": "Levin raggiunge Dolly per confidarle le proprie preoccupazioni.",
+              "recap": "Dolly conferma che anche Stiva ha notato il corteggiamento di Veslovskij. Levin decide di allontanare l’ospite."
+            },
+            {
+              "id": "capitolo-172-parte-02",
+              "chapterId": "capitolo-172",
+              "title": "Un congedo imbarazzante",
+              "start": 3384,
+              "end": 9024,
+              "part": 1,
+              "parts": 2,
+              "seconds": 350.02,
+              "durationSeconds": 350.02,
+              "minutes": 6,
+              "preview": "Levin raggiunge Veslovskij nella sua camera.",
+              "recap": "Levin chiede a Veslovskij di partire, nonostante l’imbarazzo e le proteste di Stiva. In seguito la famiglia ritrova il buonumore e Dolly racconta l’accaduto con ironia."
+            },
+            {
+              "id": "capitolo-173-parte-01",
+              "chapterId": "capitolo-173",
+              "title": "Il viaggio di Dolly",
+              "start": 0,
+              "end": 5106,
+              "part": 0,
+              "parts": 2,
+              "seconds": 322.98,
+              "durationSeconds": 322.98,
+              "minutes": 5,
+              "preview": "Dolly parte per andare a trovare Anna, nonostante le riserve della famiglia.",
+              "recap": "Durante il viaggio Dolly osserva la vita dei contadini e conversa con una donna, confrontandosi con le fatiche e le perdite della maternità."
+            },
+            {
+              "id": "capitolo-173-parte-02",
+              "chapterId": "capitolo-173",
+              "title": "Una vita diversa",
+              "start": 5106,
+              "end": 10555,
+              "part": 1,
+              "parts": 2,
+              "seconds": 347.64,
+              "durationSeconds": 347.64,
+              "minutes": 6,
+              "preview": "Sola con i propri pensieri, Dolly ripercorre la sua esperienza di moglie e madre.",
+              "recap": "Dolly riflette sulle rinunce del matrimonio, immagina una vita sentimentale diversa e si mostra comprensiva verso la scelta di Anna, mentre si avvicina alla tenuta."
+            },
+            {
+              "id": "capitolo-174-parte-01",
+              "chapterId": "capitolo-174",
+              "title": "L’arrivo a Vozdvizenskoe",
+              "start": 0,
+              "end": 4459,
+              "part": 0,
+              "parts": 2,
+              "seconds": 321.8,
+              "durationSeconds": 321.8,
+              "minutes": 5,
+              "preview": "Dolly chiede indicazioni lungo la strada per la tenuta di Vronskij.",
+              "recap": "I contadini indicano la strada e annunciano l’arrivo di un gruppo a cavallo. Dolly riconosce Anna e la sua compagnia."
+            },
+            {
+              "id": "capitolo-174-parte-02",
+              "chapterId": "capitolo-174",
+              "title": "Due amiche si ritrovano",
+              "start": 4459,
+              "end": 9494,
+              "part": 1,
+              "parts": 2,
+              "seconds": 327.34,
+              "durationSeconds": 327.34,
+              "minutes": 5,
+              "preview": "Anna riconosce la visitatrice nella carrozza.",
+              "recap": "Anna accoglie Dolly con gioia e affetto. La visitatrice incontra gli altri ospiti, mentre i contadini osservano incuriositi l’incontro."
+            },
+            {
+              "id": "capitolo-175-parte-01",
+              "chapterId": "capitolo-175",
+              "title": "Il desiderio di essere compresa",
+              "start": 0,
+              "end": 7731,
+              "part": 0,
+              "parts": 1,
+              "seconds": 543.4,
+              "durationSeconds": 543.4,
+              "minutes": 9,
+              "preview": "Anna e Dolly hanno finalmente occasione di parlare insieme.",
+              "recap": "Anna cerca di capire come Dolly giudichi la sua situazione e si commuove per il suo affetto. Le mostra la tenuta e le confida il desiderio di vivere senza dover dimostrare nulla agli altri."
+            },
+            {
+              "id": "capitolo-176-parte-01",
+              "chapterId": "capitolo-176",
+              "title": "Una casa piena di splendore",
+              "start": 0,
+              "end": 4323,
+              "part": 0,
+              "parts": 2,
+              "seconds": 297.02,
+              "durationSeconds": 297.02,
+              "minutes": 5,
+              "preview": "Dolly osserva la stanza che Anna le ha riservato.",
+              "recap": "Dolly nota il lusso della casa e parla con Anna della figlia, scoprendo la difficoltà legata al suo nome e alla situazione familiare."
+            },
+            {
+              "id": "capitolo-176-parte-02",
+              "chapterId": "capitolo-176",
+              "title": "La bambina e la piccola corte",
+              "start": 4323,
+              "end": 9939,
+              "part": 1,
+              "parts": 2,
+              "seconds": 362.94,
+              "durationSeconds": 362.94,
+              "minutes": 6,
+              "preview": "Anna accompagna Dolly nella camera della figlia.",
+              "recap": "Dolly osserva le cure affidate al personale e la distanza di Anna da alcuni particolari della vita della bambina. Anna descrive gli ospiti e il suo impegno a rendere piacevole la vita di Vronskij."
+            },
+            {
+              "id": "capitolo-177-parte-01",
+              "chapterId": "capitolo-177",
+              "title": "La vita nella tenuta",
+              "start": 0,
+              "end": 5140,
+              "part": 0,
+              "parts": 2,
+              "seconds": 360.24,
+              "durationSeconds": 360.24,
+              "minutes": 6,
+              "preview": "Anna presenta Dolly alla compagnia riunita sulla terrazza.",
+              "recap": "Gli ospiti organizzano il pomeriggio e Dolly passeggia nella proprietà. Vronskij le illustra con crescente entusiasmo i miglioramenti apportati alla casa e al giardino."
+            },
+            {
+              "id": "capitolo-177-parte-02",
+              "chapterId": "capitolo-177",
+              "title": "L’ospedale di Vronskij",
+              "start": 5140,
+              "end": 10730,
+              "part": 1,
+              "parts": 2,
+              "seconds": 361.86,
+              "durationSeconds": 361.86,
+              "minutes": 6,
+              "preview": "Vronskij propone a Dolly di visitare il suo nuovo ospedale.",
+              "recap": "Vronskij mostra il progetto, gli impianti e le attrezzature dell’ospedale. Dolly apprezza il suo entusiasmo e comprende meglio l’attrazione che Anna prova per lui."
             }
           ]
         }
