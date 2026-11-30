@@ -14162,55 +14162,73 @@
           "id": "capitolo-231",
           "title": "Parte ottava · Capitolo XI",
           "file": "capitolo-231.txt",
-          "part": 8
+          "part": 8,
+          "audioSource": "r2",
+          "audioFile": "capitolo-231.mp3"
         },
         {
           "id": "capitolo-232",
           "title": "Parte ottava · Capitolo XII",
           "file": "capitolo-232.txt",
-          "part": 8
+          "part": 8,
+          "audioSource": "r2",
+          "audioFile": "capitolo-232.mp3"
         },
         {
           "id": "capitolo-233",
           "title": "Parte ottava · Capitolo XIII",
           "file": "capitolo-233.txt",
-          "part": 8
+          "part": 8,
+          "audioSource": "r2",
+          "audioFile": "capitolo-233.mp3"
         },
         {
           "id": "capitolo-234",
           "title": "Parte ottava · Capitolo XIV",
           "file": "capitolo-234.txt",
-          "part": 8
+          "part": 8,
+          "audioSource": "r2",
+          "audioFile": "capitolo-234.mp3"
         },
         {
           "id": "capitolo-235",
           "title": "Parte ottava · Capitolo XV",
           "file": "capitolo-235.txt",
-          "part": 8
+          "part": 8,
+          "audioSource": "r2",
+          "audioFile": "capitolo-235.mp3"
         },
         {
           "id": "capitolo-236",
           "title": "Parte ottava · Capitolo XVI",
           "file": "capitolo-236.txt",
-          "part": 8
+          "part": 8,
+          "audioSource": "r2",
+          "audioFile": "capitolo-236.mp3"
         },
         {
           "id": "capitolo-237",
           "title": "Parte ottava · Capitolo XVII",
           "file": "capitolo-237.txt",
-          "part": 8
+          "part": 8,
+          "audioSource": "r2",
+          "audioFile": "capitolo-237.mp3"
         },
         {
           "id": "capitolo-238",
           "title": "Parte ottava · Capitolo XVIII",
           "file": "capitolo-238.txt",
-          "part": 8
+          "part": 8,
+          "audioSource": "r2",
+          "audioFile": "capitolo-238.mp3"
         },
         {
           "id": "capitolo-239",
           "title": "Parte ottava · Capitolo XIX",
           "file": "capitolo-239.txt",
-          "part": 8
+          "part": 8,
+          "audioSource": "r2",
+          "audioFile": "capitolo-239.mp3"
         }
       ],
       "audioAvailable": false,
@@ -18993,6 +19011,174 @@
               "minutes": 7,
               "preview": "Levin confronta i propri dubbi con la vita quotidiana.",
               "recap": "Gli impegni familiari e il lavoro gli mostrano che, pur senza risposte teoriche, sa riconoscere interiormente il bene e il male."
+            },
+            {
+              "id": "capitolo-231-parte-01",
+              "chapterId": "capitolo-231",
+              "title": "Le parole di Fëdor",
+              "start": 0,
+              "end": 6783,
+              "part": 0,
+              "parts": 1,
+              "seconds": 465.89,
+              "durationSeconds": 465.89,
+              "minutes": 8,
+              "preview": "Levin trascorre una giornata inquieta fra i lavori agricoli.",
+              "recap": "Una conversazione con il contadino Fëdor sul vivere secondo verità e secondo il volere di Dio offre a Levin una prospettiva nuova."
+            },
+            {
+              "id": "capitolo-232-parte-01",
+              "chapterId": "capitolo-232",
+              "title": "Vivere per il bene",
+              "start": 0,
+              "end": 3548,
+              "part": 0,
+              "parts": 2,
+              "seconds": 260.5,
+              "durationSeconds": 260.5,
+              "minutes": 4,
+              "preview": "Levin si allontana, profondamente colpito dalle parole del contadino.",
+              "recap": "Levin riflette sulla differenza fra vivere soltanto per i propri bisogni e vivere per il bene."
+            },
+            {
+              "id": "capitolo-232-parte-02",
+              "chapterId": "capitolo-232",
+              "title": "Oltre la ragione",
+              "start": 3548,
+              "end": 8044,
+              "part": 1,
+              "parts": 2,
+              "seconds": 329.71,
+              "durationSeconds": 329.71,
+              "minutes": 5,
+              "preview": "Levin si ferma per chiarire i pensieri che lo attraversano.",
+              "recap": "Ripercorrendo la propria ricerca, Levin riconosce che la ragione da sola non gli ha dato la risposta che cercava."
+            },
+            {
+              "id": "capitolo-233-parte-01",
+              "chapterId": "capitolo-233",
+              "title": "La scoperta della fede",
+              "start": 0,
+              "end": 6054,
+              "part": 0,
+              "parts": 1,
+              "seconds": 429.24,
+              "durationSeconds": 429.24,
+              "minutes": 7,
+              "preview": "Un ricordo dei figli di Dolly aiuta Levin a riflettere.",
+              "recap": "Levin riconosce i limiti delle proprie spiegazioni razionali e si apre con gratitudine alla possibilità della fede."
+            },
+            {
+              "id": "capitolo-234-parte-01",
+              "chapterId": "capitolo-234",
+              "title": "Il ritorno a casa",
+              "start": 0,
+              "end": 4120,
+              "part": 0,
+              "parts": 2,
+              "seconds": 274.16,
+              "durationSeconds": 274.16,
+              "minutes": 5,
+              "preview": "Levin torna dalla campagna e incontra i familiari e gli ospiti.",
+              "recap": "La gioia interiore di Levin accompagna il ritorno alla vita quotidiana e il ritrovo con Katavasov e Sergej Ivanovic."
+            },
+            {
+              "id": "capitolo-234-parte-02",
+              "chapterId": "capitolo-234",
+              "title": "Una serenità ritrovata",
+              "start": 4120,
+              "end": 9222,
+              "part": 1,
+              "parts": 2,
+              "seconds": 334.44,
+              "durationSeconds": 334.44,
+              "minutes": 6,
+              "preview": "Levin conversa con il fratello e raggiunge l’apiario.",
+              "recap": "Le distrazioni e le difficoltà dei rapporti quotidiani non cancellano la nuova serenità spirituale che Levin ha scoperto."
+            },
+            {
+              "id": "capitolo-235-parte-01",
+              "chapterId": "capitolo-235",
+              "title": "La questione della guerra",
+              "start": 0,
+              "end": 4177,
+              "part": 0,
+              "parts": 2,
+              "seconds": 278.88,
+              "durationSeconds": 278.88,
+              "minutes": 5,
+              "preview": "La notizia della partenza di Vronskij apre una discussione sulla Serbia.",
+              "recap": "Levin e gli ospiti discutono del diritto dei singoli di partecipare alla guerra e del significato della solidarietà verso gli oppressi."
+            },
+            {
+              "id": "capitolo-235-parte-02",
+              "chapterId": "capitolo-235",
+              "title": "La volontà del popolo",
+              "start": 4177,
+              "end": 8111,
+              "part": 1,
+              "parts": 2,
+              "seconds": 265.67,
+              "durationSeconds": 265.67,
+              "minutes": 4,
+              "preview": "Il vecchio principe interviene nella discussione.",
+              "recap": "Levin e Sergej Ivanovic si confrontano sul significato dell’opinione pubblica e sulla reale partecipazione del popolo alla causa slava."
+            },
+            {
+              "id": "capitolo-236-parte-01",
+              "chapterId": "capitolo-236",
+              "title": "Il limite della discussione",
+              "start": 0,
+              "end": 7146,
+              "part": 0,
+              "parts": 1,
+              "seconds": 487.29,
+              "durationSeconds": 487.29,
+              "minutes": 8,
+              "preview": "Il dibattito sulla guerra si sposta sul ruolo della stampa e dell’opinione pubblica.",
+              "recap": "Levin non condivide le conclusioni del fratello e di Katavasov, ma comprende che continuare a discutere non giova a nessuno."
+            },
+            {
+              "id": "capitolo-237-parte-01",
+              "chapterId": "capitolo-237",
+              "title": "Il temporale",
+              "start": 0,
+              "end": 4885,
+              "part": 0,
+              "parts": 1,
+              "seconds": 341.97,
+              "durationSeconds": 341.97,
+              "minutes": 6,
+              "preview": "Un temporale sorprende la famiglia e gli ospiti.",
+              "recap": "Levin corre a cercare Kitty e Mitja. Dopo un grande spavento li ritrova incolumi e torna a casa con loro."
+            },
+            {
+              "id": "capitolo-238-parte-01",
+              "chapterId": "capitolo-238",
+              "title": "La tenerezza di un padre",
+              "start": 0,
+              "end": 6364,
+              "part": 0,
+              "parts": 1,
+              "seconds": 429.45,
+              "durationSeconds": 429.45,
+              "minutes": 7,
+              "preview": "La famiglia si ritrova dopo il temporale.",
+              "recap": "Levin raggiunge Kitty durante il bagno di Mitja e le confida quanto lo spavento gli abbia fatto comprendere il suo amore per il bambino."
+            },
+            {
+              "id": "capitolo-239-parte-01",
+              "chapterId": "capitolo-239",
+              "title": "Il senso della vita",
+              "start": 0,
+              "end": 5441,
+              "part": 0,
+              "parts": 1,
+              "seconds": 400.2,
+              "durationSeconds": 400.2,
+              "minutes": 7,
+              "preview": "Rimasto solo, Levin torna alle proprie riflessioni sotto il cielo stellato.",
+              "recap": "Levin comprende che le imperfezioni quotidiane non annullano il significato nuovo della sua vita: la possibilità di orientare ogni momento verso il bene."
             }
           ]
         }
