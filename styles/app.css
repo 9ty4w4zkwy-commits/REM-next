@@ -2258,3 +2258,17 @@ html body .ebook-reading-shell>.rem-floating-highlighter svg,
 html body.ebook-fullscreen-active .ebook-reading-shell>.rem-floating-highlighter svg{
  width:23px!important;height:23px!important;
 }
+
+/* Thought selection: paint on text glyph ranges, with a precise overlay fallback. */
+.reading-text::highlight(rem-thought-selection){
+ background-color:rgba(242,184,198,.48);
+}
+html body .rem-free-selection-swatch{
+ background:rgba(242,184,198,.38)!important;
+ border:0!important;border-radius:3px!important;
+ box-shadow:none!important;transform:none!important;mix-blend-mode:normal!important;
+}
+html body .ebook-reading-shell .highlight-tools .rem-save-highlight-thought:not([hidden]){
+ background:#F2B8C6!important;color:#0B1322!important;
+ border:1px solid #F2B8C6!important;
+}
