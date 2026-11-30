@@ -1,5 +1,5 @@
 import {mountPodcastControls} from './audio-controls.js?v=audio-back-outside-20261129';
-import {mountImmersiveReader} from './immersive-reader.js?v=focus-stopwatch-toolbar-20261130';
+import {mountImmersiveReader} from './immersive-reader.js?v=ebook-reveal-nozoom-20261130';
 import {recordModeChoice,recordSwitch,startUsage,stopUsage,usageMetricsEnabled,setUsageMetricsConsent} from './usage-metrics.js?v=reporting-20261127';
 import {createJekyllAudio} from './jekyll-audio.js?v=micro-episodes-20261127-2';
 import {createBellaEstateAudio} from './bella-estate-audio.js?v=micro-episodes-20261127-2';
@@ -17,7 +17,7 @@ import {el,button,panel,heading} from './ui.js';
 import {chapterPicker} from './chapter-picker.js?v=round-completion-check-20261127';
 import {getMode,formatSwitch,paperView,audioView} from './formats.js?v=giro-ebook-20261127';
 import {createReaderTools} from './reader-tools.js?v=focus-stopwatch-toolbar-20261130';
-import {createHighlights} from './highlights.js?v=ebook-hint-no-period-20261130';
+import {createHighlights} from './highlights.js?v=ebook-reveal-nozoom-20261130';
 import {createEbookJourney} from './ebook-journey.js?v=rem-ebook-91';
 import {phraseSearch,getPhrase,savePhrase} from './synchronization.js?v=giro-readflow-20261127';
 import {HOME_SECTIONS,booksForHomeSection} from './home-config.js?v=bella-estate-preview-20261126';
