@@ -13314,37 +13314,49 @@
           "id": "capitolo-125",
           "title": "Parte quinta · Capitolo I",
           "file": "capitolo-125.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-125.mp3"
         },
         {
           "id": "capitolo-126",
           "title": "Parte quinta · Capitolo II",
           "file": "capitolo-126.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-126.mp3"
         },
         {
           "id": "capitolo-127",
           "title": "Parte quinta · Capitolo III",
           "file": "capitolo-127.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-127.mp3"
         },
         {
           "id": "capitolo-128",
           "title": "Parte quinta · Capitolo IV",
           "file": "capitolo-128.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-128.mp3"
         },
         {
           "id": "capitolo-129",
           "title": "Parte quinta · Capitolo V",
           "file": "capitolo-129.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-129.mp3"
         },
         {
           "id": "capitolo-130",
           "title": "Parte quinta · Capitolo VI",
           "file": "capitolo-130.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-130.mp3"
         },
         {
           "id": "capitolo-131",
@@ -16601,6 +16613,138 @@
               "minutes": 8,
               "preview": "Vronskij si riprende dalla ferita e prepara la partenza.",
               "recap": "Vronskij ritrova Anna, rinuncia alla carriera militare e parte con lei per l’estero; Anna rinuncia al divorzio e lascia Serëza con Karenin."
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Parte quinta",
+          "episodes": [
+            {
+              "id": "capitolo-125-parte-01",
+              "chapterId": "capitolo-125",
+              "title": "Prepararsi alle nozze",
+              "start": 0,
+              "end": 7591,
+              "part": 0,
+              "parts": 2,
+              "seconds": 481.88,
+              "durationSeconds": 481.88,
+              "minutes": 8,
+              "preview": "La famiglia di Kitty discute i preparativi del matrimonio e Levin deve affrontare alcune formalità.",
+              "recap": "La data delle nozze viene stabilita e Levin, aiutato da Stiva, si prepara alla comunione pur nutrendo dubbi religiosi."
+            },
+            {
+              "id": "capitolo-125-parte-02",
+              "chapterId": "capitolo-125",
+              "title": "Le domande della fede",
+              "start": 7591,
+              "end": 14260,
+              "part": 1,
+              "parts": 2,
+              "seconds": 430.92,
+              "durationSeconds": 430.92,
+              "minutes": 7,
+              "preview": "Levin si trova davanti a un sacerdote per la confessione.",
+              "recap": "Il sacerdote invita Levin a riflettere sulla fede e sulle responsabilità della vita familiare. Levin esce sollevato per non aver dovuto mentire, ma conserva interrogativi irrisolti."
+            },
+            {
+              "id": "capitolo-126-parte-01",
+              "chapterId": "capitolo-126",
+              "title": "L’ultimo pranzo da scapolo",
+              "start": 0,
+              "end": 4688,
+              "part": 0,
+              "parts": 2,
+              "seconds": 342.2,
+              "durationSeconds": 342.2,
+              "minutes": 6,
+              "preview": "Nel giorno delle nozze Levin pranza con gli amici e il fratello.",
+              "recap": "Gli amici scherzano sulla libertà che Levin sta per perdere. Rimasto solo, egli riflette sulla propria felicità e sulla vita matrimoniale."
+            },
+            {
+              "id": "capitolo-126-parte-02",
+              "chapterId": "capitolo-126",
+              "title": "Un dubbio prima del sì",
+              "start": 4688,
+              "end": 10651,
+              "part": 1,
+              "parts": 2,
+              "seconds": 390.59,
+              "durationSeconds": 390.59,
+              "minutes": 7,
+              "preview": "Un pensiero improvviso turba Levin nelle ore che precedono la cerimonia.",
+              "recap": "Temendo che Kitty non lo ami davvero, Levin corre da lei. Il loro incontro lo rassicura e i preparativi per la cerimonia riprendono."
+            },
+            {
+              "id": "capitolo-127-parte-01",
+              "chapterId": "capitolo-127",
+              "title": "Lo sposo in ritardo",
+              "start": 0,
+              "end": 5729,
+              "part": 0,
+              "parts": 1,
+              "seconds": 398.68,
+              "durationSeconds": 398.68,
+              "minutes": 7,
+              "preview": "Gli invitati attendono gli sposi nella chiesa illuminata.",
+              "recap": "Mentre cresce l’impazienza degli invitati, Levin cerca disperatamente una camicia adatta. Kuz’ma riesce finalmente a recuperarla dai bagagli."
+            },
+            {
+              "id": "capitolo-128-parte-01",
+              "chapterId": "capitolo-128",
+              "title": "L’ingresso in chiesa",
+              "start": 0,
+              "end": 6330,
+              "part": 0,
+              "parts": 2,
+              "seconds": 420.2,
+              "durationSeconds": 420.2,
+              "minutes": 7,
+              "preview": "Kitty e Levin raggiungono gli invitati e si preparano al rito.",
+              "recap": "Gli sposi entrano in chiesa e ricevono i ceri. L’agitazione di Levin lascia spazio alla solennità della cerimonia e alle prime preghiere."
+            },
+            {
+              "id": "capitolo-128-parte-02",
+              "chapterId": "capitolo-128",
+              "title": "Il significato degli anelli",
+              "start": 6330,
+              "end": 12425,
+              "part": 1,
+              "parts": 2,
+              "seconds": 409.74,
+              "durationSeconds": 409.74,
+              "minutes": 7,
+              "preview": "Le preghiere del rito accompagnano Levin e Kitty davanti all’altare.",
+              "recap": "Le parole liturgiche e lo scambio degli anelli commuovono Levin, che comprende quanto il matrimonio superi le sue precedenti idee sulla vita insieme."
+            },
+            {
+              "id": "capitolo-129-parte-01",
+              "chapterId": "capitolo-129",
+              "title": "Gli sguardi degli invitati",
+              "start": 0,
+              "end": 5336,
+              "part": 0,
+              "parts": 1,
+              "seconds": 356.15,
+              "durationSeconds": 356.15,
+              "minutes": 6,
+              "preview": "Parenti, amici e curiosi osservano la cerimonia nuziale.",
+              "recap": "Gli invitati commentano gli sposi e le usanze del matrimonio. Dolly, profondamente commossa, ripensa alla propria esperienza mentre osserva la sorella."
+            },
+            {
+              "id": "capitolo-130-parte-01",
+              "chapterId": "capitolo-130",
+              "title": "Una vita insieme",
+              "start": 0,
+              "end": 4205,
+              "part": 0,
+              "parts": 1,
+              "seconds": 299.91,
+              "durationSeconds": 299.91,
+              "minutes": 5,
+              "preview": "Il rito nuziale prosegue tra preghiere, canti e gesti simbolici.",
+              "recap": "Kitty e Levin ricevono le corone, concludono la cerimonia e si baciano come marito e moglie. Dopo il pranzo partono per la campagna."
             }
           ]
         }
