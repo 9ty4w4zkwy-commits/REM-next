@@ -14082,61 +14082,81 @@
           "id": "capitolo-221",
           "title": "Parte ottava · Capitolo I",
           "file": "capitolo-221.txt",
-          "part": 8
+          "part": 8,
+          "audioSource": "r2",
+          "audioFile": "capitolo-221.mp3"
         },
         {
           "id": "capitolo-222",
           "title": "Parte ottava · Capitolo II",
           "file": "capitolo-222.txt",
-          "part": 8
+          "part": 8,
+          "audioSource": "r2",
+          "audioFile": "capitolo-222.mp3"
         },
         {
           "id": "capitolo-223",
           "title": "Parte ottava · Capitolo III",
           "file": "capitolo-223.txt",
-          "part": 8
+          "part": 8,
+          "audioSource": "r2",
+          "audioFile": "capitolo-223.mp3"
         },
         {
           "id": "capitolo-224",
           "title": "Parte ottava · Capitolo IV",
           "file": "capitolo-224.txt",
-          "part": 8
+          "part": 8,
+          "audioSource": "r2",
+          "audioFile": "capitolo-224.mp3"
         },
         {
           "id": "capitolo-225",
           "title": "Parte ottava · Capitolo V",
           "file": "capitolo-225.txt",
-          "part": 8
+          "part": 8,
+          "audioSource": "r2",
+          "audioFile": "capitolo-225.mp3"
         },
         {
           "id": "capitolo-226",
           "title": "Parte ottava · Capitolo VI",
           "file": "capitolo-226.txt",
-          "part": 8
+          "part": 8,
+          "audioSource": "r2",
+          "audioFile": "capitolo-226.mp3"
         },
         {
           "id": "capitolo-227",
           "title": "Parte ottava · Capitolo VII",
           "file": "capitolo-227.txt",
-          "part": 8
+          "part": 8,
+          "audioSource": "r2",
+          "audioFile": "capitolo-227.mp3"
         },
         {
           "id": "capitolo-228",
           "title": "Parte ottava · Capitolo VIII",
           "file": "capitolo-228.txt",
-          "part": 8
+          "part": 8,
+          "audioSource": "r2",
+          "audioFile": "capitolo-228.mp3"
         },
         {
           "id": "capitolo-229",
           "title": "Parte ottava · Capitolo IX",
           "file": "capitolo-229.txt",
-          "part": 8
+          "part": 8,
+          "audioSource": "r2",
+          "audioFile": "capitolo-229.mp3"
         },
         {
           "id": "capitolo-230",
           "title": "Parte ottava · Capitolo X",
           "file": "capitolo-230.txt",
-          "part": 8
+          "part": 8,
+          "audioSource": "r2",
+          "audioFile": "capitolo-230.mp3"
         },
         {
           "id": "capitolo-231",
@@ -18813,6 +18833,166 @@
               "minutes": 6,
               "preview": "Anna arriva a destinazione e riceve un messaggio.",
               "recap": "Il messaggio di Vronskij accresce la sua disperazione. La vicenda di Anna si conclude tragicamente."
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Parte ottava",
+          "episodes": [
+            {
+              "id": "capitolo-221-parte-01",
+              "chapterId": "capitolo-221",
+              "title": "Un libro dimenticato",
+              "start": 0,
+              "end": 4259,
+              "part": 0,
+              "parts": 2,
+              "seconds": 279.94,
+              "durationSeconds": 279.94,
+              "minutes": 5,
+              "preview": "Sergej Ivanovic si prepara a lasciare Mosca.",
+              "recap": "Dopo sei anni di lavoro, il libro di Sergej Ivanovic incontra l’indifferenza del pubblico e una recensione sfavorevole."
+            },
+            {
+              "id": "capitolo-221-parte-02",
+              "chapterId": "capitolo-221",
+              "title": "Una nuova causa",
+              "start": 4259,
+              "end": 8229,
+              "part": 1,
+              "parts": 2,
+              "seconds": 271.74,
+              "durationSeconds": 271.74,
+              "minutes": 5,
+              "preview": "Sergej Ivanovic cerca un nuovo impegno.",
+              "recap": "La questione slava assorbe le sue energie. Dopo mesi di attività parte con Katavasov per raggiungere il fratello in campagna."
+            },
+            {
+              "id": "capitolo-222-parte-01",
+              "chapterId": "capitolo-222",
+              "title": "La partenza dei volontari",
+              "start": 0,
+              "end": 6882,
+              "part": 0,
+              "parts": 1,
+              "seconds": 483.55,
+              "durationSeconds": 483.55,
+              "minutes": 8,
+              "preview": "Sergej Ivanovic e Katavasov arrivano alla stazione.",
+              "recap": "Tra manifestazioni di entusiasmo per la Serbia, i due incontrano Stiva e apprendono che anche Vronskij partirà con i volontari."
+            },
+            {
+              "id": "capitolo-223-parte-01",
+              "chapterId": "capitolo-223",
+              "title": "Compagni di viaggio",
+              "start": 0,
+              "end": 5296,
+              "part": 0,
+              "parts": 1,
+              "seconds": 364.49,
+              "durationSeconds": 364.49,
+              "minutes": 6,
+              "preview": "Katavasov osserva i volontari sul treno.",
+              "recap": "Le conversazioni con i volontari suscitano in Katavasov dubbi che fatica a esprimere apertamente."
+            },
+            {
+              "id": "capitolo-224-parte-01",
+              "chapterId": "capitolo-224",
+              "title": "Il dolore di una madre",
+              "start": 0,
+              "end": 4213,
+              "part": 0,
+              "parts": 1,
+              "seconds": 320.6,
+              "durationSeconds": 320.6,
+              "minutes": 5,
+              "preview": "Durante una sosta Sergej Ivanovic incontra la madre di Vronskij.",
+              "recap": "La contessa racconta la sofferenza del figlio dopo la morte di Anna e ripone le proprie speranze nella sua partenza per la Serbia."
+            },
+            {
+              "id": "capitolo-225-parte-01",
+              "chapterId": "capitolo-225",
+              "title": "Il dolore di Vronskij",
+              "start": 0,
+              "end": 4987,
+              "part": 0,
+              "parts": 1,
+              "seconds": 360.93,
+              "durationSeconds": 360.93,
+              "minutes": 6,
+              "preview": "Sergej Ivanovic raggiunge Vronskij sulla banchina.",
+              "recap": "Vronskij parla della sua decisione di partire. Il ricordo di Anna lo sopraffà, prima che la conversazione torni alla guerra."
+            },
+            {
+              "id": "capitolo-226-parte-01",
+              "chapterId": "capitolo-226",
+              "title": "Ospiti in campagna",
+              "start": 0,
+              "end": 5566,
+              "part": 0,
+              "parts": 1,
+              "seconds": 388.83,
+              "durationSeconds": 388.83,
+              "minutes": 6,
+              "preview": "Sergej Ivanovic e Katavasov arrivano a casa dei Levin.",
+              "recap": "Kitty accoglie gli ospiti e torna ad accudire Mitja, mostrando il legame profondo che si è sviluppato fra madre e figlio."
+            },
+            {
+              "id": "capitolo-227-parte-01",
+              "chapterId": "capitolo-227",
+              "title": "I pensieri di Kitty",
+              "start": 0,
+              "end": 4733,
+              "part": 0,
+              "parts": 1,
+              "seconds": 344.66,
+              "durationSeconds": 344.66,
+              "minutes": 6,
+              "preview": "Mentre Mitja riposa, Kitty riflette sulla famiglia.",
+              "recap": "Kitty pensa alle inquietudini spirituali del marito e riconosce nella sua generosità una qualità che vorrebbe ritrovare nel figlio."
+            },
+            {
+              "id": "capitolo-228-parte-01",
+              "chapterId": "capitolo-228",
+              "title": "La ricerca della fede",
+              "start": 0,
+              "end": 4962,
+              "part": 0,
+              "parts": 1,
+              "seconds": 341.11,
+              "durationSeconds": 341.11,
+              "minutes": 6,
+              "preview": "Levin ripensa alle domande che lo accompagnano dalla morte del fratello.",
+              "recap": "La felicità familiare non risolve i dubbi di Levin, che cerca di conciliare la ragione con l’esperienza della preghiera."
+            },
+            {
+              "id": "capitolo-229-parte-01",
+              "chapterId": "capitolo-229",
+              "title": "Domande senza risposta",
+              "start": 0,
+              "end": 4203,
+              "part": 0,
+              "parts": 1,
+              "seconds": 310.23,
+              "durationSeconds": 310.23,
+              "minutes": 5,
+              "preview": "Levin cerca conforto nelle letture filosofiche.",
+              "recap": "Le spiegazioni filosofiche non riescono a placare la sua crisi esistenziale. Nonostante la disperazione, Levin continua a vivere."
+            },
+            {
+              "id": "capitolo-230-parte-01",
+              "chapterId": "capitolo-230",
+              "title": "La voce della coscienza",
+              "start": 0,
+              "end": 6437,
+              "part": 0,
+              "parts": 1,
+              "seconds": 431.91,
+              "durationSeconds": 431.91,
+              "minutes": 7,
+              "preview": "Levin confronta i propri dubbi con la vita quotidiana.",
+              "recap": "Gli impegni familiari e il lavoro gli mostrano che, pur senza risposte teoriche, sa riconoscere interiormente il bene e il male."
             }
           ]
         }
