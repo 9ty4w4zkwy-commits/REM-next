@@ -13994,67 +13994,89 @@
           "id": "capitolo-210",
           "title": "Parte settima · Capitolo XXI",
           "file": "capitolo-210.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-210.mp3"
         },
         {
           "id": "capitolo-211",
           "title": "Parte settima · Capitolo XXII",
           "file": "capitolo-211.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-211.mp3"
         },
         {
           "id": "capitolo-212",
           "title": "Parte settima · Capitolo XXIII",
           "file": "capitolo-212.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-212.mp3"
         },
         {
           "id": "capitolo-213",
           "title": "Parte settima · Capitolo XXIV",
           "file": "capitolo-213.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-213.mp3"
         },
         {
           "id": "capitolo-214",
           "title": "Parte settima · Capitolo XXV",
           "file": "capitolo-214.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-214.mp3"
         },
         {
           "id": "capitolo-215",
           "title": "Parte settima · Capitolo XXVI",
           "file": "capitolo-215.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-215.mp3"
         },
         {
           "id": "capitolo-216",
           "title": "Parte settima · Capitolo XXVII",
           "file": "capitolo-216.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-216.mp3"
         },
         {
           "id": "capitolo-217",
           "title": "Parte settima · Capitolo XXVIII",
           "file": "capitolo-217.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-217.mp3"
         },
         {
           "id": "capitolo-218",
           "title": "Parte settima · Capitolo XXIX",
           "file": "capitolo-218.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-218.mp3"
         },
         {
           "id": "capitolo-219",
           "title": "Parte settima · Capitolo XXX",
           "file": "capitolo-219.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-219.mp3"
         },
         {
           "id": "capitolo-220",
           "title": "Parte settima · Capitolo XXXI",
           "file": "capitolo-220.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-220.mp3"
         },
         {
           "id": "capitolo-221",
@@ -18553,6 +18575,244 @@
               "minutes": 4,
               "preview": "Stiva visita la principessa Betsy e incontra la principessa Mjagkaja.",
               "recap": "Mjagkaja difende Anna e rivela a Stiva l’influenza del chiaroveggente Landau su Karenin e Lidija Ivanovna."
+            },
+            {
+              "id": "capitolo-210-parte-01",
+              "chapterId": "capitolo-210",
+              "title": "Una serata dalla contessa",
+              "start": 0,
+              "end": 5372,
+              "part": 0,
+              "parts": 2,
+              "seconds": 361.62,
+              "durationSeconds": 361.62,
+              "minutes": 6,
+              "preview": "Stiva raggiunge la contessa Lidija Ivanovna.",
+              "recap": "Stiva incontra Landau e cerca di orientarsi nei discorsi della contessa sul cambiamento spirituale di Karenin."
+            },
+            {
+              "id": "capitolo-210-parte-02",
+              "chapterId": "capitolo-210",
+              "title": "Discorsi di fede",
+              "start": 5372,
+              "end": 11263,
+              "part": 1,
+              "parts": 2,
+              "seconds": 400.89,
+              "durationSeconds": 400.89,
+              "minutes": 7,
+              "preview": "La conversazione assume un tono sempre più religioso.",
+              "recap": "Karenin e Lidija parlano della fede, mentre Stiva attende un’occasione per affrontare il motivo della visita."
+            },
+            {
+              "id": "capitolo-211-parte-01",
+              "chapterId": "capitolo-211",
+              "title": "Il verdetto inatteso",
+              "start": 0,
+              "end": 4975,
+              "part": 0,
+              "parts": 1,
+              "seconds": 366.16,
+              "durationSeconds": 366.16,
+              "minutes": 6,
+              "preview": "La riunione dalla contessa prende una piega insolita.",
+              "recap": "Landau interviene durante la lettura e Stiva lascia la casa turbato. Il giorno seguente Karenin comunica il rifiuto definitivo del divorzio."
+            },
+            {
+              "id": "capitolo-212-parte-01",
+              "chapterId": "capitolo-212",
+              "title": "Il peso della gelosia",
+              "start": 0,
+              "end": 7135,
+              "part": 0,
+              "parts": 1,
+              "seconds": 480.39,
+              "durationSeconds": 480.39,
+              "minutes": 8,
+              "preview": "Anna attende il ritorno di Vronskij.",
+              "recap": "La crescente inquietudine di Anna rende difficile ogni decisione comune. Ripensa ai contrasti e spera di ritrovare la pace con lui."
+            },
+            {
+              "id": "capitolo-213-parte-01",
+              "chapterId": "capitolo-213",
+              "title": "Una partenza contesa",
+              "start": 0,
+              "end": 4353,
+              "part": 0,
+              "parts": 2,
+              "seconds": 296,
+              "durationSeconds": 296,
+              "minutes": 5,
+              "preview": "Vronskij torna a casa e discute con Anna dei loro programmi.",
+              "recap": "Una divergenza sulla data della partenza riaccende i contrasti e la paura di Anna di non essere più amata."
+            },
+            {
+              "id": "capitolo-213-parte-02",
+              "chapterId": "capitolo-213",
+              "title": "Una fragile riconciliazione",
+              "start": 4353,
+              "end": 8861,
+              "part": 1,
+              "parts": 2,
+              "seconds": 319.81,
+              "durationSeconds": 319.81,
+              "minutes": 5,
+              "preview": "La discussione si fa sempre più dolorosa.",
+              "recap": "Anna precipita nella disperazione, ma Vronskij cerca di rassicurarla e i due si riconciliano."
+            },
+            {
+              "id": "capitolo-214-parte-01",
+              "chapterId": "capitolo-214",
+              "title": "Un telegramma da Pietroburgo",
+              "start": 0,
+              "end": 5536,
+              "part": 0,
+              "parts": 2,
+              "seconds": 391.38,
+              "durationSeconds": 391.38,
+              "minutes": 7,
+              "preview": "Anna riprende i preparativi per la partenza.",
+              "recap": "Un telegramma riporta in primo piano la questione del divorzio e le divergenze sul loro futuro."
+            },
+            {
+              "id": "capitolo-214-parte-02",
+              "chapterId": "capitolo-214",
+              "title": "Nuove incomprensioni",
+              "start": 5536,
+              "end": 10357,
+              "part": 1,
+              "parts": 2,
+              "seconds": 342.82,
+              "durationSeconds": 342.82,
+              "minutes": 6,
+              "preview": "La conversazione si sposta sulla famiglia di Vronskij.",
+              "recap": "I contrasti sulla madre di Vronskij e la gelosia di Anna distruggono la serenità ritrovata. La visita di Jašvin interrompe la lite."
+            },
+            {
+              "id": "capitolo-215-parte-01",
+              "chapterId": "capitolo-215",
+              "title": "Una notte di silenzio",
+              "start": 0,
+              "end": 4643,
+              "part": 0,
+              "parts": 2,
+              "seconds": 317.26,
+              "durationSeconds": 317.26,
+              "minutes": 5,
+              "preview": "Anna trascorre una giornata segnata dalla lite.",
+              "recap": "Anna oscilla fra speranza e sconforto e durante la notte osserva Vronskij addormentato."
+            },
+            {
+              "id": "capitolo-215-parte-02",
+              "chapterId": "capitolo-215",
+              "title": "La distanza tra loro",
+              "start": 4643,
+              "end": 8579,
+              "part": 1,
+              "parts": 2,
+              "seconds": 277.37,
+              "durationSeconds": 277.37,
+              "minutes": 5,
+              "preview": "Al risveglio riaffiorano le inquietudini del giorno precedente.",
+              "recap": "La discussione sulla partenza riprende e Vronskij esce di casa senza riconciliarsi con Anna."
+            },
+            {
+              "id": "capitolo-216-parte-01",
+              "chapterId": "capitolo-216",
+              "title": "Un messaggio senza risposta",
+              "start": 0,
+              "end": 5503,
+              "part": 0,
+              "parts": 1,
+              "seconds": 398.65,
+              "durationSeconds": 398.65,
+              "minutes": 7,
+              "preview": "Anna cerca di richiamare Vronskij dopo la sua uscita.",
+              "recap": "Anna invia un biglietto, attende invano e, sempre più inquieta, decide di recarsi dagli Oblonskij."
+            },
+            {
+              "id": "capitolo-217-parte-01",
+              "chapterId": "capitolo-217",
+              "title": "Verso casa di Dolly",
+              "start": 0,
+              "end": 3879,
+              "part": 0,
+              "parts": 2,
+              "seconds": 283,
+              "durationSeconds": 283,
+              "minutes": 5,
+              "preview": "Anna attraversa la città per raggiungere la cognata.",
+              "recap": "Durante il tragitto Anna osserva il mondo attraverso la propria inquietudine e giunge a casa di Dolly, dove apprende che c’è anche Kitty."
+            },
+            {
+              "id": "capitolo-217-parte-02",
+              "chapterId": "capitolo-217",
+              "title": "L’incontro con Kitty",
+              "start": 3879,
+              "end": 8106,
+              "part": 1,
+              "parts": 2,
+              "seconds": 299.5,
+              "durationSeconds": 299.5,
+              "minutes": 5,
+              "preview": "Anna viene accolta da Dolly e incontra Kitty.",
+              "recap": "Le notizie di Stiva non la rassicurano. Il colloquio con Kitty si conclude lasciando entrambe le sorelle preoccupate per Anna."
+            },
+            {
+              "id": "capitolo-218-parte-01",
+              "chapterId": "capitolo-218",
+              "title": "Un nuovo viaggio",
+              "start": 0,
+              "end": 5500,
+              "part": 0,
+              "parts": 1,
+              "seconds": 399.62,
+              "durationSeconds": 399.62,
+              "minutes": 7,
+              "preview": "Anna lascia la casa di Dolly in uno stato di crescente agitazione.",
+              "recap": "Tornata a casa e ricevute nuove notizie, Anna decide di raggiungere Vronskij e si dirige verso la stazione."
+            },
+            {
+              "id": "capitolo-219-parte-01",
+              "chapterId": "capitolo-219",
+              "title": "Pensieri lungo la strada",
+              "start": 0,
+              "end": 7209,
+              "part": 0,
+              "parts": 1,
+              "seconds": 507.87,
+              "durationSeconds": 507.87,
+              "minutes": 8,
+              "preview": "Anna attraversa Mosca diretta alla ferrovia.",
+              "recap": "Anna ripercorre la propria relazione con Vronskij e osserva con amarezza le persone intorno a sé. Alla stazione oscilla ancora fra speranza e disperazione."
+            },
+            {
+              "id": "capitolo-220-parte-01",
+              "chapterId": "capitolo-220",
+              "title": "Il viaggio in treno",
+              "start": 0,
+              "end": 4986,
+              "part": 0,
+              "parts": 2,
+              "seconds": 330.84,
+              "durationSeconds": 330.84,
+              "minutes": 6,
+              "preview": "Anna prosegue il viaggio alla ricerca di Vronskij.",
+              "recap": "Le conversazioni dei passeggeri si intrecciano ai pensieri sempre più cupi di Anna."
+            },
+            {
+              "id": "capitolo-220-parte-02",
+              "chapterId": "capitolo-220",
+              "title": "L’ultima stazione",
+              "start": 4986,
+              "end": 9998,
+              "part": 1,
+              "parts": 2,
+              "seconds": 339.88,
+              "durationSeconds": 339.88,
+              "minutes": 6,
+              "preview": "Anna arriva a destinazione e riceve un messaggio.",
+              "recap": "Il messaggio di Vronskij accresce la sua disperazione. La vicenda di Anna si conclude tragicamente."
             }
           ]
         }
