@@ -20,21 +20,33 @@ export function createHighlights(bookId,chapterId,textNode,onSwitch,onBookmark=(
  const wrap=el('div',{className:'highlight-tools'});
  let enabled=false;let selectedQuote='';let selectionMode=false;let longPressTimer=null;let selectionTimer=null;let customMode=false;let customAnchor=0;let customEnd=0;
  const selectionPaint=el('div',{className:'rem-free-selection-paint',attrs:{'aria-hidden':'true'}});
- document.body.append(selectionPaint);
- function clearSelectionPaint(){selectionPaint.replaceChildren()}
+ const paintShell=textNode.closest('.ebook-reading-shell')||document.body;
+ paintShell.append(selectionPaint);
+ const highlightName='rem-thought-selection';
+ const nativePaint=typeof globalThis.Highlight==='function'&&Boolean(globalThis.CSS?.highlights);
+ function clearSelectionPaint(){selectionPaint.replaceChildren();if(nativePaint)CSS.highlights.delete(highlightName)}
+ function paintRange(range){
+  if(nativePaint){CSS.highlights.set(highlightName,new Highlight(range));return}
+  const bounds=textNode.getBoundingClientRect(),origin=selectionPaint.getBoundingClientRect();
+  const frame=textNode.closest('.ebook-page-frame');
+  const clip=frame?.getBoundingClientRect()||bounds;
+  const left=Math.max(bounds.left,clip.left,origin.left),right=Math.min(bounds.right,clip.right,origin.right);
+  const top=Math.max(bounds.top,clip.top,origin.top),bottom=Math.min(bounds.bottom,clip.bottom,origin.bottom);
+  for(const rect of range.getClientRects()){
+   const x=Math.max(rect.left,left),y=Math.max(rect.top,top),w=Math.min(rect.right,right)-x,h=Math.min(rect.bottom,bottom)-y;
+   if(w<2||h<2)continue;
+   const swatch=el('span',{className:'rem-free-selection-swatch'});
+   swatch.style.left=(x-origin.left)+'px';swatch.style.top=(y-origin.top)+'px';swatch.style.width=w+'px';swatch.style.height=h+'px';selectionPaint.append(swatch);
+  }
+ }
  function customRangePaint(){
-  clearSelectionPaint();const raw=source.value;
+  clearSelectionPaint();
   const start=Math.min(customAnchor,customEnd),end=Math.max(customAnchor,customEnd);
   if(end<=start)return;
   const range=document.createRange();let pos=0;let a=null,b=null;
   const walker=document.createTreeWalker(textNode,NodeFilter.SHOW_TEXT);
   while(walker.nextNode()){const node=walker.currentNode,next=pos+node.length;if(a===null&&start<=next)a=[node,Math.max(0,start-pos)];if(b===null&&end<=next)b=[node,Math.max(0,end-pos)];pos=next}
-  if(!a||!b)return;range.setStart(...a);range.setEnd(...b);
-  const bounds=textNode.getBoundingClientRect();for(const rect of range.getClientRects()){
-   if(rect.width<2||rect.height<2||rect.bottom<bounds.top||rect.top>bounds.bottom)continue;
-   const swatch=el('span',{className:'rem-free-selection-swatch'});
-   swatch.style.left=rect.left+'px';swatch.style.top=rect.top+'px';swatch.style.width=rect.width+'px';swatch.style.height=rect.height+'px';selectionPaint.append(swatch);
-  }
+  if(!a||!b)return;range.setStart(...a);range.setEnd(...b);paintRange(range);
  }
  function customSelect(x,y,initial=false){
   const offset=offsetFromPoint(x,y);if(offset===null)return;
@@ -57,14 +69,7 @@ export function createHighlights(bookId,chapterId,textNode,onSwitch,onBookmark=(
   if(!selection||selection.isCollapsed||!selection.rangeCount)return;
   const range=selection.getRangeAt(0);
   if(!textNode.contains(range.startContainer)||!textNode.contains(range.endContainer))return;
-  const bounds=textNode.getBoundingClientRect();
-  for(const rect of range.getClientRects()){
-   if(rect.width<2||rect.height<2||rect.bottom<bounds.top||rect.top>bounds.bottom)continue;
-   const swatch=el('span',{className:'rem-free-selection-swatch'});
-   swatch.style.left=rect.left+'px';swatch.style.top=rect.top+'px';
-   swatch.style.width=rect.width+'px';swatch.style.height=rect.height+'px';
-   selectionPaint.append(swatch);
-  }
+  paintRange(range);
  }
 
  let savedNoticeTimer=null;
@@ -209,7 +214,12 @@ export function createHighlights(bookId,chapterId,textNode,onSwitch,onBookmark=(
   clearSelectionPaint();selectedQuote='';saveThought.hidden=true;
   saveThought.disabled=false;saveThought.textContent='Salva nei miei pensieri';
  }
- function refreshSelectionPaint(){if(customMode)customRangePaint();else if(selectionMode)paintNativeSelection()}
+ let paintFrame=0;
+ function refreshSelectionPaint(){if(nativePaint||(!customMode&&!selectionMode)||paintFrame)return;paintFrame=requestAnimationFrame(()=>{paintFrame=0;if(customMode)customRangePaint();else if(selectionMode)paintNativeSelection()})}
+ const paintResize=typeof ResizeObserver==='function'?new ResizeObserver(refreshSelectionPaint):null;
+ paintResize?.observe(textNode);
+ window.visualViewport?.addEventListener('resize',refreshSelectionPaint);
+ window.visualViewport?.addEventListener('scroll',refreshSelectionPaint);
  textNode.addEventListener('touchstart',touchStart,{passive:false});
  textNode.addEventListener('touchmove',touchMove,{passive:false});
  textNode.addEventListener('touchend',touchEnd,{passive:false});
@@ -228,7 +238,7 @@ export function createHighlights(bookId,chapterId,textNode,onSwitch,onBookmark=(
   document.removeEventListener('selectionchange',selectionChanged);
   document.removeEventListener('scroll',refreshSelectionPaint,true);
   window.removeEventListener('resize',refreshSelectionPaint);
-  textNode.classList.remove('rem-custom-selecting','rem-thought-pen-active');selectionPaint.remove();
+  cancelAnimationFrame(paintFrame);paintResize?.disconnect();window.visualViewport?.removeEventListener('resize',refreshSelectionPaint);window.visualViewport?.removeEventListener('scroll',refreshSelectionPaint);clearSelectionPaint();textNode.classList.remove('rem-custom-selecting','rem-thought-pen-active');selectionPaint.remove();
  }
  return {wrap,setText,highlightPhrase,setEnabled,destroy};
 }
