@@ -24,7 +24,11 @@ export function createHighlights(bookId,chapterId,textNode,onSwitch,onBookmark=(
  paintShell.append(selectionPaint);
  const highlightName='rem-thought-selection';
  const nativePaint=typeof globalThis.Highlight==='function'&&Boolean(globalThis.CSS?.highlights);
- function clearSelectionPaint(){selectionPaint.replaceChildren();if(nativePaint)CSS.highlights.delete(highlightName)}
+ function clearSelectionPaint(){
+  selectionPaint.replaceChildren();if(nativePaint)CSS.highlights.delete(highlightName);
+  for(const span of textNode.querySelectorAll('span.rem-thought-inline')){span.replaceWith(...span.childNodes)}
+  textNode.normalize();
+ }
  function paintRange(range){
   if(nativePaint){CSS.highlights.set(highlightName,new Highlight(range));return}
   const bounds=textNode.getBoundingClientRect(),origin=selectionPaint.getBoundingClientRect();
@@ -43,10 +47,19 @@ export function createHighlights(bookId,chapterId,textNode,onSwitch,onBookmark=(
   clearSelectionPaint();
   const start=Math.min(customAnchor,customEnd),end=Math.max(customAnchor,customEnd);
   if(end<=start)return;
-  const range=document.createRange();let pos=0;let a=null,b=null;
   const walker=document.createTreeWalker(textNode,NodeFilter.SHOW_TEXT);
-  while(walker.nextNode()){const node=walker.currentNode,next=pos+node.length;if(a===null&&start<=next)a=[node,Math.max(0,start-pos)];if(b===null&&end<=next)b=[node,Math.max(0,end-pos)];pos=next}
-  if(!a||!b)return;range.setStart(...a);range.setEnd(...b);paintRange(range);
+  const slices=[];let pos=0;
+  while(walker.nextNode()){
+   const node=walker.currentNode,next=pos+node.length;
+   const a=Math.max(0,start-pos),b=Math.min(node.length,end-pos);
+   if(b>a)slices.push({node,a,b});
+   pos=next;
+  }
+  for(const {node,a,b} of slices){
+   const selected=node.splitText(a);selected.splitText(b-a);
+   const span=el('span',{className:'rem-thought-inline'});
+   selected.replaceWith(span);span.append(selected);
+  }
  }
  function customSelect(x,y,initial=false){
   const offset=offsetFromPoint(x,y);if(offset===null)return;
@@ -96,7 +109,27 @@ export function createHighlights(bookId,chapterId,textNode,onSwitch,onBookmark=(
   let range=null;
   if(document.caretRangeFromPoint)range=document.caretRangeFromPoint(x,y);
   else if(document.caretPositionFromPoint){const p=document.caretPositionFromPoint(x,y);if(p){range=document.createRange();range.setStart(p.offsetNode,p.offset);range.collapse(true)}}
-  if(!range||!textNode.contains(range.startContainer))return null;
+  if(!range||!textNode.contains(range.startContainer)){
+   if(!enabled)return null;
+   const walker=document.createTreeWalker(textNode,NodeFilter.SHOW_TEXT);
+   const probe=document.createRange();let base=0,best=null,score=Infinity;
+   while(walker.nextNode()){
+    const node=walker.currentNode;probe.selectNodeContents(node);
+    const box=probe.getBoundingClientRect();
+    if(y>=box.top-12&&y<=box.bottom+12){
+     for(const word of node.data.matchAll(WORD)){
+      probe.setStart(node,word.index);probe.setEnd(node,word.index+word[0].length);
+      for(const rect of probe.getClientRects()){
+       const dx=Math.max(rect.left-x,0,x-rect.right),dy=Math.max(rect.top-y,0,y-rect.bottom);
+       const distance=dx*dx+dy*dy*4;
+       if(distance<score){score=distance;best=base+word.index}
+      }
+     }
+    }
+    base+=node.length;
+   }
+   return score<=144?best:null;
+  }
   const before=range.cloneRange();before.selectNodeContents(textNode);before.setEnd(range.startContainer,range.startOffset);
   return before.toString().length;
  }
@@ -215,7 +248,7 @@ export function createHighlights(bookId,chapterId,textNode,onSwitch,onBookmark=(
   saveThought.disabled=false;saveThought.textContent='Salva nei miei pensieri';
  }
  let paintFrame=0;
- function refreshSelectionPaint(){if(nativePaint||(!customMode&&!selectionMode)||paintFrame)return;paintFrame=requestAnimationFrame(()=>{paintFrame=0;if(customMode)customRangePaint();else if(selectionMode)paintNativeSelection()})}
+ function refreshSelectionPaint(){if(customMode||nativePaint||!selectionMode||paintFrame)return;paintFrame=requestAnimationFrame(()=>{paintFrame=0;if(customMode)customRangePaint();else if(selectionMode)paintNativeSelection()})}
  const paintResize=typeof ResizeObserver==='function'?new ResizeObserver(refreshSelectionPaint):null;
  paintResize?.observe(textNode);
  window.visualViewport?.addEventListener('resize',refreshSelectionPaint);
