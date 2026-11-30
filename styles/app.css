@@ -2404,3 +2404,26 @@ html body .ebook-reading-shell[data-theme="sun"] .reader-tools.reader-tools-coll
 html body .ebook-reading-shell[data-theme="sun"] .reader-tools.reader-tools-collapsible>.reader-tools-toggle>span{
  color:#22364D!important;opacity:1!important;
 }
+
+/* White outlined controls only within the light Ebook reader. Preserve semantic pink/mint controls. */
+html body:not(.ebook-fullscreen-active) .ebook-reading-shell[data-theme="sun"] .ebook-chapter-nav button,
+html body:not(.ebook-fullscreen-active) .ebook-reading-shell[data-theme="sun"] .ebook-inline-switches button,
+html body:not(.ebook-fullscreen-active) .ebook-reading-shell[data-theme="sun"] .rem-chapter-picker-trigger,
+html body:not(.ebook-fullscreen-active) .ebook-reading-shell[data-theme="sun"] .reader-controls select,
+html body:not(.ebook-fullscreen-active) .ebook-reading-shell[data-theme="sun"] .reader-tools-row>.reader-font-button,
+html body:not(.ebook-fullscreen-active) .ebook-reading-shell[data-theme="sun"] .reader-tools-row>.reader-theme-button[aria-pressed="false"],
+html body:not(.ebook-fullscreen-active) .ebook-reading-shell[data-theme="sun"] .reader-tools-row>.reader-focus-button,
+html body.ebook-fullscreen-active .ebook-reading-shell.rem-immersive-light .rem-immersive-toolbar>.rem-immersive-arrow{
+ background:#fff!important;background-color:#fff!important;color:#22364D!important;
+ border:1.5px solid #22364D!important;box-shadow:none!important;
+}
+html body:not(.ebook-fullscreen-active) .ebook-reading-shell[data-theme="sun"] .rem-chapter-picker-trigger *,
+html body:not(.ebook-fullscreen-active) .ebook-reading-shell[data-theme="sun"] .reader-tools-toggle,
+html body:not(.ebook-fullscreen-active) .ebook-reading-shell[data-theme="sun"] .reader-tools-toggle span{
+ color:#22364D!important;opacity:1!important;
+}
+html body:not(.ebook-fullscreen-active) .ebook-reading-shell[data-theme="sun"] .reader-tools-row>.reader-focus-button .reader-theme-icon{color:#22364D!important}
+html body:not(.ebook-fullscreen-active) .ebook-reading-shell[data-theme="sun"] .reader-tools.reader-tools-collapsible{
+ background:#fff!important;color:#22364D!important;border-color:#22364D!important;
+}
+html body:not(.ebook-fullscreen-active) .ebook-reading-shell[data-theme="sun"] .reader-tools.reader-tools-collapsible>.reader-tools-toggle{color:#22364D!important;opacity:1!important}
