@@ -13578,61 +13578,81 @@
           "id": "capitolo-158",
           "title": "Parte sesta · Capitolo I",
           "file": "capitolo-158.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-158.mp3"
         },
         {
           "id": "capitolo-159",
           "title": "Parte sesta · Capitolo II",
           "file": "capitolo-159.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-159.mp3"
         },
         {
           "id": "capitolo-160",
           "title": "Parte sesta · Capitolo III",
           "file": "capitolo-160.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-160.mp3"
         },
         {
           "id": "capitolo-161",
           "title": "Parte sesta · Capitolo IV",
           "file": "capitolo-161.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-161.mp3"
         },
         {
           "id": "capitolo-162",
           "title": "Parte sesta · Capitolo V",
           "file": "capitolo-162.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-162.mp3"
         },
         {
           "id": "capitolo-163",
           "title": "Parte sesta · Capitolo VI",
           "file": "capitolo-163.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-163.mp3"
         },
         {
           "id": "capitolo-164",
           "title": "Parte sesta · Capitolo VII",
           "file": "capitolo-164.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-164.mp3"
         },
         {
           "id": "capitolo-165",
           "title": "Parte sesta · Capitolo VIII",
           "file": "capitolo-165.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-165.mp3"
         },
         {
           "id": "capitolo-166",
           "title": "Parte sesta · Capitolo IX",
           "file": "capitolo-166.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-166.mp3"
         },
         {
           "id": "capitolo-167",
           "title": "Parte sesta · Capitolo X",
           "file": "capitolo-167.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-167.mp3"
         },
         {
           "id": "capitolo-168",
@@ -17317,6 +17337,208 @@
               "minutes": 8,
               "preview": "Vronskij nota un cambiamento nell’atteggiamento delle persone vicine ad Anna.",
               "recap": "Anna viene pubblicamente offesa dalla Kartasova. Tornata in albergo, affronta Vronskij in un doloroso confronto; i due si riconciliano e il giorno seguente partono per la campagna."
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Parte sesta",
+          "episodes": [
+            {
+              "id": "capitolo-158-parte-01",
+              "chapterId": "capitolo-158",
+              "title": "Un’estate a Pokrovskoe",
+              "start": 0,
+              "end": 5714,
+              "part": 0,
+              "parts": 1,
+              "seconds": 391.76,
+              "durationSeconds": 391.76,
+              "minutes": 7,
+              "preview": "Dolly e i bambini trascorrono l’estate nella tenuta di Kitty e Levin.",
+              "recap": "La famiglia si riunisce in campagna. Kitty osserva con speranza la simpatia tra Varen’ka e Sergej Ivanovic, che si preparano a cercare funghi insieme."
+            },
+            {
+              "id": "capitolo-159-parte-01",
+              "chapterId": "capitolo-159",
+              "title": "Confidenze sulla terrazza",
+              "start": 0,
+              "end": 4760,
+              "part": 0,
+              "parts": 2,
+              "seconds": 317.18,
+              "durationSeconds": 317.18,
+              "minutes": 5,
+              "preview": "Le donne di casa si riuniscono dopo pranzo tra lavori domestici e conversazioni.",
+              "recap": "Mentre preparano la marmellata, Kitty, Dolly e la principessa discutono della possibile unione tra Varen’ka e Sergej."
+            },
+            {
+              "id": "capitolo-159-parte-02",
+              "chapterId": "capitolo-159",
+              "title": "Come nasce una promessa",
+              "start": 4760,
+              "end": 10613,
+              "part": 1,
+              "parts": 2,
+              "seconds": 379.14,
+              "durationSeconds": 379.14,
+              "minutes": 6,
+              "preview": "La conversazione familiare si sposta sulle dichiarazioni d’amore.",
+              "recap": "Dolly e la principessa ricordano il proprio passato e Kitty ripensa al fidanzamento con Levin. Al ritorno di lui, la famiglia si prepara a raggiungere gli altri nel bosco."
+            },
+            {
+              "id": "capitolo-160-parte-01",
+              "chapterId": "capitolo-160",
+              "title": "Una passeggiata a due",
+              "start": 0,
+              "end": 7583,
+              "part": 0,
+              "parts": 1,
+              "seconds": 507.09,
+              "durationSeconds": 507.09,
+              "minutes": 8,
+              "preview": "Kitty e Levin si ritrovano soli lungo la strada verso il bosco.",
+              "recap": "I due discutono delle possibilità di matrimonio di Sergej, ricordano Nikolaj e riflettono sulla felicità e sul senso del dovere. Kitty affida a una margherita il suo desiderio di vedere Varen’ka sposata."
+            },
+            {
+              "id": "capitolo-161-parte-01",
+              "chapterId": "capitolo-161",
+              "title": "Una scelta nel bosco",
+              "start": 0,
+              "end": 6274,
+              "part": 0,
+              "parts": 1,
+              "seconds": 423,
+              "durationSeconds": 423,
+              "minutes": 7,
+              "preview": "Sergej osserva Varen’ka mentre lei raccoglie funghi con i bambini.",
+              "recap": "Sergej considera la possibilità di sposare Varen’ka, riflette sulla propria età e sulla vita trascorsa e, commosso dalla sua presenza, decide di avvicinarla."
+            },
+            {
+              "id": "capitolo-162-parte-01",
+              "chapterId": "capitolo-162",
+              "title": "Le parole che non arrivano",
+              "start": 0,
+              "end": 5155,
+              "part": 0,
+              "parts": 1,
+              "seconds": 366.39,
+              "durationSeconds": 366.39,
+              "minutes": 6,
+              "preview": "Sergej e Varen’ka si allontanano gradualmente dagli altri.",
+              "recap": "Nonostante l’attesa reciproca, Sergej non riesce a dichiararsi e la conversazione resta sui funghi. Entrambi rinunciano alla spiegazione e Kitty comprende che il matrimonio sperato non si farà."
+            },
+            {
+              "id": "capitolo-163-parte-01",
+              "chapterId": "capitolo-163",
+              "title": "Il ritorno alla quotidianità",
+              "start": 0,
+              "end": 5051,
+              "part": 0,
+              "parts": 2,
+              "seconds": 325.62,
+              "durationSeconds": 325.62,
+              "minutes": 5,
+              "preview": "Dopo la passeggiata, la famiglia si ritrova sul balcone.",
+              "recap": "Varen’ka riprende le sue occupazioni e gli altri conversano senza affrontare apertamente il mancato fidanzamento. Si parla dell’arrivo di Stiva e delle necessità di Kitty."
+            },
+            {
+              "id": "capitolo-163-parte-02",
+              "chapterId": "capitolo-163",
+              "title": "Un ospite inatteso",
+              "start": 5051,
+              "end": 9380,
+              "part": 1,
+              "parts": 2,
+              "seconds": 266.58,
+              "durationSeconds": 266.58,
+              "minutes": 4,
+              "preview": "Il rumore di una carrozza interrompe la conversazione.",
+              "recap": "Stiva arriva accompagnato da Veslovskij, anziché dal vecchio principe. La disinvoltura dell’ospite suscita in Levin un crescente malumore, che lo porta ad allontanarsi."
+            },
+            {
+              "id": "capitolo-164-parte-01",
+              "chapterId": "capitolo-164",
+              "title": "La gelosia a tavola",
+              "start": 0,
+              "end": 5322,
+              "part": 0,
+              "parts": 2,
+              "seconds": 345.06,
+              "durationSeconds": 345.06,
+              "minutes": 6,
+              "preview": "Levin torna a casa per la cena con gli ospiti.",
+              "recap": "Durante la cena si parla anche di Anna e Vronskij. Levin interpreta gli atteggiamenti di Veslovskij verso Kitty come una minaccia e la sua gelosia cresce."
+            },
+            {
+              "id": "capitolo-164-parte-02",
+              "chapterId": "capitolo-164",
+              "title": "Una spiegazione tra marito e moglie",
+              "start": 5322,
+              "end": 10365,
+              "part": 1,
+              "parts": 2,
+              "seconds": 327.25,
+              "durationSeconds": 327.25,
+              "minutes": 5,
+              "preview": "La serata volge al termine, ma Levin non riesce a ritrovare la serenità.",
+              "recap": "Levin confessa a Kitty i propri sospetti. Lei gli racconta la conversazione avuta a cena ed egli riconosce di averla tormentata inutilmente, chiedendole perdono."
+            },
+            {
+              "id": "capitolo-165-parte-01",
+              "chapterId": "capitolo-165",
+              "title": "La partenza per la caccia",
+              "start": 0,
+              "end": 8132,
+              "part": 0,
+              "parts": 1,
+              "seconds": 516.23,
+              "durationSeconds": 516.23,
+              "minutes": 9,
+              "preview": "Di buon mattino gli uomini preparano cavalli, cani e attrezzatura.",
+              "recap": "Levin saluta Kitty e risolve alcune questioni della tenuta prima di partire. Durante il viaggio torna ad apprezzare la compagnia di Veslovskij, che però si accorge di aver dimenticato il portafoglio."
+            },
+            {
+              "id": "capitolo-166-parte-01",
+              "chapterId": "capitolo-166",
+              "title": "Una caccia movimentata",
+              "start": 0,
+              "end": 7945,
+              "part": 0,
+              "parts": 1,
+              "seconds": 520.78,
+              "durationSeconds": 520.78,
+              "minutes": 9,
+              "preview": "I tre compagni discutono l’itinerario verso le paludi.",
+              "recap": "Le prime soste provocano imprevisti e i cavalli finiscono impantanati. Dopo averli liberati, i cacciatori riprendono il viaggio verso Gvozdëv in un clima più allegro."
+            },
+            {
+              "id": "capitolo-167-parte-01",
+              "chapterId": "capitolo-167",
+              "title": "La sfida nella palude",
+              "start": 0,
+              "end": 5354,
+              "part": 0,
+              "parts": 2,
+              "seconds": 348.22,
+              "durationSeconds": 348.22,
+              "minutes": 6,
+              "preview": "I cacciatori raggiungono la grande palude e decidono come dividersi.",
+              "recap": "Levin cerca di concentrarsi sulla caccia, ma la presenza di Veslovskij e i primi colpi falliti lo rendono sempre più nervoso."
+            },
+            {
+              "id": "capitolo-167-parte-02",
+              "chapterId": "capitolo-167",
+              "title": "Una giornata storta",
+              "start": 5354,
+              "end": 10532,
+              "part": 1,
+              "parts": 2,
+              "seconds": 330.99,
+              "durationSeconds": 330.99,
+              "minutes": 6,
+              "preview": "La caccia continua tra la fatica e la crescente irritazione di Levin.",
+              "recap": "Veslovskij accetta l’invito dei contadini a fermarsi, mentre Levin continua a cacciare senza successo soddisfacente. Alla fine incontra Stiva, che ha ottenuto risultati migliori."
             }
           ]
         }
