@@ -2272,3 +2272,21 @@ html body .ebook-reading-shell .highlight-tools .rem-save-highlight-thought:not(
  background:#F2B8C6!important;color:#0B1322!important;
  border:1px solid #F2B8C6!important;
 }
+
+/* Keep thought saving separate from inline format navigation. */
+html body .ebook-reading-shell .highlight-tools .rem-save-highlight-thought:not([hidden]){
+ background:#F2B8C6!important;background-color:#F2B8C6!important;
+ color:#0B1322!important;border:1px solid #F2B8C6!important;
+}
+html body .ebook-reading-shell .highlight-tools:has(.rem-save-highlight-thought:not([hidden])){
+ bottom:auto!important;top:var(--rem-thought-save-top,auto)!important;
+ left:50%!important;transform:translate(-50%,-100%)!important;
+ margin:0!important;padding:0!important;
+}
+html body .ebook-reading-shell .highlight-tools .rem-save-highlight-thought:not([hidden]){
+ margin:0!important;
+}
+html body .ebook-reading-shell .ebook-inline-switches{
+ display:flex;gap:10px;justify-content:center;flex-wrap:wrap;
+}
+html body.ebook-fullscreen-active .ebook-reading-shell .ebook-inline-switches{display:none!important}
