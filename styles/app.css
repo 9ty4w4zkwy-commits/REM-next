@@ -2398,3 +2398,9 @@ html body .ebook-reading-shell[data-theme="sun"]>.rem-completion-toggle{
 html body .ebook-reading-shell[data-theme="sun"]>.rem-completion-toggle .rem-completion-toggle-label{color:#22364D!important}
 html body .ebook-reading-shell[data-theme="sun"]>.rem-completion-toggle .rem-completion-check{border-color:#22364D!important}
 html body .ebook-reading-shell[data-theme="sun"]>.rem-completion-toggle[aria-pressed="true"] .rem-completion-check{background:#A0E3C2!important;color:#22364D!important}
+
+/* Keep the Ebook settings disclosure legible on the white reading panel. */
+html body .ebook-reading-shell[data-theme="sun"] .reader-tools.reader-tools-collapsible>.reader-tools-toggle,
+html body .ebook-reading-shell[data-theme="sun"] .reader-tools.reader-tools-collapsible>.reader-tools-toggle>span{
+ color:#22364D!important;opacity:1!important;
+}
