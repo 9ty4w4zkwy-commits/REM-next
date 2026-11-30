@@ -635,37 +635,41 @@ const next=button('→',advance);next.setAttribute('aria-label','Capitolo succes
 
  const summaryButton=button('✦ Riassumi',()=>openSummary(id,chapter?.id,'ebook',inEpisode,episode?.id));summaryButton.classList.add('summary-launch','summary-warm');const readingExtras=inEpisode?el('div',{className:'summary-footer'}):el('div',{className:'summary-footer'},[el('span',{className:'summary-footer-hint',text:'Vuoi un riepilogo?'}),summaryButton]);
  render(nav,el('div',{className:'rem-reader-heading'},[heading(book.title,'UN LIBRO, TANTI MODI DI VIVERLO')]),...(episodeHeading?[episodeHeading]:[]),readingShell,readingExtras,finishControl(id),pathChange,quickSwitch);activeHighlights=createHighlights(id,chapter.id,text,()=>{},(quote,offset)=>{clearTimeout(scrollSaveTimer);savePhrase(id,chapter.id,quote,offset+segmentStart);saveSetting('audio-position:'+id,JSON.stringify({chapter:chapter.id,offset}));if(id==='pinocchio'||id==='metamorfosi-ovidio'||(id==='montecristo'||id==='la-bella-estate'||id==='jekyll-hyde'||(id==='giro-del-mondo'||id==='anna-karenina'||id==='delitto-e-castigo')))saveSetting('audio-text-sync:'+id,JSON.stringify({chapter:chapter.id,source:'ebook',offset:offset+segmentStart,selected:true}));journey.refresh()},(quote)=>{const saved=addThought('“'+quote+'”',{bookId:id,bookTitle:book.title,chapter:readingUnitTitle});if(saved)window.dispatchEvent(new Event('rem-collections-changed'))});readingShell.querySelector('.ebook-chapter-nav')?.after(activeHighlights.wrap);
- const highlightToggle=button('',()=>{const active=highlightToggle.getAttribute('aria-pressed')!=='true';highlightToggle.setAttribute('aria-pressed',String(active));highlightToggle.setAttribute('aria-label',active?'Disattiva la sottolineatura':'Attiva la sottolineatura');highlightToggle.title=active?'Pennino attivo: tocca di nuovo per disattivarlo':'Attiva sottolineatura';readingShell.classList.toggle('rem-highlighter-on',active);activeHighlights?.setEnabled(active)});
- highlightToggle.className='rem-floating-highlighter';highlightToggle.setAttribute('aria-label','Attiva o disattiva la sottolineatura');highlightToggle.setAttribute('aria-pressed','false');highlightToggle.title='Attiva sottolineatura';
- const highlighterSvg=document.createElementNS('http://www.w3.org/2000/svg','svg');highlighterSvg.setAttribute('viewBox','0 0 48 48');highlighterSvg.setAttribute('width','19');highlighterSvg.setAttribute('height','19');highlighterSvg.setAttribute('fill','none');highlighterSvg.setAttribute('stroke','currentColor');highlighterSvg.setAttribute('stroke-width','2.3');highlighterSvg.setAttribute('stroke-linecap','round');highlighterSvg.setAttribute('stroke-linejoin','round');highlighterSvg.setAttribute('aria-hidden','true');const highlighterPath=document.createElementNS('http://www.w3.org/2000/svg','path');highlighterPath.setAttribute('d','M12 26 L28 10 Q30 8 32 10 L38 16 Q40 18 38 20 L22 36 Z M12 26 L9 33 L15 39 L22 36 M24 14 L34 24 M8 43 H40');highlighterSvg.append(highlighterPath);highlightToggle.append(highlighterSvg);readingShell.append(highlightToggle);
- // Keep the pen above the appropriate command bar in both reading layouts.
- const positionPenAboveFormats=()=>{
-  if(!highlightToggle.isConnected)return;
+ let highlighterActive=false;
+ const highlightButtons=[];
+ function makeHighlightButton(){
+  const highlightToggle=button('',()=>{
+   highlighterActive=!highlighterActive;
+   readingShell.classList.toggle('rem-highlighter-on',highlighterActive);
+   activeHighlights?.setEnabled(highlighterActive);
+   for(const b of highlightButtons){b.setAttribute('aria-pressed',String(highlighterActive));b.setAttribute('aria-label',highlighterActive?'Disattiva la sottolineatura':'Attiva la sottolineatura');b.title=highlighterActive?'Disattiva sottolineatura':'Attiva sottolineatura'}
+  });
+  highlightToggle.className='rem-toolbar-highlighter';highlightToggle.setAttribute('aria-pressed',String(highlighterActive));highlightToggle.setAttribute('aria-label','Attiva la sottolineatura');highlightToggle.title='Attiva sottolineatura';
+  const highlighterSvg=document.createElementNS('http://www.w3.org/2000/svg','svg');highlighterSvg.setAttribute('viewBox','0 0 48 48');highlighterSvg.setAttribute('width','19');highlighterSvg.setAttribute('height','19');highlighterSvg.setAttribute('fill','none');highlighterSvg.setAttribute('stroke','currentColor');highlighterSvg.setAttribute('stroke-width','2.3');highlighterSvg.setAttribute('stroke-linecap','round');highlighterSvg.setAttribute('stroke-linejoin','round');highlighterSvg.setAttribute('aria-hidden','true');const highlighterPath=document.createElementNS('http://www.w3.org/2000/svg','path');highlighterPath.setAttribute('d','M12 26 L28 10 Q30 8 32 10 L38 16 Q40 18 38 20 L22 36 Z M12 26 L9 33 L15 39 L22 36 M24 14 L34 24 M8 43 H40');highlighterSvg.append(highlighterPath);highlightToggle.append(highlighterSvg);
+  highlightButtons.push(highlightToggle);return highlightToggle;
+ }
+ const immersiveHighlight=makeHighlightButton();
+ immersiveHighlight.classList.add('rem-immersive-tool');
+ immersiveToolbar.insertBefore(immersiveHighlight,immersiveToolbar.lastElementChild);
+ const positionThoughtSave=()=>{
+  if(!readingShell.isConnected)return;
   const full=document.body.classList.contains('ebook-fullscreen-active');
   const bar=full?(readingShell.classList.contains('rem-immersive-controls-open')?immersiveToolbar:controlsHandle):quickSwitch;
-  if(!bar||!bar.isConnected)return;
-  const rect=bar.getBoundingClientRect();
-  const height=highlightToggle.getBoundingClientRect().height||34;
-  if(rect.height>0){
-   highlightToggle.style.setProperty('top',Math.max(12,rect.top-height-8)+'px','important');
-   readingShell.style.setProperty('--rem-thought-save-top',Math.max(60,rect.top-height-16)+'px');
-   highlightToggle.style.setProperty('bottom','auto','important');
-  }
+  const rect=bar?.getBoundingClientRect();
+  if(rect?.height>0)readingShell.style.setProperty('--rem-thought-save-top',Math.max(60,rect.top-12)+'px');
  };
- const schedulePenPosition=()=>requestAnimationFrame(positionPenAboveFormats);
+ const schedulePenPosition=()=>requestAnimationFrame(positionThoughtSave);
  window.addEventListener('resize',schedulePenPosition,{passive:true});
  const penBarObserver=new ResizeObserver(schedulePenPosition);
- penBarObserver.observe(quickSwitch);
- const immersivePenBar=readingShell.querySelector('.rem-immersive-toolbar');
- if(immersivePenBar)penBarObserver.observe(immersivePenBar);
+ penBarObserver.observe(quickSwitch);penBarObserver.observe(immersiveToolbar);penBarObserver.observe(controlsHandle);
  const penModeObserver=new MutationObserver(schedulePenPosition);
  penModeObserver.observe(document.body,{attributes:true,attributeFilter:['class']});penModeObserver.observe(readingShell,{attributes:true,attributeFilter:['class']});
- requestAnimationFrame(()=>requestAnimationFrame(positionPenAboveFormats));
+ requestAnimationFrame(()=>requestAnimationFrame(positionThoughtSave));
  const penPositionCleanup=setInterval(()=>{
-  if(!highlightToggle.isConnected){
+  if(!readingShell.isConnected){
    penBarObserver.disconnect();penModeObserver.disconnect();
    window.removeEventListener('resize',schedulePenPosition);
-   clearInterval(penPositionCleanup);endResize?.disconnect();clearTimeout(controlsTimer);
+   clearInterval(penPositionCleanup);endResize?.disconnect();
   }
  },1500);
  let readerRestoring=true;let scrollSaveTimer=null;let loadedTextContent='';let segmentStart=0;
@@ -686,7 +690,7 @@ const next=button('→',advance);next.setAttribute('aria-label','Capitolo succes
  };
  prepareAudioSwitch=()=>{let selected=false;try{const sync=JSON.parse(getSetting('audio-text-sync:'+id,'null'));selected=(id==='pinocchio'||id==='metamorfosi-ovidio'||(id==='montecristo'||id==='la-bella-estate'||id==='jekyll-hyde'||(id==='giro-del-mondo'||id==='anna-karenina'||id==='delitto-e-castigo')))&&sync?.chapter===chapter.id&&sync.source==='ebook'&&sync.selected===true}catch{}if(!selected)saveVisibleReadingPoint()};
  text.addEventListener('scroll',()=>{if(readerRestoring)return;clearTimeout(scrollSaveTimer);scrollSaveTimer=setTimeout(saveVisibleReadingPoint,180)},{passive:true});
- const updateRail=()=>{};activeHighlights.wrap.after(el('div',{className:'ebook-inline-switches'},[button('Passa a Cartaceo',()=>switchFormat('paper')),...(audioAvailable?[button('Passa ad Audio',()=>switchFormat('audio'))]:[])]));activeReaderTools=createReaderTools({collapsible:true});activeReaderTools.mount(readingShell);text.textContent='Caricamento capitolo…';try{const segment=inEpisode&&episode?((Number.isSafeInteger(episode.start)||book.id==='pinocchio')?await loadEpisodeSegment(book,episode):book.id==='metamorfosi-ovidio'?await loadOvidioEpisode(book,episode):null):null;const content=segment?.content??await loadChapter(book,chapter);if(!text.isConnected)return;segmentStart=segment?.start||0;activeHighlights?.setText(content);loadedTextContent=content;endTextReady=true;requestAnimationFrame(refreshEndNext);startUsage(text,{book_id:id,chapter_id:chapter.id,format:'ebook',reading_path:inEpisode?'episodes':'normal'});requestAnimationFrame(updateRail);saveProgress(id,chapter.id);const point=getPhrase(id);let audioOffset=null;try{const audio=JSON.parse(getSetting('audio-position:'+id,'null'));if(audio?.chapter===chapter.id)audioOffset=Number(audio.offset)}catch{}let syncOffset=null;try{const sync=JSON.parse(getSetting('audio-text-sync:'+id,'null'));if((id==='pinocchio'||id==='metamorfosi-ovidio'||(id==='montecristo'||id==='la-bella-estate'||id==='jekyll-hyde'||id==='delitto-e-castigo'))&&sync?.chapter===chapter.id&&sync.source==='audio')syncOffset=Number(sync.offset)}catch{}const absoluteOffset=seekOffset??(syncOffset??(point?.chapter===chapter.id?point.offset:audioOffset));const offset=Number.isInteger(absoluteOffset)?absoluteOffset-segmentStart:null;if(Number.isInteger(offset)&&offset>=0&&offset<content.length){
+ const updateRail=()=>{};activeHighlights.wrap.after(el('div',{className:'ebook-inline-switches'},[button('Passa a Cartaceo',()=>switchFormat('paper')),...(audioAvailable?[button('Passa ad Audio',()=>switchFormat('audio'))]:[])]));activeReaderTools=createReaderTools({collapsible:true});activeReaderTools.mount(readingShell);readingShell.querySelector('.reader-tools-row')?.append(makeHighlightButton());text.textContent='Caricamento capitolo…';try{const segment=inEpisode&&episode?((Number.isSafeInteger(episode.start)||book.id==='pinocchio')?await loadEpisodeSegment(book,episode):book.id==='metamorfosi-ovidio'?await loadOvidioEpisode(book,episode):null):null;const content=segment?.content??await loadChapter(book,chapter);if(!text.isConnected)return;segmentStart=segment?.start||0;activeHighlights?.setText(content);loadedTextContent=content;endTextReady=true;requestAnimationFrame(refreshEndNext);startUsage(text,{book_id:id,chapter_id:chapter.id,format:'ebook',reading_path:inEpisode?'episodes':'normal'});requestAnimationFrame(updateRail);saveProgress(id,chapter.id);const point=getPhrase(id);let audioOffset=null;try{const audio=JSON.parse(getSetting('audio-position:'+id,'null'));if(audio?.chapter===chapter.id)audioOffset=Number(audio.offset)}catch{}let syncOffset=null;try{const sync=JSON.parse(getSetting('audio-text-sync:'+id,'null'));if((id==='pinocchio'||id==='metamorfosi-ovidio'||(id==='montecristo'||id==='la-bella-estate'||id==='jekyll-hyde'||id==='delitto-e-castigo'))&&sync?.chapter===chapter.id&&sync.source==='audio')syncOffset=Number(sync.offset)}catch{}const absoluteOffset=seekOffset??(syncOffset??(point?.chapter===chapter.id?point.offset:audioOffset));const offset=Number.isInteger(absoluteOffset)?absoluteOffset-segmentStart:null;if(Number.isInteger(offset)&&offset>=0&&offset<content.length){
  const match=point?.chapter===chapter.id&&point.offset===absoluteOffset?point:null;
  const highlighted=match?activeHighlights?.highlightPhrase(offset,match.phrase):null;
  if(highlighted){
