@@ -2345,3 +2345,14 @@ html body .ebook-reading-shell .reader-tools-row>.reader-focus-button .reader-th
 html body.ebook-fullscreen-active .ebook-reading-shell .rem-immersive-toolbar>button[aria-label="Timer Focus"] svg{width:26px!important;height:26px!important;max-width:26px!important}
 html body.ebook-fullscreen-active .ebook-reading-shell>.rem-completion-toggle,
 html body.ebook-fullscreen-active .ebook-reading-shell.rem-immersive-controls-open>.rem-completion-toggle{display:none!important}
+
+/* Equal icon slots and label baselines for the three tall Ebook controls. */
+html body .ebook-reading-shell .reader-tools-row:has(.rem-toolbar-highlighter)>:is(.reader-theme-button,.reader-focus-button){
+ display:grid!important;grid-template-rows:32px 18px!important;align-content:center!important;justify-items:center!important;align-items:center!important;gap:4px!important;
+}
+html body .ebook-reading-shell .reader-tools-row>:is(.reader-theme-button,.reader-focus-button)>.reader-theme-icon{
+ display:flex!important;align-items:center!important;justify-content:center!important;height:32px!important;width:32px!important;line-height:1!important;
+}
+html body .ebook-reading-shell .reader-tools-row>:is(.reader-theme-button,.reader-focus-button)>span:last-child{line-height:18px!important;height:18px!important;margin:0!important}
+html body .ebook-reading-shell .reader-tools-row .reader-focus-vector svg{width:32px!important;height:32px!important;display:block}
+html body.ebook-fullscreen-active .ebook-reading-shell .rem-immersive-toolbar>button[aria-label="Timer Focus"] svg{width:30px!important;height:30px!important;max-width:30px!important}
