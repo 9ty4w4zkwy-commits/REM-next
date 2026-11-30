@@ -16,7 +16,7 @@ import {analyticsEnabled,getTesterCode,registerTesterCode,setAnalyticsConsent,st
 import {el,button,panel,heading} from './ui.js';
 import {chapterPicker} from './chapter-picker.js?v=round-completion-check-20261127';
 import {getMode,formatSwitch,paperView,audioView} from './formats.js?v=giro-ebook-20261127';
-import {createReaderTools} from './reader-tools.js?v=immersive-focus-mint-20261126';
+import {createReaderTools} from './reader-tools.js?v=reader-align-autocomplete-20261130';
 import {createHighlights} from './highlights.js?v=pen-two-taps-20261130';
 import {createEbookJourney} from './ebook-journey.js?v=rem-ebook-91';
 import {phraseSearch,getPhrase,savePhrase} from './synchronization.js?v=giro-readflow-20261127';
@@ -619,7 +619,7 @@ if(mode==='paper'){const search=phraseSearch(book,(item,target='ebook')=>{record
  };const shell=el('section',{className:'reading-shell paper-sync-shell'},[...(paperResume?[paperResume]:[]),el('h2',{text:'Da dove ripartiamo?'}),el('p',{text:'Scegli il formato e continua la tua lettura. Per ritrovare il punto nel cartaceo, fotografa la pagina oppure scrivi le ultime parole che hai letto.'}),search,el('p',{className:'switch-context',text:'Scegli uno dei metodi qui sopra per ritrovare il punto della tua storia.'}),completionToggle(book,resumeChapter,false)]);render(nav,el('div',{className:'rem-reader-heading'},[heading(book.title,'UN LIBRO, TANTI MODI DI VIVERLO')]),...(episodeHeading?[episodeHeading]:[]),shell,finishControl(id),pathChange,quickSwitch);return}
 const readingUnitTitle=inEpisode&&episode?episodeLabel(episode)+' · '+(episode.title||'') : chapterDisplayTitle(book,chapter);
 const chapterSelect=el('select',{attrs:{'aria-label':'Scegli episodio o capitolo'}});if(inEpisode){for(const ep of allEpisodes(book))chapterSelect.append(el('option',{text:episodeLabel(ep)+' · '+ep.title,attrs:{value:ep.id}}));chapterSelect.value=episode?.id||'';chapterSelect.addEventListener('change',()=>{const ep=allEpisodes(book).find(e=>e.id===chapterSelect.value);if(ep)reader(id,ep.chapterId,'ebook',null,true,ep.id)})}else{for(const c of book.chapters)chapterSelect.append(el('option',{text:chapterDisplayTitle(book,c),attrs:{value:c.id}}));chapterSelect.value=chapter.id;chapterSelect.addEventListener('change',()=>reader(id,chapterSelect.value,'ebook'))}
-const sizeSelect=el('select',{attrs:{'aria-label':'Dimensione testo'}});for(const [value,label] of [['normal','Normale'],['large','Grande'],['xlarge','Molto grande']])sizeSelect.append(el('option',{text:label,attrs:{value}}));sizeSelect.value=getSetting('fontSize','normal');const text=el('article',{className:'reading-text '+sizeSelect.value});sizeSelect.addEventListener('change',()=>{saveSetting('fontSize',sizeSelect.value);text.className='reading-text '+sizeSelect.value});const controls=el('div',{className:'reader-controls'},[chapterPicker(chapterSelect,()=>completedUnits(id,inEpisode))]);const idx=book.chapters.findIndex(c=>c.id===chapter.id);const epIndex=inEpisode&&episode?allEpisodes(book).findIndex(e=>e.id===episode.id):-1;const episodeList=inEpisode?allEpisodes(book):[];const prev=button('←',()=>{const ep=episodeList[epIndex-1];reader(id,ep?.chapterId||book.chapters[idx-1]?.id,'ebook',null,inEpisode,ep?.id||null)});prev.setAttribute('aria-label','Capitolo precedente');const advance=()=>{const ep=episodeList[epIndex+1];reader(id,ep?.chapterId||book.chapters[idx+1]?.id,'ebook',ep?.start??(inEpisode?null:0),inEpisode,ep?.id||null,document.body.classList.contains('ebook-fullscreen-active'))};
+const sizeSelect=el('select',{attrs:{'aria-label':'Dimensione testo'}});for(const [value,label] of [['normal','Normale'],['large','Grande'],['xlarge','Molto grande']])sizeSelect.append(el('option',{text:label,attrs:{value}}));sizeSelect.value=getSetting('fontSize','normal');const text=el('article',{className:'reading-text '+sizeSelect.value});sizeSelect.addEventListener('change',()=>{saveSetting('fontSize',sizeSelect.value);text.className='reading-text '+sizeSelect.value});const controls=el('div',{className:'reader-controls'},[chapterPicker(chapterSelect,()=>completedUnits(id,inEpisode))]);const idx=book.chapters.findIndex(c=>c.id===chapter.id);const epIndex=inEpisode&&episode?allEpisodes(book).findIndex(e=>e.id===episode.id):-1;const episodeList=inEpisode?allEpisodes(book):[];const prev=button('←',()=>{const ep=episodeList[epIndex-1];reader(id,ep?.chapterId||book.chapters[idx-1]?.id,'ebook',null,inEpisode,ep?.id||null)});prev.setAttribute('aria-label','Capitolo precedente');const advance=()=>{if(endTextReady&&hasReachedReadingEnd()){const unit=inEpisode&&episode?episode:chapter;setUnitCompleted(id,Boolean(inEpisode&&episode),unit.id,true)}const ep=episodeList[epIndex+1];reader(id,ep?.chapterId||book.chapters[idx+1]?.id,'ebook',ep?.start??(inEpisode?null:0),inEpisode,ep?.id||null,document.body.classList.contains('ebook-fullscreen-active'))};
 const next=button('→',advance);next.setAttribute('aria-label','Capitolo successivo');prev.disabled=inEpisode?epIndex<=0:idx===0;next.disabled=inEpisode?epIndex>=episodeList.length-1:idx===book.chapters.length-1;const journey=createEbookJourney(id,target=>switchFormat(target));const readingShell=el('section',{className:'reading-shell ebook-reading-shell'},[journey.root,controls,el('h2',{className:'ebook-chapter-heading',text:readingUnitTitle}),el('div',{className:'ebook-page-frame'},[el('div',{className:'ebook-page-heading'},[el('strong',{text:readingUnitTitle})]),text]),el('div',{className:'chapter-actions ebook-chapter-nav'},[prev,next])]);journey.enableImmersive(readingShell);
  readingShell.querySelector('.ebook-chapter-nav').before(completionToggle(book,inEpisode&&episode?episode:chapter,Boolean(inEpisode&&episode)));
  const {immersiveToolbar,controlsHandle}=mountImmersiveReader({readingShell,text,readingUnitTitle,prev,next,switchFormat:audioAvailable?switchFormat:null,getReaderTools:()=>activeReaderTools,startFullscreen:keepFullscreen});
@@ -629,8 +629,21 @@ const next=button('→',advance);next.setAttribute('aria-label','Capitolo succes
  const frame=text.parentElement;
  if(!next.disabled){frame.classList.add('rem-has-end-next');frame.append(endNext);}
  let endTextReady=false;
- const refreshEndNext=()=>{if(!frame.isConnected||next.disabled||!endTextReady){endNext.hidden=true;return;}const distance=text.scrollHeight-text.clientHeight-text.scrollTop;endNext.hidden=distance>24;};
+ const hasReachedReadingEnd=()=>{
+  if(!endTextReady||!frame.isConnected)return false;
+  const isScrollable=node=>/auto|scroll/.test(getComputedStyle(node).overflowY)&&node.scrollHeight>node.clientHeight+2;
+  const scroller=isScrollable(text)?text:isScrollable(frame)?frame:null;
+  if(scroller)return scroller.scrollHeight-scroller.clientHeight-scroller.scrollTop<=24;
+  const rect=text.getBoundingClientRect();
+  const viewportBottom=Math.min(window.visualViewport?.height||window.innerHeight,window.innerHeight);
+  const dockRect=quickSwitch.getBoundingClientRect();
+  const visibleBottom=dockRect.height>0&&dockRect.top>0?Math.min(viewportBottom,dockRect.top):viewportBottom;
+  return rect.bottom<=visibleBottom+24;
+ };
+ const refreshEndNext=()=>{endNext.hidden=next.disabled||!hasReachedReadingEnd()};
  text.addEventListener('scroll',refreshEndNext,{passive:true});
+ frame.addEventListener('scroll',refreshEndNext,{passive:true});
+ window.addEventListener('scroll',refreshEndNext,{passive:true});
  const endResize=typeof ResizeObserver==='function'?new ResizeObserver(refreshEndNext):null;endResize?.observe(text);
 
  const summaryButton=button('✦ Riassumi',()=>openSummary(id,chapter?.id,'ebook',inEpisode,episode?.id));summaryButton.classList.add('summary-launch','summary-warm');const readingExtras=inEpisode?el('div',{className:'summary-footer'}):el('div',{className:'summary-footer'},[el('span',{className:'summary-footer-hint',text:'Vuoi un riepilogo?'}),summaryButton]);
@@ -670,7 +683,7 @@ const next=button('→',advance);next.setAttribute('aria-label','Capitolo succes
   if(!readingShell.isConnected){
    penBarObserver.disconnect();penModeObserver.disconnect();
    window.removeEventListener('resize',schedulePenPosition);
-   clearInterval(penPositionCleanup);endResize?.disconnect();
+   clearInterval(penPositionCleanup);endResize?.disconnect();window.removeEventListener('scroll',refreshEndNext);
   }
  },1500);
  let readerRestoring=true;let scrollSaveTimer=null;let loadedTextContent='';let segmentStart=0;
