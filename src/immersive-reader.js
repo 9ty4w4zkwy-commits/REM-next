@@ -22,7 +22,27 @@ export function mountImmersiveReader({readingShell,text,readingUnitTitle,prev,ne
  const immersiveNext=tool('Capitolo successivo','icon:forward','arrow',()=>{if(!next.disabled)next.click()});
  immersivePrev.disabled=prev.disabled;immersiveNext.disabled=next.disabled;
  let immersiveFont=Number(getSetting('immersiveFontSize','0'))||0;
- function adjustImmersiveFont(delta){immersiveFont=Math.max(-2,Math.min(5,immersiveFont+delta));saveSetting('immersiveFontSize',String(immersiveFont));text.style.setProperty('--rem-immersive-font-size',(1.18+immersiveFont*.12)+'rem');readingShell.style.setProperty('--rem-immersive-heading-font-size',(.92+immersiveFont*.095)+'rem');shrinkTool.disabled=immersiveFont<=-2;growTool.disabled=immersiveFont>=5}
+ function captureFontAnchor(){
+  const frame=text.closest('.ebook-page-frame');
+  const scroller=text.scrollHeight>text.clientHeight+2&&/auto|scroll/.test(getComputedStyle(text).overflowY)?text:frame;
+  if(!scroller)return null;
+  const viewport=scroller.getBoundingClientRect(), bounds=text.getBoundingClientRect();
+  const top=Math.max(viewport.top,bounds.top);
+  const walker=document.createTreeWalker(text,NodeFilter.SHOW_TEXT);
+  const range=document.createRange();
+  for(let node=walker.nextNode();node;node=walker.nextNode()){
+   if(!node.length||!node.parentElement?.getClientRects().length)continue;
+   range.selectNodeContents(node);
+   if(range.getBoundingClientRect().bottom<=top)continue;
+   let lo=0,hi=node.length-1;
+   while(lo<hi){const mid=(lo+hi)>>1;range.setStart(node,mid);range.setEnd(node,mid+1);if(range.getBoundingClientRect().bottom<=top)lo=mid+1;else hi=mid;}
+   range.setStart(node,lo);range.setEnd(node,lo+1);
+   const rect=range.getBoundingClientRect();
+   if(rect.height>0&&rect.bottom>top&&rect.top<viewport.bottom)return {range,scroller,y:rect.top-viewport.top};
+  }
+  return null;
+ }
+ function adjustImmersiveFont(delta){const anchor=delta&&document.body.classList.contains('ebook-fullscreen-active')&&text.isConnected?captureFontAnchor():null;immersiveFont=Math.max(-2,Math.min(5,immersiveFont+delta));saveSetting('immersiveFontSize',String(immersiveFont));text.style.setProperty('--rem-immersive-font-size',(1.18+immersiveFont*.12)+'rem');readingShell.style.setProperty('--rem-immersive-heading-font-size',(.92+immersiveFont*.095)+'rem');shrinkTool.disabled=immersiveFont<=-2;growTool.disabled=immersiveFont>=5;if(anchor){entryControlsUntil=performance.now()+350;const rect=anchor.range.getBoundingClientRect();const viewport=anchor.scroller.getBoundingClientRect();anchor.scroller.scrollTop+=rect.top-viewport.top-anchor.y;}}
  function setImmersiveTheme(theme){readingShell.classList.toggle('rem-immersive-light',theme==='light');lightTool.setAttribute('aria-pressed',String(theme==='light'));darkTool.setAttribute('aria-pressed',String(theme==='dark'));saveSetting('immersiveTheme',theme);if(document.body.classList.contains('ebook-fullscreen-active'))getReaderTools()?.setTheme(theme==='light'?'sun':'moon')}
  adjustImmersiveFont(0);setImmersiveTheme(getSetting('reader-theme','moon')==='sun'?'light':'dark');
  readingShell.prepend(immersiveHeader);readingShell.querySelector('.ebook-page-frame')?.append(fullscreenButton);readingShell.append(immersiveToolbar);
