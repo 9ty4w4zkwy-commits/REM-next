@@ -25,7 +25,7 @@ export function createHighlights(bookId,chapterId,textNode,onSwitch,onBookmark=(
  const switchHint=el('div',{className:'rem-ebook-switch-hint',attrs:{role:'status','aria-live':'polite'}});
  switchHint.hidden=true;
  const hintIcon=el('span',{className:'rem-ebook-switch-hint-icon',attrs:{'aria-hidden':'true'},text:'⇄'});
- switchHint.append(hintIcon,el('div',{},[el('strong',{text:'Punto di lettura selezionato'}),el('span',{text:'Puoi continuare in un altro formato.'})]));
+ switchHint.append(hintIcon,el('div',{},[el('strong',{text:'Punto di lettura selezionato'}),el('span',{text:'Puoi continuare in un altro formato'})]));
  paintShell.append(switchHint);
  let switchHintTimer=null;
  function hideSwitchHint(){clearTimeout(switchHintTimer);switchHint.hidden=true}
