@@ -40,7 +40,7 @@ export function createHighlights(bookId,chapterId,textNode,onSwitch,onBookmark=(
   const top=rect?.height>0&&rect.top>0?Math.min(rect.top,bottom):bottom-24;
   switchHint.style.bottom=Math.max(16,window.innerHeight-top+12)+'px';
   switchHint.hidden=false;
-  switchHintTimer=setTimeout(hideSwitchHint,3800);
+  switchHintTimer=setTimeout(hideSwitchHint,2800);
  }
 
  const highlightName='rem-thought-selection';
