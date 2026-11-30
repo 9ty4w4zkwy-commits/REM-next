@@ -50,7 +50,7 @@ export function createHighlights(bookId,chapterId,textNode,onSwitch,onBookmark=(
   const walker=document.createTreeWalker(textNode,NodeFilter.SHOW_TEXT);
   const slices=[];let pos=0;
   while(walker.nextNode()){
-   const node=walker.currentNode,next=pos+node.length;
+   const node=walker.currentNode;if(node.parentElement?.closest('.sync-anchor'))continue;const next=pos+node.length;
    const a=Math.max(0,start-pos),b=Math.min(node.length,end-pos);
    if(b>a)slices.push({node,a,b});
    pos=next;
@@ -110,7 +110,7 @@ export function createHighlights(bookId,chapterId,textNode,onSwitch,onBookmark=(
   if(document.caretRangeFromPoint)range=document.caretRangeFromPoint(x,y);
   else if(document.caretPositionFromPoint){const p=document.caretPositionFromPoint(x,y);if(p){range=document.createRange();range.setStart(p.offsetNode,p.offset);range.collapse(true)}}
   if(!range||!textNode.contains(range.startContainer)){
-   if(!enabled)return null;
+   if(!enabled&&!textNode.closest('.ebook-reading-shell')?.classList.contains('rem-highlighter-on'))return null;
    const walker=document.createTreeWalker(textNode,NodeFilter.SHOW_TEXT);
    const probe=document.createRange();let base=0,best=null,score=Infinity;
    while(walker.nextNode()){
@@ -221,7 +221,7 @@ export function createHighlights(bookId,chapterId,textNode,onSwitch,onBookmark=(
   if(!touch)return;
   const start=touch;touch=null;
   const t=e.changedTouches[0];
-  if(enabled){
+  if(enabled||textNode.closest('.ebook-reading-shell')?.classList.contains('rem-highlighter-on')){
    if(!start.moved&&Math.hypot(t.clientX-start.x,t.clientY-start.y)<12&&Date.now()-start.started<650){
     e.preventDefault();tapToUnderline(start.x,start.y);
    }
@@ -234,13 +234,13 @@ export function createHighlights(bookId,chapterId,textNode,onSwitch,onBookmark=(
  }
  function click(e){
   if(Date.now()<suppressClickUntil||Date.now()-lastTouch<650)return;
-  if(enabled){tapToUnderline(e.clientX,e.clientY);return}
+  if(enabled||textNode.closest('.ebook-reading-shell')?.classList.contains('rem-highlighter-on')){tapToUnderline(e.clientX,e.clientY);return}
   if(window.getSelection()?.toString().trim()){selectionMode=true;readNativeSelection();return}
   selectionMode=false;selectAt(e.clientX,e.clientY);
  }
  function contextMenu(e){if(!enabled){e.preventDefault();suppressClickUntil=Date.now()+800}}
  function setEnabled(value){
-  enabled=Boolean(value);touch=null;resetTapSelection();
+  enabled=Boolean(value);touch=null;suppressClickUntil=0;lastTouch=0;resetTapSelection();
   textNode.classList.remove('rem-custom-selecting');
   textNode.classList.toggle('rem-thought-pen-active',enabled);
   window.getSelection()?.removeAllRanges();
