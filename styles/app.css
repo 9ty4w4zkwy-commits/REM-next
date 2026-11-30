@@ -2223,7 +2223,7 @@ html body .rem-chapter-picker-option{min-height:56px!important;padding:11px 15px
 
 /* Coming soon: compact pink ribbon at the bottom of preview covers. */
 .rem-search-result-cover{position:relative}
-.rem-coming-soon{position:absolute;z-index:6;bottom:0;left:0;right:0;width:100%;display:block;padding:5px 4px;background:#F2B8C6;color:var(--bg);border-radius:0;font:800 clamp(10px,2.7vw,12px)/1.15 system-ui,-apple-system,sans-serif;letter-spacing:.045em;white-space:nowrap;pointer-events:none;text-align:center;box-shadow:0 -1px 6px #0002}
+.rem-coming-soon{position:absolute;z-index:6;bottom:0;left:0;right:0;width:100%;display:block;padding:5px 4px;background:#F2B8C6;color:var(--bg)!important;border-radius:0;font:800 clamp(10px,2.7vw,12px)/1.15 system-ui,-apple-system,sans-serif;letter-spacing:.045em;white-space:nowrap;pointer-events:none;text-align:center;box-shadow:0 -1px 6px #0002}
 
 body.ebook-fullscreen-active .reader-focus-overlay{z-index:10020!important}
 html body.ebook-fullscreen-active .ebook-reading-shell.rem-immersive-controls-open > .reader-focus-active:not([hidden]){
