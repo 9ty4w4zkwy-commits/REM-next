@@ -13442,61 +13442,81 @@
           "id": "capitolo-141",
           "title": "Parte quinta · Capitolo XVII",
           "file": "capitolo-141.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-141.mp3"
         },
         {
           "id": "capitolo-142",
           "title": "Parte quinta · Capitolo XVIII",
           "file": "capitolo-142.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-142.mp3"
         },
         {
           "id": "capitolo-143",
           "title": "Parte quinta · Capitolo XIX",
           "file": "capitolo-143.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-143.mp3"
         },
         {
           "id": "capitolo-144",
           "title": "Parte quinta · Capitolo XX",
           "file": "capitolo-144.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-144.mp3"
         },
         {
           "id": "capitolo-145",
           "title": "Parte quinta · Capitolo XXI",
           "file": "capitolo-145.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-145.mp3"
         },
         {
           "id": "capitolo-146",
           "title": "Parte quinta · Capitolo XXII",
           "file": "capitolo-146.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-146.mp3"
         },
         {
           "id": "capitolo-147",
           "title": "Parte quinta · Capitolo XXIII",
           "file": "capitolo-147.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-147.mp3"
         },
         {
           "id": "capitolo-148",
           "title": "Parte quinta · Capitolo XXIV",
           "file": "capitolo-148.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-148.mp3"
         },
         {
           "id": "capitolo-149",
           "title": "Parte quinta · Capitolo XXV",
           "file": "capitolo-149.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-149.mp3"
         },
         {
           "id": "capitolo-150",
           "title": "Parte quinta · Capitolo XXVI",
           "file": "capitolo-150.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-150.mp3"
         },
         {
           "id": "capitolo-151",
@@ -16947,6 +16967,202 @@
               "minutes": 7,
               "preview": "La quotidianità domestica viene interrotta dall’arrivo della posta.",
               "recap": "Levin apprende che il fratello Nikolaj sta morendo. Kitty insiste per accompagnarlo e, dopo un doloroso litigio, i due decidono di partire insieme."
+            },
+            {
+              "id": "capitolo-141-parte-01",
+              "chapterId": "capitolo-141",
+              "title": "L’arrivo in albergo",
+              "start": 0,
+              "end": 4453,
+              "part": 0,
+              "parts": 2,
+              "seconds": 310.12,
+              "durationSeconds": 310.12,
+              "minutes": 5,
+              "preview": "Kitty e Levin raggiungono la città dove si trova Nikolaj.",
+              "recap": "I due arrivano nell’albergo e incontrano Mar’ja Nikolaevna. Levin si prepara a rivedere il fratello malato."
+            },
+            {
+              "id": "capitolo-141-parte-02",
+              "chapterId": "capitolo-141",
+              "title": "Di fronte alla sofferenza",
+              "start": 4453,
+              "end": 9598,
+              "part": 1,
+              "parts": 2,
+              "seconds": 357.31,
+              "durationSeconds": 357.31,
+              "minutes": 6,
+              "preview": "Levin entra nella camera del fratello.",
+              "recap": "Levin è sconvolto dalle condizioni di Nikolaj. Kitty lo accompagna dal malato e propone di migliorare le condizioni della stanza."
+            },
+            {
+              "id": "capitolo-142-parte-01",
+              "chapterId": "capitolo-142",
+              "title": "La cura di Kitty",
+              "start": 0,
+              "end": 7369,
+              "part": 0,
+              "parts": 1,
+              "seconds": 503.93,
+              "durationSeconds": 503.93,
+              "minutes": 8,
+              "preview": "Levin fatica a mantenere la calma accanto al fratello.",
+              "recap": "Kitty organizza le cure con delicatezza e aiuta Levin ad assistere Nikolaj, che gli bacia la mano commuovendolo profondamente."
+            },
+            {
+              "id": "capitolo-143-parte-01",
+              "chapterId": "capitolo-143",
+              "title": "La saggezza del cuore",
+              "start": 0,
+              "end": 7546,
+              "part": 0,
+              "parts": 1,
+              "seconds": 545.31,
+              "durationSeconds": 545.31,
+              "minutes": 9,
+              "preview": "Levin riflette sul comportamento della moglie davanti alla sofferenza.",
+              "recap": "Kitty riesce a occuparsi delle necessità quotidiane e persuade Nikolaj a ricevere l’estrema unzione. Levin riconosce il valore della sua presenza."
+            },
+            {
+              "id": "capitolo-144-parte-01",
+              "chapterId": "capitolo-144",
+              "title": "La lunga veglia",
+              "start": 0,
+              "end": 7291,
+              "part": 0,
+              "parts": 2,
+              "seconds": 499.9,
+              "durationSeconds": 499.9,
+              "minutes": 8,
+              "preview": "Nikolaj riceve i sacramenti mentre i familiari gli restano accanto.",
+              "recap": "Dopo un momento di speranza, le condizioni del malato peggiorano. Levin rimane accanto al fratello durante la notte, confrontandosi con l’attesa della morte."
+            },
+            {
+              "id": "capitolo-144-parte-02",
+              "chapterId": "capitolo-144",
+              "title": "Tra la morte e la vita",
+              "start": 7291,
+              "end": 16084,
+              "part": 1,
+              "parts": 2,
+              "seconds": 557.07,
+              "durationSeconds": 557.07,
+              "minutes": 9,
+              "preview": "Un nuovo giorno comincia nella stanza del malato.",
+              "recap": "Dopo giorni di sofferenza Nikolaj muore. Levin trova conforto nell’amore per Kitty, della quale il medico conferma la gravidanza."
+            },
+            {
+              "id": "capitolo-145-parte-01",
+              "chapterId": "capitolo-145",
+              "title": "La solitudine di Karenin",
+              "start": 0,
+              "end": 8219,
+              "part": 0,
+              "parts": 1,
+              "seconds": 539.82,
+              "durationSeconds": 539.82,
+              "minutes": 9,
+              "preview": "Dopo la separazione da Anna, Karenin cerca di affrontare la propria situazione.",
+              "recap": "Karenin soffre per il disprezzo altrui e ripercorre la propria vita, scoprendo di non avere nessuno con cui confidarsi davvero."
+            },
+            {
+              "id": "capitolo-146-parte-01",
+              "chapterId": "capitolo-146",
+              "title": "Una visita di conforto",
+              "start": 0,
+              "end": 4452,
+              "part": 0,
+              "parts": 2,
+              "seconds": 298.74,
+              "durationSeconds": 298.74,
+              "minutes": 5,
+              "preview": "La contessa Lidija Ivanovna raggiunge Karenin in un momento difficile.",
+              "recap": "Lidija offre conforto a Karenin attraverso la fede e si propone di aiutarlo a superare la sua umiliazione."
+            },
+            {
+              "id": "capitolo-146-parte-02",
+              "chapterId": "capitolo-146",
+              "title": "Una nuova guida spirituale",
+              "start": 4452,
+              "end": 9015,
+              "part": 1,
+              "parts": 2,
+              "seconds": 282.17,
+              "durationSeconds": 282.17,
+              "minutes": 5,
+              "preview": "Lidija si interessa anche alla vita domestica di Karenin.",
+              "recap": "La contessa assume un ruolo nella cura di Serëza e gli dice che la madre è morta. Karenin trova nella nuova concezione della fede un rifugio dalla sofferenza."
+            },
+            {
+              "id": "capitolo-147-parte-01",
+              "chapterId": "capitolo-147",
+              "title": "La lettera di Anna",
+              "start": 0,
+              "end": 6057,
+              "part": 0,
+              "parts": 1,
+              "seconds": 390.27,
+              "durationSeconds": 390.27,
+              "minutes": 7,
+              "preview": "La contessa Lidija Ivanovna viene a sapere del ritorno di Anna a Pietroburgo.",
+              "recap": "Lidija, legata sentimentalmente a Karenin, riceve la richiesta di Anna di vedere il figlio. Decide di non risponderle subito e di consultare Karenin."
+            },
+            {
+              "id": "capitolo-148-parte-01",
+              "chapterId": "capitolo-148",
+              "title": "Gli onori e il declino",
+              "start": 0,
+              "end": 4541,
+              "part": 0,
+              "parts": 2,
+              "seconds": 295.76,
+              "durationSeconds": 295.76,
+              "minutes": 5,
+              "preview": "A corte si commentano le nuove decorazioni e le carriere dei funzionari.",
+              "recap": "Karenin riceve una decorazione, ma la sua carriera ha perso slancio e i colleghi parlano di lui con ironia, mentre egli continua a dedicarsi al lavoro."
+            },
+            {
+              "id": "capitolo-148-parte-02",
+              "chapterId": "capitolo-148",
+              "title": "Un ricordo doloroso",
+              "start": 4541,
+              "end": 9396,
+              "part": 1,
+              "parts": 2,
+              "seconds": 303.23,
+              "durationSeconds": 303.23,
+              "minutes": 5,
+              "preview": "Karenin cerca la contessa Lidija tra le persone presenti a corte.",
+              "recap": "Lidija si rallegra con Karenin, parla con lui di Serëza e gli comunica di aver ricevuto una lettera da Anna, riaprendo una ferita dolorosa."
+            },
+            {
+              "id": "capitolo-149-parte-01",
+              "chapterId": "capitolo-149",
+              "title": "Una decisione difficile",
+              "start": 0,
+              "end": 5865,
+              "part": 0,
+              "parts": 1,
+              "seconds": 394.74,
+              "durationSeconds": 394.74,
+              "minutes": 7,
+              "preview": "Karenin raggiunge Lidija per discutere della richiesta di Anna.",
+              "recap": "Lidija persuade Karenin a negare l’incontro tra madre e figlio e scrive una lettera di rifiuto. Karenin torna a confrontarsi con i ricordi della moglie."
+            },
+            {
+              "id": "capitolo-150-parte-01",
+              "chapterId": "capitolo-150",
+              "title": "Il mondo di Serëza",
+              "start": 0,
+              "end": 6222,
+              "part": 0,
+              "parts": 1,
+              "seconds": 402.02,
+              "durationSeconds": 402.02,
+              "minutes": 7,
+              "preview": "Alla vigilia del compleanno, Serëza torna allegro dalla passeggiata.",
+              "recap": "Serëza conversa con il portiere e gli insegnanti, pensa ai regali e alle onorificenze del padre e si interroga con tristezza sulla distanza degli adulti."
             }
           ]
         }
