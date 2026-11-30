@@ -538,7 +538,7 @@ if(mode==='audio'){
   el('a',{text:'CC BY-NC-SA 4.0',attrs:{href:'https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it'}})
  ]):null;
  const audioSticky=el('div',{className:'rem-audio-sticky'},[audioDock]);
- render(audioSticky,el('div',{className:'rem-reader-heading'},[heading(book.title,'UN LIBRO, TANTI MODI DI VIVERLO')]),...(episodeHeading?[episodeHeading]:[]),audioPicker,shell,finishControl(id),pathChange,...(audioCredits?[audioCredits]:[]),quickSwitch);
+ render(audioSticky,el('div',{className:'rem-reader-heading'},[heading(book.title,'UN LIBRO, TANTI MODI DI VIVERLO')]),audioPicker,shell,finishControl(id),pathChange,...(audioCredits?[audioCredits]:[]),quickSwitch);
  activeReaderTools=createReaderTools({focusOnly:true});activeReaderTools.mount(shell);
  const audioTools=shell.querySelector('.reader-tools-focus-only');
  nav.classList.add('rem-audio-back');
