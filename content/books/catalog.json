@@ -13522,43 +13522,57 @@
           "id": "capitolo-151",
           "title": "Parte quinta · Capitolo XXVII",
           "file": "capitolo-151.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-151.mp3"
         },
         {
           "id": "capitolo-152",
           "title": "Parte quinta · Capitolo XXVIII",
           "file": "capitolo-152.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-152.mp3"
         },
         {
           "id": "capitolo-153",
           "title": "Parte quinta · Capitolo XXIX",
           "file": "capitolo-153.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-153.mp3"
         },
         {
           "id": "capitolo-154",
           "title": "Parte quinta · Capitolo XXX",
           "file": "capitolo-154.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-154.mp3"
         },
         {
           "id": "capitolo-155",
           "title": "Parte quinta · Capitolo XXXI",
           "file": "capitolo-155.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-155.mp3"
         },
         {
           "id": "capitolo-156",
           "title": "Parte quinta · Capitolo XXXII",
           "file": "capitolo-156.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-156.mp3"
         },
         {
           "id": "capitolo-157",
           "title": "Parte quinta · Capitolo XXXIII",
           "file": "capitolo-157.txt",
-          "part": 5
+          "part": 5,
+          "audioSource": "r2",
+          "audioFile": "capitolo-157.mp3"
         },
         {
           "id": "capitolo-158",
@@ -17163,6 +17177,146 @@
               "minutes": 7,
               "preview": "Alla vigilia del compleanno, Serëza torna allegro dalla passeggiata.",
               "recap": "Serëza conversa con il portiere e gli insegnanti, pensa ai regali e alle onorificenze del padre e si interroga con tristezza sulla distanza degli adulti."
+            },
+            {
+              "id": "capitolo-151-parte-01",
+              "chapterId": "capitolo-151",
+              "title": "La lezione del padre",
+              "start": 0,
+              "end": 4427,
+              "part": 0,
+              "parts": 2,
+              "seconds": 296.16,
+              "durationSeconds": 296.16,
+              "minutes": 5,
+              "preview": "Serëza attende Karenin per la sua lezione quotidiana.",
+              "recap": "Serëza si perde nei propri pensieri e cerca di rispondere alle aspettative del padre durante la lezione di religione."
+            },
+            {
+              "id": "capitolo-151-parte-02",
+              "chapterId": "capitolo-151",
+              "title": "Il desiderio segreto",
+              "start": 4427,
+              "end": 9367,
+              "part": 1,
+              "parts": 2,
+              "seconds": 316.99,
+              "durationSeconds": 316.99,
+              "minutes": 5,
+              "preview": "La giornata di studio di Serëza continua tra rimproveri e fantasie.",
+              "recap": "Gli adulti non comprendono le capacità e gli interessi del bambino. Prima di addormentarsi, Serëza prega perché la madre venga a trovarlo per il compleanno."
+            },
+            {
+              "id": "capitolo-152-parte-01",
+              "chapterId": "capitolo-152",
+              "title": "Le porte della società",
+              "start": 0,
+              "end": 7722,
+              "part": 0,
+              "parts": 1,
+              "seconds": 507.32,
+              "durationSeconds": 507.32,
+              "minutes": 8,
+              "preview": "Anna e Vronskij si stabiliscono temporaneamente a Pietroburgo.",
+              "recap": "Vronskij tenta di riallacciare i rapporti con la società e la famiglia, ma scopre quanto la posizione della coppia sia diventata difficile. Nota inoltre un cambiamento nell’umore di Anna."
+            },
+            {
+              "id": "capitolo-153-parte-01",
+              "chapterId": "capitolo-153",
+              "title": "Il desiderio di rivederlo",
+              "start": 0,
+              "end": 5622,
+              "part": 0,
+              "parts": 2,
+              "seconds": 375.36,
+              "durationSeconds": 375.36,
+              "minutes": 6,
+              "preview": "Anna pensa continuamente al figlio dopo il ritorno in Russia.",
+              "recap": "Dopo il rifiuto ricevuto da Lidija, Anna decide di recarsi nella sua vecchia casa la mattina del compleanno di Serëza, dove cerca di raggiungerlo."
+            },
+            {
+              "id": "capitolo-153-parte-02",
+              "chapterId": "capitolo-153",
+              "title": "Il giorno del compleanno",
+              "start": 5622,
+              "end": 11183,
+              "part": 1,
+              "parts": 2,
+              "seconds": 366.44,
+              "durationSeconds": 366.44,
+              "minutes": 6,
+              "preview": "Anna si ritrova nell’anticamera della casa in cui ha vissuto per anni.",
+              "recap": "Il portiere riconosce Anna e la lascia salire. Madre e figlio si ritrovano con commozione e Serëza confessa di non aver mai creduto alla morte della madre."
+            },
+            {
+              "id": "capitolo-154-parte-01",
+              "chapterId": "capitolo-154",
+              "title": "Un incontro troppo breve",
+              "start": 0,
+              "end": 6514,
+              "part": 0,
+              "parts": 1,
+              "seconds": 442.7,
+              "durationSeconds": 442.7,
+              "minutes": 7,
+              "preview": "La presenza di Anna nella casa mette in agitazione i domestici.",
+              "recap": "La vecchia nutrice accoglie Anna con affetto, ma l’arrivo di Karenin costringe la madre a separarsi da Serëza. Anna lascia la casa senza avergli consegnato i regali."
+            },
+            {
+              "id": "capitolo-155-parte-01",
+              "chapterId": "capitolo-155",
+              "title": "La paura di perdere l’amore",
+              "start": 0,
+              "end": 8088,
+              "part": 0,
+              "parts": 1,
+              "seconds": 523.55,
+              "durationSeconds": 523.55,
+              "minutes": 9,
+              "preview": "Anna torna in albergo profondamente scossa dall’incontro con Serëza.",
+              "recap": "Il dolore per la separazione dal figlio alimenta le insicurezze di Anna. Dopo la visita di Jašvin, cerca rassicurazioni da Vronskij e gli chiede di lasciare Pietroburgo."
+            },
+            {
+              "id": "capitolo-156-parte-01",
+              "chapterId": "capitolo-156",
+              "title": "Una serata a teatro",
+              "start": 0,
+              "end": 5444,
+              "part": 0,
+              "parts": 1,
+              "seconds": 373.73,
+              "durationSeconds": 373.73,
+              "minutes": 6,
+              "preview": "Vronskij rientra in albergo e scopre che Anna è uscita.",
+              "recap": "Anna organizza una serata a teatro con la principessa Varvara. Vronskij cerca invano di dissuaderla, temendo le conseguenze della sua apparizione in pubblico."
+            },
+            {
+              "id": "capitolo-157-parte-01",
+              "chapterId": "capitolo-157",
+              "title": "Tra i palchi del teatro",
+              "start": 0,
+              "end": 7789,
+              "part": 0,
+              "parts": 2,
+              "seconds": 515.84,
+              "durationSeconds": 515.84,
+              "minutes": 9,
+              "preview": "Vronskij cerca di distrarsi dopo il contrasto con Anna.",
+              "recap": "Inquieto per la decisione di Anna, Vronskij raggiunge il teatro, incontra vecchi conoscenti e osserva da lontano la compagna nel suo palco."
+            },
+            {
+              "id": "capitolo-157-parte-02",
+              "chapterId": "capitolo-157",
+              "title": "Il peso degli sguardi",
+              "start": 7789,
+              "end": 15121,
+              "part": 1,
+              "parts": 2,
+              "seconds": 477,
+              "durationSeconds": 477,
+              "minutes": 8,
+              "preview": "Vronskij nota un cambiamento nell’atteggiamento delle persone vicine ad Anna.",
+              "recap": "Anna viene pubblicamente offesa dalla Kartasova. Tornata in albergo, affronta Vronskij in un doloroso confronto; i due si riconciliano e il giorno seguente partono per la campagna."
             }
           ]
         }
