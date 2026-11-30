@@ -1,0 +1,135 @@
+[
+  {
+    "chapter": "capitolo-221",
+    "coverage": 0.918,
+    "duration": 551.68,
+    "matched": 1183,
+    "total": 1289
+  },
+  {
+    "chapter": "capitolo-222",
+    "coverage": 0.905,
+    "duration": 483.553,
+    "matched": 977,
+    "total": 1080
+  },
+  {
+    "chapter": "capitolo-223",
+    "coverage": 0.897,
+    "duration": 364.486,
+    "matched": 722,
+    "total": 805
+  },
+  {
+    "chapter": "capitolo-224",
+    "coverage": 0.912,
+    "duration": 320.601,
+    "matched": 651,
+    "total": 714
+  },
+  {
+    "chapter": "capitolo-225",
+    "coverage": 0.912,
+    "duration": 360.934,
+    "matched": 726,
+    "total": 796
+  },
+  {
+    "chapter": "capitolo-226",
+    "coverage": 0.877,
+    "duration": 388.833,
+    "matched": 775,
+    "total": 884
+  },
+  {
+    "chapter": "capitolo-227",
+    "coverage": 0.912,
+    "duration": 344.66,
+    "matched": 717,
+    "total": 786
+  },
+  {
+    "chapter": "capitolo-228",
+    "coverage": 0.944,
+    "duration": 341.107,
+    "matched": 756,
+    "total": 801
+  },
+  {
+    "chapter": "capitolo-229",
+    "coverage": 0.942,
+    "duration": 310.23,
+    "matched": 636,
+    "total": 675
+  },
+  {
+    "chapter": "capitolo-230",
+    "coverage": 0.942,
+    "duration": 431.909,
+    "matched": 1002,
+    "total": 1064
+  },
+  {
+    "chapter": "capitolo-231",
+    "coverage": 0.908,
+    "duration": 465.894,
+    "matched": 1021,
+    "total": 1124
+  },
+  {
+    "chapter": "capitolo-232",
+    "coverage": 0.943,
+    "duration": 590.211,
+    "matched": 1288,
+    "total": 1366
+  },
+  {
+    "chapter": "capitolo-233",
+    "coverage": 0.937,
+    "duration": 429.244,
+    "matched": 956,
+    "total": 1020
+  },
+  {
+    "chapter": "capitolo-234",
+    "coverage": 0.906,
+    "duration": 608.601,
+    "matched": 1343,
+    "total": 1482
+  },
+  {
+    "chapter": "capitolo-235",
+    "coverage": 0.859,
+    "duration": 544.549,
+    "matched": 1115,
+    "total": 1298
+  },
+  {
+    "chapter": "capitolo-236",
+    "coverage": 0.92,
+    "duration": 487.288,
+    "matched": 1052,
+    "total": 1144
+  },
+  {
+    "chapter": "capitolo-237",
+    "coverage": 0.88,
+    "duration": 341.969,
+    "matched": 706,
+    "total": 802
+  },
+  {
+    "chapter": "capitolo-238",
+    "coverage": 0.909,
+    "duration": 429.453,
+    "matched": 932,
+    "total": 1025
+  },
+  {
+    "chapter": "capitolo-239",
+    "coverage": 0.856,
+    "duration": 400.196,
+    "matched": 777,
+    "total": 908
+  }
+]
