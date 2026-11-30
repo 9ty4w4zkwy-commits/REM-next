@@ -13738,73 +13738,97 @@
           "id": "capitolo-178",
           "title": "Parte sesta · Capitolo XXI",
           "file": "capitolo-178.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-178.mp3"
         },
         {
           "id": "capitolo-179",
           "title": "Parte sesta · Capitolo XXII",
           "file": "capitolo-179.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-179.mp3"
         },
         {
           "id": "capitolo-180",
           "title": "Parte sesta · Capitolo XXIII",
           "file": "capitolo-180.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-180.mp3"
         },
         {
           "id": "capitolo-181",
           "title": "Parte sesta · Capitolo XXIV",
           "file": "capitolo-181.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-181.mp3"
         },
         {
           "id": "capitolo-182",
           "title": "Parte sesta · Capitolo XXV",
           "file": "capitolo-182.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-182.mp3"
         },
         {
           "id": "capitolo-183",
           "title": "Parte sesta · Capitolo XXVI",
           "file": "capitolo-183.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-183.mp3"
         },
         {
           "id": "capitolo-184",
           "title": "Parte sesta · Capitolo XXVII",
           "file": "capitolo-184.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-184.mp3"
         },
         {
           "id": "capitolo-185",
           "title": "Parte sesta · Capitolo XXVIII",
           "file": "capitolo-185.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-185.mp3"
         },
         {
           "id": "capitolo-186",
           "title": "Parte sesta · Capitolo XXIX",
           "file": "capitolo-186.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-186.mp3"
         },
         {
           "id": "capitolo-187",
           "title": "Parte sesta · Capitolo XXX",
           "file": "capitolo-187.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-187.mp3"
         },
         {
           "id": "capitolo-188",
           "title": "Parte sesta · Capitolo XXXI",
           "file": "capitolo-188.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-188.mp3"
         },
         {
           "id": "capitolo-189",
           "title": "Parte sesta · Capitolo XXXII",
           "file": "capitolo-189.txt",
-          "part": 6
+          "part": 6,
+          "audioSource": "r2",
+          "audioFile": "capitolo-189.mp3"
         },
         {
           "id": "capitolo-190",
@@ -17811,6 +17835,314 @@
               "minutes": 6,
               "preview": "Vronskij propone a Dolly di visitare il suo nuovo ospedale.",
               "recap": "Vronskij mostra il progetto, gli impianti e le attrezzature dell’ospedale. Dolly apprezza il suo entusiasmo e comprende meglio l’attrazione che Anna prova per lui."
+            },
+            {
+              "id": "capitolo-178-parte-01",
+              "chapterId": "capitolo-178",
+              "title": "Una richiesta di aiuto",
+              "start": 0,
+              "end": 4016,
+              "part": 0,
+              "parts": 2,
+              "seconds": 282.26,
+              "durationSeconds": 282.26,
+              "minutes": 5,
+              "preview": "Vronskij cerca un momento per parlare a Dolly in privato.",
+              "recap": "Vronskij confida a Dolly le difficoltà sociali vissute da Anna e le chiede di aiutarlo a trovare una soluzione."
+            },
+            {
+              "id": "capitolo-178-parte-02",
+              "chapterId": "capitolo-178",
+              "title": "Il problema del divorzio",
+              "start": 4016,
+              "end": 9013,
+              "part": 1,
+              "parts": 2,
+              "seconds": 338.75,
+              "durationSeconds": 338.75,
+              "minutes": 6,
+              "preview": "Vronskij espone le sue preoccupazioni per il futuro della famiglia.",
+              "recap": "Vronskij spiega le conseguenze legali della loro situazione per i figli e chiede a Dolly di convincere Anna a scrivere al marito per ottenere il divorzio."
+            },
+            {
+              "id": "capitolo-179-parte-01",
+              "chapterId": "capitolo-179",
+              "title": "Una tavola elegante",
+              "start": 0,
+              "end": 5325,
+              "part": 0,
+              "parts": 3,
+              "seconds": 343.04,
+              "durationSeconds": 343.04,
+              "minutes": 6,
+              "preview": "Dolly raggiunge Anna e gli altri ospiti per il pranzo.",
+              "recap": "Dolly osserva la vita raffinata della casa e Anna anima la conversazione, che passa dall’ospedale alle macchine agricole."
+            },
+            {
+              "id": "capitolo-179-parte-02",
+              "chapterId": "capitolo-179",
+              "title": "Conversazioni e divergenze",
+              "start": 5325,
+              "end": 10431,
+              "part": 1,
+              "parts": 3,
+              "seconds": 316.74,
+              "durationSeconds": 316.74,
+              "minutes": 5,
+              "preview": "Gli ospiti discutono di innovazioni e responsabilità pubbliche.",
+              "recap": "Anna scherza con gli ospiti; Dolly nota la diversa reazione di Vronskij rispetto a Levin e difende quest’ultimo nella discussione sui doveri sociali."
+            },
+            {
+              "id": "capitolo-179-parte-03",
+              "chapterId": "capitolo-179",
+              "title": "Una nostalgia inattesa",
+              "start": 10431,
+              "end": 15907,
+              "part": 2,
+              "parts": 3,
+              "seconds": 342.3,
+              "durationSeconds": 342.3,
+              "minutes": 6,
+              "preview": "Il pomeriggio e la serata trascorrono tra gli svaghi della compagnia.",
+              "recap": "Dolly si sente estranea ai divertimenti degli ospiti, decide di partire l’indomani e riscopre il desiderio di tornare dai figli."
+            },
+            {
+              "id": "capitolo-180-parte-01",
+              "chapterId": "capitolo-180",
+              "title": "Confidenze nella notte",
+              "start": 0,
+              "end": 3886,
+              "part": 0,
+              "parts": 2,
+              "seconds": 280.22,
+              "durationSeconds": 280.22,
+              "minutes": 5,
+              "preview": "Anna raggiunge Dolly nella sua camera prima di dormire.",
+              "recap": "Dolly affronta con Anna il tema del divorzio e le riferisce le preoccupazioni di Vronskij per il futuro dei figli."
+            },
+            {
+              "id": "capitolo-180-parte-02",
+              "chapterId": "capitolo-180",
+              "title": "Due idee della maternità",
+              "start": 3886,
+              "end": 9033,
+              "part": 1,
+              "parts": 2,
+              "seconds": 346.22,
+              "durationSeconds": 346.22,
+              "minutes": 6,
+              "preview": "La conversazione si addentra nelle scelte più intime di Anna.",
+              "recap": "Anna dichiara di non volere altri figli e spiega le ragioni della propria scelta. Dolly comprende quanto siano ormai lontane le loro concezioni della vita familiare."
+            },
+            {
+              "id": "capitolo-181-parte-01",
+              "chapterId": "capitolo-181",
+              "title": "Il peso di una scelta",
+              "start": 0,
+              "end": 3807,
+              "part": 0,
+              "parts": 2,
+              "seconds": 277.94,
+              "durationSeconds": 277.94,
+              "minutes": 5,
+              "preview": "Dolly cerca ancora di discutere con Anna della sua situazione.",
+              "recap": "Anna espone le difficoltà che associa al divorzio e al rapporto con il figlio, teme il giudizio dell’amica e le confessa la propria infelicità."
+            },
+            {
+              "id": "capitolo-181-parte-02",
+              "chapterId": "capitolo-181",
+              "title": "Il ritorno dai figli",
+              "start": 3807,
+              "end": 7782,
+              "part": 1,
+              "parts": 2,
+              "seconds": 263.47,
+              "durationSeconds": 263.47,
+              "minutes": 4,
+              "preview": "Dolly trascorre l’ultima notte nella tenuta.",
+              "recap": "Anna ricorre al suo medicinale per dormire. Dolly parte il mattino seguente e, tornata dai Levin, racconta con affetto la visita e difende Anna e Vronskij."
+            },
+            {
+              "id": "capitolo-182-parte-01",
+              "chapterId": "capitolo-182",
+              "title": "Il bisogno di indipendenza",
+              "start": 0,
+              "end": 6155,
+              "part": 0,
+              "parts": 1,
+              "seconds": 421.41,
+              "durationSeconds": 421.41,
+              "minutes": 7,
+              "preview": "L’estate lascia posto all’autunno nella tenuta di Vronskij.",
+              "recap": "La questione del divorzio resta irrisolta. Vronskij desidera partecipare alla vita pubblica e parte per le elezioni dopo una discussione con Anna, senza una piena riconciliazione."
+            },
+            {
+              "id": "capitolo-183-parte-01",
+              "chapterId": "capitolo-183",
+              "title": "Verso le elezioni",
+              "start": 0,
+              "end": 3849,
+              "part": 0,
+              "parts": 2,
+              "seconds": 262.98,
+              "durationSeconds": 262.98,
+              "minutes": 4,
+              "preview": "Levin si trova a Mosca in attesa del parto di Kitty.",
+              "recap": "Levin raggiunge l’assemblea della nobiltà e cerca di orientarsi fra i partecipanti e gli interessi in gioco."
+            },
+            {
+              "id": "capitolo-183-parte-02",
+              "chapterId": "capitolo-183",
+              "title": "Vecchi e nuovi ordinamenti",
+              "start": 3849,
+              "end": 9203,
+              "part": 1,
+              "parts": 2,
+              "seconds": 337.18,
+              "durationSeconds": 337.18,
+              "minutes": 6,
+              "preview": "Sergej spiega a Levin il significato della contesa elettorale.",
+              "recap": "Levin assiste alle discussioni sull’amministrazione della nobiltà e alle elezioni distrettuali, senza comprendere del tutto le ragioni di tanta agitazione."
+            },
+            {
+              "id": "capitolo-184-parte-01",
+              "chapterId": "capitolo-184",
+              "title": "Il giorno decisivo",
+              "start": 0,
+              "end": 4970,
+              "part": 0,
+              "parts": 1,
+              "seconds": 336.14,
+              "durationSeconds": 336.14,
+              "minutes": 6,
+              "preview": "Le sale dell’assemblea si riempiono per le elezioni del governatorato.",
+              "recap": "Levin tenta di seguire i calcoli e le strategie dei gruppi contrapposti. Una controversia sull’ammissione di Flerov richiama tutti nella sala grande."
+            },
+            {
+              "id": "capitolo-185-parte-01",
+              "chapterId": "capitolo-185",
+              "title": "La controversia di Flerov",
+              "start": 0,
+              "end": 3961,
+              "part": 0,
+              "parts": 2,
+              "seconds": 270.3,
+              "durationSeconds": 270.3,
+              "minutes": 5,
+              "preview": "Levin cerca di capire una discussione sempre più accesa.",
+              "recap": "L’assemblea si divide sulla partecipazione di Flerov e la disputa si prolunga fino al momento del voto."
+            },
+            {
+              "id": "capitolo-185-parte-02",
+              "chapterId": "capitolo-185",
+              "title": "Le manovre dell’assemblea",
+              "start": 3961,
+              "end": 9211,
+              "part": 1,
+              "parts": 2,
+              "seconds": 337.41,
+              "durationSeconds": 337.41,
+              "minutes": 6,
+              "preview": "Sergej richiama Levin per la votazione.",
+              "recap": "Levin vota con imbarazzo mentre i gruppi cercano di ottenere la maggioranza. La controversia permette al nuovo partito di recuperare altri elettori."
+            },
+            {
+              "id": "capitolo-186-parte-01",
+              "chapterId": "capitolo-186",
+              "title": "Un’istituzione al tramonto",
+              "start": 0,
+              "end": 4614,
+              "part": 0,
+              "parts": 2,
+              "seconds": 311.08,
+              "durationSeconds": 311.08,
+              "minutes": 5,
+              "preview": "Nelle sale dell’assemblea cresce l’inquietudine.",
+              "recap": "Levin incontra un proprietario terriero e discute con lui del significato delle elezioni e della sopravvivenza delle istituzioni nobiliari."
+            },
+            {
+              "id": "capitolo-186-parte-02",
+              "chapterId": "capitolo-186",
+              "title": "Custodire la fiamma",
+              "start": 4614,
+              "end": 8895,
+              "part": 1,
+              "parts": 2,
+              "seconds": 287.07,
+              "durationSeconds": 287.07,
+              "minutes": 5,
+              "preview": "Il dialogo si sposta sulle responsabilità dei proprietari terrieri.",
+              "recap": "I due riflettono sulla differenza tra profitto e dovere verso la terra, riconoscendosi in una concezione comune del lavoro e della tradizione."
+            },
+            {
+              "id": "capitolo-187-parte-01",
+              "chapterId": "capitolo-187",
+              "title": "La lotta per la maggioranza",
+              "start": 0,
+              "end": 4537,
+              "part": 0,
+              "parts": 2,
+              "seconds": 311.84,
+              "durationSeconds": 311.84,
+              "minutes": 5,
+              "preview": "Levin raggiunge il gruppo di Sergej, Stiva e Vronskij.",
+              "recap": "Vronskij manifesta il proprio interesse per la competizione elettorale, mentre Levin resta scettico e fatica a seguire le strategie dei partecipanti."
+            },
+            {
+              "id": "capitolo-187-parte-02",
+              "chapterId": "capitolo-187",
+              "title": "Il nuovo maresciallo",
+              "start": 4537,
+              "end": 10250,
+              "part": 1,
+              "parts": 2,
+              "seconds": 364.03,
+              "durationSeconds": 364.03,
+              "minutes": 6,
+              "preview": "L’assemblea si prepara alle votazioni decisive.",
+              "recap": "Dopo l’elezione di Snetkov e la successione delle candidature, Nevedovskij ottiene la carica di maresciallo del governatorato, tra entusiasmo e delusione."
+            },
+            {
+              "id": "capitolo-188-parte-01",
+              "chapterId": "capitolo-188",
+              "title": "Una lettera inattesa",
+              "start": 0,
+              "end": 7632,
+              "part": 0,
+              "parts": 1,
+              "seconds": 496.72,
+              "durationSeconds": 496.72,
+              "minutes": 8,
+              "preview": "Vronskij ospita a pranzo i protagonisti delle elezioni.",
+              "recap": "Il gruppo festeggia il successo elettorale. Una lettera di Anna sulla malattia della figlia e sul ritardo di Vronskij interrompe l’allegria e lo induce a tornare a casa."
+            },
+            {
+              "id": "capitolo-189-parte-01",
+              "chapterId": "capitolo-189",
+              "title": "L’attesa di Anna",
+              "start": 0,
+              "end": 4330,
+              "part": 0,
+              "parts": 2,
+              "seconds": 294.88,
+              "durationSeconds": 294.88,
+              "minutes": 5,
+              "preview": "Durante l’assenza di Vronskij, Anna cerca di dominare la propria inquietudine.",
+              "recap": "Anna soffre per la separazione e il ritardo di Vronskij; la malattia della bambina e la solitudine la spingono a sollecitare il suo ritorno."
+            },
+            {
+              "id": "capitolo-189-parte-02",
+              "chapterId": "capitolo-189",
+              "title": "Insieme a Mosca",
+              "start": 4330,
+              "end": 8072,
+              "part": 1,
+              "parts": 2,
+              "seconds": 261.92,
+              "durationSeconds": 261.92,
+              "minutes": 4,
+              "preview": "Vronskij torna alla tenuta e ritrova Anna.",
+              "recap": "La riconciliazione lascia emergere nuove tensioni sull’indipendenza di Vronskij. Anna scrive al marito per chiedere il divorzio e i due si trasferiscono a Mosca."
             }
           ]
         }
