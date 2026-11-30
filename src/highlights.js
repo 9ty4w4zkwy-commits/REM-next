@@ -22,6 +22,27 @@ export function createHighlights(bookId,chapterId,textNode,onSwitch,onBookmark=(
  const selectionPaint=el('div',{className:'rem-free-selection-paint',attrs:{'aria-hidden':'true'}});
  const paintShell=textNode.closest('.ebook-reading-shell')||document.body;
  paintShell.append(selectionPaint);
+ const switchHint=el('div',{className:'rem-ebook-switch-hint',attrs:{role:'status','aria-live':'polite'}});
+ switchHint.hidden=true;
+ const hintIcon=el('span',{className:'rem-ebook-switch-hint-icon',attrs:{'aria-hidden':'true'},text:'⇄'});
+ switchHint.append(hintIcon,el('div',{},[el('strong',{text:'Punto di lettura selezionato'}),el('span',{text:'Puoi continuare in un altro formato.'})]));
+ paintShell.append(switchHint);
+ let switchHintTimer=null;
+ function hideSwitchHint(){clearTimeout(switchHintTimer);switchHint.hidden=true}
+ function showSwitchHint(){
+  if(!paintShell.classList.contains('ebook-reading-shell'))return;
+  clearTimeout(switchHintTimer);
+  const full=document.body.classList.contains('ebook-fullscreen-active');
+  const bar=full?(paintShell.classList.contains('rem-immersive-controls-open')?paintShell.querySelector('.rem-immersive-toolbar'):paintShell.querySelector('.rem-immersive-reveal')):document.querySelector('body > .format-switch-bottom');
+  const rect=bar?.getBoundingClientRect();
+  const viewport=window.visualViewport;
+  const bottom=viewport?viewport.offsetTop+viewport.height:window.innerHeight;
+  const top=rect?.height>0&&rect.top>0?Math.min(rect.top,bottom):bottom-24;
+  switchHint.style.bottom=Math.max(16,window.innerHeight-top+12)+'px';
+  switchHint.hidden=false;
+  switchHintTimer=setTimeout(hideSwitchHint,3800);
+ }
+
  const highlightName='rem-thought-selection';
  const nativePaint=typeof globalThis.Highlight==='function'&&Boolean(globalThis.CSS?.highlights);
  function clearSelectionPaint(){
@@ -140,7 +161,7 @@ export function createHighlights(bookId,chapterId,textNode,onSwitch,onBookmark=(
   if(index<0)index=words.findIndex(w=>w.start>offset);
   if(index<0)return false;
   const start=words[index].start,end=words[Math.min(words.length-1,index+7)].end,clean=cleanRange(start,end);if(!clean)return false;
-  marks=[clean];persist();draw();clearTimeout(savedNoticeTimer);selectedQuote='';saveThought.hidden=true;saveThought.disabled=false;saveThought.textContent='Salva nei miei pensieri';clearSelectionPaint();onBookmark(clean.quote,clean.start);
+  marks=[clean];persist();draw();clearTimeout(savedNoticeTimer);selectedQuote='';saveThought.hidden=true;saveThought.disabled=false;saveThought.textContent='Salva nei miei pensieri';clearSelectionPaint();onBookmark(clean.quote,clean.start);showSwitchHint();
   window.getSelection()?.removeAllRanges();return true;
  }
  function removeMarkedPhrase(mark){
@@ -240,6 +261,7 @@ export function createHighlights(bookId,chapterId,textNode,onSwitch,onBookmark=(
  }
  function contextMenu(e){if(!enabled){e.preventDefault();suppressClickUntil=Date.now()+800}}
  function setEnabled(value){
+  hideSwitchHint();
   enabled=Boolean(value);touch=null;suppressClickUntil=0;lastTouch=0;resetTapSelection();
   textNode.classList.remove('rem-custom-selecting');
   textNode.classList.toggle('rem-thought-pen-active',enabled);
@@ -262,6 +284,7 @@ export function createHighlights(bookId,chapterId,textNode,onSwitch,onBookmark=(
  document.addEventListener('scroll',refreshSelectionPaint,true);
  window.addEventListener('resize',refreshSelectionPaint);
  function destroy(){
+  hideSwitchHint();switchHint.remove();
   clearTimeout(longPressTimer);clearTimeout(selectionTimer);clearTimeout(savedNoticeTimer);
   textNode.removeEventListener('touchstart',touchStart);
   textNode.removeEventListener('touchmove',touchMove);
