@@ -13834,61 +13834,81 @@
           "id": "capitolo-190",
           "title": "Parte settima · Capitolo I",
           "file": "capitolo-190.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-190.mp3"
         },
         {
           "id": "capitolo-191",
           "title": "Parte settima · Capitolo II",
           "file": "capitolo-191.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-191.mp3"
         },
         {
           "id": "capitolo-192",
           "title": "Parte settima · Capitolo III",
           "file": "capitolo-192.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-192.mp3"
         },
         {
           "id": "capitolo-193",
           "title": "Parte settima · Capitolo IV",
           "file": "capitolo-193.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-193.mp3"
         },
         {
           "id": "capitolo-194",
           "title": "Parte settima · Capitolo V",
           "file": "capitolo-194.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-194.mp3"
         },
         {
           "id": "capitolo-195",
           "title": "Parte settima · Capitolo VI",
           "file": "capitolo-195.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-195.mp3"
         },
         {
           "id": "capitolo-196",
           "title": "Parte settima · Capitolo VII",
           "file": "capitolo-196.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-196.mp3"
         },
         {
           "id": "capitolo-197",
           "title": "Parte settima · Capitolo VIII",
           "file": "capitolo-197.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-197.mp3"
         },
         {
           "id": "capitolo-198",
           "title": "Parte settima · Capitolo IX",
           "file": "capitolo-198.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-198.mp3"
         },
         {
           "id": "capitolo-199",
           "title": "Parte settima · Capitolo X",
           "file": "capitolo-199.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-199.mp3"
         },
         {
           "id": "capitolo-200",
@@ -18143,6 +18163,194 @@
               "minutes": 4,
               "preview": "Vronskij torna alla tenuta e ritrova Anna.",
               "recap": "La riconciliazione lascia emergere nuove tensioni sull’indipendenza di Vronskij. Anna scrive al marito per chiedere il divorzio e i due si trasferiscono a Mosca."
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Parte settima",
+          "episodes": [
+            {
+              "id": "capitolo-190-parte-01",
+              "chapterId": "capitolo-190",
+              "title": "Un inverno a Mosca",
+              "start": 0,
+              "end": 7566,
+              "part": 0,
+              "parts": 1,
+              "seconds": 507.87,
+              "durationSeconds": 507.87,
+              "minutes": 8,
+              "preview": "Kitty e Levin attendono la nascita del loro bambino nella capitale.",
+              "recap": "La vita cittadina pesa a Levin, ma l’armonia con Kitty si mantiene. Lei gli racconta di aver incontrato Vronskij e Levin si rallegra della naturalezza del loro incontro."
+            },
+            {
+              "id": "capitolo-191-parte-01",
+              "chapterId": "capitolo-191",
+              "title": "Gli impegni della giornata",
+              "start": 0,
+              "end": 4456,
+              "part": 0,
+              "parts": 2,
+              "seconds": 303.22,
+              "durationSeconds": 303.22,
+              "minutes": 5,
+              "preview": "Kitty ricorda a Levin le visite e gli impegni che lo attendono.",
+              "recap": "I coniugi parlano delle visite, del concerto, delle spese e dell’imminente nascita del bambino."
+            },
+            {
+              "id": "capitolo-191-parte-02",
+              "chapterId": "capitolo-191",
+              "title": "Il costo della vita cittadina",
+              "start": 4456,
+              "end": 8854,
+              "part": 1,
+              "parts": 2,
+              "seconds": 286.6,
+              "durationSeconds": 286.6,
+              "minutes": 5,
+              "preview": "Prima di uscire, Levin deve occuparsi di alcune questioni domestiche.",
+              "recap": "Levin affronta il problema di un cavallo e riflette sulle spese di Mosca, molto diverse da quelle della campagna, mentre si dirige all’incontro con Katavasov."
+            },
+            {
+              "id": "capitolo-192-parte-01",
+              "chapterId": "capitolo-192",
+              "title": "Un incontro fra studiosi",
+              "start": 0,
+              "end": 4930,
+              "part": 0,
+              "parts": 2,
+              "seconds": 314.74,
+              "durationSeconds": 314.74,
+              "minutes": 5,
+              "preview": "Katavasov presenta Levin allo studioso Metrov.",
+              "recap": "Levin espone le proprie idee sul lavoro agricolo e cerca di confrontarle con le teorie economiche di Metrov."
+            },
+            {
+              "id": "capitolo-192-parte-02",
+              "chapterId": "capitolo-192",
+              "title": "Una mattinata scientifica",
+              "start": 4930,
+              "end": 9672,
+              "part": 1,
+              "parts": 2,
+              "seconds": 297.99,
+              "durationSeconds": 297.99,
+              "minutes": 5,
+              "preview": "La discussione continua prima di una riunione accademica.",
+              "recap": "Levin fatica a trovare spazio per le sue idee, partecipa alla celebrazione di uno studioso e infine si congeda per raggiungere L’vov."
+            },
+            {
+              "id": "capitolo-193-parte-01",
+              "chapterId": "capitolo-193",
+              "title": "Educare i figli",
+              "start": 0,
+              "end": 6995,
+              "part": 0,
+              "parts": 1,
+              "seconds": 462.13,
+              "durationSeconds": 462.13,
+              "minutes": 8,
+              "preview": "Levin visita L’vov, il marito della sorella di Kitty.",
+              "recap": "L’vov e Levin discutono dell’educazione dei bambini e delle responsabilità dei genitori. Prima di uscire, Levin ricorda l’incarico ricevuto riguardo agli Oblonskij."
+            },
+            {
+              "id": "capitolo-194-parte-01",
+              "chapterId": "capitolo-194",
+              "title": "Musica e parole",
+              "start": 0,
+              "end": 4735,
+              "part": 0,
+              "parts": 1,
+              "seconds": 330.37,
+              "durationSeconds": 330.37,
+              "minutes": 6,
+              "preview": "Levin assiste a un concerto con la cognata.",
+              "recap": "Levin cerca di comprendere le composizioni ascoltate, mentre Pescov gli espone i propri giudizi. All’uscita ricorda la visita che deve ancora compiere."
+            },
+            {
+              "id": "capitolo-195-parte-01",
+              "chapterId": "capitolo-195",
+              "title": "Una visita di cortesia",
+              "start": 0,
+              "end": 4292,
+              "part": 0,
+              "parts": 1,
+              "seconds": 304.38,
+              "durationSeconds": 304.38,
+              "minutes": 5,
+              "preview": "Levin si presenta a casa della contessa Bol’.",
+              "recap": "Levin affronta con disagio una conversazione di circostanza, poi raggiunge la cognata e torna da Kitty prima di recarsi al club."
+            },
+            {
+              "id": "capitolo-196-parte-01",
+              "chapterId": "capitolo-196",
+              "title": "Una serata al club",
+              "start": 0,
+              "end": 7469,
+              "part": 0,
+              "parts": 1,
+              "seconds": 511.3,
+              "durationSeconds": 511.3,
+              "minutes": 9,
+              "preview": "Levin ritrova l’atmosfera del club e alcuni vecchi conoscenti.",
+              "recap": "Levin pranza con Stiva e gli altri amici. La conversazione con Vronskij gli permette di superare l’antica avversione e di sentirsi riconciliato con lui."
+            },
+            {
+              "id": "capitolo-197-parte-01",
+              "chapterId": "capitolo-197",
+              "title": "Un invito inatteso",
+              "start": 0,
+              "end": 6245,
+              "part": 0,
+              "parts": 1,
+              "seconds": 451.58,
+              "durationSeconds": 451.58,
+              "minutes": 8,
+              "preview": "Dopo il pranzo, Levin attraversa le sale del club.",
+              "recap": "Tra conversazioni e giochi, Stiva propone a Levin di accompagnarlo da Anna. Levin accetta e i due lasciano il club."
+            },
+            {
+              "id": "capitolo-198-parte-01",
+              "chapterId": "capitolo-198",
+              "title": "Il ritratto di Anna",
+              "start": 0,
+              "end": 6057,
+              "part": 0,
+              "parts": 1,
+              "seconds": 419.63,
+              "durationSeconds": 419.63,
+              "minutes": 7,
+              "preview": "Stiva e Levin si dirigono in carrozza verso la casa di Anna.",
+              "recap": "Stiva racconta a Levin alcuni aspetti della vita della sorella. Giunto nella sua casa, Levin ammira il ritratto di Anna e subito dopo la incontra di persona."
+            },
+            {
+              "id": "capitolo-199-parte-01",
+              "chapterId": "capitolo-199",
+              "title": "Il fascino di Anna",
+              "start": 0,
+              "end": 5226,
+              "part": 0,
+              "parts": 2,
+              "seconds": 345,
+              "durationSeconds": 345,
+              "minutes": 6,
+              "preview": "Levin viene accolto nello studio e partecipa alla conversazione.",
+              "recap": "Anna conversa con Levin e gli altri ospiti con intelligenza e vivacità. Si parla anche dell’educazione della bambina inglese a cui Anna si dedica."
+            },
+            {
+              "id": "capitolo-199-parte-02",
+              "chapterId": "capitolo-199",
+              "title": "Un saluto per Kitty",
+              "start": 5226,
+              "end": 10405,
+              "part": 1,
+              "parts": 2,
+              "seconds": 348.81,
+              "durationSeconds": 348.81,
+              "minutes": 6,
+              "preview": "La serata prosegue tra confidenze e discussioni letterarie.",
+              "recap": "Levin rimane affascinato dalla personalità di Anna. Al momento del congedo, lei gli affida un messaggio affettuoso per Kitty."
             }
           ]
         }
