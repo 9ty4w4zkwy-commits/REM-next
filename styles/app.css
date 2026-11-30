@@ -2307,7 +2307,7 @@ html body .ebook-reading-shell .reader-tools-row:has(.rem-toolbar-highlighter){f
 html body .ebook-reading-shell .reader-tools-row:has(.rem-toolbar-highlighter)>button{min-width:0!important;white-space:nowrap!important;padding-left:2px!important;padding-right:2px!important}
 html body .ebook-reading-shell .reader-tools-row:has(.rem-toolbar-highlighter)>.reader-font-button{flex:0 1 32px!important;min-width:23px!important;font-size:12px!important;white-space:nowrap!important}
 html body .ebook-reading-shell .reader-tools-row:has(.rem-toolbar-highlighter)>.reader-theme-button,
-html body .ebook-reading-shell .reader-tools-row:has(.rem-toolbar-highlighter)>.reader-focus-button{flex:1 1 0!important;font-size:clamp(10px,2.8vw,13px)!important}
+html body .ebook-reading-shell .reader-tools-row:has(.rem-toolbar-highlighter)>.reader-focus-button{flex:1 1 0!important;font-size:clamp(11px,3.2vw,15px)!important}
 html body .ebook-reading-shell .reader-tools-row:has(.rem-toolbar-highlighter)>.reader-tools-divider{margin:0!important}
 html body .ebook-reading-shell .reader-tools-row>.rem-toolbar-highlighter{flex:0 1 33px!important;min-width:26px!important;width:33px!important}
 html body.ebook-fullscreen-active .ebook-reading-shell .rem-immersive-toolbar>.rem-immersive-font{white-space:nowrap!important;font-size:13px!important}
@@ -2339,3 +2339,9 @@ html body .ebook-reading-shell .reading-text .rem-thought-inline{
  font:inherit!important;line-height:inherit!important;box-shadow:none!important;
  -webkit-box-decoration-break:clone;box-decoration-break:clone;
 }
+
+/* Refine Ebook toolbar labels and timer; keep completion in normal reading only. */
+html body .ebook-reading-shell .reader-tools-row>.reader-focus-button .reader-theme-icon{font-size:26px!important;line-height:1!important}
+html body.ebook-fullscreen-active .ebook-reading-shell .rem-immersive-toolbar>button[aria-label="Timer Focus"] svg{width:26px!important;height:26px!important;max-width:26px!important}
+html body.ebook-fullscreen-active .ebook-reading-shell>.rem-completion-toggle,
+html body.ebook-fullscreen-active .ebook-reading-shell.rem-immersive-controls-open>.rem-completion-toggle{display:none!important}
