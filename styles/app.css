@@ -2390,3 +2390,11 @@ html body .ebook-reading-shell .rem-ebook-switch-hint-icon{font-size:25px;line-h
 html body.ebook-fullscreen-active .ebook-reading-shell>.rem-immersive-reveal{touch-action:manipulation!important;-webkit-user-select:none!important;user-select:none!important;-webkit-tap-highlight-color:transparent}
 html body.ebook-fullscreen-active .ebook-reading-shell>.rem-immersive-reveal svg{pointer-events:none}
 html body.ebook-fullscreen-active .ebook-reading-shell>.ebook-page-frame>.reading-text{touch-action:manipulation!important}
+
+/* Readable completion control on the light Ebook reading panel only. */
+html body .ebook-reading-shell[data-theme="sun"]>.rem-completion-toggle{
+ color:#22364D!important;opacity:1!important;
+}
+html body .ebook-reading-shell[data-theme="sun"]>.rem-completion-toggle .rem-completion-toggle-label{color:#22364D!important}
+html body .ebook-reading-shell[data-theme="sun"]>.rem-completion-toggle .rem-completion-check{border-color:#22364D!important}
+html body .ebook-reading-shell[data-theme="sun"]>.rem-completion-toggle[aria-pressed="true"] .rem-completion-check{background:#A0E3C2!important;color:#22364D!important}
