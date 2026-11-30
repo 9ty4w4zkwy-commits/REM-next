@@ -13914,61 +13914,81 @@
           "id": "capitolo-200",
           "title": "Parte settima · Capitolo XI",
           "file": "capitolo-200.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-200.mp3"
         },
         {
           "id": "capitolo-201",
           "title": "Parte settima · Capitolo XII",
           "file": "capitolo-201.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-201.mp3"
         },
         {
           "id": "capitolo-202",
           "title": "Parte settima · Capitolo XIII",
           "file": "capitolo-202.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-202.mp3"
         },
         {
           "id": "capitolo-203",
           "title": "Parte settima · Capitolo XIV",
           "file": "capitolo-203.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-203.mp3"
         },
         {
           "id": "capitolo-204",
           "title": "Parte settima · Capitolo XV",
           "file": "capitolo-204.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-204.mp3"
         },
         {
           "id": "capitolo-205",
           "title": "Parte settima · Capitolo XVI",
           "file": "capitolo-205.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-205.mp3"
         },
         {
           "id": "capitolo-206",
           "title": "Parte settima · Capitolo XVII",
           "file": "capitolo-206.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-206.mp3"
         },
         {
           "id": "capitolo-207",
           "title": "Parte settima · Capitolo XVIII",
           "file": "capitolo-207.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-207.mp3"
         },
         {
           "id": "capitolo-208",
           "title": "Parte settima · Capitolo XIX",
           "file": "capitolo-208.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-208.mp3"
         },
         {
           "id": "capitolo-209",
           "title": "Parte settima · Capitolo XX",
           "file": "capitolo-209.txt",
-          "part": 7
+          "part": 7,
+          "audioSource": "r2",
+          "audioFile": "capitolo-209.mp3"
         },
         {
           "id": "capitolo-210",
@@ -18351,6 +18371,188 @@
               "minutes": 6,
               "preview": "La serata prosegue tra confidenze e discussioni letterarie.",
               "recap": "Levin rimane affascinato dalla personalità di Anna. Al momento del congedo, lei gli affida un messaggio affettuoso per Kitty."
+            },
+            {
+              "id": "capitolo-200-parte-01",
+              "chapterId": "capitolo-200",
+              "title": "La gelosia di Kitty",
+              "start": 0,
+              "end": 5507,
+              "part": 0,
+              "parts": 1,
+              "seconds": 389.54,
+              "durationSeconds": 389.54,
+              "minutes": 6,
+              "preview": "Levin torna a casa dopo la visita ad Anna.",
+              "recap": "Kitty intuisce il turbamento di Levin e gli rimprovera la visita. I due finiscono per riconciliarsi."
+            },
+            {
+              "id": "capitolo-201-parte-01",
+              "chapterId": "capitolo-201",
+              "title": "Una serata inquieta",
+              "start": 0,
+              "end": 6709,
+              "part": 0,
+              "parts": 1,
+              "seconds": 480.86,
+              "durationSeconds": 480.86,
+              "minutes": 8,
+              "preview": "Anna rimane sola dopo la partenza degli ospiti.",
+              "recap": "Anna teme la freddezza di Vronskij. Al suo ritorno i due discutono e la riconciliazione non cancella la tensione."
+            },
+            {
+              "id": "capitolo-202-parte-01",
+              "chapterId": "capitolo-202",
+              "title": "L’inizio del travaglio",
+              "start": 0,
+              "end": 7604,
+              "part": 0,
+              "parts": 1,
+              "seconds": 523.94,
+              "durationSeconds": 523.94,
+              "minutes": 9,
+              "preview": "Kitty sveglia Levin durante la notte.",
+              "recap": "Kitty affronta con risolutezza le prime doglie, mentre Levin cerca la levatrice e il medico."
+            },
+            {
+              "id": "capitolo-203-parte-01",
+              "chapterId": "capitolo-203",
+              "title": "In cerca del medico",
+              "start": 0,
+              "end": 5007,
+              "part": 0,
+              "parts": 2,
+              "seconds": 329,
+              "durationSeconds": 329,
+              "minutes": 5,
+              "preview": "Levin si precipita dal medico e in farmacia.",
+              "recap": "Levin cerca di accelerare i preparativi, scontrandosi con la calma del medico."
+            },
+            {
+              "id": "capitolo-203-parte-02",
+              "chapterId": "capitolo-203",
+              "title": "Le ore dell’attesa",
+              "start": 5007,
+              "end": 12085,
+              "part": 1,
+              "parts": 2,
+              "seconds": 460.89,
+              "durationSeconds": 460.89,
+              "minutes": 8,
+              "preview": "Levin torna a casa, dove il travaglio continua.",
+              "recap": "Le ore trascorrono nell’angoscia. Levin alterna la speranza alla paura e cerca conforto nella preghiera."
+            },
+            {
+              "id": "capitolo-204-parte-01",
+              "chapterId": "capitolo-204",
+              "title": "Il primo vagito",
+              "start": 0,
+              "end": 6040,
+              "part": 0,
+              "parts": 1,
+              "seconds": 432.98,
+              "durationSeconds": 432.98,
+              "minutes": 7,
+              "preview": "Il travaglio giunge alla fase decisiva.",
+              "recap": "Levin teme per Kitty, poi apprende che il bambino è nato vivo e ascolta il suo primo pianto."
+            },
+            {
+              "id": "capitolo-205-parte-01",
+              "chapterId": "capitolo-205",
+              "title": "Un padre inesperto",
+              "start": 0,
+              "end": 5500,
+              "part": 0,
+              "parts": 1,
+              "seconds": 388.44,
+              "durationSeconds": 388.44,
+              "minutes": 6,
+              "preview": "Levin incontra il figlio appena nato.",
+              "recap": "Mentre Kitty accudisce il neonato, Levin scopre sentimenti diversi da quelli che si aspettava."
+            },
+            {
+              "id": "capitolo-206-parte-01",
+              "chapterId": "capitolo-206",
+              "title": "Un nuovo incarico",
+              "start": 0,
+              "end": 4761,
+              "part": 0,
+              "parts": 2,
+              "seconds": 318.94,
+              "durationSeconds": 318.94,
+              "minutes": 5,
+              "preview": "Le difficoltà economiche spingono Stiva a cercare un nuovo impiego.",
+              "recap": "Stiva cerca una posizione più remunerativa e incontra Karenin, impegnato nelle sue questioni amministrative."
+            },
+            {
+              "id": "capitolo-206-parte-02",
+              "chapterId": "capitolo-206",
+              "title": "Il prezzo di un favore",
+              "start": 4761,
+              "end": 9539,
+              "part": 1,
+              "parts": 2,
+              "seconds": 317.56,
+              "durationSeconds": 317.56,
+              "minutes": 5,
+              "preview": "Stiva chiede a Karenin di sostenere la sua candidatura.",
+              "recap": "I due discutono degli stipendi e del nuovo incarico. Stiva ripensa con disagio al suo incontro con Bolgarinov."
+            },
+            {
+              "id": "capitolo-207-parte-01",
+              "chapterId": "capitolo-207",
+              "title": "Una richiesta di divorzio",
+              "start": 0,
+              "end": 6179,
+              "part": 0,
+              "parts": 1,
+              "seconds": 439.56,
+              "durationSeconds": 439.56,
+              "minutes": 7,
+              "preview": "Stiva affronta con Karenin la situazione di Anna.",
+              "recap": "Stiva implora il cognato di concedere il divorzio. Karenin invoca i propri scrupoli religiosi e rinvia la decisione."
+            },
+            {
+              "id": "capitolo-208-parte-01",
+              "chapterId": "capitolo-208",
+              "title": "Il ricordo di sua madre",
+              "start": 0,
+              "end": 5844,
+              "part": 0,
+              "parts": 1,
+              "seconds": 415.97,
+              "durationSeconds": 415.97,
+              "minutes": 7,
+              "preview": "Stiva incontra Serëza a casa di Karenin.",
+              "recap": "Il ragazzo cerca di nascondere i propri sentimenti, ma la domanda dello zio su Anna riapre un dolore profondo."
+            },
+            {
+              "id": "capitolo-209-parte-01",
+              "chapterId": "capitolo-209",
+              "title": "La vita a Pietroburgo",
+              "start": 0,
+              "end": 5247,
+              "part": 0,
+              "parts": 2,
+              "seconds": 345.66,
+              "durationSeconds": 345.66,
+              "minutes": 6,
+              "preview": "Stiva ritrova le abitudini della capitale.",
+              "recap": "La società di Pietroburgo lo rassicura sulle proprie difficoltà economiche e familiari e gli restituisce la sensazione di giovinezza."
+            },
+            {
+              "id": "capitolo-209-parte-02",
+              "chapterId": "capitolo-209",
+              "title": "Il destino nelle mani di Landau",
+              "start": 5247,
+              "end": 8988,
+              "part": 1,
+              "parts": 2,
+              "seconds": 256.15,
+              "durationSeconds": 256.15,
+              "minutes": 4,
+              "preview": "Stiva visita la principessa Betsy e incontra la principessa Mjagkaja.",
+              "recap": "Mjagkaja difende Anna e rivela a Stiva l’influenza del chiaroveggente Landau su Karenin e Lidija Ivanovna."
             }
           ]
         }
