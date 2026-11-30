@@ -2385,3 +2385,8 @@ html body .ebook-reading-shell .rem-ebook-switch-hint[hidden]{display:none!impor
 html body .ebook-reading-shell .rem-ebook-switch-hint strong{display:block;font-size:13px;font-weight:650;color:#1FD69A}
 html body .ebook-reading-shell .rem-ebook-switch-hint div>span{display:block;color:#1FD69A}
 html body .ebook-reading-shell .rem-ebook-switch-hint-icon{font-size:25px;line-height:1;color:#1FD69A;flex-shrink:0}
+
+/* Prevent Safari double-tap zoom on the immersive reveal handle, not on the whole site. */
+html body.ebook-fullscreen-active .ebook-reading-shell>.rem-immersive-reveal{touch-action:manipulation!important;-webkit-user-select:none!important;user-select:none!important;-webkit-tap-highlight-color:transparent}
+html body.ebook-fullscreen-active .ebook-reading-shell>.rem-immersive-reveal svg{pointer-events:none}
+html body.ebook-fullscreen-active .ebook-reading-shell>.ebook-page-frame>.reading-text{touch-action:manipulation!important}
