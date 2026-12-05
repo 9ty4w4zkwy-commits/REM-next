@@ -960,3 +960,10 @@ html body:not(.ebook-fullscreen-active) .ebook-reading-shell.reading-shell[data-
 html body:not(.ebook-fullscreen-active) .ebook-reading-shell.reading-shell[data-theme] .ebook-page-frame{overflow:hidden}
 html body:not(.ebook-fullscreen-active) .ebook-reading-shell.reading-shell[data-theme] .ebook-page-heading,
 html body:not(.ebook-fullscreen-active) .ebook-reading-shell.reading-shell[data-theme] .ebook-page-frame .reading-text{background:transparent!important;background-color:transparent!important}
+
+/* Seamless reading palette across the transient immersive header and toolbar. */
+html body.ebook-fullscreen-active .ebook-reading-shell.reading-shell[data-theme]>.rem-immersive-header,
+html body.ebook-fullscreen-active .ebook-reading-shell.reading-shell[data-theme]>.rem-immersive-toolbar{
+ background:var(--rem-page-bg)!important;background-color:var(--rem-page-bg)!important;color:var(--rem-page-ink)!important;border-color:var(--rem-page-border)!important;
+}
+html body.ebook-fullscreen-active .ebook-reading-shell.reading-shell[data-theme]>.rem-immersive-header .rem-immersive-chapter{color:var(--rem-page-ink)!important}
