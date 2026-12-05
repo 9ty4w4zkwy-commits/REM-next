@@ -35,7 +35,7 @@ async function storedAudio(id,blob){
   tx.oncomplete=()=>db.close();
  });
 }
-function localChapterAudioView({bookId,chapter,onPosition,content,segmentStart=0,segmentEnd=null,onNext}){
+function localChapterAudioView({reuseAudio=null,bookId,chapter,onPosition,content,segmentStart=0,segmentEnd=null,onNext}){
  const wrap=el('section',{className:'format-mode-panel rem-audio-player'});
  const key='audio-real-position:'+bookId;
  const auto=getSetting(bookId+'-auto-continue','false')==='true';saveSetting(bookId+'-auto-continue','false');
@@ -47,7 +47,7 @@ function localChapterAudioView({bookId,chapter,onPosition,content,segmentStart=0
  const note=el('p',{className:'rem-audio-status',text:'Ricerca dell’audio salvato sul dispositivo…'});
  const picker=el('input',{attrs:{type:'file',multiple:'',accept:'.m4a,.mp4,audio/mp4','aria-label':'Importa i capitoli audio M4A'}});
  picker.style.maxWidth='100%';
- const audio=document.createElement('audio');audio.controls=true;audio.preload='metadata';audio.style.width='100%';
+ const audio=reuseAudio||document.createElement('audio');audio.hidden=false;const mediaScope=new AbortController();const listen=(name,fn,opts={})=>audio.addEventListener(name,fn,{...opts,signal:mediaScope.signal});audio.controls=true;audio.preload='metadata';audio.style.width='100%';
  let url=null,disposed=false,timeline=null,hasPlayed=false,lastSaved=-1,finished=false,segmentEndTime=null;
  const playbackStart=()=>segmentStart>0?secondsForOffset(timeline,segmentStart)??0:0;
  const playbackEnd=()=>segmentEndTime??audio.duration;
@@ -58,7 +58,7 @@ function localChapterAudioView({bookId,chapter,onPosition,content,segmentStart=0
   if(disposed)return;
   if(url)URL.revokeObjectURL(url);
   url=URL.createObjectURL(file);audio.src=url;
-  audio.addEventListener('loadedmetadata',()=>{
+  listen('loadedmetadata',()=>{
    try{const saved=JSON.parse(getSetting(key,'null'));restorePosition()}catch{}
    note.textContent='Capitolo pronto: premi Play. Il file rimane privato su questo dispositivo.';restorePosition();tryAutoStart();
   },{once:true});
@@ -71,12 +71,12 @@ function localChapterAudioView({bookId,chapter,onPosition,content,segmentStart=0
   audio.src=publicSrc;
   picker.hidden=true;
   note.textContent='Caricamento del capitolo '+number+'…';
-  audio.addEventListener('loadedmetadata',()=>{
+  listen('loadedmetadata',()=>{
    if(disposed)return;
    restorePosition()
    note.textContent='';tryAutoStart();
   },{once:true});
-  audio.addEventListener('error',()=>{
+  listen('error',()=>{
    if(disposed)return;
    picker.hidden=false;
    note.textContent='Il collegamento pubblico non è riproducibile in questo browser. Puoi importare il file M4A.';
@@ -103,7 +103,7 @@ function localChapterAudioView({bookId,chapter,onPosition,content,segmentStart=0
   if(errors&&!disposed)note.textContent+=' Alcuni file non sono stati memorizzati: verifica lo spazio libero.';
   picker.value='';
  });
- audio.addEventListener('play',()=>{hasPlayed=true;finished=false});
+ listen('play',()=>{hasPlayed=true;finished=false});
  const persist=()=>{
   if(!hasPlayed)return;
   if(!Number.isFinite(audio.currentTime)||Math.abs(audio.currentTime-lastSaved)<2)return;
@@ -116,7 +116,7 @@ function localChapterAudioView({bookId,chapter,onPosition,content,segmentStart=0
    if(relative>=0&&relative<textLength)onPosition?.(relative);
   }
  };
- audio.addEventListener('timeupdate',persist);audio.addEventListener('pause',persist);
+ listen('timeupdate',persist);listen('pause',persist);
  const finish=()=>{
   if(disposed||finished||!hasPlayed)return;
   finished=true;
@@ -124,19 +124,19 @@ function localChapterAudioView({bookId,chapter,onPosition,content,segmentStart=0
   saveSetting(key,JSON.stringify({chapter:chapter.id,seconds:0,duration:audio.duration||null}));
   onNext?.();
  };
- audio.addEventListener('ended',finish);
- audio.addEventListener('timeupdate',()=>{
+ listen('ended',finish);
+ listen('timeupdate',()=>{
   if(segmentEnd!==null&&timeline&&!audio.paused&&!audio.seeking&&audio.currentTime>=playbackEnd()-.05)finish();
  });
  wrap.playbackWindow=()=>[playbackStart(),playbackEnd()];
  if(Number.isInteger(number)&&number>=1&&number<=36){wrap.append(note,audio,picker)}else{wrap.append(el('p',{className:'eyebrow',text:'REM · AUDIO · PROVA PRIVATA'}),note,el('label',{text:'Importa i capitoli M4A una sola volta'}),picker,audio,el('p',{className:'format-mode-note',text:'I file audio sono salvati solo nel browser di questo dispositivo, non pubblicati sul sito. Safari può cancellarli se liberi spazio o elimini i dati del sito: conserva una copia originale. Il segnalibro audio è basato sul tempo reale.'}));}
  wrap.append(el('p',{className:'format-mode-note',text:'Narrazione audio generata con intelligenza artificiale.'}));
  wrap.readAlongOffset=()=>{const offset=offsetForSeconds(timeline,audio.currentTime);return Number.isInteger(offset)?offset-segmentStart:null};
- wrap.stopAudio=()=>{disposed=true;persist();audio.pause();audio.removeAttribute('src');audio.load();if(url)URL.revokeObjectURL(url)};
+ wrap.stopAudio=()=>{mediaScope.abort();disposed=true;persist();audio.pause();audio.removeAttribute('src');audio.load();if(url)URL.revokeObjectURL(url)};
  return wrap;
 }
-export function audioView({bookId,chapter,content,onPosition,segmentStart=0,segmentEnd=null,onNext}={}){
- if(bookId==='pinocchio'&&/^capitolo-\d+$/.test(chapter?.id||''))return localChapterAudioView({bookId,chapter,onPosition,content,segmentStart,segmentEnd,onNext});
+export function audioView({reuseAudio=null,bookId,chapter,content,onPosition,segmentStart=0,segmentEnd=null,onNext}={}){
+ if(bookId==='pinocchio'&&/^capitolo-\d+$/.test(chapter?.id||''))return localChapterAudioView({reuseAudio,bookId,chapter,onPosition,content,segmentStart,segmentEnd,onNext});
  const wrap=el('section',{className:'format-mode-panel rem-audio-player'});
  if(!content||!('speechSynthesis' in window)){
   wrap.append(el('p',{text:'La riproduzione vocale non è disponibile su questo dispositivo.'}));return wrap;
