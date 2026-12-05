@@ -136,6 +136,7 @@ export function mountPodcastControls(player,content,focus,dock,showNote=true){
  const transcript=transcriptView(content);
  const feedback=el('p',{className:'rem-audio-feedback',attrs:{role:'status'}});
  const play=button('',async()=>{
+  if(player.remCompletionPending){player.remCancelCompletion?.();return}
   if(!audio.paused){audio.pause();return}
   try{await audio.play();feedback.textContent=''}
   catch(error){if(error.name!=='AbortError')feedback.textContent='Impossibile avviare l’audio. Riprova.'}
@@ -188,9 +189,9 @@ export function mountPodcastControls(player,content,focus,dock,showNote=true){
   const [start,end]=playbackWindow();
   const ready=audio.readyState>=1&&Number.isFinite(end)&&end>start;
   const position=ready?Math.min(end-start,Math.max(0,playbackTime()-start)):0;
-  const icon=audio.paused?playIcon:pauseIcon;
+  const icon=audio.paused&&!player.remCompletionPending?playIcon:pauseIcon;
   if(play.firstChild!==icon)play.replaceChildren(icon);
-  play.setAttribute('aria-label',audio.paused?'Riproduci':'Pausa');
+  play.setAttribute('aria-label',audio.paused&&!player.remCompletionPending?'Riproduci':'Pausa');
   play.disabled=!audio.currentSrc&&!audio.getAttribute('src');
   seek.disabled=back.disabled=forward.disabled=!ready;
   seek.max=String(ready?end-start:0);
@@ -224,6 +225,7 @@ export function mountPodcastControls(player,content,focus,dock,showNote=true){
  for(const event of ['loadstart','loadedmetadata','durationchange','timeupdate','seeked','play','pause','ended','emptied','error']){
   audio.addEventListener(event,update);
  }
+ player.addEventListener('rem-completion-state',update);
  audio.addEventListener('loadedmetadata',setRate);
  setRate();
 
