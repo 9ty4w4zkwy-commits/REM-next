@@ -597,13 +597,17 @@ if(mode==='audio'){
    player.remCompletionPending=true;
    player.dispatchEvent(new Event('rem-completion-state'));
    const media=player.querySelector('audio');
-   cancelChime=remCompletionChime(()=>{
+   const delay=setTimeout(()=>{
+    if(!shell.isConnected||!player.remCompletionPending)return;
+    cancelChime=remCompletionChime(()=>{
     player.remCompletionPending=false;player.dispatchEvent(new Event('rem-completion-state'));
     if(!shell.isConnected)return;
     const target=units[unitIndex+1];
-    if(target&&unit&&getSetting('audio-continuous','yes')==='yes'&&chapterHasAudio(book,book.chapters.find(ch=>ch.id===(inEpisode?target.chapterId:target.id))))moveAudio(1,true);
+    if(target&&unit&&chapterHasAudio(book,book.chapters.find(ch=>ch.id===(inEpisode?target.chapterId:target.id))))moveAudio(1,true);
     else if(!target)detail(id);
    },media?.muted?0:media?.volume??1);
+   },1500);
+   cancelChime=()=>clearTimeout(delay);
   };
  const point=getPhrase(id);if(id!=='pinocchio'&&point?.chapter===chapter.id&&Number.isFinite(Number(point.offset)))saveSetting('audio-position:'+id,JSON.stringify({chapter:chapter.id,offset:Math.max(0,(Number(point.offset)||0)-(segment?.start||0))}));const player=((id==='giro-del-mondo'||id==='anna-karenina'||id==='delitto-e-castigo')||id==='montecristo'||id==='la-bella-estate'||id==='jekyll-hyde')?await (id==='jekyll-hyde'?createJekyllAudio:id==='la-bella-estate'?createBellaEstateAudio:createMontecristoAudio)({reuseAudio,bookId:id,chapter,content,segmentStart:segment?.start||0,segmentEnd:segment?.end??null,seekOffset,onPosition:offset=>{saveProgress(id,chapter.id);const local=offset-(segment?.start||0);if(local>=0&&local<content.length)savePhrase(id,chapter.id,content.slice(local,local+90).trim(),offset)},onNext:finishAudio}):id==='metamorfosi-ovidio'?await createOvidioAudio({reuseAudio,chapter,content,segmentStart:segment?.start||0,segmentEnd:segment?.end||null,seekOffset,onPosition:offset=>{saveProgress(id,chapter.id);const local=offset-(segment?.start||0);if(local>=0&&local<content.length)savePhrase(id,chapter.id,content.slice(local,local+90).trim(),offset)},onNext:finishAudio}):audioView({reuseAudio,bookId:id,chapter,content,segmentStart:segment?.start||0,segmentEnd:segment?.end??null,onNext:finishAudio,onPosition:offset=>{if(offset>=0&&offset<content.length){const excerpt=content.slice(offset,Math.min(content.length,offset+90)).trim();savePhrase(id,chapter.id,excerpt,offset+(segment?.start||0))}saveProgress(id,chapter.id)}});
   if(!shell.isConnected){player.stopAudio?.();return}
@@ -619,12 +623,6 @@ if(mode==='audio'){
   const audioNavigation=el('nav',{className:'rem-audio-dock-navigation',attrs:{'aria-label':inEpisode?'Navigazione episodi':'Navigazione capitoli'}},[previousAudio,nextAudio]);
   mountPodcastControls(player,content,audioTools.querySelector('.reader-focus-button'),audioDock,id!=='anna-karenina');
   audioDock.append(audioNavigation);
-  const continuous=el('input',{attrs:{type:'checkbox','aria-label':'Riproduzione continua'}});
-  continuous.checked=getSetting('audio-continuous','yes')==='yes';
-  continuous.addEventListener('change',()=>saveSetting('audio-continuous',continuous.checked?'yes':'no'));
-  const continuousLabel=el('label',{},[continuous,el('span',{text:'Riproduzione continua'})]);
-  continuousLabel.style.cssText='display:flex;align-items:center;justify-content:center;gap:8px;font-size:.85rem;padding:8px 0';
-  audioDock.append(continuousLabel);
   const prime=()=>prepareRemChime();
   audioDock.addEventListener('click',prime,{capture:true});
   shell.addEventListener('click',prime,{capture:true});
