@@ -20,7 +20,7 @@ async function timelineFor(chapter){
  }).catch(e=>{cache.delete(chapter.id);throw e}));
  return cache.get(chapter.id);
 }
-export async function createBellaEstateAudio({chapter,content,segmentStart=0,segmentEnd=null,onPosition,onNext,seekOffset=null}){
+export async function createBellaEstateAudio({reuseAudio=null,chapter,content,segmentStart=0,segmentEnd=null,onPosition,onNext,seekOffset=null}){
  const t=await timelineFor(chapter);
  const words=t.words.filter(w=>w.offset>=segmentStart&&(segmentEnd===null||w.offset<segmentEnd));
  if(!words.length)throw Error('Nessuna parola abbinata in questo episodio');
@@ -29,7 +29,7 @@ export async function createBellaEstateAudio({chapter,content,segmentStart=0,seg
  const end=nextAnchor?nextAnchor.start:t.duration;
  const section=document.createElement('section');section.className='format-mode-panel rem-audio-player';
  const status=document.createElement('p');status.className='rem-audio-status';status.setAttribute('role','status');
- const audio=document.createElement('audio');audio.controls=true;audio.preload='metadata';audio.style.width='100%';
+ const audio=reuseAudio||document.createElement('audio');audio.hidden=false;const mediaScope=new AbortController();const listen=(name,fn,opts={})=>audio.addEventListener(name,fn,{...opts,signal:mediaScope.signal});audio.controls=true;audio.preload='metadata';audio.style.width='100%';
  section.append(status,audio);
  const saved=setting(KEY),sync=setting(SYNC);
  const auto=getSetting(AUTO,'false')==='true';saveSetting(AUTO,'false');
@@ -59,18 +59,18 @@ export async function createBellaEstateAudio({chapter,content,segmentStart=0,seg
   persist(true);completed=true;audio.pause();
   saveSetting(AUTO,'true');onNext?.();
  }
- audio.addEventListener('loadedmetadata',()=>{
+ listen('loadedmetadata',()=>{
   if(disposed)return;
   audio.currentTime=Math.min(target,Math.max(0,audio.duration-.1));ready=true;
   if(auto)audio.play().catch(()=>{status.textContent='Premi Play per continuare'});
  },{once:true});
- audio.addEventListener('play',()=>{started=true;if(!completed)status.textContent=''});
- audio.addEventListener('seeking',()=>{if(!ready||disposed||completed)return;if(audio.currentTime<start)audio.currentTime=start;else if(audio.currentTime>=end)audio.currentTime=Math.max(start,end-.1)});
- audio.addEventListener('timeupdate',()=>{if(!ready||disposed||completed)return;if(audio.currentTime>=end-.05&&started&&!audio.paused){finish();return}persist()});
- audio.addEventListener('pause',()=>persist(true));
- audio.addEventListener('ended',finish);
- audio.addEventListener('error',()=>{if(!disposed)status.textContent='Audio non disponibile: riprova tra poco.'});
- section.stopAudio=()=>{persist(true);disposed=true;audio.pause();audio.removeAttribute('src');audio.load()};
+ listen('play',()=>{started=true;if(!completed)status.textContent=''});
+ listen('seeking',()=>{if(!ready||disposed||completed)return;if(audio.currentTime<start)audio.currentTime=start;else if(audio.currentTime>=end)audio.currentTime=Math.max(start,end-.1)});
+ listen('timeupdate',()=>{if(!ready||disposed||completed)return;if(audio.currentTime>=end-.05&&started&&!audio.paused){finish();return}persist()});
+ listen('pause',()=>persist(true));
+ listen('ended',finish);
+ listen('error',()=>{if(!disposed)status.textContent='Audio non disponibile: riprova tra poco.'});
+ section.stopAudio=()=>{mediaScope.abort();persist(true);disposed=true;audio.pause();audio.removeAttribute('src');audio.load()};
  audio.src=audioSourceUrl(chapter,ROOT+chapter.id+'.m4a','la-bella-estate/'+chapter.id+'.m4a');
  return section;
 }
