@@ -58,7 +58,7 @@ function transportIcon(name){
  return svg;
 }
 
-function volumeControl(audio){
+function volumeControl(audio,signal){
  const appleMobile=/iPhone|iPad|iPod/.test(navigator.userAgent)||
   (navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
  // On iOS the property can round-trip even though it does not change the output.
@@ -80,7 +80,7 @@ function volumeControl(audio){
   saveSetting(key,String(audio.volume));
   update();
  });
- audio.addEventListener('volumechange',update);
+ audio.addEventListener('volumechange',update,{signal});
  update();
  return el('div',{className:'rem-podcast-volume'},[transportIcon('speakerLow'),slider,transportIcon('speakerHigh')]);
 }
@@ -133,6 +133,7 @@ export function mountPodcastControls(player,content,focus,dock,showNote=true){
  focus.setAttribute('aria-label','Focus');
  focus.title='Focus';
  if(!audio){(player.querySelector('.rem-audio-actions')||player).append(focus);return}
+ const scope=new AbortController();const listen=(name,fn,opts={})=>audio.addEventListener(name,fn,{...opts,signal:scope.signal});
  const transcript=transcriptView(content);
  const feedback=el('p',{className:'rem-audio-feedback',attrs:{role:'status'}});
  const play=button('',async()=>{
@@ -178,7 +179,7 @@ export function mountPodcastControls(player,content,focus,dock,showNote=true){
  let frame=null;
  const stop=player.stopAudio?.bind(player);
  player.stopAudio=()=>{
-  stopFollowing();
+  scope.abort();stopFollowing();
   stop?.();
  };
 
@@ -218,19 +219,19 @@ export function mountPodcastControls(player,content,focus,dock,showNote=true){
   if(frame!==null)cancelAnimationFrame(frame);
   frame=null;
  }
- audio.addEventListener('playing',startFollowing);
- for(const event of ['pause','ended','emptied','error'])audio.addEventListener(event,stopFollowing);
- audio.addEventListener('seeked',()=>followText(true));
+ listen('playing',startFollowing);
+ for(const event of ['pause','ended','emptied','error'])listen(event,stopFollowing);
+ listen('seeked',()=>followText(true));
  seek.addEventListener('input',()=>jump(playbackWindow()[0]+Number(seek.value)));
  for(const event of ['loadstart','loadedmetadata','durationchange','timeupdate','seeked','play','pause','ended','emptied','error']){
-  audio.addEventListener(event,update);
+  listen(event,update);
  }
  player.addEventListener('rem-completion-state',update);
- audio.addEventListener('loadedmetadata',setRate);
+ listen('loadedmetadata',setRate);
  setRate();
 
  const transport=el('div',{className:'rem-podcast-transport'},[speed,back,play,forward,focus]);
- const volume=volumeControl(audio);
+ const volume=volumeControl(audio,scope.signal);
  const controls=el('div',{className:'rem-audio-controls'},[
   seek,el('div',{className:'rem-audio-times'},[elapsed,remaining]),transport,...(volume?[volume]:[]),feedback
  ]);
