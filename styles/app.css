@@ -2435,3 +2435,6 @@ html body:not(.ebook-fullscreen-active) .ebook-reading-shell .ebook-page-frame>b
 html body:not(.ebook-fullscreen-active) .ebook-reading-shell[data-theme="sun"] .ebook-page-frame>button.rem-immersive-entry-bottom{background:transparent!important;border-color:transparent!important;color:#65cfa8!important}
 html body.ebook-fullscreen-active .ebook-reading-shell .rem-immersive-entry-bottom{display:none!important}
 html body:not(.ebook-fullscreen-active) .ebook-reading-shell .ebook-page-frame>button.rem-immersive-entry-bottom:focus-visible{outline:2px solid #65cfa8!important;outline-offset:2px}
+
+/* Single entry: reuse original fullscreen control and its theme styling at bottom right. */
+html body:not(.ebook-fullscreen-active) .ebook-reading-shell .ebook-page-frame>button.rem-immersive-entry.rem-immersive-entry-bottom{top:auto!important;bottom:12px!important;right:15px!important;left:auto!important}
