@@ -2391,43 +2391,6 @@ html body.ebook-fullscreen-active .ebook-reading-shell>.rem-immersive-reveal{tou
 html body.ebook-fullscreen-active .ebook-reading-shell>.rem-immersive-reveal svg{pointer-events:none}
 html body.ebook-fullscreen-active .ebook-reading-shell>.ebook-page-frame>.reading-text{touch-action:manipulation!important}
 
-/* Readable completion control on the light Ebook reading panel only. */
-html body .ebook-reading-shell[data-theme="sun"]>.rem-completion-toggle{
- color:#22364D!important;opacity:1!important;
-}
-html body .ebook-reading-shell[data-theme="sun"]>.rem-completion-toggle .rem-completion-toggle-label{color:#22364D!important}
-html body .ebook-reading-shell[data-theme="sun"]>.rem-completion-toggle .rem-completion-check{border-color:#22364D!important}
-html body .ebook-reading-shell[data-theme="sun"]>.rem-completion-toggle[aria-pressed="true"] .rem-completion-check{background:#A0E3C2!important;color:#22364D!important}
-
-/* Keep the Ebook settings disclosure legible on the white reading panel. */
-html body .ebook-reading-shell[data-theme="sun"] .reader-tools.reader-tools-collapsible>.reader-tools-toggle,
-html body .ebook-reading-shell[data-theme="sun"] .reader-tools.reader-tools-collapsible>.reader-tools-toggle>span{
- color:#22364D!important;opacity:1!important;
-}
-
-/* White outlined controls only within the light Ebook reader. Preserve semantic pink/mint controls. */
-html body:not(.ebook-fullscreen-active) .ebook-reading-shell[data-theme="sun"] .ebook-chapter-nav button,
-html body:not(.ebook-fullscreen-active) .ebook-reading-shell[data-theme="sun"] .ebook-inline-switches button,
-html body:not(.ebook-fullscreen-active) .ebook-reading-shell[data-theme="sun"] .rem-chapter-picker-trigger,
-html body:not(.ebook-fullscreen-active) .ebook-reading-shell[data-theme="sun"] .reader-controls select,
-html body:not(.ebook-fullscreen-active) .ebook-reading-shell[data-theme="sun"] .reader-tools-row>.reader-font-button,
-html body:not(.ebook-fullscreen-active) .ebook-reading-shell[data-theme="sun"] .reader-tools-row>.reader-theme-button[aria-pressed="false"],
-html body:not(.ebook-fullscreen-active) .ebook-reading-shell[data-theme="sun"] .reader-tools-row>.reader-focus-button,
-html body.ebook-fullscreen-active .ebook-reading-shell.rem-immersive-light .rem-immersive-toolbar>.rem-immersive-arrow{
- background:#fff!important;background-color:#fff!important;color:#22364D!important;
- border:1px solid #DDE1E5!important;box-shadow:none!important;
-}
-html body:not(.ebook-fullscreen-active) .ebook-reading-shell[data-theme="sun"] .rem-chapter-picker-trigger *,
-html body:not(.ebook-fullscreen-active) .ebook-reading-shell[data-theme="sun"] .reader-tools-toggle,
-html body:not(.ebook-fullscreen-active) .ebook-reading-shell[data-theme="sun"] .reader-tools-toggle span{
- color:#22364D!important;opacity:1!important;
-}
-html body:not(.ebook-fullscreen-active) .ebook-reading-shell[data-theme="sun"] .reader-tools-row>.reader-focus-button .reader-theme-icon{color:#22364D!important}
-html body:not(.ebook-fullscreen-active) .ebook-reading-shell[data-theme="sun"] .reader-tools.reader-tools-collapsible{
- background:#fff!important;color:#22364D!important;border-color:#DDE1E5!important;
-}
-html body:not(.ebook-fullscreen-active) .ebook-reading-shell[data-theme="sun"] .reader-tools.reader-tools-collapsible>.reader-tools-toggle{color:#22364D!important;opacity:1!important}
-
 /* Second fullscreen entry anchored to the bottom of the normal reading frame. */
 html body:not(.ebook-fullscreen-active) .ebook-reading-shell .ebook-page-frame>button.rem-immersive-entry-bottom{
  display:flex!important;position:absolute!important;bottom:12px!important;right:15px!important;top:auto!important;left:auto!important;z-index:8!important;width:36px!important;height:36px!important;min-width:36px!important;min-height:36px!important;margin:0!important;padding:0!important;align-items:center!important;justify-content:center!important;border:1px solid rgba(125,185,175,.48)!important;border-radius:10px!important;background:#19344b!important;color:#a8e8d3!important;box-shadow:none!important;touch-action:manipulation;
