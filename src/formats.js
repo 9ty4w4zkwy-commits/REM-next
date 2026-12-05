@@ -38,6 +38,8 @@ async function storedAudio(id,blob){
 function localChapterAudioView({bookId,chapter,onPosition,content,segmentStart=0,segmentEnd=null,onNext}){
  const wrap=el('section',{className:'format-mode-panel rem-audio-player'});
  const key='audio-real-position:'+bookId;
+ const auto=getSetting(bookId+'-auto-continue','false')==='true';saveSetting(bookId+'-auto-continue','false');
+ let autoStarted=false;
  const syncKey='audio-text-sync:'+bookId;
  const textLength=typeof content==='string'?content.length:0;
  const number=Number(chapter.id.match(/^capitolo-(\d+)$/)?.[1]);
@@ -49,15 +51,16 @@ function localChapterAudioView({bookId,chapter,onPosition,content,segmentStart=0
  let url=null,disposed=false,timeline=null,hasPlayed=false,lastSaved=-1,finished=false,segmentEndTime=null;
  const playbackStart=()=>segmentStart>0?secondsForOffset(timeline,segmentStart)??0:0;
  const playbackEnd=()=>segmentEndTime??audio.duration;
- loadWordTimeline(chapter.id).then(data=>{timeline=data;if(segmentEnd!==null)segmentEndTime=data.words.find(word=>word.offset>=segmentEnd)?.start??null;if(!disposed)restorePosition()}).catch(()=>{if(!disposed)note.textContent='Mappa parole non disponibile: puoi ascoltare, ma la sincronizzazione precisa è sospesa.'});
+ loadWordTimeline(chapter.id).then(data=>{timeline=data;if(segmentEnd!==null)segmentEndTime=data.words.find(word=>word.offset>=segmentEnd)?.start??null;if(!disposed){restorePosition();tryAutoStart()}}).catch(()=>{if(!disposed)note.textContent='Mappa parole non disponibile: puoi ascoltare, ma la sincronizzazione precisa è sospesa.'});
  const restorePosition=()=>{if(disposed||!audio.duration||!timeline)return;try{const sync=JSON.parse(getSetting(syncKey,'null'));const saved=JSON.parse(getSetting(key,'null'));const seconds=sync?.chapter===chapter.id&&sync.source==='ebook'?secondsForOffset(timeline,sync.offset):saved?.chapter===chapter.id?saved.seconds:null;if(Number.isFinite(seconds)||segmentStart>0)audio.currentTime=Math.max(playbackStart(),Math.min(seconds??playbackStart(),Math.max(playbackStart(),playbackEnd()-.1)))}catch{}};
+ function tryAutoStart(){if(auto&&!autoStarted&&!disposed&&audio.readyState>=1&&timeline){autoStarted=true;audio.play().catch(()=>{note.textContent='Premi Play per continuare'})}}
  const attach=file=>{
   if(disposed)return;
   if(url)URL.revokeObjectURL(url);
   url=URL.createObjectURL(file);audio.src=url;
   audio.addEventListener('loadedmetadata',()=>{
    try{const saved=JSON.parse(getSetting(key,'null'));restorePosition()}catch{}
-   note.textContent='Capitolo pronto: premi Play. Il file rimane privato su questo dispositivo.';restorePosition();
+   note.textContent='Capitolo pronto: premi Play. Il file rimane privato su questo dispositivo.';restorePosition();tryAutoStart();
   },{once:true});
  };
  // Publicly licensed audio is preferred when available; local files remain a fallback.
@@ -71,7 +74,7 @@ function localChapterAudioView({bookId,chapter,onPosition,content,segmentStart=0
   audio.addEventListener('loadedmetadata',()=>{
    if(disposed)return;
    restorePosition()
-   note.textContent='';
+   note.textContent='';tryAutoStart();
   },{once:true});
   audio.addEventListener('error',()=>{
    if(disposed)return;
