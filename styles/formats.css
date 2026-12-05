@@ -967,3 +967,21 @@ html body.ebook-fullscreen-active .ebook-reading-shell.reading-shell[data-theme]
  background:var(--rem-page-bg)!important;background-color:var(--rem-page-bg)!important;color:var(--rem-page-ink)!important;border-color:var(--rem-page-border)!important;
 }
 html body.ebook-fullscreen-active .ebook-reading-shell.reading-shell[data-theme]>.rem-immersive-header .rem-immersive-chapter{color:var(--rem-page-ink)!important}
+
+/* Explicit palette on every immersive surface, including temporary feedback. */
+html body.ebook-fullscreen-active .ebook-reading-shell.reading-shell[data-theme][data-light-palette] :is(.rem-immersive-header,.rem-immersive-toolbar,.ebook-page-frame){
+ background:var(--rem-page-bg)!important;background-color:var(--rem-page-bg)!important;color:var(--rem-page-ink)!important;border-color:var(--rem-page-border)!important;
+}
+html body.ebook-fullscreen-active .ebook-reading-shell.reading-shell[data-theme="sun"][data-light-palette] .rem-immersive-tool:not(.rem-toolbar-highlighter):not(.rem-immersive-arrow){
+ color:var(--rem-page-ink)!important;
+}
+html body.ebook-fullscreen-active .ebook-reading-shell.reading-shell[data-theme][data-light-palette] .rem-ebook-switch-hint{
+ background:var(--rem-page-bg)!important;color:var(--rem-page-ink)!important;border-color:var(--rem-page-border)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+}
+html body.ebook-fullscreen-active .ebook-reading-shell.reading-shell[data-theme][data-light-palette] .rem-ebook-switch-hint strong,
+html body.ebook-fullscreen-active .ebook-reading-shell.reading-shell[data-theme][data-light-palette] .rem-ebook-switch-hint div>span{color:var(--rem-page-ink)!important}
+html body:not(.ebook-fullscreen-active) .ebook-reading-shell.reading-shell[data-theme][data-light-palette] .ebook-page-frame>button.rem-ebook-fullscreen-toggle.rem-immersive-entry.rem-immersive-entry-bottom{
+ background:var(--rem-page-bg)!important;background-color:var(--rem-page-bg)!important;border:1.5px solid #599c85!important;border-radius:10px!important;color:#39856d!important;width:40px!important;height:40px!important;min-width:40px!important;min-height:40px!important;box-shadow:0 2px 6px #0001!important;
+}
+html body:not(.ebook-fullscreen-active) .ebook-reading-shell.reading-shell[data-theme="moon"][data-light-palette] .ebook-page-frame>button.rem-ebook-fullscreen-toggle.rem-immersive-entry.rem-immersive-entry-bottom{background:#19344b!important;background-color:#19344b!important;color:#a8e8d3!important;border-color:#62998d!important}
+html body:not(.ebook-fullscreen-active) .ebook-reading-shell.reading-shell[data-theme][data-light-palette] .ebook-page-frame>button.rem-immersive-entry-bottom svg{stroke:currentColor!important;color:inherit!important}
