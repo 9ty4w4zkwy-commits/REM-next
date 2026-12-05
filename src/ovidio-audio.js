@@ -18,7 +18,7 @@ export async function loadOvidioTimeline(chapter){
   return cache.get(chapter.file);
 }
 function clock(t){const n=Math.max(0,Math.floor(t||0));return String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0')}
-export async function createOvidioAudio({chapter,content,segmentStart=0,segmentEnd=null,seekOffset=null,onPosition,onNext}){
+export async function createOvidioAudio({reuseAudio=null,chapter,content,segmentStart=0,segmentEnd=null,seekOffset=null,onPosition,onNext}){
   const book=Number(chapter.id.match(/^libro-(\d+)/)?.[1]);
   if(!Number.isInteger(book)||book<1||book>15)throw Error('Libro audio non riconosciuto');
   const timeline=await loadOvidioTimeline(chapter);
@@ -31,7 +31,7 @@ export async function createOvidioAudio({chapter,content,segmentStart=0,segmentE
   if(chapter.audioSource==='r2'&&(boundaries.length!==tracks.length||boundaries.some(d=>!Number.isFinite(d)||d<=0)))throw Error('Durata delle tracce R2 non valida');
   const section=document.createElement('section');
   section.className='format-mode-panel rem-audio-player rem-ovidio-player';
-  const player=document.createElement('audio');player.preload='metadata';player.controls=true;player.style.width='100%';
+  const player=reuseAudio||document.createElement('audio');player.hidden=false;const mediaScope=new AbortController();const listen=(name,fn,opts={})=>player.addEventListener(name,fn,{...opts,signal:mediaScope.signal});player.preload='metadata';player.controls=true;player.style.width='100%';
   const start=words[0].start;
   const last=words[words.length-1].end;
   const partStarts=[0];
@@ -61,7 +61,7 @@ export async function createOvidioAudio({chapter,content,segmentStart=0,segmentE
       player.load();
     }else if(player.readyState>=1){player.currentTime=Math.min(local,Math.max(0,(player.duration||local+1)-.1));if(autoplay)player.play().catch(()=>{})}
   }
-  player.addEventListener('loadedmetadata',()=>{
+  listen('loadedmetadata',()=>{
     if(disposed)return;
     player.currentTime=Math.min(requested,Math.max(0,(player.duration||requested+1)-.1));
     if(resumeOnLoad)player.play().catch(()=>{});
@@ -75,15 +75,15 @@ export async function createOvidioAudio({chapter,content,segmentStart=0,segmentE
     if(Date.now()-lastSave>1500){lastSave=Date.now();saveSetting(key,JSON.stringify({chapter:chapter.id,seconds:time}));if(Number.isInteger(offset)){saveSetting('audio-text-sync:metamorfosi-ovidio',JSON.stringify({chapter:chapter.id,source:'audio',offset}));onPosition?.(offset)}}
     if(time>=last&&hasStarted){player.pause();hasStarted=false;saveSetting('ovidio-auto-continue','true');onNext?.()}
   }
-  player.addEventListener('timeupdate',highlight);
-  player.addEventListener('play',()=>{hasStarted=true});
-  player.addEventListener('ended',()=>{if(disposed)return;if(currentPart<tracks.length-1&&absolute()<last-1){seekAbsolute(partStarts[currentPart+1],true)}else {saveSetting('ovidio-auto-continue','true');onNext?.()}});
+  listen('timeupdate',highlight);
+  listen('play',()=>{hasStarted=true});
+  listen('ended',()=>{if(disposed)return;if(currentPart<tracks.length-1&&absolute()<last-1){seekAbsolute(partStarts[currentPart+1],true)}else {saveSetting('ovidio-auto-continue','true');onNext?.()}});
   section.readAlongOffset=()=>{const offset=readAlongOffset();return Number.isInteger(offset)?offset-segmentStart:null};
   section.playbackWindow=()=>[start,last];
   section.playbackTime=absolute;
   section.seekPlayback=time=>seekAbsolute(time,!player.paused);
   section.append(player);
-  section.stopAudio=()=>{if(!disposed&&currentPart>=0){const time=absolute();saveSetting(key,JSON.stringify({chapter:chapter.id,seconds:time}));const item=words.reduce((last,w)=>w.start<=time?w:last,words[0]);saveSetting('audio-text-sync:metamorfosi-ovidio',JSON.stringify({chapter:chapter.id,source:'audio',offset:item.offset}));onPosition?.(item.offset)}disposed=true;player.pause();player.removeAttribute('src');player.load()};
+  section.stopAudio=()=>{mediaScope.abort();if(!disposed&&currentPart>=0){const time=absolute();saveSetting(key,JSON.stringify({chapter:chapter.id,seconds:time}));const item=words.reduce((last,w)=>w.start<=time?w:last,words[0]);saveSetting('audio-text-sync:metamorfosi-ovidio',JSON.stringify({chapter:chapter.id,source:'audio',offset:item.offset}));onPosition?.(item.offset)}disposed=true;player.pause();player.removeAttribute('src');player.load()};
   seekAbsolute(Math.max(start,Math.min(initial,last)),continuePlaying);
   return section;
 }
