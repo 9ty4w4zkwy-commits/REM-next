@@ -908,3 +908,31 @@ html body .ebook-reading-shell .ebook-page-frame>.rem-ebook-end-next{width:44px!
 /* Keep continuation away from the hidden-toolbar reveal hit area. */
 html body.ebook-fullscreen-active .ebook-reading-shell .ebook-page-frame>.rem-ebook-end-next{bottom:calc(env(safe-area-inset-bottom,0px) + 52px)!important;z-index:15!important;pointer-events:auto!important}
 html body.ebook-fullscreen-active .ebook-reading-shell .ebook-page-frame.rem-has-end-next>.reading-text{padding-bottom:126px!important}
+
+/* Ebook-only reading palettes. Outer controls and other formats are untouched. */
+html body .ebook-reading-shell.reading-shell[data-theme="sun"]{--rem-page-bg:#F1EEE5;--rem-page-ink:#222838;--rem-page-border:#D8D3C7}
+html body .ebook-reading-shell.reading-shell[data-theme="sun"][data-light-palette="ivory"]{--rem-page-bg:#F2EBD8;--rem-page-ink:#493E30;--rem-page-border:#D8CDB4}
+html body .ebook-reading-shell.reading-shell[data-theme="moon"]{--rem-page-bg:#0E1422;--rem-page-ink:#E3DED3;--rem-page-border:#35465C}
+html body:not(.ebook-fullscreen-active) .ebook-reading-shell.reading-shell[data-theme] .ebook-page-frame,
+html body:not(.ebook-fullscreen-active) .ebook-reading-shell.reading-shell[data-theme] .ebook-page-frame .reading-text,
+html body:not(.ebook-fullscreen-active) .ebook-reading-shell.reading-shell[data-theme] .ebook-page-frame .ebook-page-heading{
+ background:var(--rem-page-bg)!important;color:var(--rem-page-ink)!important;
+}
+html body:not(.ebook-fullscreen-active) .ebook-reading-shell.reading-shell[data-theme] .ebook-page-frame{border-color:var(--rem-page-border)!important}
+html body:not(.ebook-fullscreen-active) .ebook-reading-shell.reading-shell[data-theme] .ebook-page-heading strong{color:var(--rem-page-ink)!important}
+html body.ebook-fullscreen-active .ebook-reading-shell.reading-shell[data-theme],
+html body.ebook-fullscreen-active .ebook-reading-shell.reading-shell[data-theme] .ebook-page-frame,
+html body.ebook-fullscreen-active .ebook-reading-shell.reading-shell[data-theme] .ebook-page-frame .reading-text{
+ background:var(--rem-page-bg)!important;color:var(--rem-page-ink)!important;
+}
+html body.ebook-fullscreen-active .ebook-reading-shell.reading-shell[data-theme] .reading-text p{color:inherit!important}
+.rem-light-palette{box-sizing:border-box;width:min(340px,calc(100% - 32px));max-width:100%;padding:20px;border:1px solid #40566c;border-radius:20px;background:#172537;color:#f2f5fa;box-shadow:0 12px 40px #0006}
+.rem-light-palette::backdrop{background:#0b152688}
+.rem-light-palette h2{font:600 1rem system-ui,sans-serif;margin:0 0 15px;color:#f2f5fa}
+.rem-light-palette-choices{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+html body .rem-light-palette-option{display:grid!important;justify-items:center;gap:7px;min-height:84px;padding:12px!important;border-radius:12px!important;box-shadow:none!important;border:1px solid #D8D3C7!important}
+html body .rem-light-palette-option.rem-palette-paper{background:#F1EEE5!important;color:#222838!important}
+html body .rem-light-palette-option.rem-palette-ivory{background:#F2EBD8!important;color:#493E30!important}
+html body .rem-light-palette-option[aria-pressed="true"]{outline:2px solid #A9DEC5!important;outline-offset:2px}
+.rem-light-palette-option span{font:1.55rem Georgia,serif}
+html body .rem-light-palette-cancel{display:block;width:100%;margin:12px 0 0;background:transparent!important;color:#DCE8E2!important;border:0!important;box-shadow:none!important}
