@@ -2,6 +2,28 @@ import {getSetting,saveSetting} from './progress.js';
 import {el,button} from './ui.js';
 
 // Self-contained reader presentation. Focus overlay is mounted inside the reader.
+
+// Shared light palette chooser, only mounted for Ebook readers.
+function chooseLightPalette(trigger,onSelect){
+ const dialog=el('dialog',{className:'rem-light-palette',attrs:{'aria-label':'Scegli la tonalità di lettura'}});
+ const current=getSetting('ebook-light-palette','paper');
+ const choices=el('div',{className:'rem-light-palette-choices'});
+ for(const [key,label] of [['paper','Carta'],['ivory','Avorio']]){
+  const item=button('',()=>{saveSetting('ebook-light-palette',key);dialog.close();onSelect(key)});
+  item.className='rem-light-palette-option rem-palette-'+key;
+  item.setAttribute('aria-pressed',String(current===key));
+  item.append(el('span',{text:'Aa'}),el('strong',{text:label}));
+  choices.append(item);
+ }
+ const cancel=button('Annulla',()=>dialog.close());
+ cancel.className='rem-light-palette-cancel';
+ dialog.append(el('h2',{text:'Scegli la tonalità'}),choices,cancel);
+ dialog.addEventListener('close',()=>{dialog.remove();if(trigger?.isConnected)trigger.focus({preventScroll:true})},{once:true});
+ dialog.addEventListener('click',e=>{if(e.target===dialog){const q=dialog.getBoundingClientRect();if(e.clientX<q.left||e.clientX>q.right||e.clientY<q.top||e.clientY>q.bottom)dialog.close()}});
+ document.body.append(dialog);dialog.showModal();
+ return dialog;
+}
+
 const SIZES=['small','normal','large','xlarge','xxlarge','xxxlarge','max'];
 export function createReaderTools({focusOnly=false,collapsible=false}={}){
  const state={theme:getSetting('reader-theme','moon'),size:getSetting('reader-size','normal'),focus:false,seconds:0,running:false,choice:5};
@@ -10,7 +32,7 @@ export function createReaderTools({focusOnly=false,collapsible=false}={}){
  let ticker=null, shell=null;
  const root=el('section',{className:'reader-tools'});
  const row=el('div',{className:'reader-tools-row'});
- const sun=button('',()=>setTheme('sun'));sun.classList.add('reader-theme-button');{const icon=document.createElementNS('http://www.w3.org/2000/svg','svg');icon.setAttribute('viewBox','0 0 24 24');icon.setAttribute('width','25');icon.setAttribute('height','25');icon.setAttribute('fill','none');icon.setAttribute('stroke','currentColor');icon.setAttribute('stroke-width','1.8');icon.setAttribute('stroke-linecap','round');icon.setAttribute('stroke-linejoin','round');icon.setAttribute('aria-hidden','true');const circle=document.createElementNS('http://www.w3.org/2000/svg','circle');circle.setAttribute('cx','12');circle.setAttribute('cy','12');circle.setAttribute('r','4');icon.append(circle);const rays=document.createElementNS('http://www.w3.org/2000/svg','path');rays.setAttribute('d','M12 2v2 M12 20v2 M4.93 4.93l1.42 1.42 M17.65 17.65l1.42 1.42 M2 12h2 M20 12h2 M4.93 19.07l1.42-1.42 M17.65 6.35l1.42-1.42');icon.append(rays);const wrapper=el('span',{className:'reader-theme-icon reader-sun-vector'});wrapper.append(icon);sun.append(wrapper,el('span',{text:'Chiaro'}));}
+ const sun=button('',()=>{if(shell?.classList.contains('ebook-reading-shell'))openLightPalette(sun);else setTheme('sun')});sun.classList.add('reader-theme-button');{const icon=document.createElementNS('http://www.w3.org/2000/svg','svg');icon.setAttribute('viewBox','0 0 24 24');icon.setAttribute('width','25');icon.setAttribute('height','25');icon.setAttribute('fill','none');icon.setAttribute('stroke','currentColor');icon.setAttribute('stroke-width','1.8');icon.setAttribute('stroke-linecap','round');icon.setAttribute('stroke-linejoin','round');icon.setAttribute('aria-hidden','true');const circle=document.createElementNS('http://www.w3.org/2000/svg','circle');circle.setAttribute('cx','12');circle.setAttribute('cy','12');circle.setAttribute('r','4');icon.append(circle);const rays=document.createElementNS('http://www.w3.org/2000/svg','path');rays.setAttribute('d','M12 2v2 M12 20v2 M4.93 4.93l1.42 1.42 M17.65 17.65l1.42 1.42 M2 12h2 M20 12h2 M4.93 19.07l1.42-1.42 M17.65 6.35l1.42-1.42');icon.append(rays);const wrapper=el('span',{className:'reader-theme-icon reader-sun-vector'});wrapper.append(icon);sun.append(wrapper,el('span',{text:'Chiaro'}));}
  const moon=button('',()=>setTheme('moon'));moon.classList.add('reader-theme-button');moon.append(el('span',{text:'☾',className:'reader-theme-icon'}),el('span',{text:'Scuro'}));
  const divider=el('span',{className:'reader-tools-divider',attrs:{'aria-hidden':'true'}});
  const smaller=button('A−',()=>setSize(-1));smaller.classList.add('reader-font-button');smaller.setAttribute('aria-label','Riduci dimensione caratteri');
@@ -41,6 +63,8 @@ export function createReaderTools({focusOnly=false,collapsible=false}={}){
  let focusReturn=focus;
  function openDialog(trigger=focus){focusReturn=trigger;overlay.hidden=false;update();five.focus()}
  function closeDialog(){overlay.hidden=true;focusReturn.focus()}
+ let paletteDialog=null;
+ function openLightPalette(trigger=sun,afterSelect){if(paletteDialog?.open)return;paletteDialog=chooseLightPalette(trigger,key=>{setTheme('sun');afterSelect?.(key)})}
  function setTheme(value){state.theme=value;saveSetting('reader-theme',value);update()}
  function setSize(delta){state.size=SIZES[Math.max(0,Math.min(SIZES.length-1,SIZES.indexOf(state.size)+delta))];saveSetting('reader-size',state.size);update()}
  function stopTimer(){clearInterval(ticker);ticker=null;state.running=false}
@@ -51,7 +75,7 @@ export function createReaderTools({focusOnly=false,collapsible=false}={}){
   smaller.setAttribute('aria-disabled',String(state.size==='small'));bigger.setAttribute('aria-disabled',String(state.size==='max'));
   activeBar.hidden=!state.focus;
   clock.textContent=String(Math.floor(state.seconds/60)).padStart(2,'0')+':'+String(state.seconds%60).padStart(2,'0');
-  if(shell){shell.dataset.theme=state.theme;shell.dataset.fontSize=state.size;shell.classList.toggle('focus-active',state.focus)}
+  if(shell){shell.dataset.theme=state.theme;if(shell.classList.contains('ebook-reading-shell'))shell.dataset.lightPalette=getSetting('ebook-light-palette','paper')==='ivory'?'ivory':'paper';shell.dataset.fontSize=state.size;shell.classList.toggle('focus-active',state.focus)}
  }
  if(focusOnly){root.classList.add('reader-tools-focus-only');root.append(focus)}else{
   row.append(sun,moon,divider,smaller,bigger,focus);
@@ -73,6 +97,6 @@ export function createReaderTools({focusOnly=false,collapsible=false}={}){
  overlay.addEventListener('keydown',e=>{if(e.key==='Escape')closeDialog()});
  activeBar.append(el('span',{text:'Focus attivo'}),clock,pause,end);
  function mount(target){shell=target;shell.classList.add('reader-shell');shell.prepend(activeBar);if(focusOnly){const heading=shell.querySelector(':scope > h2');if(heading)heading.after(root);else shell.prepend(root)}else shell.prepend(root);document.body.append(overlay);overlay.hidden=true;activeBar.hidden=true;update()}
- function destroy(){stopTimer();overlay.remove()}
- update();return {mount,destroy,setTheme,openFocus:openDialog};
+ function destroy(){if(paletteDialog?.open)paletteDialog.close();paletteDialog?.remove();stopTimer();overlay.remove()}
+ update();return {mount,destroy,setTheme,openLightPalette,openFocus:openDialog};
 }
