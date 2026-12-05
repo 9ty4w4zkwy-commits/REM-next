@@ -2395,7 +2395,7 @@ html body.ebook-fullscreen-active .ebook-reading-shell>.ebook-page-frame>.readin
 html body:not(.ebook-fullscreen-active) .ebook-reading-shell .ebook-page-frame>button.rem-immersive-entry-bottom{
  display:flex!important;position:absolute!important;bottom:12px!important;right:15px!important;top:auto!important;left:auto!important;z-index:8!important;width:36px!important;height:36px!important;min-width:36px!important;min-height:36px!important;margin:0!important;padding:0!important;align-items:center!important;justify-content:center!important;border:1px solid rgba(125,185,175,.48)!important;border-radius:10px!important;background:#19344b!important;color:#a8e8d3!important;box-shadow:none!important;touch-action:manipulation;
 }
-html body:not(.ebook-fullscreen-active) .ebook-reading-shell[data-theme="sun"] .ebook-page-frame>button.rem-immersive-entry-bottom{background:transparent!important;border-color:transparent!important;color:#65cfa8!important}
+
 html body.ebook-fullscreen-active .ebook-reading-shell .rem-immersive-entry-bottom{display:none!important}
 html body:not(.ebook-fullscreen-active) .ebook-reading-shell .ebook-page-frame>button.rem-immersive-entry-bottom:focus-visible{outline:2px solid #65cfa8!important;outline-offset:2px}
 
