@@ -2401,3 +2401,11 @@ html body:not(.ebook-fullscreen-active) .ebook-reading-shell .ebook-page-frame>b
 
 /* Single entry: reuse original fullscreen control and its theme styling at bottom right. */
 html body:not(.ebook-fullscreen-active) .ebook-reading-shell .ebook-page-frame>button.rem-immersive-entry.rem-immersive-entry-bottom{top:auto!important;bottom:12px!important;right:15px!important;left:auto!important}
+
+/* Match the Ebook recap button to the existing REM logo blush accent. */
+html body .summary-footer button.summary-launch.summary-warm,
+html body .summary-footer button.summary-launch.summary-warm:hover,
+html body .summary-footer button.summary-launch.summary-warm:focus-visible{
+ background:#F2B8C6!important;color:#172235!important;border-color:#F2B8C6!important;
+}
+html body .summary-footer button.summary-launch.summary-warm:active{background:#EAA9BB!important}
