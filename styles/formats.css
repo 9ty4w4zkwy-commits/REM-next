@@ -995,5 +995,5 @@ html body:not(.ebook-fullscreen-active) .ebook-reading-shell.reading-shell[data-
 html body:not(.ebook-fullscreen-active) .ebook-reading-shell.reading-shell[data-theme] .reader-tools-row>.reader-theme-button .reader-theme-icon:not(.reader-sun-vector){color:#F3F5FA!important}
 
 /* Dark navy fullscreen glyph on light paper, mint on the night palette. */
-html body:not(.ebook-fullscreen-active) .ebook-reading-shell.reading-shell[data-theme="sun"][data-light-palette] .ebook-page-frame>button.rem-ebook-fullscreen-toggle.rem-immersive-entry.rem-immersive-entry-bottom{color:#22364D!important}
+html body:not(.ebook-fullscreen-active) .ebook-reading-shell.reading-shell[data-theme="sun"][data-light-palette] .ebook-page-frame>button.rem-ebook-fullscreen-toggle.rem-immersive-entry.rem-immersive-entry-bottom{color:#22364D!important;border-color:#22364D!important}
 html body:not(.ebook-fullscreen-active) .ebook-reading-shell.reading-shell[data-theme="sun"][data-light-palette] .ebook-page-frame>button.rem-ebook-fullscreen-toggle.rem-immersive-entry.rem-immersive-entry-bottom svg{stroke:#22364D!important;color:#22364D!important}
