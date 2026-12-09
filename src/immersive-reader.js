@@ -24,7 +24,6 @@ export function mountImmersiveReader({readingShell,text,readingUnitTitle,prev,ne
  if(switchFormat)tool('Passa all’audiolibro','icon:audio','format',()=>switchFormat('audio'));
  const immersiveNext=tool('Capitolo successivo','icon:forward','arrow',()=>{if(!next.disabled)next.click()});
  immersivePrev.disabled=prev.disabled;immersiveNext.disabled=next.disabled;
- let immersiveFont=Number(getSetting('immersiveFontSize','0'))||0;
  function captureFontAnchor(){
   const frame=text.closest('.ebook-page-frame');
   const scroller=text.scrollHeight>text.clientHeight+2&&/auto|scroll/.test(getComputedStyle(text).overflowY)?text:frame;
@@ -45,9 +44,9 @@ export function mountImmersiveReader({readingShell,text,readingUnitTitle,prev,ne
   }
   return null;
  }
- function adjustImmersiveFont(delta){const anchor=delta&&document.body.classList.contains('ebook-fullscreen-active')&&text.isConnected?captureFontAnchor():null;immersiveFont=Math.max(-2,Math.min(5,immersiveFont+delta));saveSetting('immersiveFontSize',String(immersiveFont));text.style.setProperty('--rem-immersive-font-size',(1.18+immersiveFont*.12)+'rem');readingShell.style.setProperty('--rem-immersive-heading-font-size',(.92+immersiveFont*.095)+'rem');shrinkTool.disabled=immersiveFont<=-2;growTool.disabled=immersiveFont>=5;if(anchor){entryControlsUntil=performance.now()+350;const rect=anchor.range.getBoundingClientRect();const viewport=anchor.scroller.getBoundingClientRect();anchor.scroller.scrollTop+=rect.top-viewport.top-anchor.y;}}
+ function adjustImmersiveFont(delta){const anchor=delta&&document.body.classList.contains('ebook-fullscreen-active')&&text.isConnected?captureFontAnchor():null;getReaderTools()?.adjustSize(delta);if(anchor){entryControlsUntil=performance.now()+350;const rect=anchor.range.getBoundingClientRect();const viewport=anchor.scroller.getBoundingClientRect();anchor.scroller.scrollTop+=rect.top-viewport.top-anchor.y;}}
  function setImmersiveTheme(theme,persist=true){readingShell.classList.toggle('rem-immersive-light',theme==='light');lightTool.setAttribute('aria-pressed',String(theme==='light'));darkTool.setAttribute('aria-pressed',String(theme==='dark'));if(persist)saveSetting('immersiveTheme',theme);if(persist&&document.body.classList.contains('ebook-fullscreen-active'))getReaderTools()?.setTheme(theme==='light'?'sun':'moon')}
- adjustImmersiveFont(0);setImmersiveTheme(getSetting('reader-theme','moon')==='sun'?'light':'dark',false);
+ setImmersiveTheme(getSetting('reader-theme','moon')==='sun'?'light':'dark',false);
  readingShell.prepend(immersiveHeader);readingShell.querySelector('.ebook-page-frame')?.append(fullscreenTop);const completion=readingShell.querySelector(':scope > .rem-completion-toggle');const entryRow=el('div',{className:'rem-ebook-entry-row'});if(completion){completion.before(entryRow);entryRow.append(completion,fullscreenButton)}else{readingShell.querySelector('.ebook-page-frame')?.after(entryRow);entryRow.append(fullscreenButton)}readingShell.append(immersiveToolbar);
  const controlsHandle=button('',()=>{setImmersiveControls(true);});
  controlsHandle.className='rem-immersive-reveal';controlsHandle.setAttribute('aria-label','Mostra titolo e comandi di lettura');controlsHandle.setAttribute('aria-expanded','false');
