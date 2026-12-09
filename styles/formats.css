@@ -1058,3 +1058,12 @@ html body:not(.ebook-fullscreen-active) .ebook-reading-shell.reading-shell[data-
 html body:not(.ebook-fullscreen-active) .ebook-reading-shell.reading-shell[data-theme="sun"][data-light-palette="paper"] .ebook-page-frame .reading-text{
  scrollbar-color:#6bdcaf var(--rem-page-bg)!important;
 }
+
+/* Compact, optional narrative recaps. */
+html body #app .rem-smart-recap{padding:10px 12px;margin:12px 0}
+html body #app .rem-smart-recap .rem-recap-options{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+html body #app .rem-smart-recap .rem-recap-options button{flex:1 1 130px;min-height:40px;padding:8px 10px;background:transparent;color:#A9DEC5;border:1px solid #567568;font-size:13px;font-weight:650}
+html body #app .rem-smart-recap .rem-recap-options button[aria-expanded="true"]{background:#A9DEC5;color:#0B1424;border-color:#A9DEC5}
+html body #app .rem-smart-recap .rem-recap-season{margin:0 0 12px}
+html body #app .rem-smart-recap .rem-recap-season summary{cursor:pointer;color:#A9DEC5;padding:8px 0;font-weight:650}
+html body #app .rem-smart-recap .rem-recap-season>.episode-recap-part{margin:8px 0 12px}
