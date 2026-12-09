@@ -1019,3 +1019,7 @@ html body .ebook-reading-shell.reading-shell[data-theme="sun"][data-light-palett
  background:transparent!important;background-color:transparent!important;border:0!important;box-shadow:none!important;color:var(--rem-page-ink)!important;
 }
 html body.ebook-fullscreen-active .ebook-reading-shell.reading-shell[data-theme="sun"][data-light-palette] :is(button.rem-immersive-arrow,button.rem-immersive-close) svg{color:inherit!important;stroke:currentColor!important}
+
+/* Shared accessible ebook type scale; respect browser base font preferences. */
+html body .ebook-reading-shell.reading-shell[data-theme][data-font-size] .ebook-page-frame>.reading-text,
+html body.ebook-fullscreen-active .ebook-reading-shell.reading-shell[data-theme][data-font-size] .ebook-page-frame>.reading-text{font-size:var(--rem-ebook-font-size,1.375rem)!important;line-height:1.75!important;}
