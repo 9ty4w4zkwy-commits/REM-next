@@ -142,40 +142,68 @@ function restoreEpisodeProgress(book){
 
 /* Recap always uses completed story material before the selected episode; never the next episode's preview. */
 function episodeDurationRange(ep){const duration=Number.isFinite(ep.durationSeconds)&&ep.durationSeconds>0?ep.durationSeconds/60:Number.isFinite(ep.seconds)&&ep.seconds>0?ep.seconds/60:Number.isFinite(ep.minutes)&&ep.minutes>0?ep.minutes:null;if(duration===null)return 'Durata da definire';if(duration<3&&ep.id?.startsWith('ovidio-v3-'))return duration<2?'1–3 min':'2–4 min';const low=Math.max(ep.id?.startsWith('ovidio-v3-')?3:0,Math.round(duration)-1);return low+'–'+(low+2)+' min';}
+// Only material strictly before the selected episode can enter either recap.
 function episodeRecap(book,episode){
- if(book.id==='metamorfosi-ovidio'){const units=allEpisodes(book);const index=units.findIndex(ep=>ep.id===episode.id);if(index<=0)return null;const parts=units.slice(index-1,index).filter(ep=>ep.preview&&ep.recap).map(ep=>({title:ep.title,text:ep.recap}));if(parts.length)return parts;}
- if(book.id==='la-bella-estate'||book.id==='jekyll-hyde'||book.id==='delitto-e-castigo'||book.id==='giro-del-mondo'){const units=allEpisodes(book);const index=units.findIndex(ep=>ep.id===episode.id);if(index<=0)return null;return units.slice(Math.max(0,index-2),index).filter(ep=>ep.recap).map(ep=>({title:ep.title,text:ep.recap}));}
- const currentChapterId=episode.chapterId||episode.id;
- const prior=allEpisodes(book).slice(0,allEpisodes(book).findIndex(ep=>ep.id===episode.id)).filter(ep=>(ep.chapterId||ep.id)!==currentChapterId);
- if(!prior.length)return null;
+ const units=allEpisodes(book);
+ const index=units.findIndex(ep=>ep.id===episode.id);
+ if(index<=0)return null;
+ const prior=units.slice(0,index);
+ const valid=ep=>Boolean(ep?.recap?.trim())&&!['Una nuova svolta nelle avventure di Pinocchio.','La vicenda continua dal punto esatto in cui si era interrotta.'].includes(ep.recap.trim());
+ const previous=prior[prior.length-1];
+ const recent=valid(previous)?{title:previous.title,text:previous.recap}:null;
+ const cumulative=[];
  const seen=new Set();
- const parts=prior.map(ep=>{
-  const chapter=book.chapters.find(c=>c.id===(ep.chapterId||ep.id));
-  if(!chapter||seen.has(chapter.id))return null;
-  seen.add(chapter.id);
-  return {title:ep.title||chapter.title,text:chapter.summary||chapter.recap||''};
- }).filter(part=>part?.text);
- return parts.length?parts.slice(-2):null;
+ for(const ep of prior){
+  if(valid(ep)){cumulative.push({title:ep.title,text:ep.recap,season:ep.season});continue}
+  const chapterId=ep.chapterId||ep.id;
+  // A chapter summary is safe only when every episode in that chapter precedes the current unit.
+  if(seen.has(chapterId)||units.slice(index).some(unit=>(unit.chapterId||unit.id)===chapterId))continue;
+  const chapter=book.chapters.find(ch=>ch.id===chapterId);
+  if(!chapter)continue;
+  const text=chapter.summary||chapter.recap;
+  if(text){seen.add(chapterId);cumulative.push({title:chapter.title,text,season:ep.season})}
+ }
+ return recent||cumulative.length?{recent,cumulative}:null;
 }
 function recapPrompt(book,episode){
- const parts=episodeRecap(book,episode);if(!parts)return null;
- const key='recap-skipped:'+book.id+':'+episode.id;
- const content=el('div',{className:'episode-recap-content',attrs:{hidden:''}},[
-  ...parts.map(part=>el('div',{className:'episode-recap-part'},[el('strong',{text:part.title}),para(part.text)]))
- ]);
- const label='✦ Leggi il recap';
- const open=button(label,()=>{
-  content.hidden=!content.hidden;open.textContent=content.hidden?label:'Chiudi il recap';if(!content.hidden){invite.hidden=true;saveSetting(key,'yes')}
- });
- const skip=button('Salta',()=>{invite.hidden=true;saveSetting(key,'yes')});
- const invite=el('div',{className:'episode-recap-invite',attrs:getSetting(key,'')==='yes'?{hidden:''}:{}},[
+ const recap=episodeRecap(book,episode);if(!recap)return null;
+ const last=getProgress(book.id)?.updatedAt;
+ const elapsed=last?Date.now()-Date.parse(last):0;
+ const inviteKey='recap-invite:'+book.id+':'+episode.id;
+ const lastInvite=Number(getSetting(inviteKey,'0'));
+ const showInvite=elapsed>=86400000&&(!lastInvite||Date.now()-lastInvite>=86400000);
+ const content=el('div',{className:'episode-recap-content',attrs:{hidden:''}});
+ const invite=el('div',{className:'episode-recap-invite',attrs:showInvite?{}:{hidden:''}},[
   para('Vuoi ritrovare il filo della storia prima di continuare?'),
-  skip
+  button('Salta',()=>{invite.hidden=true;saveSetting(inviteKey,String(Date.now()))})
  ]);
- return el('section',{className:'episode-recap-panel'},[
-  el('span',{className:'episode-recap-eyebrow',text:'LA STORIA FINORA'}),
-  open,invite,content
- ]);
+ const controls=el('div',{className:'rem-recap-options'});
+ let active='';
+ const hideInvite=()=>{invite.hidden=true;saveSetting(inviteKey,String(Date.now()))};
+ const partNode=part=>el('div',{className:'episode-recap-part'},[el('strong',{text:part.title}),para(part.text)]);
+ const select=(kind)=>{
+  if(active===kind){active='';content.hidden=true}
+  else{
+   active=kind;content.replaceChildren();content.hidden=false;hideInvite();
+   if(kind==='recent'&&recap.recent)content.append(partNode(recap.recent));
+   if(kind==='all'){
+    const groups=new Map();
+    for(const part of recap.cumulative){if(!groups.has(part.season))groups.set(part.season,[]);groups.get(part.season).push(part)}
+    const entries=[...groups.entries()];
+    for(const [season,parts] of entries){
+     // Keep the latest material readily visible; earlier material remains accessible.
+     const group=el('details',{className:'rem-recap-season',attrs:season===entries[entries.length-1][0]?{open:''}:{}},[el('summary',{text:'Stagione '+season}),...parts.map(partNode)]);
+     content.append(group);
+    }
+   }
+  }
+  for(const control of controls.querySelectorAll('button'))control.setAttribute('aria-expanded',String(control.dataset.recap===active));
+ };
+ for(const [kind,label,available] of [['recent','Nell’episodio precedente',Boolean(recap.recent)],['all','La storia finora',recap.cumulative.length>0]]){
+  if(!available)continue;
+  const control=button(label,()=>select(kind));control.dataset.recap=kind;control.setAttribute('aria-expanded','false');controls.append(control);
+ }
+ return el('section',{className:'episode-recap-panel rem-smart-recap'},[controls,invite,content]);
 }
 
 const resumeLabel=book=>{const path=getSetting('reading-path:'+book.id,'');if(path==='episodes'){const ep=currentEpisode(book);return ep?'Riprendi da '+episodeLabel(ep):'Scopri gli episodi'}return getProgress(book.id)?'Continua a leggere':'Scopri il libro'};
