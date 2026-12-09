@@ -1027,3 +1027,16 @@ html body.ebook-fullscreen-active .ebook-reading-shell.reading-shell[data-theme]
 /* Day and night labels in the normal Ebook toolbar; retain theme selection styling. */
 html body:not(.ebook-fullscreen-active) .ebook-reading-shell.reading-shell[data-theme] .reader-tools-row>.reader-theme-button:has(.reader-sun-vector)>span:last-child{color:#FFFFFF!important}
 html body:not(.ebook-fullscreen-active) .ebook-reading-shell.reading-shell[data-theme] .reader-tools-row>.reader-theme-button:has(.reader-sun-vector) .reader-sun-vector svg{color:#F2B8C6!important;stroke:#F2B8C6!important}
+
+/* Direct book entry and reader path selection, December 2026. */
+html body #app .rem-detail-entry{display:grid;gap:14px;margin:22px 0 12px}
+html body #app .rem-detail-start{display:block;width:100%;min-height:58px;background:#A9DEC5!important;color:#0B1424!important;border:1px solid #A9DEC5!important;border-radius:20px!important;font-weight:750;font-size:1rem}
+html body #app .rem-detail-formats{display:flex!important;position:static!important;gap:8px;margin:0!important;padding:0!important;background:transparent!important;border:0!important}
+html body #app .rem-detail-formats button[data-format]{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;min-height:68px;background:transparent!important;color:#F3F5FA!important;border:1px solid transparent!important;box-shadow:none!important;font-weight:650}
+html body #app .rem-detail-formats button[data-format] .format-icon{width:31px;height:31px;color:#91E2B8!important;stroke:currentColor!important}
+html body #app .rem-detail-formats button[data-format="audio"] .format-icon{color:#F3A5CA!important}
+html body #app .rem-reading-path-switch{display:flex;gap:4px;padding:4px;background:#132235;border:1px solid #40566A;border-radius:14px;width:max-content;max-width:100%;margin:0 0 8px auto;box-sizing:border-box}
+html body #app .rem-reading-path-switch button{min-height:38px;padding:7px 14px;border:1px solid transparent!important;border-radius:10px!important;background:transparent!important;color:#F3F5FA!important;font-size:14px;font-weight:650;box-shadow:none!important}
+html body #app .rem-reading-path-switch button[aria-pressed="true"]{background:#A9DEC5!important;color:#0B1424!important}
+html body #app .rem-unit-controls{display:flex;flex-direction:column;align-items:stretch;gap:4px}
+html body #app .rem-reading-path-switch button:focus-visible,html body #app .rem-detail-formats button:focus-visible{outline:2px solid #A9DEC5!important;outline-offset:2px}
