@@ -1,5 +1,5 @@
 import {mountPodcastControls} from './audio-controls.js?v=audio-reuse-player-20261205';
-import {mountImmersiveReader} from './immersive-reader.js?v=ebook-two-expand-20261209';
+import {mountImmersiveReader} from './immersive-reader.js?v=ebook-font22-20261209';
 import {recordModeChoice,recordSwitch,startUsage,stopUsage,usageMetricsEnabled,setUsageMetricsConsent} from './usage-metrics.js?v=reporting-20261127';
 import {createJekyllAudio} from './jekyll-audio.js?v=audio-reuse-player-20261205';
 import {createBellaEstateAudio} from './bella-estate-audio.js?v=audio-reuse-player-20261205';
@@ -16,7 +16,7 @@ import {analyticsEnabled,getTesterCode,registerTesterCode,setAnalyticsConsent,st
 import {el,button,panel,heading} from './ui.js';
 import {chapterPicker} from './chapter-picker.js?v=round-completion-check-20261127';
 import {getMode,formatSwitch,paperView,audioView} from './formats.js?v=audio-reuse-player-20261205';
-import {createReaderTools} from './reader-tools.js?v=ebook-paper-ivory-night-20261205';
+import {createReaderTools} from './reader-tools.js?v=ebook-font22-20261209';
 import {createHighlights} from './highlights.js?v=reading-point-toggle-20261209';
 import {createEbookJourney} from './ebook-journey.js?v=rem-ebook-91';
 import {phraseSearch,getPhrase,savePhrase} from './synchronization.js?v=giro-readflow-20261127';
