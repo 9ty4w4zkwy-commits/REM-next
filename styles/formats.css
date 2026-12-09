@@ -1023,3 +1023,7 @@ html body.ebook-fullscreen-active .ebook-reading-shell.reading-shell[data-theme=
 /* Shared accessible ebook type scale; respect browser base font preferences. */
 html body .ebook-reading-shell.reading-shell[data-theme][data-font-size] .ebook-page-frame>.reading-text,
 html body.ebook-fullscreen-active .ebook-reading-shell.reading-shell[data-theme][data-font-size] .ebook-page-frame>.reading-text{font-size:var(--rem-ebook-font-size,1.375rem)!important;line-height:1.75!important;}
+
+/* Day and night labels in the normal Ebook toolbar; retain theme selection styling. */
+html body:not(.ebook-fullscreen-active) .ebook-reading-shell.reading-shell[data-theme] .reader-tools-row>.reader-theme-button:has(.reader-sun-vector)>span:last-child{color:#FFFFFF!important}
+html body:not(.ebook-fullscreen-active) .ebook-reading-shell.reading-shell[data-theme] .reader-tools-row>.reader-theme-button:has(.reader-sun-vector) .reader-sun-vector svg{color:#F2B8C6!important;stroke:#F2B8C6!important}
