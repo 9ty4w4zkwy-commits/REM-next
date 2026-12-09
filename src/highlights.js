@@ -2,7 +2,7 @@ import {el,button} from './ui.js';
 // Tap-to-bookmark: exactly eight consecutive words when available, including across paragraphs.
 const KEY='rem-next-v1:highlight:';
 const WORD=/[\p{L}\p{N}]+(?:['’][\p{L}\p{N}]+)*/gu;
-export function createHighlights(bookId,chapterId,textNode,onSwitch,onBookmark=()=>{},onSaveThought=()=>{}){
+export function createHighlights(bookId,chapterId,textNode,onSwitch,onBookmark=()=>{},onSaveThought=()=>{},onBookmarkClear=()=>{}){
  const key=KEY+bookId+':'+chapterId;
  let marks=[];try{marks=JSON.parse(localStorage.getItem(key)||'[]');if(!Array.isArray(marks))marks=[]}catch{marks=[]}
  const source={value:''};
@@ -161,6 +161,8 @@ export function createHighlights(bookId,chapterId,textNode,onSwitch,onBookmark=(
   if(index<0)index=words.findIndex(w=>w.start>offset);
   if(index<0)return false;
   const start=words[index].start,end=words[Math.min(words.length-1,index+7)].end,clean=cleanRange(start,end);if(!clean)return false;
+  const hit=marks.find(m=>offset>=m.start&&offset<=m.end);
+  if(hit){marks=[];persist();draw();hideSwitchHint();onBookmarkClear();window.getSelection()?.removeAllRanges();return true;}
   marks=[clean];persist();draw();clearTimeout(savedNoticeTimer);selectedQuote='';saveThought.hidden=true;saveThought.disabled=false;saveThought.textContent='Salva nei miei pensieri';clearSelectionPaint();onBookmark(clean.quote,clean.start);showSwitchHint();
   window.getSelection()?.removeAllRanges();return true;
  }
