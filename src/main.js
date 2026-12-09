@@ -1,5 +1,5 @@
 import {mountPodcastControls} from './audio-controls.js?v=audio-reuse-player-20261205';
-import {mountImmersiveReader} from './immersive-reader.js?v=ebook-preferences-20261209';
+import {mountImmersiveReader} from './immersive-reader.js?v=ebook-two-expand-20261209';
 import {recordModeChoice,recordSwitch,startUsage,stopUsage,usageMetricsEnabled,setUsageMetricsConsent} from './usage-metrics.js?v=reporting-20261127';
 import {createJekyllAudio} from './jekyll-audio.js?v=audio-reuse-player-20261205';
 import {createBellaEstateAudio} from './bella-estate-audio.js?v=audio-reuse-player-20261205';
