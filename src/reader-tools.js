@@ -25,11 +25,21 @@ function chooseLightPalette(trigger,onSelect){
 }
 
 const SIZES=['small','normal','large','xlarge','xxlarge','xxxlarge','max'];
+const EBOOK_SIZES=[16,18,20,22,24,28,32,36,42];
+function initialEbookSize(){
+ const saved=Number(getSetting('ebook-font-px',''));
+ if(EBOOK_SIZES.includes(saved))return saved;
+ const legacy=getSetting('reader-size','');
+ const oldImmersive=Number(getSetting('immersiveFontSize','0'));
+ const oldSizes={small:16,normal:18,large:22,xlarge:26,xxlarge:32,xxxlarge:36,max:42};
+ const old=oldImmersive!==0&&Number.isFinite(oldImmersive)?(1.18+oldImmersive*.12)*16:oldSizes[legacy];
+ return Number.isFinite(old)?EBOOK_SIZES.reduce((a,b)=>Math.abs(b-old)<Math.abs(a-old)?b:a):22;
+}
 export function createReaderTools({focusOnly=false,collapsible=false}={}){
  const state={theme:getSetting('reader-theme','moon'),size:getSetting('reader-size','normal'),focus:false,seconds:0,running:false,choice:5};
  if(!['sun','moon'].includes(state.theme))state.theme='moon';
  if(!SIZES.includes(state.size))state.size='normal';
- let ticker=null, shell=null;
+ let ticker=null, shell=null, ebookSize=initialEbookSize();
  const root=el('section',{className:'reader-tools'});
  const row=el('div',{className:'reader-tools-row'});
  const sun=button('',()=>{if(shell?.classList.contains('ebook-reading-shell'))openLightPalette(sun);else setTheme('sun')});sun.classList.add('reader-theme-button');{const icon=document.createElementNS('http://www.w3.org/2000/svg','svg');icon.setAttribute('viewBox','0 0 24 24');icon.setAttribute('width','25');icon.setAttribute('height','25');icon.setAttribute('fill','none');icon.setAttribute('stroke','currentColor');icon.setAttribute('stroke-width','1.8');icon.setAttribute('stroke-linecap','round');icon.setAttribute('stroke-linejoin','round');icon.setAttribute('aria-hidden','true');const circle=document.createElementNS('http://www.w3.org/2000/svg','circle');circle.setAttribute('cx','12');circle.setAttribute('cy','12');circle.setAttribute('r','4');icon.append(circle);const rays=document.createElementNS('http://www.w3.org/2000/svg','path');rays.setAttribute('d','M12 2v2 M12 20v2 M4.93 4.93l1.42 1.42 M17.65 17.65l1.42 1.42 M2 12h2 M20 12h2 M4.93 19.07l1.42-1.42 M17.65 6.35l1.42-1.42');icon.append(rays);const wrapper=el('span',{className:'reader-theme-icon reader-sun-vector'});wrapper.append(icon);sun.append(wrapper,el('span',{text:'Chiaro'}));}
@@ -66,7 +76,7 @@ export function createReaderTools({focusOnly=false,collapsible=false}={}){
  let paletteDialog=null;
  function openLightPalette(trigger=sun,afterSelect){if(paletteDialog?.open)return;paletteDialog=chooseLightPalette(trigger,key=>{setTheme('sun');afterSelect?.(key)})}
  function setTheme(value){state.theme=value;saveSetting('reader-theme',value);update()}
- function setSize(delta){state.size=SIZES[Math.max(0,Math.min(SIZES.length-1,SIZES.indexOf(state.size)+delta))];saveSetting('reader-size',state.size);update()}
+ function setSize(delta){if(shell?.classList.contains('ebook-reading-shell')){ebookSize=EBOOK_SIZES[Math.max(0,Math.min(EBOOK_SIZES.length-1,EBOOK_SIZES.indexOf(ebookSize)+delta))];saveSetting('ebook-font-px',ebookSize);update();return ebookSize}state.size=SIZES[Math.max(0,Math.min(SIZES.length-1,SIZES.indexOf(state.size)+delta))];saveSetting('reader-size',state.size);update()}
  function stopTimer(){clearInterval(ticker);ticker=null;state.running=false}
  function startTimer(){clearInterval(ticker);ticker=setInterval(()=>{state.seconds=Math.max(0,state.seconds-1);if(state.seconds===0){state.focus=false;stopTimer()}update()},1000)}
  function update(){
@@ -75,7 +85,7 @@ export function createReaderTools({focusOnly=false,collapsible=false}={}){
   smaller.setAttribute('aria-disabled',String(state.size==='small'));bigger.setAttribute('aria-disabled',String(state.size==='max'));
   activeBar.hidden=!state.focus;
   clock.textContent=String(Math.floor(state.seconds/60)).padStart(2,'0')+':'+String(state.seconds%60).padStart(2,'0');
-  if(shell){shell.dataset.theme=state.theme;if(shell.classList.contains('ebook-reading-shell'))shell.dataset.lightPalette=getSetting('ebook-light-palette','paper')==='ivory'?'ivory':'paper';shell.dataset.fontSize=state.size;shell.classList.toggle('focus-active',state.focus)}
+  if(shell){shell.dataset.theme=state.theme;if(shell.classList.contains('ebook-reading-shell'))shell.dataset.lightPalette=getSetting('ebook-light-palette','paper')==='ivory'?'ivory':'paper';shell.dataset.fontSize=state.size;if(shell.classList.contains('ebook-reading-shell')){shell.style.setProperty('--rem-ebook-font-size',(ebookSize/16)+'rem');shell.style.setProperty('--rem-immersive-heading-font-size',Math.max(1,ebookSize/22)+'rem');smaller.setAttribute('aria-disabled',String(ebookSize===16));bigger.setAttribute('aria-disabled',String(ebookSize===42));const toolbar=shell.querySelector('.rem-immersive-toolbar');const down=toolbar?.querySelector('[aria-label="Riduci testo"]'),up=toolbar?.querySelector('[aria-label="Ingrandisci testo"]');if(down)down.disabled=ebookSize===16;if(up)up.disabled=ebookSize===42;}shell.classList.toggle('focus-active',state.focus)}
  }
  if(focusOnly){root.classList.add('reader-tools-focus-only');root.append(focus)}else{
   row.append(sun,moon,divider,smaller,bigger,focus);
@@ -98,5 +108,5 @@ export function createReaderTools({focusOnly=false,collapsible=false}={}){
  activeBar.append(el('span',{text:'Focus attivo'}),clock,pause,end);
  function mount(target){shell=target;shell.classList.add('reader-shell');shell.prepend(activeBar);if(focusOnly){const heading=shell.querySelector(':scope > h2');if(heading)heading.after(root);else shell.prepend(root)}else shell.prepend(root);document.body.append(overlay);overlay.hidden=true;activeBar.hidden=true;update()}
  function destroy(){if(paletteDialog?.open)paletteDialog.close();paletteDialog?.remove();stopTimer();overlay.remove()}
- update();return {mount,destroy,setTheme,openLightPalette,openFocus:openDialog};
+ update();return {mount,destroy,setTheme,adjustSize:setSize,openLightPalette,openFocus:openDialog};
 }
