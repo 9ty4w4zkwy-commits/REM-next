@@ -910,7 +910,7 @@ html body.ebook-fullscreen-active .ebook-reading-shell .ebook-page-frame>.rem-eb
 html body.ebook-fullscreen-active .ebook-reading-shell .ebook-page-frame.rem-has-end-next>.reading-text{padding-bottom:126px!important}
 
 /* Ebook-only reading palettes. Outer controls and other formats are untouched. */
-html body .ebook-reading-shell.reading-shell[data-theme="sun"]{--rem-page-bg:#F3EFE6;--rem-page-ink:#1E2433;--rem-page-border:#D8D3C7}
+html body .ebook-reading-shell.reading-shell[data-theme="sun"]{--rem-page-bg:#DEDFDA;--rem-page-ink:#292A27;--rem-page-border:#DEDFDA}
 html body .ebook-reading-shell.reading-shell[data-theme="sun"][data-light-palette="ivory"]{--rem-page-bg:#F4ECD8;--rem-page-ink:#4A3B2A;--rem-page-border:#D8CDB4}
 html body .ebook-reading-shell.reading-shell[data-theme="moon"]{--rem-page-bg:#0B1424;--rem-page-ink:#E6E0D4;--rem-page-border:#35465C}
 html body:not(.ebook-fullscreen-active) .ebook-reading-shell.reading-shell[data-theme] .ebook-page-frame,
@@ -931,7 +931,7 @@ html body.ebook-fullscreen-active .ebook-reading-shell.reading-shell[data-theme]
 .rem-light-palette h2{font:600 1rem system-ui,sans-serif;margin:0 0 15px;color:#f2f5fa}
 .rem-light-palette-choices{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 html body .rem-light-palette-option{display:grid!important;justify-items:center;gap:7px;min-height:84px;padding:12px!important;border-radius:12px!important;box-shadow:none!important;border:1px solid #D8D3C7!important}
-html body .rem-light-palette-option.rem-palette-paper{background:#F3EFE6!important;color:#1E2433!important}
+html body .rem-light-palette-option.rem-palette-paper{background:#DEDFDA!important;color:#292A27!important}
 html body .rem-light-palette-option.rem-palette-ivory{background:#F4ECD8!important;color:#4A3B2A!important}
 html body .rem-light-palette-option[aria-pressed="true"]{outline:2px solid #A9DEC5!important;outline-offset:2px}
 .rem-light-palette-option span{font:1.55rem Georgia,serif}
@@ -1040,3 +1040,21 @@ html body #app .rem-reading-path-switch button{min-height:38px;padding:7px 14px;
 html body #app .rem-reading-path-switch button[aria-pressed="true"]{background:#A9DEC5!important;color:#0B1424!important}
 html body #app .rem-unit-controls{display:flex;flex-direction:column;align-items:stretch;gap:4px}
 html body #app .rem-reading-path-switch button:focus-visible,html body #app .rem-detail-formats button:focus-visible{outline:2px solid #A9DEC5!important;outline-offset:2px}
+
+/* Carta: flat, matte-inspired reading surface; keep typography and controls intact. */
+html body .ebook-reading-shell.reading-shell[data-theme="sun"][data-light-palette="paper"] .ebook-page-frame,
+html body .ebook-reading-shell.reading-shell[data-theme="sun"][data-light-palette="paper"] .ebook-page-frame :is(.reading-text,.ebook-page-heading){
+ background:var(--rem-page-bg)!important;color:var(--rem-page-ink)!important;
+ border-radius:0!important;border-color:transparent!important;box-shadow:none!important;text-shadow:none!important;
+}
+html body.ebook-fullscreen-active .ebook-reading-shell.reading-shell[data-theme="sun"][data-light-palette="paper"],
+html body.ebook-fullscreen-active .ebook-reading-shell.reading-shell[data-theme="sun"][data-light-palette="paper"] :is(.ebook-page-frame,.reading-text,.rem-immersive-header,.rem-immersive-toolbar){
+ background:var(--rem-page-bg)!important;color:var(--rem-page-ink)!important;
+ border-color:transparent!important;border-radius:0!important;box-shadow:none!important;text-shadow:none!important;
+}
+html body:not(.ebook-fullscreen-active) .ebook-reading-shell.reading-shell[data-theme="sun"][data-light-palette="paper"] .ebook-page-frame .reading-text::-webkit-scrollbar-track{
+ background:var(--rem-page-bg)!important;
+}
+html body:not(.ebook-fullscreen-active) .ebook-reading-shell.reading-shell[data-theme="sun"][data-light-palette="paper"] .ebook-page-frame .reading-text{
+ scrollbar-color:#6bdcaf var(--rem-page-bg)!important;
+}
