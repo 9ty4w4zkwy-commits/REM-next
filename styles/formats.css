@@ -1109,3 +1109,9 @@ html body dialog.rem-moment-sequence .rem-moment-go:focus-visible{outline:2px so
 @keyframes rem-moment-stage-visible{from{visibility:visible;opacity:0}to{visibility:visible;opacity:1}}
 @media(max-height:500px){html body dialog.rem-moment-sequence .rem-moment-inner{gap:8px!important;padding-top:12px;padding-bottom:16px}html body dialog.rem-moment-sequence .rem-moment-inner>h2,html body dialog.rem-moment-sequence.rem-moment-has-motivation .rem-moment-inner>h2{font-size:clamp(23px,6vw,33px)!important}}
 @media(prefers-reduced-motion:reduce){html body dialog.rem-moment-sequence.rem-moment-reveal .rem-moment-art,html body dialog.rem-moment-sequence.rem-moment-reveal .rem-moment-art img,html body dialog.rem-moment-sequence.rem-moment-reveal .rem-moment-inner>h2,html body dialog.rem-moment-sequence.rem-moment-reveal .rem-moment-motivation,html body dialog.rem-moment-sequence.rem-moment-reveal .rem-moment-go{animation:none!important;opacity:1!important;visibility:visible!important}}
+
+/* REM Moments v12: two-line celebration with discreet mint sparkle and check. */
+html body dialog.rem-moment-sequence .rem-moment-motivation{display:flex;flex-direction:column;gap:7px;max-width:95%;font-size:clamp(15px,4.2vw,18px)!important}
+.rem-moment-motivation-copy{display:flex;flex-direction:column;align-items:center;gap:3px}.rem-moment-motivation-copy strong{font-weight:600}.rem-moment-reward{display:inline-flex;align-items:center;gap:7px;color:#A9DEC5}.rem-moment-sparkle{font-size:17px;line-height:1}.rem-moment-reward .rem-moment-tick{width:19px;height:19px;font-size:12px}
+html body dialog.rem-moment-sequence.rem-moment-has-motivation .rem-moment-inner>h2{font-size:clamp(25px,min(8.3vw,5.3dvh),46px)!important}
+@media(max-height:500px){html body dialog.rem-moment-sequence.rem-moment-has-motivation .rem-moment-inner>h2{font-size:clamp(23px,6vw,32px)!important}.rem-moment-motivation-copy{gap:1px}}
