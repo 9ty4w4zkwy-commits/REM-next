@@ -1130,3 +1130,12 @@ html body dialog.rem-moment-sequence.rem-moment-has-motivation.rem-moment-reveal
 @keyframes rem-moment-ink-draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 @media(max-height:500px){.rem-moment-ink-check{width:37px;height:26px}}
 @media(prefers-reduced-motion:reduce){html body dialog.rem-moment-sequence.rem-moment-reveal .rem-moment-ink-check path{animation:none!important;stroke-dashoffset:0}}
+
+/* REM Moments v15: stronger narrative headline, lighter handwritten ink. */
+html body dialog.rem-moment-sequence.rem-moment-has-motivation .rem-moment-inner>h2{font-size:clamp(29px,min(10.4vw,6.6dvh),58px)!important;line-height:1.10!important;letter-spacing:-.022em!important}
+html body dialog.rem-moment-sequence .rem-moment-motivation{gap:5px}
+.rem-moment-ink-check{width:53px;height:36px;transform:rotate(-5deg)}
+.rem-moment-ink-check path{stroke-width:2.25}
+html body dialog.rem-moment-sequence.rem-moment-reveal .rem-moment-ink-check path{animation-duration:.85s}
+html body dialog.rem-moment-sequence.rem-moment-has-motivation.rem-moment-reveal .rem-moment-go{animation-delay:4.2s}
+@media(max-height:500px){html body dialog.rem-moment-sequence.rem-moment-has-motivation .rem-moment-inner>h2{font-size:clamp(23px,6.5vw,36px)!important}.rem-moment-ink-check{width:37px;height:26px}}
