@@ -1,5 +1,5 @@
 import {audioSourceUrl} from './audio-source.js?v=1';
-import {loadWordTimeline,secondsForOffset,offsetForSeconds} from './audio-word-timeline.js';
+import {loadWordTimeline,secondsForOffset,offsetForSeconds,episodeAudioBoundary} from './audio-word-timeline.js?v=episode-boundaries-v1';
 import {getSetting,saveSetting} from './progress.js';
 import {el,button,panel} from './ui.js';
 import {chapterPicker} from './chapter-picker.js?v=compact-picker-20261124';
@@ -49,9 +49,9 @@ function localChapterAudioView({reuseAudio=null,bookId,chapter,onPosition,conten
  picker.style.maxWidth='100%';
  const audio=reuseAudio||document.createElement('audio');audio.hidden=false;const mediaScope=new AbortController();const listen=(name,fn,opts={})=>audio.addEventListener(name,fn,{...opts,signal:mediaScope.signal});audio.controls=true;audio.preload='metadata';audio.style.width='100%';
  let url=null,disposed=false,timeline=null,hasPlayed=false,lastSaved=-1,finished=false,segmentEndTime=null;
- const playbackStart=()=>segmentStart>0?secondsForOffset(timeline,segmentStart)??0:0;
+ const playbackStart=()=>segmentStart>0?episodeAudioBoundary(timeline,segmentStart)??0:0;
  const playbackEnd=()=>segmentEndTime??audio.duration;
- loadWordTimeline(chapter.id).then(data=>{timeline=data;if(segmentEnd!==null)segmentEndTime=data.words.find(word=>word.offset>=segmentEnd)?.start??null;if(!disposed){restorePosition();tryAutoStart()}}).catch(()=>{if(!disposed)note.textContent='Mappa parole non disponibile: puoi ascoltare, ma la sincronizzazione precisa è sospesa.'});
+ loadWordTimeline(chapter.id).then(data=>{timeline=data;if(segmentEnd!==null)segmentEndTime=episodeAudioBoundary(data,segmentEnd);if(!disposed){restorePosition();tryAutoStart()}}).catch(()=>{if(!disposed)note.textContent='Mappa parole non disponibile: puoi ascoltare, ma la sincronizzazione precisa è sospesa.'});
  const restorePosition=()=>{if(disposed||!audio.duration||!timeline)return;try{const sync=JSON.parse(getSetting(syncKey,'null'));const saved=JSON.parse(getSetting(key,'null'));const seconds=sync?.chapter===chapter.id&&sync.source==='ebook'?secondsForOffset(timeline,sync.offset):saved?.chapter===chapter.id?saved.seconds:null;if(Number.isFinite(seconds)||segmentStart>0)audio.currentTime=Math.max(playbackStart(),Math.min(seconds??playbackStart(),Math.max(playbackStart(),playbackEnd()-.1)))}catch{}};
  function tryAutoStart(){if(auto&&!autoStarted&&!disposed&&audio.readyState>=1&&timeline){autoStarted=true;audio.play().catch(()=>{note.textContent='Premi Play per continuare'})}}
  const attach=file=>{
@@ -126,7 +126,7 @@ function localChapterAudioView({reuseAudio=null,bookId,chapter,onPosition,conten
  };
  listen('ended',finish);
  listen('timeupdate',()=>{
-  if(segmentEnd!==null&&timeline&&!audio.paused&&!audio.seeking&&audio.currentTime>=playbackEnd()-.05)finish();
+  if(segmentEnd!==null&&timeline&&!audio.paused&&!audio.seeking&&audio.currentTime>=playbackEnd())finish();
  });
  wrap.playbackWindow=()=>[playbackStart(),playbackEnd()];
  if(Number.isInteger(number)&&number>=1&&number<=36){wrap.append(note,audio,picker)}else{wrap.append(el('p',{className:'eyebrow',text:'REM · AUDIO · PROVA PRIVATA'}),note,el('label',{text:'Importa i capitoli M4A una sola volta'}),picker,audio,el('p',{className:'format-mode-note',text:'I file audio sono salvati solo nel browser di questo dispositivo, non pubblicati sul sito. Safari può cancellarli se liberi spazio o elimini i dati del sito: conserva una copia originale. Il segnalibro audio è basato sul tempo reale.'}));}
