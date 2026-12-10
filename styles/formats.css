@@ -1120,3 +1120,13 @@ html body dialog.rem-moment-sequence.rem-moment-has-motivation .rem-moment-inner
 html body dialog.rem-moment-sequence .rem-moment-motivation{gap:9px;max-width:100%;font-size:clamp(15px,4.2vw,18px)!important}
 .rem-moment-motivation-copy{gap:4px}.rem-moment-motivation-copy strong{font-family:"Newsreader",Georgia,serif;font-size:1.12em;font-weight:600;letter-spacing:.015em}
 .rem-moment-seal{display:flex;align-items:center;justify-content:center;gap:12px;width:116px;height:25px;color:#A9DEC5;flex:none}.rem-moment-seal::before,.rem-moment-seal::after{content:"";height:1px;flex:1;background:currentColor;opacity:.38}.rem-moment-seal-mark{position:relative;width:23px;height:23px;border:1px solid currentColor;border-radius:50%;box-sizing:border-box;flex:none}.rem-moment-seal-mark::after{content:"";position:absolute;left:7px;top:4px;width:5px;height:10px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);box-sizing:border-box}
+
+/* REM Moments v14: a handwritten blush-ink gesture, without a badge. */
+html body dialog.rem-moment-sequence .rem-moment-motivation{gap:7px}
+.rem-moment-ink-check{display:block;width:52px;height:36px;flex:none;overflow:visible;color:#F2B8C6}
+.rem-moment-ink-check path{fill:none;stroke:currentColor;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
+html body dialog.rem-moment-sequence.rem-moment-reveal .rem-moment-ink-check path{animation:rem-moment-ink-draw .7s cubic-bezier(.36,.02,.28,1) 3.35s both}
+html body dialog.rem-moment-sequence.rem-moment-has-motivation.rem-moment-reveal .rem-moment-go{animation-delay:4.05s}
+@keyframes rem-moment-ink-draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@media(max-height:500px){.rem-moment-ink-check{width:37px;height:26px}}
+@media(prefers-reduced-motion:reduce){html body dialog.rem-moment-sequence.rem-moment-reveal .rem-moment-ink-check path{animation:none!important;stroke-dashoffset:0}}
