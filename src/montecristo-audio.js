@@ -17,7 +17,7 @@ async function timelineFor(root,chapter){
  }).catch(e=>{cache.delete(url);throw e}));
  return cache.get(url);
 }
-export async function createMontecristoAudio({reuseAudio=null,bookId='montecristo',chapter,content,segmentStart=0,segmentEnd=null,onPosition,onNext,seekOffset=null}){
+export async function createMontecristoAudio({reuseAudio=null,bookId='montecristo',chapter,content,segmentStart=0,segmentEnd=null,onPosition,onNext,seekOffset=null,continuousBoundary=false}){
  const ROOT='./audio/'+bookId+'/';
  const KEY=bookId+'-audio-position';
  const SYNC='audio-text-sync:'+bookId;
@@ -68,13 +68,13 @@ export async function createMontecristoAudio({reuseAudio=null,bookId='montecrist
  }
  function finish(){
   if(disposed||completed||!started)return;
-  persist(true);completed=true;audio.pause();
+  persist(true);completed=true;if(!(pilot&&continuousBoundary&&!audio.ended))audio.pause();
   saveSetting(AUTO,'true');onNext?.();
  }
  listen('loadedmetadata',()=>{
   if(disposed)return;
-  audio.currentTime=Math.min(target,Math.max(0,audio.duration-.1));ready=true;
-  if(auto)audio.play().catch(()=>{status.textContent='Premi Play per continuare'});
+  if(!auto||audio.paused||audio.currentTime<start||audio.currentTime>end)audio.currentTime=Math.min(target,Math.max(0,audio.duration-.1));ready=true;started=!audio.paused;
+  if(auto&&audio.paused)audio.play().catch(()=>{status.textContent='Premi Play per continuare'});
  },{once:true});
  listen('play',()=>{started=true;if(!completed)status.textContent=''});
  listen('seeking',()=>{if(!ready||disposed||completed)return;if(audio.currentTime<start)audio.currentTime=start;else if(audio.currentTime>=end)audio.currentTime=Math.max(start,end-.1)});
@@ -82,7 +82,7 @@ export async function createMontecristoAudio({reuseAudio=null,bookId='montecrist
  listen('pause',()=>persist(true));
  listen('ended',finish);
  listen('error',()=>{if(!disposed)status.textContent='Audio non disponibile: riprova tra poco.'});
- section.stopAudio=()=>{mediaScope.abort();persist(true);disposed=true;audio.pause();if(!section.remRetainMedia){audio.removeAttribute('src');audio.load()}};
+ section.stopAudio=()=>{mediaScope.abort();persist(true);disposed=true;if(!section.remRetainMedia)audio.pause();if(!section.remRetainMedia){audio.removeAttribute('src');audio.load()}};
  const file=chapter.audioFile??chapter.id+'.m4a';
  const source=audioSourceUrl(chapter,ROOT+file,bookId+'/'+file);
  if(pilot&&reuseAudio&&audio.getAttribute('src')===source&&audio.readyState>=1){
