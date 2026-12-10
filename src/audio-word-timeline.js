@@ -31,3 +31,18 @@ export function offsetForSeconds(timeline,seconds){
  while(low<=high){const mid=(low+high)>>1;if(words[mid].start<=seconds)low=mid+1;else high=mid-1}
  return high>=0?words[high].offset:null;
 }
+
+// A single boundary is used by both adjacent episodes. Never estimate from text length.
+// For book-wide recordings, callers supply the actual chapter's outer time bounds.
+export function episodeAudioBoundary(timeline,offset,{start=0,end=timeline?.duration}={}){
+ const words=timeline?.words;
+ if(!words?.length||!Number.isFinite(offset))return null;
+ if(offset<=0)return start;
+ let lo=0,hi=words.length;
+ while(lo<hi){const mid=(lo+hi)>>1;if(words[mid].offset<offset)lo=mid+1;else hi=mid}
+ if(lo===0)return start;
+ if(lo===words.length)return Number.isFinite(end)?end:words[lo-1].end;
+ const previous=words[lo-1],next=words[lo];
+ // A real positive mapped gap is preferable; overlapping anchors cannot establish silence.
+ return previous.end<next.start?(previous.end+next.start)/2:next.start;
+}
