@@ -1139,3 +1139,13 @@ html body dialog.rem-moment-sequence .rem-moment-motivation{gap:5px}
 html body dialog.rem-moment-sequence.rem-moment-reveal .rem-moment-ink-check path{animation-duration:.85s}
 html body dialog.rem-moment-sequence.rem-moment-has-motivation.rem-moment-reveal .rem-moment-go{animation-delay:4.2s}
 @media(max-height:500px){html body dialog.rem-moment-sequence.rem-moment-has-motivation .rem-moment-inner>h2{font-size:clamp(23px,6.5vw,36px)!important}.rem-moment-ink-check{width:37px;height:26px}}
+
+/* REM Moments v16: compact pressure-sensitive pen stroke revealed along its writing path. */
+.rem-moment-ink-check{width:37px;height:26px;transform:none}
+.rem-moment-ink-check .rem-ink-shape{fill:#F2B8C6;stroke:none;stroke-dasharray:none;stroke-dashoffset:0}
+.rem-moment-ink-check .rem-ink-trajectory{fill:none;stroke:white;stroke-width:11;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:100;stroke-dashoffset:100}
+html body dialog.rem-moment-sequence.rem-moment-reveal .rem-moment-ink-check .rem-ink-shape{animation:none}
+html body dialog.rem-moment-sequence.rem-moment-reveal .rem-moment-ink-check .rem-ink-trajectory{animation:rem-ink-pen-write .95s linear 3.45s both}
+html body dialog.rem-moment-sequence.rem-moment-has-motivation.rem-moment-reveal .rem-moment-go{animation-delay:4.4s}
+@keyframes rem-ink-pen-write{0%{stroke-dashoffset:100}36%{stroke-dashoffset:69}44%{stroke-dashoffset:65}100%{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){html body dialog.rem-moment-sequence.rem-moment-reveal .rem-moment-ink-check .rem-ink-trajectory{animation:none!important;stroke-dashoffset:0}}
