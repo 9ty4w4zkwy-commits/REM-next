@@ -1,10 +1,10 @@
 import {mountPodcastControls} from './audio-controls.js?v=audio-reuse-player-20261205';
 import {mountImmersiveReader} from './immersive-reader.js?v=ebook-day-night-20261209';
 import {recordModeChoice,recordSwitch,startUsage,stopUsage,usageMetricsEnabled,setUsageMetricsConsent} from './usage-metrics.js?v=reporting-20261127';
-import {createJekyllAudio} from './jekyll-audio.js?v=audio-reuse-player-20261205';
-import {createBellaEstateAudio} from './bella-estate-audio.js?v=audio-reuse-player-20261205';
-import {createMontecristoAudio,preloadMontecristoTimeline} from './montecristo-audio.js?v=montecristo-lock-v4';
-import {createOvidioAudio} from './ovidio-audio.js?v=audio-reuse-player-20261205';
+import {createJekyllAudio} from './jekyll-audio.js?v=episode-boundaries-v1';
+import {createBellaEstateAudio} from './bella-estate-audio.js?v=episode-boundaries-v1';
+import {createMontecristoAudio,preloadMontecristoTimeline} from './montecristo-audio.js?v=episode-boundaries-v1';
+import {createOvidioAudio} from './ovidio-audio.js?v=episode-boundaries-v1';
 import {loadCatalog,loadChapter,chapterHasAudio} from './catalog.js?v=delitto-testo-20261129';
 import {loadEpisodeSegment,migrateEpisodeProgress} from './episode-segments.js?v=micro-episodes-20261127';
 import {loadOvidioEpisode} from './ovidio-episodes.js?v=2';
@@ -15,7 +15,7 @@ import {getProgress,saveProgress,getSetting,saveSetting} from './progress.js';
 import {analyticsEnabled,getTesterCode,registerTesterCode,setAnalyticsConsent,startAnalytics,trackEvent} from './analytics.js?v=reporting-20261127';
 import {el,button,panel,heading} from './ui.js';
 import {chapterPicker} from './chapter-picker.js?v=round-completion-check-20261127';
-import {getMode,formatSwitch,paperView,audioView} from './formats.js?v=audio-reuse-player-20261205';
+import {getMode,formatSwitch,paperView,audioView} from './formats.js?v=episode-boundaries-v1';
 import {createReaderTools} from './reader-tools.js?v=ebook-day-night-20261209';
 import {createHighlights} from './highlights.js?v=reading-point-toggle-20261209';
 import {createEbookJourney} from './ebook-journey.js?v=rem-ebook-91';
@@ -728,7 +728,7 @@ if(mode==='audio'){
    },isMonte?900:1500);
    cancelChime=()=>clearTimeout(delay);
   };
- const point=getPhrase(id);if(id!=='pinocchio'&&point?.chapter===chapter.id&&Number.isFinite(Number(point.offset)))saveSetting('audio-position:'+id,JSON.stringify({chapter:chapter.id,offset:Math.max(0,(Number(point.offset)||0)-(segment?.start||0))}));const player=((id==='giro-del-mondo'||id==='anna-karenina'||id==='delitto-e-castigo')||id==='montecristo'||id==='la-bella-estate'||id==='jekyll-hyde')?await (id==='jekyll-hyde'?createJekyllAudio:id==='la-bella-estate'?createBellaEstateAudio:createMontecristoAudio)({reuseAudio,bookId:id,chapter,content,continuousBoundary:id==='montecristo'&&inEpisode&&units[unitIndex+1]?.chapterId===chapter.id,segmentStart:segment?.start||0,segmentEnd:segment?.end??null,seekOffset,onPosition:offset=>{saveProgress(id,chapter.id);const local=offset-(segment?.start||0);if(local>=0&&local<content.length)savePhrase(id,chapter.id,content.slice(local,local+90).trim(),offset)},onNext:finishAudio}):id==='metamorfosi-ovidio'?await createOvidioAudio({reuseAudio,chapter,content,segmentStart:segment?.start||0,segmentEnd:segment?.end||null,seekOffset,onPosition:offset=>{saveProgress(id,chapter.id);const local=offset-(segment?.start||0);if(local>=0&&local<content.length)savePhrase(id,chapter.id,content.slice(local,local+90).trim(),offset)},onNext:finishAudio}):audioView({reuseAudio,bookId:id,chapter,content,segmentStart:segment?.start||0,segmentEnd:segment?.end??null,onNext:finishAudio,onPosition:offset=>{if(offset>=0&&offset<content.length){const excerpt=content.slice(offset,Math.min(content.length,offset+90)).trim();savePhrase(id,chapter.id,excerpt,offset+(segment?.start||0))}saveProgress(id,chapter.id)}});
+ const point=getPhrase(id);if(id!=='pinocchio'&&point?.chapter===chapter.id&&Number.isFinite(Number(point.offset)))saveSetting('audio-position:'+id,JSON.stringify({chapter:chapter.id,offset:Math.max(0,(Number(point.offset)||0)-(segment?.start||0))}));const player=((id==='giro-del-mondo'||id==='anna-karenina'||id==='delitto-e-castigo')||id==='montecristo'||id==='la-bella-estate'||id==='jekyll-hyde')?await (id==='jekyll-hyde'?createJekyllAudio:id==='la-bella-estate'?createBellaEstateAudio:createMontecristoAudio)({reuseAudio,bookId:id,chapter,content,continuousBoundary:id==='montecristo'&&inEpisode&&units[unitIndex+1]?.chapterId===chapter.id,segmentStart:segment?.start||0,segmentEnd:segment?.end??null,seekOffset,onPosition:offset=>{saveProgress(id,chapter.id);const local=offset-(segment?.start||0);if(local>=0&&local<content.length)savePhrase(id,chapter.id,content.slice(local,local+90).trim(),offset)},onNext:finishAudio}):id==='metamorfosi-ovidio'?await createOvidioAudio({reuseAudio,chapter,content,previousChapter:book.chapters[book.chapters.indexOf(chapter)-1],nextChapter:book.chapters[book.chapters.indexOf(chapter)+1],segmentStart:segment?.start||0,segmentEnd:segment?.end||null,seekOffset,onPosition:offset=>{saveProgress(id,chapter.id);const local=offset-(segment?.start||0);if(local>=0&&local<content.length)savePhrase(id,chapter.id,content.slice(local,local+90).trim(),offset)},onNext:finishAudio}):audioView({reuseAudio,bookId:id,chapter,content,segmentStart:segment?.start||0,segmentEnd:segment?.end??null,onNext:finishAudio,onPosition:offset=>{if(offset>=0&&offset<content.length){const excerpt=content.slice(offset,Math.min(content.length,offset+90)).trim();savePhrase(id,chapter.id,excerpt,offset+(segment?.start||0))}saveProgress(id,chapter.id)}});
   if(!shell.isConnected){player.stopAudio?.();return}
   const audio=player.querySelector('audio');
   const previous=unitIndex>0?()=>moveAudio(-1,Boolean(audio&&!audio.paused)):null;
