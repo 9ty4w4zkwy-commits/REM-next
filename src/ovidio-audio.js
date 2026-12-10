@@ -1,4 +1,4 @@
-import {offsetForSeconds} from './audio-word-timeline.js';
+import {offsetForSeconds,episodeAudioBoundary} from './audio-word-timeline.js?v=episode-boundaries-v1';
 import {audioSourceUrl} from './audio-source.js?v=1';
 import {getSetting,saveSetting} from './progress.js';
 
@@ -18,7 +18,7 @@ export async function loadOvidioTimeline(chapter){
   return cache.get(chapter.file);
 }
 function clock(t){const n=Math.max(0,Math.floor(t||0));return String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0')}
-export async function createOvidioAudio({reuseAudio=null,chapter,content,segmentStart=0,segmentEnd=null,seekOffset=null,onPosition,onNext}){
+export async function createOvidioAudio({reuseAudio=null,chapter,content,segmentStart=0,segmentEnd=null,seekOffset=null,onPosition,onNext,previousChapter=null,nextChapter=null}){
   const book=Number(chapter.id.match(/^libro-(\d+)/)?.[1]);
   if(!Number.isInteger(book)||book<1||book>15)throw Error('Libro audio non riconosciuto');
   const timeline=await loadOvidioTimeline(chapter);
@@ -32,8 +32,18 @@ export async function createOvidioAudio({reuseAudio=null,chapter,content,segment
   const section=document.createElement('section');
   section.className='format-mode-panel rem-audio-player rem-ovidio-player';
   const player=reuseAudio||document.createElement('audio');player.hidden=false;const mediaScope=new AbortController();const listen=(name,fn,opts={})=>player.addEventListener(name,fn,{...opts,signal:mediaScope.signal});player.preload='metadata';player.controls=true;player.style.width='100%';
-  const start=words[0].start;
-  const last=words[words.length-1].end;
+  // Ovidio tracks contain whole books, not single chapters. Derive shared
+  // chapter edges only from adjacent maps belonging to the very same recording.
+  const sameRecording=c=>c&&c.id.match(/^libro-(\d+)/)?.[1]===chapter.id.match(/^libro-(\d+)/)?.[1];
+  const neighbor=async c=>sameRecording(c)?loadOvidioTimeline(c).catch(()=>null):null;
+  const [previous,next]=await Promise.all([segmentStart===0?neighbor(previousChapter):null,(!isSegment||!timeline.words.some(w=>w.offset>=segmentEnd))?neighbor(nextChapter):null]);
+  const firstWord=timeline.words[0],lastWord=timeline.words.at(-1);
+  const prevWord=previous?.words?.at(-1),nextWord=next?.words?.[0];
+  const chapterStart=prevWord&&prevWord.end<=firstWord.start?(prevWord.end+firstWord.start)/2:firstWord.start;
+  const chapterEnd=nextWord&&nextWord.start>=lastWord.end?(lastWord.end+nextWord.start)/2:lastWord.end;
+  const bounds={start:chapterStart,end:chapterEnd};
+  const start=isSegment?episodeAudioBoundary(timeline,segmentStart,bounds):chapterStart;
+  const last=isSegment?episodeAudioBoundary(timeline,segmentEnd,bounds):chapterEnd;
   const partStarts=[0];
   for(let i=0;i<tracks.length-1;i++)partStarts.push(partStarts[i]+Number(boundaries[i]||0));
   let currentPart=-1,disposed=false,hasStarted=false,lastSave=0,requested=0,resumeOnLoad=false;
@@ -44,7 +54,7 @@ export async function createOvidioAudio({reuseAudio=null,chapter,content,segment
   const inside=offset=>Number.isSafeInteger(offset)&&offset>=segmentStart&&(!isSegment||offset<segmentEnd);
   const targetOffset=inside(seekOffset)?seekOffset:fromEbook&&inside(sync.offset)?sync.offset:isSegment&&sync?.source==='audio'&&sync.chapter===chapter.id&&inside(sync.offset)?sync.offset:null;
   const selectedWord=targetOffset!==null?words.find(w=>w.offset>=targetOffset)||words[words.length-1]:null;
-  const initial=selectedWord?selectedWord.start:!isSegment&&saved?.chapter===chapter.id&&Number.isFinite(saved.seconds)?saved.seconds:start;
+  const initial=targetOffset===segmentStart?start:selectedWord?selectedWord.start:!isSegment&&saved?.chapter===chapter.id&&Number.isFinite(saved.seconds)?saved.seconds:start;
   if(fromEbook)saveSetting('audio-text-sync:metamorfosi-ovidio','null');
   const continuePlaying=getSetting('ovidio-auto-continue','false')==='true';
   saveSetting('ovidio-auto-continue','false');
@@ -77,7 +87,7 @@ export async function createOvidioAudio({reuseAudio=null,chapter,content,segment
   }
   listen('timeupdate',highlight);
   listen('play',()=>{hasStarted=true});
-  listen('ended',()=>{if(disposed)return;if(currentPart<tracks.length-1&&absolute()<last-1){seekAbsolute(partStarts[currentPart+1],true)}else {saveSetting('ovidio-auto-continue','true');onNext?.()}});
+  listen('ended',()=>{if(disposed)return;if(currentPart<tracks.length-1&&absolute()<last-.05){seekAbsolute(partStarts[currentPart+1],true)}else {saveSetting('ovidio-auto-continue','true');onNext?.()}});
   section.readAlongOffset=()=>{const offset=readAlongOffset();return Number.isInteger(offset)?offset-segmentStart:null};
   section.playbackWindow=()=>[start,last];
   section.playbackTime=absolute;
