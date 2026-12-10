@@ -3,7 +3,7 @@ import {mountImmersiveReader} from './immersive-reader.js?v=ebook-day-night-2026
 import {recordModeChoice,recordSwitch,startUsage,stopUsage,usageMetricsEnabled,setUsageMetricsConsent} from './usage-metrics.js?v=reporting-20261127';
 import {createJekyllAudio} from './jekyll-audio.js?v=audio-reuse-player-20261205';
 import {createBellaEstateAudio} from './bella-estate-audio.js?v=audio-reuse-player-20261205';
-import {createMontecristoAudio} from './montecristo-audio.js?v=audio-reuse-player-20261205';
+import {createMontecristoAudio} from './montecristo-audio.js?v=montecristo-continuity-20261210';
 import {createOvidioAudio} from './ovidio-audio.js?v=audio-reuse-player-20261205';
 import {loadCatalog,loadChapter,chapterHasAudio} from './catalog.js?v=delitto-testo-20261129';
 import {loadEpisodeSegment,migrateEpisodeProgress} from './episode-segments.js?v=micro-episodes-20261127';
@@ -634,8 +634,14 @@ if(mode==='audio'){
    if(!shell.isConnected||unitIndex<0||!target)return;
    const nextChapter=inEpisode?target.chapterId:target.id;
    const offset=inEpisode?target.start??0:0;
-   saveProgress(id,nextChapter);
    const targetMode=chapterHasAudio(book,book.chapters.find(chapter=>chapter.id===nextChapter))?'audio':'ebook';
+   if(id==='montecristo'&&continuePlaying&&targetMode==='audio'){
+    player.remRetainMedia=true;
+    player.remCompletionPending=false;
+    player.stopAudio?.();
+    if(activeAudioPlayer===player)activeAudioPlayer=null;
+   }
+   saveProgress(id,nextChapter);
    saveSetting(autoContinueKey,String(continuePlaying&&targetMode==='audio'));
    saveSetting('audio-position:'+id,JSON.stringify({chapter:nextChapter,offset:0}));
    saveSetting('audio-text-sync:'+id,JSON.stringify({chapter:nextChapter,source:'audio',offset,selected:false}));
