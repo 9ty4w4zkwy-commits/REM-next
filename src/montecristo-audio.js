@@ -25,9 +25,20 @@ export async function createMontecristoAudio({reuseAudio=null,bookId='montecrist
  const t=await timelineFor(ROOT,chapter);
  const words=t.words.filter(w=>w.offset>=segmentStart&&(segmentEnd===null||w.offset<segmentEnd));
  if(!words.length)throw Error('Nessuna parola abbinata in questo episodio');
- const start=segmentStart===0?0:words[0].start;
+ // Montecristo: adjacent episode windows share a single boundary in the mapped pause.
+ const boundary=offset=>{
+  if(offset<=0)return 0;
+  const i=t.words.findIndex(w=>w.offset>=offset);
+  if(i<0)return t.duration;
+  const next=t.words[i],prev=t.words[i-1];
+  if(!prev)return next.start;
+  const gap=next.start-prev.end;
+  return gap>0?prev.end+gap*.5:next.start;
+ };
+ const pilot=bookId==='montecristo';
+ const start=pilot?boundary(segmentStart):segmentStart===0?0:words[0].start;
  const nextAnchor=segmentEnd===null?null:t.words.find(w=>w.offset>=segmentEnd);
- const end=nextAnchor?nextAnchor.start:t.duration;
+ const end=pilot?(segmentEnd===null?t.duration:boundary(segmentEnd)):nextAnchor?nextAnchor.start:t.duration;
  const section=document.createElement('section');section.className='format-mode-panel rem-audio-player';
  const status=document.createElement('p');status.className='rem-audio-status';status.setAttribute('role','status');
  const audio=reuseAudio||document.createElement('audio');audio.hidden=false;const mediaScope=new AbortController();const listen=(name,fn,opts={})=>audio.addEventListener(name,fn,{...opts,signal:mediaScope.signal});audio.controls=true;audio.preload='metadata';audio.style.width='100%';
@@ -67,12 +78,16 @@ export async function createMontecristoAudio({reuseAudio=null,bookId='montecrist
  },{once:true});
  listen('play',()=>{started=true;if(!completed)status.textContent=''});
  listen('seeking',()=>{if(!ready||disposed||completed)return;if(audio.currentTime<start)audio.currentTime=start;else if(audio.currentTime>=end)audio.currentTime=Math.max(start,end-.1)});
- listen('timeupdate',()=>{if(!ready||disposed||completed)return;if(audio.currentTime>=end-.05&&started&&!audio.paused){finish();return}persist()});
+ listen('timeupdate',()=>{if(!ready||disposed||completed)return;if(audio.currentTime>=(pilot?end:end-.05)&&started&&!audio.paused){finish();return}persist()});
  listen('pause',()=>persist(true));
  listen('ended',finish);
  listen('error',()=>{if(!disposed)status.textContent='Audio non disponibile: riprova tra poco.'});
- section.stopAudio=()=>{mediaScope.abort();persist(true);disposed=true;audio.pause();audio.removeAttribute('src');audio.load()};
+ section.stopAudio=()=>{mediaScope.abort();persist(true);disposed=true;audio.pause();if(!section.remRetainMedia){audio.removeAttribute('src');audio.load()}};
  const file=chapter.audioFile??chapter.id+'.m4a';
- audio.src=audioSourceUrl(chapter,ROOT+file,bookId+'/'+file);
+ const source=audioSourceUrl(chapter,ROOT+file,bookId+'/'+file);
+ if(pilot&&reuseAudio&&audio.getAttribute('src')===source&&audio.readyState>=1){
+  audio.currentTime=Math.min(target,Math.max(0,audio.duration-.1));ready=true;
+  if(auto)audio.play().catch(()=>{status.textContent='Premi Play per continuare'});
+ }else audio.src=source;
  return section;
 }
