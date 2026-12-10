@@ -1088,3 +1088,24 @@ html body dialog.rem-moment-transition .rem-moment-inner>h2{animation:rem-moment
 
 /* REM Moments v10: literary typography and quiet completion acknowledgement */
 html body dialog.rem-moment-dialog .rem-moment-inner>h2{font-family:"Newsreader",Georgia,"Times New Roman",serif!important;font-style:italic!important;font-size:clamp(34px,9.5vw,54px)!important;font-weight:400!important;line-height:1.16!important;letter-spacing:-.018em!important;text-wrap:balance!important}html body dialog.rem-moment-transition .rem-moment-inner>h2{animation:rem-moment-question-reveal 3s ease-in-out both}.rem-moment-inner .rem-moment-motivation{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;color:#A9DEC5!important;font:400 clamp(15px,4.2vw,19px)/1.35 "Newsreader",Georgia,serif!important;margin:0!important;text-align:center}.rem-moment-tick{display:inline-flex;align-items:center;justify-content:center;border:1px solid currentColor;border-radius:50%;width:21px;height:21px;font:500 13px/1 system-ui,sans-serif;flex:none}@media(max-height:500px){html body dialog.rem-moment-dialog .rem-moment-inner>h2{font-size:clamp(25px,6vw,36px)!important}.rem-moment-inner .rem-moment-motivation{font-size:13px!important}}@media(prefers-reduced-motion:reduce){html body dialog.rem-moment-transition .rem-moment-inner>h2{animation:none}}
+
+/* REM Moments v11: cinematic staged reveal, with a stable layout throughout. */
+html body dialog.rem-moment-sequence{overflow:auto!important}
+html body dialog.rem-moment-sequence .rem-moment-inner{height:auto;min-height:100%;padding-inline:clamp(18px,5vw,36px)!important;gap:clamp(12px,2.2dvh,20px)!important;padding-top:max(24px,env(safe-area-inset-top));padding-bottom:max(30px,calc(env(safe-area-inset-bottom) + 22px))}
+html body dialog.rem-moment-sequence .rem-moment-inner>h2{font-size:clamp(27px,min(9.4vw,6.1dvh),52px)!important;line-height:1.13!important;max-width:620px!important;text-wrap:balance!important}
+html body dialog.rem-moment-sequence.rem-moment-has-motivation .rem-moment-inner>h2{font-size:clamp(25px,min(8.7vw,5.7dvh),48px)!important}
+html body dialog.rem-moment-sequence .rem-moment-motivation{font-size:clamp(14px,4vw,18px)!important;line-height:1.25!important}
+html body dialog.rem-moment-sequence .rem-moment-art{opacity:0}
+html body dialog.rem-moment-sequence .rem-moment-inner>h2{opacity:0;animation:none}
+html body dialog.rem-moment-sequence .rem-moment-motivation,html body dialog.rem-moment-sequence .rem-moment-go{opacity:0;visibility:hidden}
+html body dialog.rem-moment-sequence.rem-moment-reveal .rem-moment-art{animation:rem-moment-stage 1.2s ease-out both}
+html body dialog.rem-moment-sequence.rem-moment-reveal .rem-moment-art img{animation:rem-moment-zoom 12s ease-out both}
+html body dialog.rem-moment-sequence.rem-moment-reveal .rem-moment-inner>h2{animation:rem-moment-stage 1.4s ease-in-out 1.2s both}
+html body dialog.rem-moment-sequence.rem-moment-reveal .rem-moment-motivation{animation:rem-moment-stage-visible 1s ease-out 2.6s both}
+html body dialog.rem-moment-sequence.rem-moment-reveal .rem-moment-go{animation:rem-moment-stage-visible .8s ease-out 2.6s both}
+html body dialog.rem-moment-sequence.rem-moment-has-motivation.rem-moment-reveal .rem-moment-go{animation-delay:3.6s}
+html body dialog.rem-moment-sequence .rem-moment-go:focus-visible{outline:2px solid #A9DEC5;outline-offset:4px}
+@keyframes rem-moment-stage{from{opacity:0}to{opacity:1}}
+@keyframes rem-moment-stage-visible{from{visibility:visible;opacity:0}to{visibility:visible;opacity:1}}
+@media(max-height:500px){html body dialog.rem-moment-sequence .rem-moment-inner{gap:8px!important;padding-top:12px;padding-bottom:16px}html body dialog.rem-moment-sequence .rem-moment-inner>h2,html body dialog.rem-moment-sequence.rem-moment-has-motivation .rem-moment-inner>h2{font-size:clamp(23px,6vw,33px)!important}}
+@media(prefers-reduced-motion:reduce){html body dialog.rem-moment-sequence.rem-moment-reveal .rem-moment-art,html body dialog.rem-moment-sequence.rem-moment-reveal .rem-moment-art img,html body dialog.rem-moment-sequence.rem-moment-reveal .rem-moment-inner>h2,html body dialog.rem-moment-sequence.rem-moment-reveal .rem-moment-motivation,html body dialog.rem-moment-sequence.rem-moment-reveal .rem-moment-go{animation:none!important;opacity:1!important;visibility:visible!important}}
