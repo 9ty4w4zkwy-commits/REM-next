@@ -36,6 +36,10 @@ export async function createMontecristoAudio({reuseAudio=null,bookId='montecrist
   return gap>0?prev.end+gap*.5:next.start;
  };
  const pilot=bookId==='montecristo';
+ // Keep the native media element playing silently during an intra-track transition.
+ // Rewind to the shared boundary before resuming so no narration is lost.
+ let transition=null;
+
  const start=pilot?boundary(segmentStart):segmentStart===0?0:words[0].start;
  const nextAnchor=segmentEnd===null?null:t.words.find(w=>w.offset>=segmentEnd);
  const end=pilot?(segmentEnd===null?t.duration:boundary(segmentEnd)):nextAnchor?nextAnchor.start:t.duration;
@@ -68,7 +72,16 @@ export async function createMontecristoAudio({reuseAudio=null,bookId='montecrist
  }
  function finish(){
   if(disposed||completed||!started)return;
-  persist(true);completed=true;if(!(pilot&&continuousBoundary&&!audio.ended))audio.pause();
+  persist(true);completed=true;
+  if(pilot&&continuousBoundary&&!audio.ended){
+   // The existing source remains active, avoiding a paused background tab.
+   // The main reader plays the motif while narration is muted.
+   const originalMuted=audio.muted;
+   audio.muted=true;
+   transition={originalMuted};
+   section.remTransitionMuted=originalMuted;
+   section.remRestoreTransition=()=>{if(!transition)return;audio.muted=transition.originalMuted;transition=null};
+  }else audio.pause();
   saveSetting(AUTO,'true');onNext?.();
  }
  listen('loadedmetadata',()=>{
@@ -82,7 +95,7 @@ export async function createMontecristoAudio({reuseAudio=null,bookId='montecrist
  listen('pause',()=>persist(true));
  listen('ended',finish);
  listen('error',()=>{if(!disposed)status.textContent='Audio non disponibile: riprova tra poco.'});
- section.stopAudio=()=>{mediaScope.abort();persist(true);disposed=true;if(!section.remRetainMedia)audio.pause();if(!section.remRetainMedia){audio.removeAttribute('src');audio.load()}};
+ section.stopAudio=()=>{mediaScope.abort();persist(true);disposed=true;if(!section.remRetainMedia){section.remRestoreTransition?.();audio.pause();}if(!section.remRetainMedia){audio.removeAttribute('src');audio.load()}};
  const file=chapter.audioFile??chapter.id+'.m4a';
  const source=audioSourceUrl(chapter,ROOT+file,bookId+'/'+file);
  if(pilot&&reuseAudio&&audio.getAttribute('src')===source&&audio.readyState>=1){
