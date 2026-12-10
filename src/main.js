@@ -3,7 +3,7 @@ import {mountImmersiveReader} from './immersive-reader.js?v=ebook-day-night-2026
 import {recordModeChoice,recordSwitch,startUsage,stopUsage,usageMetricsEnabled,setUsageMetricsConsent} from './usage-metrics.js?v=reporting-20261127';
 import {createJekyllAudio} from './jekyll-audio.js?v=audio-reuse-player-20261205';
 import {createBellaEstateAudio} from './bella-estate-audio.js?v=audio-reuse-player-20261205';
-import {createMontecristoAudio} from './montecristo-audio.js?v=montecristo-continuity-20261210';
+import {createMontecristoAudio} from './montecristo-audio.js?v=montecristo-lock-v2';
 import {createOvidioAudio} from './ovidio-audio.js?v=audio-reuse-player-20261205';
 import {loadCatalog,loadChapter,chapterHasAudio} from './catalog.js?v=delitto-testo-20261129';
 import {loadEpisodeSegment,migrateEpisodeProgress} from './episode-segments.js?v=micro-episodes-20261127';
@@ -654,6 +654,10 @@ if(mode==='audio'){
    saveSetting(autoContinueKey,'false');
    const unit=units[unitIndex];
    if(unit)setUnitCompleted(id,inEpisode,unit.id,true);
+   if(id==='montecristo'){
+    const target=units[unitIndex+1];
+    if(target&&chapterHasAudio(book,book.chapters.find(ch=>ch.id===(inEpisode?target.chapterId:target.id)))){moveAudio(1,true);return}
+   }
    player.remCompletionPending=true;
    player.dispatchEvent(new Event('rem-completion-state'));
    const media=player.querySelector('audio');
@@ -669,7 +673,7 @@ if(mode==='audio'){
    },1500);
    cancelChime=()=>clearTimeout(delay);
   };
- const point=getPhrase(id);if(id!=='pinocchio'&&point?.chapter===chapter.id&&Number.isFinite(Number(point.offset)))saveSetting('audio-position:'+id,JSON.stringify({chapter:chapter.id,offset:Math.max(0,(Number(point.offset)||0)-(segment?.start||0))}));const player=((id==='giro-del-mondo'||id==='anna-karenina'||id==='delitto-e-castigo')||id==='montecristo'||id==='la-bella-estate'||id==='jekyll-hyde')?await (id==='jekyll-hyde'?createJekyllAudio:id==='la-bella-estate'?createBellaEstateAudio:createMontecristoAudio)({reuseAudio,bookId:id,chapter,content,segmentStart:segment?.start||0,segmentEnd:segment?.end??null,seekOffset,onPosition:offset=>{saveProgress(id,chapter.id);const local=offset-(segment?.start||0);if(local>=0&&local<content.length)savePhrase(id,chapter.id,content.slice(local,local+90).trim(),offset)},onNext:finishAudio}):id==='metamorfosi-ovidio'?await createOvidioAudio({reuseAudio,chapter,content,segmentStart:segment?.start||0,segmentEnd:segment?.end||null,seekOffset,onPosition:offset=>{saveProgress(id,chapter.id);const local=offset-(segment?.start||0);if(local>=0&&local<content.length)savePhrase(id,chapter.id,content.slice(local,local+90).trim(),offset)},onNext:finishAudio}):audioView({reuseAudio,bookId:id,chapter,content,segmentStart:segment?.start||0,segmentEnd:segment?.end??null,onNext:finishAudio,onPosition:offset=>{if(offset>=0&&offset<content.length){const excerpt=content.slice(offset,Math.min(content.length,offset+90)).trim();savePhrase(id,chapter.id,excerpt,offset+(segment?.start||0))}saveProgress(id,chapter.id)}});
+ const point=getPhrase(id);if(id!=='pinocchio'&&point?.chapter===chapter.id&&Number.isFinite(Number(point.offset)))saveSetting('audio-position:'+id,JSON.stringify({chapter:chapter.id,offset:Math.max(0,(Number(point.offset)||0)-(segment?.start||0))}));const player=((id==='giro-del-mondo'||id==='anna-karenina'||id==='delitto-e-castigo')||id==='montecristo'||id==='la-bella-estate'||id==='jekyll-hyde')?await (id==='jekyll-hyde'?createJekyllAudio:id==='la-bella-estate'?createBellaEstateAudio:createMontecristoAudio)({reuseAudio,bookId:id,chapter,content,continuousBoundary:id==='montecristo'&&inEpisode&&units[unitIndex+1]?.chapterId===chapter.id,segmentStart:segment?.start||0,segmentEnd:segment?.end??null,seekOffset,onPosition:offset=>{saveProgress(id,chapter.id);const local=offset-(segment?.start||0);if(local>=0&&local<content.length)savePhrase(id,chapter.id,content.slice(local,local+90).trim(),offset)},onNext:finishAudio}):id==='metamorfosi-ovidio'?await createOvidioAudio({reuseAudio,chapter,content,segmentStart:segment?.start||0,segmentEnd:segment?.end||null,seekOffset,onPosition:offset=>{saveProgress(id,chapter.id);const local=offset-(segment?.start||0);if(local>=0&&local<content.length)savePhrase(id,chapter.id,content.slice(local,local+90).trim(),offset)},onNext:finishAudio}):audioView({reuseAudio,bookId:id,chapter,content,segmentStart:segment?.start||0,segmentEnd:segment?.end??null,onNext:finishAudio,onPosition:offset=>{if(offset>=0&&offset<content.length){const excerpt=content.slice(offset,Math.min(content.length,offset+90)).trim();savePhrase(id,chapter.id,excerpt,offset+(segment?.start||0))}saveProgress(id,chapter.id)}});
   if(!shell.isConnected){player.stopAudio?.();return}
   const audio=player.querySelector('audio');
   const previous=unitIndex>0?()=>moveAudio(-1,Boolean(audio&&!audio.paused)):null;
@@ -683,6 +687,23 @@ if(mode==='audio'){
   const audioNavigation=el('nav',{className:'rem-audio-dock-navigation',attrs:{'aria-label':inEpisode?'Navigazione episodi':'Navigazione capitoli'}},[previousAudio,nextAudio]);
   mountPodcastControls(player,content,audioTools.querySelector('.reader-focus-button'),audioDock,id!=='anna-karenina');
   audioDock.append(audioNavigation);
+  if(id==='montecristo'&&audio&&navigator.mediaSession){
+   const session=navigator.mediaSession;
+   const safe=fn=>{try{fn()}catch{}};
+   const updateSession=()=>safe(()=>{
+    const [start,end]=player.playbackWindow();
+    if(Number.isFinite(end-start)&&end>start)session.setPositionState({duration:end-start,position:Math.max(0,Math.min(end-start,audio.currentTime-start)),playbackRate:audio.playbackRate||1});
+    session.playbackState=audio.paused?'paused':'playing';
+   });
+   safe(()=>{session.metadata=new MediaMetadata({title:inEpisode?episode.title:chapter.title,artist:book.title,album:'REM · '+book.author,artwork:book.coverImage?[{src:new URL(book.coverImage,document.baseURI).href}]:[]})});
+   const actions={play:()=>audio.play().catch(()=>{}),pause:()=>audio.pause(),previoustrack:previous,nexttrack:next,seekto:d=>{const [a,b]=player.playbackWindow();if(Number.isFinite(d.seekTime))audio.currentTime=Math.max(a,Math.min(b-.1,a+d.seekTime))},seekbackward:d=>{const [a]=player.playbackWindow();audio.currentTime=Math.max(a,audio.currentTime-(d.seekOffset||15))},seekforward:d=>{const [,b]=player.playbackWindow();audio.currentTime=Math.min(b-.1,audio.currentTime+(d.seekOffset||30))}};
+   for(const [name,handler] of Object.entries(actions))safe(()=>session.setActionHandler(name,handler||null));
+   const events=['timeupdate','loadedmetadata','play','pause','ratechange','seeked'];
+   for(const name of events)audio.addEventListener(name,updateSession);
+   updateSession();
+   const stopSession=player.stopAudio?.bind(player);
+   player.stopAudio=()=>{for(const name of events)audio.removeEventListener(name,updateSession);for(const name of Object.keys(actions))safe(()=>session.setActionHandler(name,null));safe(()=>{session.metadata=null;session.setPositionState();session.playbackState='none'});stopSession?.()};
+  }
   const prime=()=>prepareRemChime();
   audioDock.addEventListener('click',prime,{capture:true});
   shell.addEventListener('click',prime,{capture:true});
