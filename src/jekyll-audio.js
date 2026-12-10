@@ -1,6 +1,6 @@
 import {audioSourceUrl} from './audio-source.js?v=1';
 import {getSetting,saveSetting} from './progress.js';
-import {secondsForOffset,offsetForSeconds} from './audio-word-timeline.js';
+import {secondsForOffset,offsetForSeconds,episodeAudioBoundary} from './audio-word-timeline.js?v=episode-boundaries-v1';
 
 const ROOT='./audio/jekyll-hyde/';
 const KEY='jekyll-hyde-audio-position';
@@ -24,9 +24,8 @@ export async function createJekyllAudio({reuseAudio=null,chapter,content,segment
  const t=await timelineFor(chapter);
  const words=t.words.filter(w=>w.offset>=segmentStart&&(segmentEnd===null||w.offset<segmentEnd));
  if(!words.length)throw Error('Nessuna parola abbinata in questo episodio');
- const start=segmentStart===0?0:words[0].start;
- const nextAnchor=segmentEnd===null?null:t.words.find(w=>w.offset>=segmentEnd);
- const end=nextAnchor?nextAnchor.start:t.duration;
+ const start=episodeAudioBoundary(t,segmentStart);
+ const end=segmentEnd===null?t.duration:episodeAudioBoundary(t,segmentEnd);
  const section=document.createElement('section');section.className='format-mode-panel rem-audio-player';
  const status=document.createElement('p');status.className='rem-audio-status';status.setAttribute('role','status');
  const audio=reuseAudio||document.createElement('audio');audio.hidden=false;const mediaScope=new AbortController();const listen=(name,fn,opts={})=>audio.addEventListener(name,fn,{...opts,signal:mediaScope.signal});audio.controls=true;audio.preload='metadata';audio.style.width='100%';
@@ -66,7 +65,7 @@ export async function createJekyllAudio({reuseAudio=null,chapter,content,segment
  },{once:true});
  listen('play',()=>{started=true;if(!completed)status.textContent=''});
  listen('seeking',()=>{if(!ready||disposed||completed)return;if(audio.currentTime<start)audio.currentTime=start;else if(audio.currentTime>=end)audio.currentTime=Math.max(start,end-.1)});
- listen('timeupdate',()=>{if(!ready||disposed||completed)return;if(audio.currentTime>=end-.05&&started&&!audio.paused){finish();return}persist()});
+ listen('timeupdate',()=>{if(!ready||disposed||completed)return;if(audio.currentTime>=end&&started&&!audio.paused){finish();return}persist()});
  listen('pause',()=>persist(true));
  listen('ended',finish);
  listen('error',()=>{if(!disposed)status.textContent='Audio non disponibile: riprova tra poco.'});
