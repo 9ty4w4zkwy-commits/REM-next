@@ -17,6 +17,7 @@ async function timelineFor(root,chapter){
  }).catch(e=>{cache.delete(url);throw e}));
  return cache.get(url);
 }
+export function preloadMontecristoTimeline(chapter){return timelineFor('./audio/montecristo/',chapter)}
 export async function createMontecristoAudio({reuseAudio=null,bookId='montecristo',chapter,content,segmentStart=0,segmentEnd=null,onPosition,onNext,seekOffset=null,continuousBoundary=false}){
  const ROOT='./audio/'+bookId+'/';
  const KEY=bookId+'-audio-position';
@@ -77,10 +78,12 @@ export async function createMontecristoAudio({reuseAudio=null,bookId='montecrist
    // The existing source remains active, avoiding a paused background tab.
    // The main reader plays the motif while narration is muted.
    const originalMuted=audio.muted;
-   audio.muted=true;
+   if(!document.hidden)audio.muted=true;
+   if(!document.hidden){
    transition={originalMuted};
    section.remTransitionMuted=originalMuted;
    section.remRestoreTransition=()=>{if(!transition)return;audio.muted=transition.originalMuted;transition=null};
+   }
   }else audio.pause();
   saveSetting(AUTO,'true');onNext?.();
  }
@@ -101,6 +104,9 @@ export async function createMontecristoAudio({reuseAudio=null,bookId='montecrist
  if(pilot&&reuseAudio&&audio.getAttribute('src')===source&&audio.readyState>=1){
   audio.currentTime=Math.min(target,Math.max(0,audio.duration-.1));ready=true;
   if(auto)audio.play().catch(()=>{status.textContent='Premi Play per continuare'});
- }else audio.src=source;
+ }else{
+  audio.src=source;
+  if(pilot&&auto&&reuseAudio){audio.preload='auto';audio.play().catch(()=>{status.textContent='Premi Play per continuare'})}
+ }
  return section;
 }
