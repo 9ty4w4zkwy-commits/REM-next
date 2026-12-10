@@ -3,7 +3,7 @@ import {mountImmersiveReader} from './immersive-reader.js?v=ebook-day-night-2026
 import {recordModeChoice,recordSwitch,startUsage,stopUsage,usageMetricsEnabled,setUsageMetricsConsent} from './usage-metrics.js?v=reporting-20261127';
 import {createJekyllAudio} from './jekyll-audio.js?v=audio-reuse-player-20261205';
 import {createBellaEstateAudio} from './bella-estate-audio.js?v=audio-reuse-player-20261205';
-import {createMontecristoAudio} from './montecristo-audio.js?v=montecristo-chime-v3';
+import {createMontecristoAudio,preloadMontecristoTimeline} from './montecristo-audio.js?v=montecristo-lock-v4';
 import {createOvidioAudio} from './ovidio-audio.js?v=audio-reuse-player-20261205';
 import {loadCatalog,loadChapter,chapterHasAudio} from './catalog.js?v=delitto-testo-20261129';
 import {loadEpisodeSegment,migrateEpisodeProgress} from './episode-segments.js?v=micro-episodes-20261127';
@@ -647,6 +647,7 @@ if(mode==='audio'){
    const targetMode=chapterHasAudio(book,book.chapters.find(chapter=>chapter.id===nextChapter))?'audio':'ebook';
    if(id==='montecristo'&&continuePlaying&&targetMode==='audio'){
     player.remRetainMedia=true;
+    if(player.remCompletionPending){cancelChime?.();backgroundAdvance=null;player.remRestoreTransition?.()}
     player.remCompletionPending=false;
     player.stopAudio?.();
     if(activeAudioPlayer===player)activeAudioPlayer=null;
@@ -657,7 +658,7 @@ if(mode==='audio'){
    saveSetting('audio-text-sync:'+id,JSON.stringify({chapter:nextChapter,source:'audio',offset,selected:false}));
    reader(id,nextChapter,targetMode,offset,inEpisode,inEpisode?target.id:null,false,continuePlaying&&targetMode==='audio'?player.querySelector('audio'):null);
   };
-  let completing=false,cancelChime=null;
+  let completing=false,cancelChime=null,backgroundAdvance=null;
   const finishAudio=()=>{
    if(!shell.isConnected||completing)return;
    completing=true;
@@ -672,6 +673,7 @@ if(mode==='audio'){
    const originalMuted=player.remTransitionMuted??media?.muted;
    const advance=()=>{
     if(!shell.isConnected||!player.remCompletionPending)return;
+    backgroundAdvance=null;
     player.remCompletionPending=false;player.dispatchEvent(new Event('rem-completion-state'));
     if(isMonte&&player.remRestoreTransition){
      const [,boundary]=player.playbackWindow();
@@ -682,6 +684,10 @@ if(mode==='audio'){
     if(target&&unit&&chapterHasAudio(book,book.chapters.find(ch=>ch.id===(inEpisode?target.chapterId:target.id))))moveAudio(1,true);
     else if(!target)detail(id);
    };
+   if(isMonte){
+    backgroundAdvance=()=>{cancelChime?.();advance()};
+    if(document.hidden){advance();return}
+   }
    const delay=setTimeout(()=>{
     if(!shell.isConnected||!player.remCompletionPending)return;
     if(isMonte){
@@ -732,10 +738,22 @@ if(mode==='audio'){
    const stopSession=player.stopAudio?.bind(player);
    player.stopAudio=()=>{for(const name of events)audio.removeEventListener(name,updateSession);for(const name of Object.keys(actions))safe(()=>session.setActionHandler(name,null));safe(()=>{session.metadata=null;session.setPositionState();session.playbackState='none'});stopSession?.()};
   }
+  if(id==='montecristo'){
+   const following=units[unitIndex+1];
+   const followingChapter=following&&book.chapters.find(ch=>ch.id===(inEpisode?following.chapterId:following.id));
+   if(followingChapter&&chapterHasAudio(book,followingChapter)){
+    preloadMontecristoTimeline(followingChapter).catch(()=>{});
+    (inEpisode?loadEpisodeSegment(book,following):loadChapter(book,followingChapter)).catch(()=>{});
+   }
+   const onVisibility=()=>{if(document.hidden&&player.remCompletionPending)backgroundAdvance?.()};
+   document.addEventListener('visibilitychange',onVisibility);
+   const stopVisibility=player.stopAudio?.bind(player);
+   player.stopAudio=()=>{document.removeEventListener('visibilitychange',onVisibility);stopVisibility?.()};
+  }
   const prime=()=>prepareRemChime();
   audioDock.addEventListener('click',prime,{capture:true});
   shell.addEventListener('click',prime,{capture:true});
-  player.remCancelCompletion=()=>{cancelChime?.();if(player.remRestoreTransition){const [,boundary]=player.playbackWindow();audio.pause();audio.currentTime=boundary;player.remRestoreTransition()}player.remCompletionPending=false;saveSetting(autoContinueKey,'false');player.dispatchEvent(new Event('rem-completion-state'))};
+  player.remCancelCompletion=()=>{backgroundAdvance=null;cancelChime?.();if(player.remRestoreTransition){const [,boundary]=player.playbackWindow();audio.pause();audio.currentTime=boundary;player.remRestoreTransition()}player.remCompletionPending=false;saveSetting(autoContinueKey,'false');player.dispatchEvent(new Event('rem-completion-state'))};
   const stopPlayer=player.stopAudio?.bind(player);
   player.stopAudio=()=>{if(player.remCompletionPending)player.remCancelCompletion();stopPlayer?.()};
   audioDock.hidden=false;
