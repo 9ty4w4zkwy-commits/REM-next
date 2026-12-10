@@ -1115,3 +1115,8 @@ html body dialog.rem-moment-sequence .rem-moment-motivation{display:flex;flex-di
 .rem-moment-motivation-copy{display:flex;flex-direction:column;align-items:center;gap:3px}.rem-moment-motivation-copy strong{font-weight:600}.rem-moment-reward{display:inline-flex;align-items:center;gap:7px;color:#A9DEC5}.rem-moment-sparkle{font-size:17px;line-height:1}.rem-moment-reward .rem-moment-tick{width:19px;height:19px;font-size:12px}
 html body dialog.rem-moment-sequence.rem-moment-has-motivation .rem-moment-inner>h2{font-size:clamp(25px,min(8.3vw,5.3dvh),46px)!important}
 @media(max-height:500px){html body dialog.rem-moment-sequence.rem-moment-has-motivation .rem-moment-inner>h2{font-size:clamp(23px,6vw,32px)!important}.rem-moment-motivation-copy{gap:1px}}
+
+/* REM Moments v13: editorial completion ornament, drawn rather than emoji glyphs. */
+html body dialog.rem-moment-sequence .rem-moment-motivation{gap:9px;max-width:100%;font-size:clamp(15px,4.2vw,18px)!important}
+.rem-moment-motivation-copy{gap:4px}.rem-moment-motivation-copy strong{font-family:"Newsreader",Georgia,serif;font-size:1.12em;font-weight:600;letter-spacing:.015em}
+.rem-moment-seal{display:flex;align-items:center;justify-content:center;gap:12px;width:116px;height:25px;color:#A9DEC5;flex:none}.rem-moment-seal::before,.rem-moment-seal::after{content:"";height:1px;flex:1;background:currentColor;opacity:.38}.rem-moment-seal-mark{position:relative;width:23px;height:23px;border:1px solid currentColor;border-radius:50%;box-sizing:border-box;flex:none}.rem-moment-seal-mark::after{content:"";position:absolute;left:7px;top:4px;width:5px;height:10px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);box-sizing:border-box}
