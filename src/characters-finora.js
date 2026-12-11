@@ -36,8 +36,9 @@ export function characterTrigger(book,episodes,getDone){
    const cards=eligibleCharacterCards(data[book.id]||[],prefix,book.chapters,episodes);list.replaceChildren();
    if(!cards.length){list.append(el('p',{className:'rem-characters-empty',text:prefix.last?'Non ci sono ancora schede disponibili per questa parte completata.':'Completa il primo episodio o capitolo per scoprire i personaggi. Le schede si aggiornano con il tuo percorso.'}));return}
    for(const [i,card] of cards.entries()){
-    const unique=[...new Set(card.updates.map(u=>u.text))];const first=unique[0],last=unique.at(-1);const copy=el('div',{className:'rem-character-copy'},[el('h2',{text:card.name}),el('p',{text:first})]);if(last!==first)copy.append(el('p',{text:last}));
-    if(unique.length>2){const details=el('details',{className:'rem-character-history'},[el('summary',{text:'Gli incontri finora'}),...unique.slice(1,-1).map(text=>el('p',{text}))]);copy.append(details)}
+    // A compact identity card, not a repeated episode recap.
+    const first=card.updates[0].text;
+    const copy=el('div',{className:'rem-character-copy'},[el('h2',{text:card.name}),el('p',{text:first})]);
     list.append(el('article',{className:'rem-character-card'+(i===0?' rem-character-first':'')},[el('span',{className:'rem-character-initial',text:card.name[0],attrs:{'aria-hidden':'true'}},[]),copy]))
    }
    if(book.id==='montecristo'&&prefix.allowedEpisodes.has('capitolo-01-parte-02')&&!prefix.allowedEpisodes.has('capitolo-07-parte-03'))list.append(el('aside',{className:'rem-character-mystery',text:'Un mistero aperto: la sosta all’isola d’Elba. E quella lettera…'}));
