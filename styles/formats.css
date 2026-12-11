@@ -1183,3 +1183,7 @@ html body #app .rem-path-info-panel .rem-path-info-item strong{font-size:19px!im
 html body #app .rem-path-info-panel .rem-path-info-payoff{font-size:19px!important;line-height:1.35!important}
 html body #app .rem-path-info-panel .rem-path-info-ok{font-size:17px!important}
 html body #app .rem-path-info-panel{scroll-margin-block:16px 120px}
+
+/* Ebook Notte: square reading-page corners, matching Carta and Avorio. */
+html body .ebook-reading-shell.reading-shell[data-theme="moon"] .ebook-page-frame,
+html body .ebook-reading-shell.reading-shell[data-theme="moon"] .ebook-page-frame :is(.reading-text,.ebook-page-heading){border-radius:0!important}
