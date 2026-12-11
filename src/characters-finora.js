@@ -39,6 +39,9 @@ export function characterTrigger(book,episodes,getDone){
     // A compact identity card, not a repeated episode recap.
     const first=card.updates[0].text;
     const copy=el('div',{className:'rem-character-copy'},[el('h2',{text:card.name}),el('p',{text:first})]);
+    const encounters=[...new Set(card.updates.slice(1).map(u=>u.text))].filter(text=>text!==first);
+    if(encounters.length)copy.append(el('details',{className:'rem-character-history'},[el('summary',{text:'Gli incontri finora'}),...encounters.map(text=>el('p',{text}))]));
+
     list.append(el('article',{className:'rem-character-card'+(i===0?' rem-character-first':'')},[el('span',{className:'rem-character-initial',text:card.name[0],attrs:{'aria-hidden':'true'}},[]),copy]))
    }
    if(book.id==='montecristo'&&prefix.allowedEpisodes.has('capitolo-01-parte-02')&&!prefix.allowedEpisodes.has('capitolo-07-parte-03'))list.append(el('aside',{className:'rem-character-mystery',text:'Un mistero aperto: la sosta all’isola d’Elba. E quella lettera…'}));
