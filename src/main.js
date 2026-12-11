@@ -1,4 +1,4 @@
-import {characterTrigger} from './characters-finora.js?v=3';
+import {characterTrigger} from './characters-finora.js?v=4';
 import {mountPodcastControls} from './audio-controls.js?v=audio-reuse-player-20261205';
 import {mountImmersiveReader} from './immersive-reader.js?v=ebook-day-night-20261209';
 import {recordModeChoice,recordSwitch,startUsage,stopUsage,usageMetricsEnabled,setUsageMetricsConsent} from './usage-metrics.js?v=reporting-20261127';
