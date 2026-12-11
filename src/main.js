@@ -1,3 +1,4 @@
+import {characterTrigger} from './characters-finora.js?v=1';
 import {mountPodcastControls} from './audio-controls.js?v=audio-reuse-player-20261205';
 import {mountImmersiveReader} from './immersive-reader.js?v=ebook-day-night-20261209';
 import {recordModeChoice,recordSwitch,startUsage,stopUsage,usageMetricsEnabled,setUsageMetricsConsent} from './usage-metrics.js?v=reporting-20261127';
@@ -626,7 +627,8 @@ async function reader(id,chapterId,modeOverride,seekOffset=null,episodic=false,e
  el('div',{className:'rem-path-info-item rem-path-info-chapters'},[el('strong',{text:'Capitoli'}),el('p',{text:'La struttura originale dell’opera, per un’esperienza di lettura tradizionale.'})]),
  el('p',{className:'rem-path-info-payoff',text:'La stessa storia, senza tagli. Al tuo ritmo.'}),infoOk]);
  infoPanel.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();closeInfo()}});
- const pathPicker=el('div',{className:'rem-path-picker'},[el('div',{className:'rem-path-picker-row'},[pathSwitch,pathInfo]),infoPanel]);
+ const who=characterTrigger(book,allEpisodes(book),episodic=>completedUnits(id,episodic));
+ const pathPicker=el('div',{className:'rem-path-picker'},[el('div',{className:'rem-path-picker-row'},[who,pathSwitch,pathInfo]),infoPanel]);
  const rememberedEpisode=inEpisode?currentEpisode(book):null;const episode=inEpisode?(requestedEpisode||(rememberedEpisode?.chapterId===chapter?.id?rememberedEpisode:episodeForChapter(book,chapter?.id))):null;if(episode)rememberEpisode(id,episode);const episodeHeading=episode?(mode==='ebook'?recapPrompt(book,episode):el('div',{className:'episode-reader-context'},[el('span',{text:episodeLabel(episode)}),el('strong',{text:episode.title||'Episodio'})])):null;let prepareAudioSwitch=null;const switchFormat=async next=>{recordSwitch(id,chapter?.id,mode,next,selectedPath);if(mode==='ebook')prepareAudioSwitch?.();saveSetting('format:'+id,next);const point=getPhrase(id);const target=selectedPath==='episodes'?(episode||await episodeAtPoint(book,chapter?.id,point?.chapter===chapter?.id?point.offset:null)):null;reader(id,chapter?.id,next,null,selectedPath==='episodes',target?.id||null)};const switcher=formatSwitch(id,mode,switchFormat,audioAvailable);const quickSwitch=formatSwitch(id,mode,switchFormat,audioAvailable);quickSwitch.classList.add('format-switch-bottom');if(!chapter)return render(nav,el('div',{className:'rem-reader-heading'},[heading(book.title,'UN LIBRO, TANTI MODI DI VIVERLO')]),switcher,para('Questo libro non contiene capitoli.'),pathChange);
 if(mode==='audio'){
  const audioSelect=el('select',{attrs:{'aria-label':inEpisode?'Scegli episodio':'Scegli capitolo'}});
