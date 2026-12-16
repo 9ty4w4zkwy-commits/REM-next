@@ -1,0 +1,34 @@
+/* Character shortcuts — scoped to ebook and optional character sheets. */
+html body #app .ebook-reading-shell .ebook-page-heading{flex-direction:row;align-items:center;justify-content:space-between;gap:8px}
+html body #app .ebook-reading-shell .ebook-page-heading strong{min-width:0;flex:1}
+html body #app .ebook-reading-shell button.rem-characters-reader-icon{display:inline-flex!important;align-items:center;justify-content:center;flex:0 0 38px;width:38px;min-width:38px;height:40px;min-height:40px;background:transparent!important;color:var(--rem-page-ink,#A9DEC5)!important;border:0!important;box-shadow:none!important;border-radius:8px!important;padding:0!important}
+.rem-characters-reader-icon svg{width:21px;height:21px;display:block}
+.rem-characters-reader-icon:focus-visible{outline:2px solid currentColor!important;outline-offset:-3px}
+html body #app .rem-character-notice{display:flex;align-items:center;gap:8px;box-sizing:border-box;margin:10px 0;padding:12px;border:1px solid #40566A;border-radius:12px;background:#172438;color:#F4F0E8;font:400 14px/1.35 system-ui,sans-serif}
+html body #app .rem-character-notice[hidden]{display:none!important}
+.rem-character-notice-copy{display:flex;flex-direction:column;gap:3px;flex:1;min-width:0}
+.rem-character-notice-copy strong{font-size:15px;color:inherit}
+.rem-character-notice-copy span{font-size:13px;color:inherit;opacity:.8}
+html body #app .rem-character-notice button{flex:none;padding:7px 10px!important;min-height:38px!important;background:transparent!important;color:#A9DEC5!important;box-shadow:none!important;border:1px solid #40566A!important;border-radius:8px!important;font:600 13px/1.2 system-ui,sans-serif!important}
+html body #app .rem-character-notice button.rem-character-notice-close{border:0!important;min-width:32px;padding:4px!important;font-size:20px!important}
+html body #app .ebook-reading-shell[data-theme="sun"] .rem-character-notice{background:var(--rem-page-panel,#F4F2EE);color:var(--rem-page-ink,#1C1C1C);border-color:var(--rem-page-border,#D2CFC7)}
+html body #app .ebook-reading-shell[data-theme="sun"] .rem-character-notice button{color:var(--rem-page-ink,#1C1C1C)!important;border-color:var(--rem-page-border,#D2CFC7)!important}
+html body.ebook-fullscreen-active #app .ebook-reading-shell .rem-character-previous-news:not([hidden]){position:fixed;top:calc(env(safe-area-inset-top,0px) + 60px);left:12px;right:12px;max-width:560px;margin:0 auto;z-index:2147483600}
+html body.ebook-fullscreen-active #app .ebook-reading-shell .rem-character-end-news{display:none!important}
+html body dialog.rem-characters-dialog.rem-characters-sheet{position:fixed;inset:auto 0 0;width:min(100%,620px);height:auto;max-height:82vh;max-height:82dvh;margin:0 auto;border:1px solid #40566A;border-bottom:0;border-radius:22px 22px 0 0;background:#0B1424;overflow:auto;overscroll-behavior:contain}
+html body dialog.rem-characters-sheet::backdrop{background:rgba(0,0,0,.42)}
+.rem-characters-sheet .rem-characters-inner{min-height:0;padding:18px 18px max(20px,env(safe-area-inset-bottom));gap:13px}
+html body .rem-characters-sheet h1{font-size:clamp(29px,7vw,39px)!important;margin:0!important}
+html body .rem-characters-mini h1{font-size:clamp(25px,6.6vw,33px)!important}
+.rem-characters-mini .rem-characters-subtitle{font-size:13px!important}
+.rem-characters-mini .rem-character-card{padding:10px;background:transparent;border:0}
+.rem-character-news-details{margin-top:8px}
+.rem-character-news-details strong{display:block;font:600 13px/1.3 system-ui,sans-serif;margin-bottom:5px}
+html body .rem-characters-all{min-height:40px;color:#A9DEC5!important;background:transparent!important;border:1px solid #40566A!important;border-radius:10px!important}
+html body dialog.rem-characters-sheet[data-theme="sun"]{background:#F4F2EE;color:#1C1C1C;border-color:#D2CFC7}
+html body dialog.rem-characters-sheet[data-theme="sun"] :is(h1,h1 em,.rem-character-copy h2,.rem-character-copy p,.rem-characters-subtitle,.rem-characters-empty,.rem-characters-top span,.rem-character-history,.rem-character-mystery){color:#1C1C1C!important}
+html body dialog.rem-characters-sheet[data-theme="sun"] .rem-character-card{background:#ECEAE4;border-color:#D2CFC7}
+html body dialog.rem-characters-sheet[data-theme="sun"] :is(.rem-characters-back,.rem-characters-all){color:#1C1C1C!important;border-color:#D2CFC7!important}
+html body dialog.rem-characters-sheet[data-theme="sun"] .rem-characters-return{background:#1C1C1C!important;color:#F4F2EE!important}
+html body dialog.rem-characters-sheet[data-theme="sun"][data-light-palette="ivory"]{background:#fffaf0;border-color:#e1d5bc}
+@media(max-width:350px){html body #app .ebook-reading-shell button.rem-characters-reader-icon{flex-basis:32px;min-width:32px;width:32px}.rem-character-notice{gap:4px!important;padding:8px!important}}
