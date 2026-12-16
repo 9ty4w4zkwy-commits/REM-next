@@ -55,7 +55,8 @@ export function characterTrigger(book,episodes,getDone){
       if(cards.some(other=>other!==card&&mentions(s,other.name)))encounters.add(s);
      }
     }
-    if(details?.[card.name]?.length)copy.append(el('div',{className:'rem-character-news-details'},[el('strong',{text:'In questa parte'}),...details[card.name].map(text=>el('p',{text}))]));
+    const safeDetails=(details?.[card.name]||[]).filter(text=>card.updates.some(u=>u.text===text));
+    if(safeDetails.length)copy.append(el('div',{className:'rem-character-news-details'},[el('strong',{text:'In questa parte'}),...safeDetails.map(text=>el('p',{text}))]));
     if(encounters.size)copy.append(el('details',{className:'rem-character-history'},[el('summary',{text:'Gli incontri finora'}),...[...encounters].map(text=>el('p',{text}))]));
     list.append(el('article',{className:'rem-character-card'+(i===0?' rem-character-first':'')},[el('span',{className:'rem-character-initial',text:card.name[0],attrs:{'aria-hidden':'true'}},[]),copy]))
    }
