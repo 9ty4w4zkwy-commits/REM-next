@@ -872,7 +872,6 @@ const next=button('→',advance);next.setAttribute('aria-label','Capitolo succes
   const name=who.match(raw,offset,knownCharacters);if(!name)return false;
   window.getSelection()?.removeAllRanges();who.openSheet(null,name);return true;
  });readingShell.querySelector('.ebook-chapter-nav')?.after(activeHighlights.wrap);
- refreshNews();
  if(incomingNews)who.delta(incomingNews.unit,incomingNews.episodic).then(delta=>{if(previousNews.isConnected)renderNews(previousNews,delta,true)}).catch(()=>{});
  const elapsed=saved?.updatedAt?Date.now()-Date.parse(saved.updatedAt):0;
  const pauseKey='characters-return:'+id;
