@@ -1,4 +1,4 @@
-import {characterTrigger} from './characters-finora-reader-v1.js';
+import {characterTrigger} from './characters-finora-reader-v1.js?v=new-only-2';
 import {mountPodcastControls} from './audio-controls.js?v=audio-reuse-player-20261205';
 import {mountImmersiveReader} from './immersive-reader.js?v=ebook-day-night-20261209';
 import {recordModeChoice,recordSwitch,startUsage,stopUsage,usageMetricsEnabled,setUsageMetricsConsent} from './usage-metrics.js?v=reporting-20261127';
@@ -829,12 +829,12 @@ const next=button('→',advance);next.setAttribute('aria-label','Capitolo succes
  const refreshKnown=()=>who.prepare().then(cards=>{knownCharacters=cards;return cards}).catch(()=>{knownCharacters=[];return []});
  let newsVersion=0;
  function renderNews(node,delta,previous=false){
-  node.replaceChildren();node.hidden=!delta;if(!delta)return;
-  const {fresh,updated}=delta;
-  const counts=[fresh.length?(fresh.length===1?'1 nuovo personaggio':fresh.length+' nuovi personaggi'):'',updated.length?(updated.length===1?'1 scheda aggiornata':updated.length+' schede aggiornate'):''].filter(Boolean).join(' · ');
-  const action=button('Vedi',()=>who.openSheet(action,null,[...fresh,...updated],delta.details));
+  node.replaceChildren();node.hidden=!delta?.fresh?.length;if(node.hidden)return;
+  const {fresh}=delta;
+  const counts=fresh.length===1?'1 nuovo personaggio':fresh.length+' nuovi personaggi';
+  const action=button('Vedi',()=>who.openSheet(action,null,fresh));
   const close=button('×',()=>{node.hidden=true});close.className='rem-character-notice-close';close.setAttribute('aria-label','Chiudi aggiornamento');
-  node.append(el('div',{className:'rem-character-notice-copy'},[el('strong',{text:previous?'Personaggi · unità precedente':'Chi è chi'}),el('span',{text:counts})]),action,close);
+  node.append(el('div',{className:'rem-character-notice-copy'},[el('strong',{text:previous?'Nuovi personaggi · unità precedente':'Chi è chi'}),el('span',{text:counts})]),action,close);
  }
  async function refreshNews(){const version=++newsVersion;try{const delta=await who.delta(characterUnit,characterEpisode);if(version===newsVersion&&characterNews.isConnected)renderNews(characterNews,delta)}catch{characterNews.hidden=true}}
  completion.addEventListener('click',()=>{refreshKnown();refreshNews()});
