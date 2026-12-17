@@ -36,7 +36,7 @@ export function characterTrigger(book,episodes,getDone){
   const list=el('div',{className:'rem-characters-list',attrs:{'aria-live':'polite'}},[el('p',{text:'Caricamento delle schede…'})]);
   const go=button('Torna alla storia',close);go.classList.add('rem-characters-return');
   if(sheet){const shell=document.querySelector('.ebook-reading-shell');if(shell?.dataset.theme==='sun'){dialog.dataset.theme='sun';dialog.dataset.lightPalette=shell.dataset.lightPalette||'paper'}}
-  dialog.append(el('div',{className:'rem-characters-inner'},[el('div',{className:'rem-characters-top'},[back,el('span',{text:label})]),el('h1',{attrs:{id:'rem-characters-title'}},name?[name]:['Chi è chi ',el('em',{text:'finora'})]),el('p',{className:'rem-characters-subtitle',text:'Solo quello che hai già letto o ascoltato, niente anticipazioni.'}),list,go]));
+  dialog.append(el('div',{className:'rem-characters-inner'},[el('div',{className:'rem-characters-top'},[back,el('span',{text:label})]),el('h1',{attrs:{id:'rem-characters-title'}},name?[name]:names?['Nuovi personaggi']:['Chi è chi ',el('em',{text:'finora'})]),el('p',{className:'rem-characters-subtitle',text:names?'Solo i personaggi che hai incontrato per la prima volta in questa parte.':'Solo quello che hai già letto o ascoltato, niente anticipazioni.'}),list,go]));
   dialog.addEventListener('cancel',e=>{e.preventDefault();close()});if(sheet)dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientY<r.top||e.clientY>r.bottom||e.clientX<r.left||e.clientX>r.right)close()}});document.body.append(dialog);dialog.showModal();
   try{
    const data=await loadCards();if(!dialog.isConnected)return;
@@ -56,8 +56,8 @@ export function characterTrigger(book,episodes,getDone){
      }
     }
     const safeDetails=(details?.[card.name]||[]).filter(text=>card.updates.some(u=>u.text===text));
-    if(safeDetails.length)copy.append(el('div',{className:'rem-character-news-details'},[el('strong',{text:'In questa parte'}),...safeDetails.map(text=>el('p',{text}))]));
-    if(encounters.size)copy.append(el('details',{className:'rem-character-history'},[el('summary',{text:'Gli incontri finora'}),...[...encounters].map(text=>el('p',{text}))]));
+    if(!names&&safeDetails.length)copy.append(el('div',{className:'rem-character-news-details'},[el('strong',{text:'In questa parte'}),...safeDetails.map(text=>el('p',{text}))]));
+    if(!names&&encounters.size)copy.append(el('details',{className:'rem-character-history'},[el('summary',{text:'Gli incontri finora'}),...[...encounters].map(text=>el('p',{text}))]));
     list.append(el('article',{className:'rem-character-card'+(i===0?' rem-character-first':'')},[el('span',{className:'rem-character-initial',text:card.name[0],attrs:{'aria-hidden':'true'}},[]),copy]))
    }
    if(!name&&!names&&book.id==='montecristo'&&prefix.allowedEpisodes.has('capitolo-01-parte-02')&&!prefix.allowedEpisodes.has('capitolo-07-parte-03'))list.append(el('aside',{className:'rem-character-mystery',text:'Un mistero aperto: la sosta all’isola d’Elba. E quella lettera…'}));
@@ -83,7 +83,7 @@ export function characterTrigger(book,episodes,getDone){
    details[c.name]=[...new Set(c.updates.filter(u=>relevant(u)&&!prev?.updates.some(p=>p.kind===u.kind&&p.unit===u.unit&&p.text===u.text)).map(u=>u.text))];
    if(!prev)fresh.push(c.name);else updated.push(c.name);
   }
-  return fresh.length||updated.length?{fresh,updated,details}:null;
+  return fresh.length?{fresh,updated,details}:null;
  };
  return trigger;
 }
